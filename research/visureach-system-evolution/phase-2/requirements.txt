@@ -1,0 +1,7 @@
+# Research CLI only. These packages are outside the product manifest.
+numpy==2.5.5
+opencv-python-headless==5.0.0.93
+Pillow==13.0.0
+pocketsphinx==5.0.4
+yt-dlp==2026.12.12
+jsonschema==4.26.0
