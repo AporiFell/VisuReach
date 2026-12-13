@@ -1,13 +1,19 @@
-# Video observer 0.2 integration
+# Advanced plugin settings
 
-## Install and configure
+[First installation](SETUP.md) · [中文安装](SETUP_zh.md) · [Media](MEDIA.md) · [MCP](MCP.md)
 
-Install the folder as a local Cordis bundle through DSH Plugins or use the local
-profile link for `@local/dsh-video-observer`. The `cordis.patch.yml` declares the
-entry. Set `pythonPath` and `ffmpegPath` when dependencies are not available on
-PATH. A release can be checked with `npm pack --dry-run` from this folder.
-Reload the bundle after changing its configuration. For rollback select the
-previous bundle directory. The v2 cache is separate from the v0.1 index cache.
+Use the settings below only when changing how the agent works. The [Cordis template](../cordis.patch.yml) shows the bundle defaults for this build. Save and reload after changing a setting.
+
+| To change | Setting |
+| --- | --- |
+| Where indexes and session records are saved | `cacheDir` |
+| How often to sample during analysis | `sampleFps` |
+| Whether the agent records its goal before seeing frames | `purposeGate` |
+| Which optional tools are available | `ocr`, `textTrack`, `semanticSearch`, `visualCompare` |
+| All extension tools together | `integration` |
+
+<details>
+<summary>Example Cordis options</summary>
 
 ```yaml
 - id: dsh-video-observer
@@ -33,6 +39,8 @@ previous bundle directory. The v2 cache is separate from the v0.1 index cache.
     derivedImages: true
     disabledDimensions: []
 ```
+
+</details>
 
 These booleans default to enabled. Unconfigured optional dependencies return a
 status with no inference. `disabledDimensions` masks each D1–D6 output separately.
