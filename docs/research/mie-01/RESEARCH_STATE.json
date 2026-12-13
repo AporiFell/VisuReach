@@ -1,27 +1,31 @@
 {
   "schema_version": 1,
   "project": "MIE-01",
-  "phase": 1,
-  "status": "phase_01_complete_awaiting_instructions",
-  "phase_02_started": false,
+  "phase": 2,
+  "status": "phase_02_design_complete_awaiting_scheduling",
+  "phase_02_started": true,
   "checked_at_utc": "2026-12-13T13:51:38+00:00",
   "repository": "https://github.com/AporiFell/dsh-visureach",
   "branch": "research/mie-01-media-intelligence",
   "base_main": "b961c696e121abcf7bd72f7f55fea20b4922d655",
   "artifacts": [
     "docs/research/mie-01/PHASE-01-AUDIT.md",
-    "docs/research/mie-01/RESEARCH_STATE.json"
+    "docs/research/mie-01/RESEARCH_STATE.json",
+    "docs/research/mie-01/PHASE-02-RFC.md",
+    "docs/research/mie-01/PHASE-02-EXPERIMENTS.md"
   ],
   "audit_sha256": "cb07e87c1931273e23ae904c649f556c5f3717964ffe5b39e902c85ccfef4188",
   "scope": {
-    "mode": "read_only_static_audit",
+    "mode": "phase_02_architecture_and_experiment_design_only",
     "writes": "research documents only",
     "media_downloads": 0,
     "inference_runs": 0,
     "paid_api_calls": 0,
     "tests_run": 0,
     "credentials_accessed": false,
-    "formal_benchmarks_started": []
+    "formal_benchmarks_started": [],
+    "model_downloads": 0,
+    "experiments_run": 0
   },
   "version_evidence": {
     "registry": "https://registry.npmjs.org/dsh-visureach",
@@ -242,17 +246,135 @@
     "没有 rc.5 分段性能分布"
   ],
   "next_phase": {
+    "phase": 3,
     "authorized": false,
-    "experiments_proposed": [
-      "固定包和引擎，分开 DSH 与 MCP",
-      "获准合成源的冷开、同进程重开、持久缓存重启",
-      "按通道、时间窗、轨序、语种和失败分支核对包 PTS 与 PCM",
-      "如另获授权，隔离匿名下载和本地 Whisper 计量"
+    "status": "awaiting_schedule_and_scope",
+    "acceptance_questions": [
+      {
+        "question": "不运行推理时，能否逐项复核 T01–T16 的兼容决策、选轨、回退和预算？",
+        "acceptance": "先用静态状态表覆盖全部适用断言，明确每个未运行分支及原因，越权和静默换轨均为零。"
+      },
+      {
+        "question": "能否建立获准且可重复的样本与时钟清单？",
+        "acceptance": "逐条锁许可、源与派生摘要、分区、流索引、时间锚和标注。无自然混语或独立簇不足时明确标未决。"
+      },
+      {
+        "question": "能否在同后端获得可审计的语种概率与成本指纹？",
+        "acceptance": "冻结注册表、精度、许可和资产哈希，明确分数接口与重复编码。未获执行授权时不采集运行成本。"
+      }
     ],
-    "instruction_adjustments": [
-      "定义字幕有效性与查询未命中的回退策略",
-      "明确选轨优先级、可接受错误和时间误差",
-      "单独确认样本、模型及执行范围，保持正式 BM02、BM03/AKS 暂停"
+    "blockers": [
+      "等待下一阶段明确调度与授权，当前仅限设计",
+      "实际样本、说话人隔离、自然混语标注、功效与时间锚尚未核验",
+      "模型与运行库未锁定，内置 LID 分数和编码复用能力未验证",
+      "可比研究适配器、硬件和冷/热实测均缺失"
+    ],
+    "requires_separate_authorization": [
+      "media acquisition or processing",
+      "model acquisition and local inference",
+      "implementation or dependency changes",
+      "formal benchmarks"
+    ],
+    "paused": [
+      "BM02",
+      "BM03/AKS",
+      "paid APIs",
+      "merge",
+      "release"
+    ]
+  },
+  "phase_03_started": false,
+  "phase_01": {
+    "commit": "4dd5cec403f808d691e9523bd0027eda65b83ddb",
+    "checked_via": "GitHub fetch_file and local Git tree",
+    "audit_blob": "7ebd4ec4dbb7f69ae172b6397ac76167a564bb39",
+    "state_blob": "cae89c72aaf186bccc76d7d7c0a1271a97b40a2f",
+    "status": "complete",
+    "state_snapshot": "https://github.com/AporiFell/dsh-visureach/blob/4dd5cec403f808d691e9523bd0027eda65b83ddb/docs/research/mie-01/RESEARCH_STATE.json"
+  },
+  "phase_02": {
+    "checked_at_utc": "2026-12-13T14:02:13+00:00",
+    "status": "design_only_no_implementation_or_measurements",
+    "documents_sha256": {
+      "docs/research/mie-01/PHASE-02-RFC.md": "4c8632496297a16f3fc6f1767ec9bab23266cfba34c4bb9fb262223cf4c2c155",
+      "docs/research/mie-01/PHASE-02-EXPERIMENTS.md": "129ed0664d3c2f0734e8dc3576747554ad96bc5eb06485d67aaa089019326a85"
+    },
+    "baseline_recheck": {
+      "version": "0.7.0-rc.5",
+      "url": "https://registry.npmjs.org/dsh-visureach/-/dsh-visureach-0.7.0-rc.5.tgz",
+      "archive_sha256": "92946a7f435860d704fde6046fd75dfd0b834a1af27cc48cf6145ebf3db0cc38",
+      "integrity": "sha512-LA+kh6M4khA/v1HAWNticM7HVnojY1KfNo1YibaEIQ32OXiu76keFDC2gPckb8fnl+PlE7mzQP/LOFGAZDWHvA==",
+      "matching_git_candidate": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+      "exact_file_matches": 79,
+      "after_crlf_to_lf_matches": 216,
+      "file_count": 216,
+      "gitHead": null
+    },
+    "reverified_in_memory": [
+      "archive_sha256",
+      "sha512_sri",
+      "all_file_contents_after_crlf_normalization"
+    ],
+    "build_provenance_proven": false,
+    "decision_order": [
+      "source_clock_and_evidence_contract",
+      "track_selection_and_explicit_fallback",
+      "same_track_fixed_multilingual",
+      "compare_calibrated_routing",
+      "retain_fixed_if_no_net_gain"
+    ],
+    "old_calls": "unchanged by default",
+    "query_miss_asr": "opt-in supplement only after authorization and budget checks",
+    "proposed_schema": "mie.media.v1",
+    "supersedes_full_system_schema": false,
+    "arms": {
+      "A": "actual npm rc.5",
+      "B0": "fixed multilingual whole window",
+      "B": "same track fixed multilingual with VAD",
+      "C": "built-in LID selective routing",
+      "D": "external LID selective routing"
+    },
+    "preregistration": {
+      "document": "docs/research/mie-01/PHASE-02-EXPERIMENTS.md",
+      "case_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16"
+      ],
+      "seed": "MIE01-P2-20261213",
+      "primary_languages": [
+        "zh",
+        "en",
+        "vi"
+      ],
+      "mixed_groups": [
+        "zh-en",
+        "en-vi"
+      ],
+      "out_of_route_control": "ja",
+      "manifest_sha256": null,
+      "model_registry_sha256": null,
+      "sample_bytes_frozen": false,
+      "thresholds_status": "proposed_before_execution",
+      "observed_results": null,
+      "adoption": "undecided"
+    },
+    "coordination": [
+      "Preserve phase2.v1 and rc.5 compatibility assertions",
+      "Agree on multitrack roots, unknown guards, real ASR refs and query supplement policy before integration"
     ]
   }
 }
