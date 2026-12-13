@@ -28,8 +28,8 @@ class MetadataOnly extends LlmAdapter {
 ctx.llm.registerAdapter(['offline'],new MetadataOnly())
 const handle=await ctx.agents.create({sessionId:randomUUID(),agentOptions:{provider:'offline',model:'fixture'}})
 const {agent}=handle
-async function call(name,args) {
-  const batch=await ctx.tools.execute({agent,signal:AbortSignal.timeout(30000),
+async function call(name,args,owner=agent,signal=AbortSignal.timeout(30000)) {
+  const batch=await ctx.tools.execute({agent:owner,signal,
     calls:[{type:'tool-call',id:randomUUID(),name,arguments:JSON.stringify(args)}]})
   const result=batch.results[0].result
   const content=[]
@@ -46,6 +46,10 @@ for await(const line of createInterface({input:process.stdin})) {
   let result
   if (method==='schemas') result=ctx.tools.schemas(agent)
   else if (method==='tools/call') result=await call(params.name,params.arguments)
+  else if (method==='pilot-pairs') {
+    const {pairs}=await import('./pairs.mjs')
+    result=await pairs(ctx,agent,call,params)
+  }
   else throw Error('unknown driver request')
   process.stdout.write(JSON.stringify({id,result})+'\n')
 }

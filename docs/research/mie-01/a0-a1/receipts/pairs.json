@@ -1,0 +1,325 @@
+{
+  "cache": {
+    "allocated": 122880,
+    "files": 20,
+    "logical": 77181
+  },
+  "cpu_us": 8328370,
+  "exit": 0,
+  "host_files": {
+    "allocated": 12288,
+    "files": 3,
+    "logical": 1316
+  },
+  "inblock": 0,
+  "initial_tools": 12,
+  "oublock": 2440,
+  "pairs": [
+    {
+      "cancel_count": 0,
+      "elapsed_ms": 429.61970999999994,
+      "outcomes": [
+        {
+          "elapsed_ms": 429.60142399999995,
+          "first_ms": 424.07917999999995,
+          "status": "issued"
+        },
+        {
+          "elapsed_ms": 381.2818849999999,
+          "first_ms": 373.184851,
+          "status": "issued"
+        }
+      ],
+      "repeat": 0
+    },
+    {
+      "cancel_count": 1,
+      "elapsed_ms": 286.4713489999999,
+      "outcomes": [
+        {
+          "elapsed_ms": 61.11853199999996,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 286.4618110000001,
+          "first_ms": 281.00323100000014,
+          "status": "issued"
+        }
+      ],
+      "repeat": 0
+    },
+    {
+      "cancel_count": 2,
+      "elapsed_ms": 54.7722060000001,
+      "outcomes": [
+        {
+          "elapsed_ms": 54.599289000000226,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 54.76415300000008,
+          "status": "cancelled"
+        }
+      ],
+      "repeat": 0
+    },
+    {
+      "cancel_count": 0,
+      "elapsed_ms": 393.0121989999998,
+      "outcomes": [
+        {
+          "elapsed_ms": 392.821453,
+          "first_ms": 385.3912919999998,
+          "status": "issued"
+        },
+        {
+          "elapsed_ms": 393.0025999999998,
+          "first_ms": 386.49003700000003,
+          "status": "issued"
+        }
+      ],
+      "repeat": 1
+    },
+    {
+      "cancel_count": 1,
+      "elapsed_ms": 301.552678,
+      "outcomes": [
+        {
+          "elapsed_ms": 59.11590100000012,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 301.5382900000004,
+          "first_ms": 297.882744,
+          "status": "issued"
+        }
+      ],
+      "repeat": 1
+    },
+    {
+      "cancel_count": 2,
+      "elapsed_ms": 55.633839999999964,
+      "outcomes": [
+        {
+          "elapsed_ms": 54.970250000000306,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 55.62555100000009,
+          "status": "cancelled"
+        }
+      ],
+      "repeat": 1
+    },
+    {
+      "cancel_count": 0,
+      "elapsed_ms": 408.77695600000015,
+      "outcomes": [
+        {
+          "elapsed_ms": 394.140269,
+          "first_ms": 389.463984,
+          "status": "issued"
+        },
+        {
+          "elapsed_ms": 408.76677500000005,
+          "first_ms": 405.6296849999999,
+          "status": "issued"
+        }
+      ],
+      "repeat": 2
+    },
+    {
+      "cancel_count": 1,
+      "elapsed_ms": 288.72378400000025,
+      "outcomes": [
+        {
+          "elapsed_ms": 54.589578000000074,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 288.7102450000002,
+          "first_ms": 283.016427,
+          "status": "issued"
+        }
+      ],
+      "repeat": 2
+    },
+    {
+      "cancel_count": 2,
+      "elapsed_ms": 56.849109999999655,
+      "outcomes": [
+        {
+          "elapsed_ms": 55.9971529999998,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 56.83719299999984,
+          "status": "cancelled"
+        }
+      ],
+      "repeat": 2
+    },
+    {
+      "cancel_count": 0,
+      "elapsed_ms": 324.82257500000014,
+      "outcomes": [
+        {
+          "elapsed_ms": 324.80738199999996,
+          "first_ms": 319.7002590000002,
+          "status": "issued"
+        },
+        {
+          "elapsed_ms": 304.154039,
+          "first_ms": 297.19358599999987,
+          "status": "issued"
+        }
+      ],
+      "repeat": 3
+    },
+    {
+      "cancel_count": 1,
+      "elapsed_ms": 309.83863399999973,
+      "outcomes": [
+        {
+          "elapsed_ms": 55.03016000000025,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 309.82573800000046,
+          "first_ms": 304.04482199999984,
+          "status": "issued"
+        }
+      ],
+      "repeat": 3
+    },
+    {
+      "cancel_count": 2,
+      "elapsed_ms": 56.55563400000028,
+      "outcomes": [
+        {
+          "elapsed_ms": 56.41903900000034,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 56.546495999999934,
+          "status": "cancelled"
+        }
+      ],
+      "repeat": 3
+    },
+    {
+      "cancel_count": 0,
+      "elapsed_ms": 366.46612000000005,
+      "outcomes": [
+        {
+          "elapsed_ms": 362.3463249999995,
+          "first_ms": 355.4202949999999,
+          "status": "issued"
+        },
+        {
+          "elapsed_ms": 366.45066700000007,
+          "first_ms": 360.956948,
+          "status": "issued"
+        }
+      ],
+      "repeat": 4
+    },
+    {
+      "cancel_count": 1,
+      "elapsed_ms": 312.87578399999984,
+      "outcomes": [
+        {
+          "elapsed_ms": 55.03919300000052,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 312.8577409999998,
+          "first_ms": 307.3255250000002,
+          "status": "issued"
+        }
+      ],
+      "repeat": 4
+    },
+    {
+      "cancel_count": 2,
+      "elapsed_ms": 60.78465899999992,
+      "outcomes": [
+        {
+          "elapsed_ms": 59.77249000000029,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 60.77264700000069,
+          "status": "cancelled"
+        }
+      ],
+      "repeat": 4
+    },
+    {
+      "cancel_count": 0,
+      "elapsed_ms": 425.6963459999997,
+      "outcomes": [
+        {
+          "elapsed_ms": 419.74888699999974,
+          "first_ms": 397.9951570000003,
+          "status": "issued"
+        },
+        {
+          "elapsed_ms": 425.6742919999997,
+          "first_ms": 399.05398200000036,
+          "status": "issued"
+        }
+      ],
+      "repeat": 5
+    },
+    {
+      "cancel_count": 1,
+      "elapsed_ms": 340.07547499999964,
+      "outcomes": [
+        {
+          "elapsed_ms": 70.03675699999985,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 340.0514659999999,
+          "first_ms": 322.89852299999984,
+          "status": "issued"
+        }
+      ],
+      "repeat": 5
+    },
+    {
+      "cancel_count": 2,
+      "elapsed_ms": 67.9932919999992,
+      "outcomes": [
+        {
+          "elapsed_ms": 67.88081499999953,
+          "status": "cancelled"
+        },
+        {
+          "elapsed_ms": 67.98289399999976,
+          "status": "cancelled"
+        }
+      ],
+      "repeat": 5
+    }
+  ],
+  "proc_io": {
+    "read_bytes": 0,
+    "read_chars": 162707373,
+    "write_bytes": 1249280,
+    "write_chars": 192405
+  },
+  "process_ns": 5952349629,
+  "reported": "0.2.2-rc.5",
+  "rss_peak_B": 241442816,
+  "sampled_children": {
+    "ffmpeg": 20,
+    "ffprobe": 21,
+    "python": 39
+  },
+  "samples": 986,
+  "schema_sha": "82f00e73cefc927902ad02e0d4ac1d03f15bebae4fc2e02e1a79a2dbef6c17eb",
+  "shutdown_ns": 17916848,
+  "start_ns": 439807183
+}
