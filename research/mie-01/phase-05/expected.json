@@ -1,0 +1,40 @@
+{
+  "seed": 50105,
+  "budgets": [32768, 2097152],
+  "groups": {
+    "base": "R D S I K V O U P0 A0 L0 T0",
+    "more": "P1 A1 L1 T1",
+    "derived": "I K V O U P0 A0 L0 T0",
+    "sound": "P0 A0 L0 T0",
+    "speech": "T0 T1",
+    "none": ""
+  },
+  "columns": ["event", "cumulative_patch", "decision", "fine_new", "coarse_new"],
+  "trace": [
+    ["first", {}, "issued", "base", "base"],
+    ["repeat", {}, "issued", "none", "none"],
+    ["model", {"model":2}, "issued", "T0", "derived"],
+    ["parser", {"parser":2}, "issued", "U", "derived"],
+    ["track", {"track":2}, "issued", "sound", "derived"],
+    ["clock", {"offset":6000}, "issued", "sound", "derived"],
+    ["expand", {"blocks":2}, "issued", "more", "derived more"],
+    ["filter", {"filter":64}, "issued", "sound more", "derived more"],
+    ["phase", {"phase":1}, "issued", "sound more", "derived more"],
+    ["context", {"halo":1536}, "issued", "sound more", "derived more"],
+    ["decoder", {"decoder":2}, "issued", "sound more", "derived more"],
+    ["language", {"language":"fixed-en"}, "issued", "speech", "derived more"],
+    ["beam", {"beam":3}, "issued", "speech", "derived more"],
+    ["same_bytes", {"revision":2}, "issued", "base more", "base more"],
+    ["same_locator", {"content":2}, "issued", "base more", "base more"],
+    ["session", {"session":"B"}, "issued", "base more", "base more"],
+    ["warm", {}, "issued", "none", "none"],
+    ["revoke", {"epoch":2,"allowed":false}, "revoked", "none", "none"],
+    ["grant", {"epoch":3,"allowed":true}, "issued", "base more", "base more"],
+    ["unknown_clock", {"mapped":false}, "unknown_clock", "none", "none"],
+    ["orphan", {"mapped":true,"parent":false}, "unverified_parent", "none", "none"],
+    ["partial", {"parent":true,"complete":false}, "incomplete", "none", "none"],
+    ["short_context", {"complete":true,"available":768}, "missing_context", "none", "none"],
+    ["cancel", {"available":2048,"active":false}, "cancelled", "none", "none"],
+    ["resume", {"active":true}, "issued", "none", "none"]
+  ]
+}
