@@ -1,6 +1,6 @@
 {
   "name": "dsh-visureach",
-  "version": "0.7.0-rc.4",
+  "version": "0.7.0-rc.5",
   "type": "module",
   "description": "VisuReach IC-01 integrated video observation plugin: EvidenWeft full-source runtime, optional PrediLoom requirement retrieval, native frame delivery, and progressive capability discovery.",
   "exports": {

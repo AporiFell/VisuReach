@@ -1,11 +1,13 @@
 # VisuReach for DeepSeek Harness (IC-01 Integrated Candidate)
 
-[![IC-01 Branch](https://img.shields.io/badge/candidate-IC--01%20(0.7.0--rc.4)-0b6e4f)](docs/ic01/INTEGRATION_MANIFEST.md)
+<img align="right" src="https://raw.githubusercontent.com/AporiFell/dsh-visureach/4235f7a64bd31874c304d3837f901426e9cb99f7/assets/brand/logo.svg" width="96" alt="VisuReach" />
+
+[![IC-01 Branch](https://img.shields.io/badge/candidate-IC--01%20(0.7.0--rc.5)-0b6e4f)](docs/ic01/INTEGRATION_MANIFEST.md)
 [![Stable 0.6.0](https://img.shields.io/badge/stable-v0.6.0-2b7a4b)](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.6.0)
 [![Research Directory](https://img.shields.io/badge/base-4b600cc-5865F2)](RESEARCH_INVENTORY.md)
 [![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
-VisuReach 是 DeepSeek Harness（DSH）与独立 MCP 客户端的视频观察插件。npm 分支 0.7.0-rc.4 支持下载视频、读取字幕和本地语音转写。
+VisuReach 是 DeepSeek Harness（DSH）与独立 MCP 客户端的视频观察插件。npm 分支 0.7.0-rc.5 支持下载视频、读取字幕和本地语音转写。
 
 - 主分支保留 v0.6.0，使用 npm 安装最新候选版。
 - 所有历史实验脚本、脱敏汇总、协议锁与测试夹具统一归档于 [EvidenWeft-Archive (`integration/visureach-ic01@579735f`)](https://github.com/AporiFell/EvidenWeft-Archive/tree/integration/visureach-ic01)。
@@ -43,7 +45,7 @@ ffprobe -version
 
 要使用最新候选版，请选择 npm 包名。仓库地址默认指向稳定分支。候选版需要在插件配置中将 `evidenweftPath` 指向包含 `evidenweft_runtime` 的 [EvidenWeft 目录](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491)。如需需求检索，将 `prediloomPath` 指向 [PrediLoom 目录](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726)。
 
-### 下载视频与听取对白（npm 0.7.0-rc.4）
+### 下载视频与听取对白（npm 0.7.0-rc.5）
 
 在 DSH 中试试「下载这个链接的视频，告诉我前一分钟讲了什么，并列出每段对白的时间」。已有本地文件时直接给出路径。
 

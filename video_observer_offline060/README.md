@@ -1,5 +1,7 @@
 # VisuReach
 
+<img align="right" src="https://raw.githubusercontent.com/AporiFell/dsh-visureach/4235f7a64bd31874c304d3837f901426e9cb99f7/assets/brand/logo.svg" width="96" alt="VisuReach" />
+
 ### 通过 npm 或 GitHub 安装
 
 1. 打开 DSH，进入 **插件 → 添加插件**。
@@ -19,7 +21,7 @@ Use npm for the latest candidate. The repository defaults to the stable branch. 
 A DeepSeek Harness bundle for offline observation of a local video. A session may
 switch videos. Each video has separate source evidence and task history.
 
-### 下载视频与听取对白（npm 0.7.0-rc.4）
+### 下载视频与听取对白（npm 0.7.0-rc.5）
 
 在 DSH 中试试「下载这个链接的视频，告诉我前一分钟讲了什么，并列出每段对白的时间」。已有本地文件时直接给出路径。
 
@@ -30,7 +32,7 @@ switch videos. Each video has separate source evidence and task history.
 
 DSH 可用 `allowDownloads: false` 禁止下载。独立 MCP 默认禁止下载，需显式设置 `allowDownloads: true`，并将 `downloadDir` 设为授权目录下已存在的文件夹。仅向可信客户端开放网络下载。
 
-### Download video and transcribe speech (npm 0.7.0-rc.4)
+### Download video and transcribe speech (npm 0.7.0-rc.5)
 
 Ask DSH to download a video link and summarize the first minute with timestamps. Local paths still work.
 

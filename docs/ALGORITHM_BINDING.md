@@ -94,3 +94,7 @@ EvidenWeft `0.7.0rc3`，不能用 CP03 的 `0.7.0rc2` 代替。
 video_open 通过 download.js 将授权的单视频 URL 转换为独立下载目录中的文件，再使用既有 SHA-256 和 PTS 索引。MCP 先验证操作员授权的下载目录。video_text_search 在字幕缺失时通过 FFmpeg whisper 处理指定范围，结果按实际来源进入原有证据账本。算法绑定沿用 rc.3。
 
 解压 npm 包，使用 Node 24、Python 3.14、yt-dlp、FFmpeg 9 和多语言 GGML tiny 运行 verify_media.mjs，验证本机 HTTP 下载、Cookie 文件清理、字幕优先和英语合成语音。verify_ic01.mjs 首次检查发现旧版 MCP 版本断言，改用 package.json 后复测通过，动态 12 项、静态与 MCP 各 42 项、显式原图 4 张、自动附图 0 张。
+
+## 0.7.0-rc.5 图标更新
+
+DSH 通过包导出 ./icon 加载 icon.svg。与主分支 4235f7a 的品牌标识共用同一份双色矢量图。算法绑定与媒体处理沿用 rc.4。解包后验证图标导出路径与内容，检查 16、24、32、48 像素渲染。verify_media.mjs 与 verify_ic01.mjs 均通过，动态 12 项、静态与 MCP 各 42 项，交付原图 4 张，自动附图 0 张。
