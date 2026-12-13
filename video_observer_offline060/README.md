@@ -1,4 +1,20 @@
-# Video observer
+# VisuReach
+
+### 通过 npm 或 GitHub 安装
+
+1. 打开 DSH，进入 **插件 → 添加插件**。
+2. 输入包名 `dsh-visureach`（或填入仓库地址 <https://github.com/AporiFell/dsh-visureach>），点击 **安装**。
+3. 安装完成后点击 **立即启用**。
+
+要使用最新候选版，请选择 npm 包名。仓库地址默认指向稳定分支。候选版需要在插件配置中将 `evidenweftPath` 指向包含 `evidenweft_runtime` 的 [EvidenWeft 目录](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491)。如需需求检索，将 `prediloomPath` 指向 [PrediLoom 目录](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726)。
+
+### Install via npm or GitHub
+
+1. Open DSH and go to **Plugins → Add plugin**.
+2. Enter the npm package name `dsh-visureach` or the repository URL <https://github.com/AporiFell/dsh-visureach>, then click **Install**.
+3. Once installation finishes, click **Enable now**.
+
+Use npm for the latest candidate. The repository defaults to the stable branch. For the candidate, set `evidenweftPath` to the [EvidenWeft directory](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) containing `evidenweft_runtime`. For optional requirement retrieval, set `prediloomPath` to the [PrediLoom directory](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726).
 
 A DeepSeek Harness bundle for offline observation of a local video. A session may
 switch videos. Each video has separate source evidence and task history.

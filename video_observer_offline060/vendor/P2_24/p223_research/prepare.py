@@ -39,7 +39,7 @@ def freeze(out,card):
         history[str(p)]=sha(p)
     media={key:ref(out/"assets"/m["file"]) for key,m in SOURCES.items()}
     old=read(OLD/"source_and_goal_manifest.json")
-    user_path=Path("C:/Users/Administrator/Desktop/视觉插件/素材")
+    user_path=Path("./素材")
     inventory=[ref(p) for p in sorted(user_path.iterdir()) if p.is_file() and p.suffix.lower() in (".mp4",".mkv",".mov",".webm",".avi")]
     used_hashes={v["source"]["sha256"] for v in old["library"].values()}
     checked_json(out/"protocol_lock.json",{"files":history,"task_card":ref(card),"rules":PROTO,"new_media":media,

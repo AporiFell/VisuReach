@@ -3,7 +3,7 @@
 ## Install and configure
 
 Install the folder as a local Cordis bundle through DSH Plugins or use the local
-profile link for `@local/dsh-video-observer`. The `cordis.patch.yml` declares the
+profile link for `dsh-visureach`. The `cordis.patch.yml` declares the
 entry. Set `pythonPath` and `ffmpegPath` when dependencies are not available on
 PATH. A release can be checked with `npm pack --dry-run` from this folder.
 Reload the bundle after changing its configuration. For rollback select the

@@ -17,9 +17,9 @@ HOLDOUTS = {
     "breakfast": {"filename": "so101-breakfast.mp4", "page": "https://github.com/ljt228/pi05-so101-finetune#sample-videos",
                   "acquisition": "https://raw.githubusercontent.com/ljt228/pi05-so101-finetune/main/assets/sample_breakfast_front.mp4",
                   "publisher": "ljt228, real SO-101 project demonstration"},
-    "local_pan": {"filename": "单场景-摄像机来回平移一次.mp4", "directory": "C:/Users/Administrator/Desktop/视觉插件/素材",
+    "local_pan": {"filename": "单场景-摄像机来回平移一次.mp4", "directory": "./素材",
                   "publisher": "user supplied local camera footage, not in the P2-20 goal/source manifest"},
-    "local_return": {"filename": "双场景-从A到B再回A.mp4", "directory": "C:/Users/Administrator/Desktop/视觉插件/素材",
+    "local_return": {"filename": "双场景-从A到B再回A.mp4", "directory": "./素材",
                      "publisher": "user supplied local camera footage, not in the P2-20 goal/source manifest"},
 }
 GOALS = [

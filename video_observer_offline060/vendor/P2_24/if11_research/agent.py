@@ -17,7 +17,7 @@ from p1.io import dump
 ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
 OLD = ROOT / "if10_research_20261119"
-CLI = Path("D:/dsh-tulpa/node_modules/@deepseek-ai/dsh/lib/bin.js")
+CLI = Path("./node_modules/@deepseek-ai/dsh/lib/bin.js")
 FIRST = """You are an independent observer of one silent video. Each tile is an original
 video frame at the stamped time and PTS. Use only the images attached here. Do not
 use tools. Consider: (1) an early visual reference and its distinguishing cues,

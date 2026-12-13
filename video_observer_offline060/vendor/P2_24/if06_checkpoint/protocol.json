@@ -1,6 +1,6 @@
 {
   "version":"CP-IF05 / IF-06 + P2-01, first locked run",
-  "media_directory":"C:/Users/Administrator/Desktop/视觉插件/素材",
+  "media_directory":"./素材",
   "enumeration":"snapshot direct-child supported videos sorted by Unicode filename; filenames not read for decisions; no automatic watcher",
   "A":"A0 byte-exact IF05 LH_safe/Cmax replay, A1 frozen Cadd readout, A2 Cadd evidence bytes + exact Cmax time fallback, A3 analogous Cmin diagnostic. New evidence IDs can annotate time segments but cannot create or corroborate time boundaries. Scripted first bracket plus 0.5 seconds or middle third, 10fps, 8 pictures.",
   "B_baseline":"New videos have no IF05 cache: v05 coarse scale/quality/all-pair SIFT+HSV, automatic v06 frozen cores, IF04 HSV corroboration with whole-view direct witnesses and IF05 LH-safe fuse; no alternative catalog expansion. All B arms use one byte-identical direct input and old selector. Scene hypotheses and time occurrences are separate. Initial timing is provisional only, never ground truth.",
