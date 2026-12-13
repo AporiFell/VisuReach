@@ -1,0 +1,18 @@
+{
+  "kind": "design_fixture_only",
+  "source_offset_ticks": 5000,
+  "time_base": [1, 1000],
+  "window_ticks": [5375, 6125],
+  "query": "ABSENT",
+  "encoding": "utf-8-sig",
+  "cases": [
+    {"state":"no_track","raw":null,"expected":"subtitle unavailable, auto may attempt audio"},
+    {"state":"unparseable","raw":"1\nmissing cue time\nALPHA\n\n","expected":"no matched cue grammar, do not infer missing track"},
+    {"state":"blank","raw":"1\n00:00:00,375 --> 00:00:01,125\n   \n\n","expected":"if parsed, retain the empty-text cue in the legacy items list"},
+    {"state":"language_mismatch","raw":"1\n00:00:00,375 --> 00:00:01,125\n第一轨\n\n","expected":"no language reselection"},
+    {"state":"outside","raw":"1\n00:00:01,125 --> 00:00:01,750\nALPHA\n\n","expected":"touch only, no cue in this window"},
+    {"state":"query_miss","raw":"1\n00:00:00,375 --> 00:00:01,125\nALPHA\n\n","expected":"subtitle channel, zero matches, retain unfiltered cue, no extra ASR"},
+    {"state":"acquisition_failed","raw":null,"expected":"retain stage-specific failure and legacy behavior"},
+    {"state":"unchecked","raw":null,"expected":"no verified coverage"}
+  ]
+}
