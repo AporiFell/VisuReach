@@ -1,0 +1,2388 @@
+{
+  "fields": [
+    "receipt",
+    "wall_ns",
+    "cpu_us"
+  ],
+  "runs": [
+    {
+      "pair": 0,
+      "arm": "I",
+      "times": [
+        [
+          "035afbfdae391db20585725491924f6d4b3cc197d92a5601087712bc5678a2f0",
+          134326949,
+          128957
+        ],
+        [
+          "ddb54c573a02ae0400f3b1e02f2bf56ecda9d5d9cf752c62c64760115d8d874e",
+          75205470,
+          82216
+        ],
+        [
+          "2124c89ee7bb296b4ada3ffd1922271bafdb47516e1eb0f01deb92fd5e96eb49",
+          75203205,
+          86280
+        ],
+        [
+          "df898d6af643dae69de3478f3922815e759dd0eedc8cfa6d0d32ce53daafdcd6",
+          96168860,
+          102694
+        ],
+        [
+          "ead902df0e229f6ab21397ccbaf74f044fec9b7a65ad12997892de919276a563",
+          72725008,
+          81996
+        ],
+        [
+          "20f806279b8125ec0c0a047281f3154ed43705ca6b724ca4d849a61663eb5cbe",
+          80140142,
+          85133
+        ],
+        [
+          "b9a6f457257c56fb723b256d2562a646cf2ea5d42a8066f87be772c6dad8b33e",
+          67929712,
+          72109
+        ],
+        [
+          "7a59f488fffc390f24f65b61bc806366cf0ad853f89029e7c980faa5415871d9",
+          64981685,
+          66865
+        ],
+        [
+          "9ba08ea5eacaebc1a31d77f797afd77fae09aee2feba12779fe93ee4c3d048f8",
+          140423912,
+          144507
+        ],
+        [
+          "48c046d3e2a8dbd66049d779b9ec0889558d3395ad854d2539de1ad6f784604d",
+          71287209,
+          75025
+        ],
+        [
+          "1e41919623942c4f5fa99865c2f30dd66722a90e6e19815579f96ee11c8bf712",
+          75942713,
+          82838
+        ],
+        [
+          "5317070c4d5c05a145c439269b9e751bdedc262f95b1ba526630880471608089",
+          76612063,
+          86707
+        ],
+        [
+          "fc7d9996ed741dd32d39917575fb1c48eac3e22da3ddcd1dde13e4ff19618e87",
+          84346710,
+          90289
+        ],
+        [
+          "814086fddb181454d50aa2eb67c16954898121c78667ff8f247050835e1c7dcb",
+          77197585,
+          83148
+        ],
+        [
+          "0c4e907d94902e490b33f9d3d2e09236fc6955452703342dcf6930799c906be5",
+          78677274,
+          82949
+        ],
+        [
+          "2a2429e746eb5334b6b50506b197cd31245ba47ac9be7781f3c628b4866273d0",
+          73296194,
+          80928
+        ],
+        [
+          "db54b124bc487f5ef8b411fed4259aca4339881357f480c36f6dfae354389d1a",
+          78130917,
+          85673
+        ],
+        [
+          "b2fc88cb57c7d18c288678f7afea2f574355396055df370cf1c6e49cde20382e",
+          65977645,
+          66303
+        ],
+        [
+          "1cdfb5b3b271470d460ce334c8dc8865e7dcdca36df44ddbc2de171f6aad10df",
+          132260383,
+          137034
+        ],
+        [
+          "8aaca237c7724897456e42895b71c8d068adcdbb57db17a4cde7f807891e93df",
+          70048968,
+          75137
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        34020
+      ],
+      "probe_ns": 88641718,
+      "hash_ns": 12666600
+    },
+    {
+      "pair": 0,
+      "arm": "C",
+      "times": [
+        [
+          "b01b3755a044298aebd340eb22becb91310fe2aa008f42b36cd01f1585b3440b",
+          81148701,
+          93482
+        ],
+        [
+          "1e2566ad134d4af1881cd8f26b446df679ede6449575e678952ef87551f2d445",
+          236296,
+          242
+        ],
+        [
+          "419696f0bca40b2ae1b694c3cd074379b4feddbbfd97d2fcb9acd84281e3000d",
+          82007878,
+          85709
+        ],
+        [
+          "77d6762f145b33749673c02289439e7fcd8178205460f3e53099083a2cbc48a3",
+          93719746,
+          97986
+        ],
+        [
+          "2eb61551b043979ff9442f3176b36b778a60bc9f1456b4753c5d70f58dc29495",
+          128117358,
+          137669
+        ],
+        [
+          "033fe997e837c2d980d6403b235e7c5a3c80536022f125b9fb3c18e7b2cc09c4",
+          67841085,
+          76344
+        ],
+        [
+          "387e90c2eba28e6959dcf256ce8e36f117fa49c95028a564e30190c881a9397f",
+          78874892,
+          89121
+        ],
+        [
+          "c5925f42c5182ba9afa6d19f22b0bee07d71a3527b17bb3c72cb67c774cc8a2c",
+          136632,
+          141
+        ],
+        [
+          "c0882738a3bf1fec099692900a57e49b1d4ae94df9c384e0dda26659026db492",
+          66694545,
+          70336
+        ],
+        [
+          "0fe6442acd24f58c0d6e1006383898dee04ba33f4f778cdbc4d0b636b9f48a1c",
+          77474518,
+          83123
+        ],
+        [
+          "540502b2f5795ae071088a1b219fe406e4f39fe99a7b801e3f665650f6d1c239",
+          176739,
+          182
+        ],
+        [
+          "2a95dab95db55715e6220c5017ba79060dfa4c26d6a7a193501dbbc0141374a8",
+          355451,
+          360
+        ],
+        [
+          "abbf7893449ccf372971d61f1c490fb25a25b973458499ae09806aa899f8876b",
+          233056,
+          237
+        ],
+        [
+          "70f892b25662e3e74a6bb4e623b27e66b81c4e1280fb41d95b6a22ef3c4aa28d",
+          144485,
+          147
+        ],
+        [
+          "5bc8f388310a67a25b513fd237afa7330577f1d78d854212b0a3cd207fc2eaae",
+          4968583,
+          4957
+        ],
+        [
+          "a3b5e8a777bdb4f7f91d5eb1a776d67444a898f1e029144d9d81f59a826f7993",
+          224016,
+          221
+        ],
+        [
+          "cfa7d287a844b78f8035d1a63777416354b3880a525881f2acbae260f3e3bb24",
+          967277,
+          963
+        ],
+        [
+          "04a3e302b03621dc06419d9a616b23d11fd03173d0710603ba1d77f218ba049b",
+          91195,
+          96
+        ],
+        [
+          "2d71772a0bcf830663e35f4c54ae7ff2dd276dd1ad6b7ce7e9166416950db937",
+          173921,
+          174
+        ],
+        [
+          "88c6d3ce43e4310f65864d336f32bb8364a5ade88f6c066ae81ae379d2ee7c92",
+          113356,
+          142
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        33920
+      ],
+      "probe_ns": 80333722,
+      "hash_ns": 4778388
+    },
+    {
+      "pair": 1,
+      "arm": "C",
+      "times": [
+        [
+          "b01b3755a044298aebd340eb22becb91310fe2aa008f42b36cd01f1585b3440b",
+          72323776,
+          82686
+        ],
+        [
+          "1e2566ad134d4af1881cd8f26b446df679ede6449575e678952ef87551f2d445",
+          379181,
+          386
+        ],
+        [
+          "419696f0bca40b2ae1b694c3cd074379b4feddbbfd97d2fcb9acd84281e3000d",
+          68156828,
+          72927
+        ],
+        [
+          "77d6762f145b33749673c02289439e7fcd8178205460f3e53099083a2cbc48a3",
+          77146336,
+          80314
+        ],
+        [
+          "2eb61551b043979ff9442f3176b36b778a60bc9f1456b4753c5d70f58dc29495",
+          81842329,
+          88501
+        ],
+        [
+          "033fe997e837c2d980d6403b235e7c5a3c80536022f125b9fb3c18e7b2cc09c4",
+          68409749,
+          78166
+        ],
+        [
+          "387e90c2eba28e6959dcf256ce8e36f117fa49c95028a564e30190c881a9397f",
+          77874992,
+          85121
+        ],
+        [
+          "c5925f42c5182ba9afa6d19f22b0bee07d71a3527b17bb3c72cb67c774cc8a2c",
+          158921,
+          156
+        ],
+        [
+          "c0882738a3bf1fec099692900a57e49b1d4ae94df9c384e0dda26659026db492",
+          61084253,
+          66269
+        ],
+        [
+          "0fe6442acd24f58c0d6e1006383898dee04ba33f4f778cdbc4d0b636b9f48a1c",
+          70992401,
+          75038
+        ],
+        [
+          "540502b2f5795ae071088a1b219fe406e4f39fe99a7b801e3f665650f6d1c239",
+          196717,
+          202
+        ],
+        [
+          "2a95dab95db55715e6220c5017ba79060dfa4c26d6a7a193501dbbc0141374a8",
+          187023,
+          183
+        ],
+        [
+          "abbf7893449ccf372971d61f1c490fb25a25b973458499ae09806aa899f8876b",
+          228645,
+          228
+        ],
+        [
+          "70f892b25662e3e74a6bb4e623b27e66b81c4e1280fb41d95b6a22ef3c4aa28d",
+          160535,
+          160
+        ],
+        [
+          "5bc8f388310a67a25b513fd237afa7330577f1d78d854212b0a3cd207fc2eaae",
+          231499,
+          228
+        ],
+        [
+          "a3b5e8a777bdb4f7f91d5eb1a776d67444a898f1e029144d9d81f59a826f7993",
+          196496,
+          196
+        ],
+        [
+          "cfa7d287a844b78f8035d1a63777416354b3880a525881f2acbae260f3e3bb24",
+          171593,
+          171
+        ],
+        [
+          "04a3e302b03621dc06419d9a616b23d11fd03173d0710603ba1d77f218ba049b",
+          81259,
+          86
+        ],
+        [
+          "2d71772a0bcf830663e35f4c54ae7ff2dd276dd1ad6b7ce7e9166416950db937",
+          132285,
+          129
+        ],
+        [
+          "88c6d3ce43e4310f65864d336f32bb8364a5ade88f6c066ae81ae379d2ee7c92",
+          120270,
+          119
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        34048
+      ],
+      "probe_ns": 85143105,
+      "hash_ns": 6429980
+    },
+    {
+      "pair": 1,
+      "arm": "I",
+      "times": [
+        [
+          "035afbfdae391db20585725491924f6d4b3cc197d92a5601087712bc5678a2f0",
+          81265427,
+          90801
+        ],
+        [
+          "ddb54c573a02ae0400f3b1e02f2bf56ecda9d5d9cf752c62c64760115d8d874e",
+          72030736,
+          81835
+        ],
+        [
+          "2124c89ee7bb296b4ada3ffd1922271bafdb47516e1eb0f01deb92fd5e96eb49",
+          94234327,
+          100830
+        ],
+        [
+          "df898d6af643dae69de3478f3922815e759dd0eedc8cfa6d0d32ce53daafdcd6",
+          75313592,
+          83209
+        ],
+        [
+          "ead902df0e229f6ab21397ccbaf74f044fec9b7a65ad12997892de919276a563",
+          77583355,
+          84531
+        ],
+        [
+          "20f806279b8125ec0c0a047281f3154ed43705ca6b724ca4d849a61663eb5cbe",
+          81081999,
+          85892
+        ],
+        [
+          "b9a6f457257c56fb723b256d2562a646cf2ea5d42a8066f87be772c6dad8b33e",
+          87216155,
+          92792
+        ],
+        [
+          "7a59f488fffc390f24f65b61bc806366cf0ad853f89029e7c980faa5415871d9",
+          65217408,
+          66696
+        ],
+        [
+          "9ba08ea5eacaebc1a31d77f797afd77fae09aee2feba12779fe93ee4c3d048f8",
+          141931641,
+          144195
+        ],
+        [
+          "48c046d3e2a8dbd66049d779b9ec0889558d3395ad854d2539de1ad6f784604d",
+          67911795,
+          72053
+        ],
+        [
+          "1e41919623942c4f5fa99865c2f30dd66722a90e6e19815579f96ee11c8bf712",
+          72884276,
+          80708
+        ],
+        [
+          "5317070c4d5c05a145c439269b9e751bdedc262f95b1ba526630880471608089",
+          74706248,
+          81931
+        ],
+        [
+          "fc7d9996ed741dd32d39917575fb1c48eac3e22da3ddcd1dde13e4ff19618e87",
+          77816581,
+          88104
+        ],
+        [
+          "814086fddb181454d50aa2eb67c16954898121c78667ff8f247050835e1c7dcb",
+          79487023,
+          84198
+        ],
+        [
+          "0c4e907d94902e490b33f9d3d2e09236fc6955452703342dcf6930799c906be5",
+          78576524,
+          83105
+        ],
+        [
+          "2a2429e746eb5334b6b50506b197cd31245ba47ac9be7781f3c628b4866273d0",
+          76305715,
+          81845
+        ],
+        [
+          "db54b124bc487f5ef8b411fed4259aca4339881357f480c36f6dfae354389d1a",
+          75347696,
+          82798
+        ],
+        [
+          "b2fc88cb57c7d18c288678f7afea2f574355396055df370cf1c6e49cde20382e",
+          67515683,
+          68188
+        ],
+        [
+          "1cdfb5b3b271470d460ce334c8dc8865e7dcdca36df44ddbc2de171f6aad10df",
+          132827831,
+          137747
+        ],
+        [
+          "8aaca237c7724897456e42895b71c8d068adcdbb57db17a4cde7f807891e93df",
+          70377634,
+          73709
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        33920
+      ],
+      "probe_ns": 81877251,
+      "hash_ns": 7459903
+    },
+    {
+      "pair": 2,
+      "arm": "I",
+      "times": [
+        [
+          "035afbfdae391db20585725491924f6d4b3cc197d92a5601087712bc5678a2f0",
+          74761920,
+          81106
+        ],
+        [
+          "ddb54c573a02ae0400f3b1e02f2bf56ecda9d5d9cf752c62c64760115d8d874e",
+          74900393,
+          84691
+        ],
+        [
+          "2124c89ee7bb296b4ada3ffd1922271bafdb47516e1eb0f01deb92fd5e96eb49",
+          75081519,
+          85636
+        ],
+        [
+          "df898d6af643dae69de3478f3922815e759dd0eedc8cfa6d0d32ce53daafdcd6",
+          78364614,
+          87480
+        ],
+        [
+          "ead902df0e229f6ab21397ccbaf74f044fec9b7a65ad12997892de919276a563",
+          77089896,
+          84399
+        ],
+        [
+          "20f806279b8125ec0c0a047281f3154ed43705ca6b724ca4d849a61663eb5cbe",
+          79664490,
+          92194
+        ],
+        [
+          "b9a6f457257c56fb723b256d2562a646cf2ea5d42a8066f87be772c6dad8b33e",
+          82092843,
+          84905
+        ],
+        [
+          "7a59f488fffc390f24f65b61bc806366cf0ad853f89029e7c980faa5415871d9",
+          74553015,
+          75665
+        ],
+        [
+          "9ba08ea5eacaebc1a31d77f797afd77fae09aee2feba12779fe93ee4c3d048f8",
+          146615751,
+          153917
+        ],
+        [
+          "48c046d3e2a8dbd66049d779b9ec0889558d3395ad854d2539de1ad6f784604d",
+          70440372,
+          76456
+        ],
+        [
+          "1e41919623942c4f5fa99865c2f30dd66722a90e6e19815579f96ee11c8bf712",
+          83996914,
+          91158
+        ],
+        [
+          "5317070c4d5c05a145c439269b9e751bdedc262f95b1ba526630880471608089",
+          86734798,
+          90443
+        ],
+        [
+          "fc7d9996ed741dd32d39917575fb1c48eac3e22da3ddcd1dde13e4ff19618e87",
+          104739545,
+          122505
+        ],
+        [
+          "814086fddb181454d50aa2eb67c16954898121c78667ff8f247050835e1c7dcb",
+          75226466,
+          82765
+        ],
+        [
+          "0c4e907d94902e490b33f9d3d2e09236fc6955452703342dcf6930799c906be5",
+          70461135,
+          77748
+        ],
+        [
+          "2a2429e746eb5334b6b50506b197cd31245ba47ac9be7781f3c628b4866273d0",
+          77426731,
+          85975
+        ],
+        [
+          "db54b124bc487f5ef8b411fed4259aca4339881357f480c36f6dfae354389d1a",
+          76644357,
+          83191
+        ],
+        [
+          "b2fc88cb57c7d18c288678f7afea2f574355396055df370cf1c6e49cde20382e",
+          72499574,
+          73676
+        ],
+        [
+          "1cdfb5b3b271470d460ce334c8dc8865e7dcdca36df44ddbc2de171f6aad10df",
+          132221719,
+          137810
+        ],
+        [
+          "8aaca237c7724897456e42895b71c8d068adcdbb57db17a4cde7f807891e93df",
+          75191182,
+          79315
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        34048
+      ],
+      "probe_ns": 82438885,
+      "hash_ns": 5186509
+    },
+    {
+      "pair": 2,
+      "arm": "C",
+      "times": [
+        [
+          "b01b3755a044298aebd340eb22becb91310fe2aa008f42b36cd01f1585b3440b",
+          77051105,
+          86298
+        ],
+        [
+          "1e2566ad134d4af1881cd8f26b446df679ede6449575e678952ef87551f2d445",
+          173970,
+          178
+        ],
+        [
+          "419696f0bca40b2ae1b694c3cd074379b4feddbbfd97d2fcb9acd84281e3000d",
+          65093810,
+          70054
+        ],
+        [
+          "77d6762f145b33749673c02289439e7fcd8178205460f3e53099083a2cbc48a3",
+          72784928,
+          78744
+        ],
+        [
+          "2eb61551b043979ff9442f3176b36b778a60bc9f1456b4753c5d70f58dc29495",
+          78622212,
+          87476
+        ],
+        [
+          "033fe997e837c2d980d6403b235e7c5a3c80536022f125b9fb3c18e7b2cc09c4",
+          76556966,
+          84112
+        ],
+        [
+          "387e90c2eba28e6959dcf256ce8e36f117fa49c95028a564e30190c881a9397f",
+          78332229,
+          86119
+        ],
+        [
+          "c5925f42c5182ba9afa6d19f22b0bee07d71a3527b17bb3c72cb67c774cc8a2c",
+          201434,
+          199
+        ],
+        [
+          "c0882738a3bf1fec099692900a57e49b1d4ae94df9c384e0dda26659026db492",
+          73777626,
+          74174
+        ],
+        [
+          "0fe6442acd24f58c0d6e1006383898dee04ba33f4f778cdbc4d0b636b9f48a1c",
+          84934089,
+          91156
+        ],
+        [
+          "540502b2f5795ae071088a1b219fe406e4f39fe99a7b801e3f665650f6d1c239",
+          337348,
+          332
+        ],
+        [
+          "2a95dab95db55715e6220c5017ba79060dfa4c26d6a7a193501dbbc0141374a8",
+          193365,
+          191
+        ],
+        [
+          "abbf7893449ccf372971d61f1c490fb25a25b973458499ae09806aa899f8876b",
+          235562,
+          234
+        ],
+        [
+          "70f892b25662e3e74a6bb4e623b27e66b81c4e1280fb41d95b6a22ef3c4aa28d",
+          191121,
+          188
+        ],
+        [
+          "5bc8f388310a67a25b513fd237afa7330577f1d78d854212b0a3cd207fc2eaae",
+          141735,
+          142
+        ],
+        [
+          "a3b5e8a777bdb4f7f91d5eb1a776d67444a898f1e029144d9d81f59a826f7993",
+          146572,
+          150
+        ],
+        [
+          "cfa7d287a844b78f8035d1a63777416354b3880a525881f2acbae260f3e3bb24",
+          169675,
+          169
+        ],
+        [
+          "04a3e302b03621dc06419d9a616b23d11fd03173d0710603ba1d77f218ba049b",
+          140145,
+          139
+        ],
+        [
+          "2d71772a0bcf830663e35f4c54ae7ff2dd276dd1ad6b7ce7e9166416950db937",
+          126177,
+          130
+        ],
+        [
+          "88c6d3ce43e4310f65864d336f32bb8364a5ade88f6c066ae81ae379d2ee7c92",
+          106076,
+          108
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        34048
+      ],
+      "probe_ns": 79840472,
+      "hash_ns": 5289043
+    },
+    {
+      "pair": 3,
+      "arm": "C",
+      "times": [
+        [
+          "b01b3755a044298aebd340eb22becb91310fe2aa008f42b36cd01f1585b3440b",
+          69227418,
+          80444
+        ],
+        [
+          "1e2566ad134d4af1881cd8f26b446df679ede6449575e678952ef87551f2d445",
+          307341,
+          288
+        ],
+        [
+          "419696f0bca40b2ae1b694c3cd074379b4feddbbfd97d2fcb9acd84281e3000d",
+          64721065,
+          71476
+        ],
+        [
+          "77d6762f145b33749673c02289439e7fcd8178205460f3e53099083a2cbc48a3",
+          83654706,
+          88259
+        ],
+        [
+          "2eb61551b043979ff9442f3176b36b778a60bc9f1456b4753c5d70f58dc29495",
+          78526782,
+          89286
+        ],
+        [
+          "033fe997e837c2d980d6403b235e7c5a3c80536022f125b9fb3c18e7b2cc09c4",
+          83649354,
+          84960
+        ],
+        [
+          "387e90c2eba28e6959dcf256ce8e36f117fa49c95028a564e30190c881a9397f",
+          72172665,
+          84759
+        ],
+        [
+          "c5925f42c5182ba9afa6d19f22b0bee07d71a3527b17bb3c72cb67c774cc8a2c",
+          105223,
+          112
+        ],
+        [
+          "c0882738a3bf1fec099692900a57e49b1d4ae94df9c384e0dda26659026db492",
+          75168528,
+          81138
+        ],
+        [
+          "0fe6442acd24f58c0d6e1006383898dee04ba33f4f778cdbc4d0b636b9f48a1c",
+          70163679,
+          77689
+        ],
+        [
+          "540502b2f5795ae071088a1b219fe406e4f39fe99a7b801e3f665650f6d1c239",
+          313561,
+          320
+        ],
+        [
+          "2a95dab95db55715e6220c5017ba79060dfa4c26d6a7a193501dbbc0141374a8",
+          265736,
+          266
+        ],
+        [
+          "abbf7893449ccf372971d61f1c490fb25a25b973458499ae09806aa899f8876b",
+          460153,
+          458
+        ],
+        [
+          "70f892b25662e3e74a6bb4e623b27e66b81c4e1280fb41d95b6a22ef3c4aa28d",
+          224401,
+          221
+        ],
+        [
+          "5bc8f388310a67a25b513fd237afa7330577f1d78d854212b0a3cd207fc2eaae",
+          275457,
+          275
+        ],
+        [
+          "a3b5e8a777bdb4f7f91d5eb1a776d67444a898f1e029144d9d81f59a826f7993",
+          316362,
+          312
+        ],
+        [
+          "cfa7d287a844b78f8035d1a63777416354b3880a525881f2acbae260f3e3bb24",
+          257311,
+          255
+        ],
+        [
+          "04a3e302b03621dc06419d9a616b23d11fd03173d0710603ba1d77f218ba049b",
+          213242,
+          210
+        ],
+        [
+          "2d71772a0bcf830663e35f4c54ae7ff2dd276dd1ad6b7ce7e9166416950db937",
+          307332,
+          304
+        ],
+        [
+          "88c6d3ce43e4310f65864d336f32bb8364a5ade88f6c066ae81ae379d2ee7c92",
+          267074,
+          265
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        33920
+      ],
+      "probe_ns": 78126203,
+      "hash_ns": 4940188
+    },
+    {
+      "pair": 3,
+      "arm": "I",
+      "times": [
+        [
+          "035afbfdae391db20585725491924f6d4b3cc197d92a5601087712bc5678a2f0",
+          77106546,
+          84375
+        ],
+        [
+          "ddb54c573a02ae0400f3b1e02f2bf56ecda9d5d9cf752c62c64760115d8d874e",
+          72337444,
+          80562
+        ],
+        [
+          "2124c89ee7bb296b4ada3ffd1922271bafdb47516e1eb0f01deb92fd5e96eb49",
+          72572308,
+          90139
+        ],
+        [
+          "df898d6af643dae69de3478f3922815e759dd0eedc8cfa6d0d32ce53daafdcd6",
+          80220336,
+          87566
+        ],
+        [
+          "ead902df0e229f6ab21397ccbaf74f044fec9b7a65ad12997892de919276a563",
+          83534883,
+          87714
+        ],
+        [
+          "20f806279b8125ec0c0a047281f3154ed43705ca6b724ca4d849a61663eb5cbe",
+          75655594,
+          82620
+        ],
+        [
+          "b9a6f457257c56fb723b256d2562a646cf2ea5d42a8066f87be772c6dad8b33e",
+          76562181,
+          83199
+        ],
+        [
+          "7a59f488fffc390f24f65b61bc806366cf0ad853f89029e7c980faa5415871d9",
+          62524237,
+          64181
+        ],
+        [
+          "9ba08ea5eacaebc1a31d77f797afd77fae09aee2feba12779fe93ee4c3d048f8",
+          131253090,
+          136484
+        ],
+        [
+          "48c046d3e2a8dbd66049d779b9ec0889558d3395ad854d2539de1ad6f784604d",
+          72891965,
+          76169
+        ],
+        [
+          "1e41919623942c4f5fa99865c2f30dd66722a90e6e19815579f96ee11c8bf712",
+          85806863,
+          90505
+        ],
+        [
+          "5317070c4d5c05a145c439269b9e751bdedc262f95b1ba526630880471608089",
+          73977001,
+          81823
+        ],
+        [
+          "fc7d9996ed741dd32d39917575fb1c48eac3e22da3ddcd1dde13e4ff19618e87",
+          86801686,
+          99936
+        ],
+        [
+          "814086fddb181454d50aa2eb67c16954898121c78667ff8f247050835e1c7dcb",
+          81777217,
+          86673
+        ],
+        [
+          "0c4e907d94902e490b33f9d3d2e09236fc6955452703342dcf6930799c906be5",
+          78923027,
+          84058
+        ],
+        [
+          "2a2429e746eb5334b6b50506b197cd31245ba47ac9be7781f3c628b4866273d0",
+          95418114,
+          102255
+        ],
+        [
+          "db54b124bc487f5ef8b411fed4259aca4339881357f480c36f6dfae354389d1a",
+          76215506,
+          87124
+        ],
+        [
+          "b2fc88cb57c7d18c288678f7afea2f574355396055df370cf1c6e49cde20382e",
+          63785306,
+          65427
+        ],
+        [
+          "1cdfb5b3b271470d460ce334c8dc8865e7dcdca36df44ddbc2de171f6aad10df",
+          134218238,
+          140377
+        ],
+        [
+          "8aaca237c7724897456e42895b71c8d068adcdbb57db17a4cde7f807891e93df",
+          81140523,
+          84133
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        33920
+      ],
+      "probe_ns": 88199769,
+      "hash_ns": 6268080
+    },
+    {
+      "pair": 4,
+      "arm": "I",
+      "times": [
+        [
+          "035afbfdae391db20585725491924f6d4b3cc197d92a5601087712bc5678a2f0",
+          76133499,
+          81659
+        ],
+        [
+          "ddb54c573a02ae0400f3b1e02f2bf56ecda9d5d9cf752c62c64760115d8d874e",
+          81642270,
+          87202
+        ],
+        [
+          "2124c89ee7bb296b4ada3ffd1922271bafdb47516e1eb0f01deb92fd5e96eb49",
+          93777215,
+          102177
+        ],
+        [
+          "df898d6af643dae69de3478f3922815e759dd0eedc8cfa6d0d32ce53daafdcd6",
+          71677000,
+          78807
+        ],
+        [
+          "ead902df0e229f6ab21397ccbaf74f044fec9b7a65ad12997892de919276a563",
+          70226013,
+          74465
+        ],
+        [
+          "20f806279b8125ec0c0a047281f3154ed43705ca6b724ca4d849a61663eb5cbe",
+          86448555,
+          92321
+        ],
+        [
+          "b9a6f457257c56fb723b256d2562a646cf2ea5d42a8066f87be772c6dad8b33e",
+          79822918,
+          84567
+        ],
+        [
+          "7a59f488fffc390f24f65b61bc806366cf0ad853f89029e7c980faa5415871d9",
+          67062294,
+          68550
+        ],
+        [
+          "9ba08ea5eacaebc1a31d77f797afd77fae09aee2feba12779fe93ee4c3d048f8",
+          133598210,
+          138907
+        ],
+        [
+          "48c046d3e2a8dbd66049d779b9ec0889558d3395ad854d2539de1ad6f784604d",
+          65891696,
+          70880
+        ],
+        [
+          "1e41919623942c4f5fa99865c2f30dd66722a90e6e19815579f96ee11c8bf712",
+          69580700,
+          78060
+        ],
+        [
+          "5317070c4d5c05a145c439269b9e751bdedc262f95b1ba526630880471608089",
+          80254554,
+          84821
+        ],
+        [
+          "fc7d9996ed741dd32d39917575fb1c48eac3e22da3ddcd1dde13e4ff19618e87",
+          75329401,
+          88936
+        ],
+        [
+          "814086fddb181454d50aa2eb67c16954898121c78667ff8f247050835e1c7dcb",
+          81335766,
+          91196
+        ],
+        [
+          "0c4e907d94902e490b33f9d3d2e09236fc6955452703342dcf6930799c906be5",
+          81662948,
+          87410
+        ],
+        [
+          "2a2429e746eb5334b6b50506b197cd31245ba47ac9be7781f3c628b4866273d0",
+          78863140,
+          82285
+        ],
+        [
+          "db54b124bc487f5ef8b411fed4259aca4339881357f480c36f6dfae354389d1a",
+          71725069,
+          79138
+        ],
+        [
+          "b2fc88cb57c7d18c288678f7afea2f574355396055df370cf1c6e49cde20382e",
+          83728490,
+          83551
+        ],
+        [
+          "1cdfb5b3b271470d460ce334c8dc8865e7dcdca36df44ddbc2de171f6aad10df",
+          139276779,
+          144707
+        ],
+        [
+          "8aaca237c7724897456e42895b71c8d068adcdbb57db17a4cde7f807891e93df",
+          74153870,
+          78565
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        34048
+      ],
+      "probe_ns": 112241744,
+      "hash_ns": 4656210
+    },
+    {
+      "pair": 4,
+      "arm": "C",
+      "times": [
+        [
+          "b01b3755a044298aebd340eb22becb91310fe2aa008f42b36cd01f1585b3440b",
+          89925927,
+          100898
+        ],
+        [
+          "1e2566ad134d4af1881cd8f26b446df679ede6449575e678952ef87551f2d445",
+          794229,
+          790
+        ],
+        [
+          "419696f0bca40b2ae1b694c3cd074379b4feddbbfd97d2fcb9acd84281e3000d",
+          76475820,
+          83348
+        ],
+        [
+          "77d6762f145b33749673c02289439e7fcd8178205460f3e53099083a2cbc48a3",
+          74483829,
+          83993
+        ],
+        [
+          "2eb61551b043979ff9442f3176b36b778a60bc9f1456b4753c5d70f58dc29495",
+          76758208,
+          88654
+        ],
+        [
+          "033fe997e837c2d980d6403b235e7c5a3c80536022f125b9fb3c18e7b2cc09c4",
+          71267884,
+          81141
+        ],
+        [
+          "387e90c2eba28e6959dcf256ce8e36f117fa49c95028a564e30190c881a9397f",
+          86780830,
+          95013
+        ],
+        [
+          "c5925f42c5182ba9afa6d19f22b0bee07d71a3527b17bb3c72cb67c774cc8a2c",
+          251097,
+          246
+        ],
+        [
+          "c0882738a3bf1fec099692900a57e49b1d4ae94df9c384e0dda26659026db492",
+          69445066,
+          71869
+        ],
+        [
+          "0fe6442acd24f58c0d6e1006383898dee04ba33f4f778cdbc4d0b636b9f48a1c",
+          68907000,
+          77445
+        ],
+        [
+          "540502b2f5795ae071088a1b219fe406e4f39fe99a7b801e3f665650f6d1c239",
+          372659,
+          365
+        ],
+        [
+          "2a95dab95db55715e6220c5017ba79060dfa4c26d6a7a193501dbbc0141374a8",
+          213606,
+          212
+        ],
+        [
+          "abbf7893449ccf372971d61f1c490fb25a25b973458499ae09806aa899f8876b",
+          281510,
+          269
+        ],
+        [
+          "70f892b25662e3e74a6bb4e623b27e66b81c4e1280fb41d95b6a22ef3c4aa28d",
+          436252,
+          420
+        ],
+        [
+          "5bc8f388310a67a25b513fd237afa7330577f1d78d854212b0a3cd207fc2eaae",
+          189935,
+          201
+        ],
+        [
+          "a3b5e8a777bdb4f7f91d5eb1a776d67444a898f1e029144d9d81f59a826f7993",
+          401887,
+          380
+        ],
+        [
+          "cfa7d287a844b78f8035d1a63777416354b3880a525881f2acbae260f3e3bb24",
+          254005,
+          237
+        ],
+        [
+          "04a3e302b03621dc06419d9a616b23d11fd03173d0710603ba1d77f218ba049b",
+          169120,
+          165
+        ],
+        [
+          "2d71772a0bcf830663e35f4c54ae7ff2dd276dd1ad6b7ce7e9166416950db937",
+          218261,
+          309
+        ],
+        [
+          "88c6d3ce43e4310f65864d336f32bb8364a5ade88f6c066ae81ae379d2ee7c92",
+          191801,
+          183
+        ]
+      ],
+      "peaks_kib": [
+        27532,
+        34048
+      ],
+      "probe_ns": 85814032,
+      "hash_ns": 5074993
+    }
+  ],
+  "source": "744a053103576637af9a8e0687e0fe282639badf9ab6262f0451903b4ebd82ca",
+  "start_exit_ns": {
+    "ffmpeg": [
+      70491793,
+      59077036,
+      57988710,
+      59651582,
+      56922155,
+      58440882,
+      54113408,
+      60388381,
+      64031595,
+      55334150,
+      59113881,
+      62418157,
+      58414046,
+      55585843,
+      60044255
+    ],
+    "python": [
+      13440599,
+      11469057,
+      11711124,
+      14716467,
+      12929771,
+      11039430,
+      12070300,
+      14390648,
+      12861353,
+      11511916,
+      14189366,
+      13075594,
+      14539276,
+      11762771,
+      13351312
+    ]
+  },
+  "worker_pairs": [
+    [
+      {
+        "mode": "fresh",
+        "wall_ns": 326912069,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 321114,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 41735119
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 342264,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 38217332
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 294057,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 41385909
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 407959,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 39089262
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 403703,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 37162695
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 523180,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 47899047
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 279017,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 40776476
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 389219,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 40584437
+          }
+        ]
+      },
+      {
+        "mode": "resident",
+        "wall_ns": 51073115,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 349533,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 34901824
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 795,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 1297670
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 48872,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 1398973
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 834,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 837001
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "C"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "B",
+            "allocation_ns": 278030,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 1643767
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "A",
+            "allocation_ns": 57501,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 1324793
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "C",
+            "allocation_ns": 40174,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 1199630
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 579,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 1161949
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "mode": "resident",
+        "wall_ns": 46582827,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 330548,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 30860870
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 776,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 1079836
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 21994,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 1606579
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 761,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 944429
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "C"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "B",
+            "allocation_ns": 347668,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 1527588
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "A",
+            "allocation_ns": 59893,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 1136806
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "C",
+            "allocation_ns": 39479,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 937194
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 550,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 1211153
+          }
+        ]
+      },
+      {
+        "mode": "fresh",
+        "wall_ns": 337680353,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 282965,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 38952843
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 467508,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 59525613
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 345430,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 40931817
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 313779,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 43824548
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 310360,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 41518324
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 309829,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 37573069
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 297415,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 36724784
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 292732,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 38608410
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "mode": "fresh",
+        "wall_ns": 328820927,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 290759,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 37352435
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 288274,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 56109368
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 393548,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 36949380
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 293613,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 38257177
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 315041,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 39561147
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 390552,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 40413110
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 289278,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 38162834
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 332179,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 41994812
+          }
+        ]
+      },
+      {
+        "mode": "resident",
+        "wall_ns": 50314875,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 296014,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 34530445
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 829,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 1066851
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 24977,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 1467202
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 805,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 824345
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "C"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "B",
+            "allocation_ns": 306826,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 1804920
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "A",
+            "allocation_ns": 61446,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 1292641
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "C",
+            "allocation_ns": 34893,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 983060
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 616,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 998368
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "mode": "resident",
+        "wall_ns": 47457574,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 570011,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 30649476
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 806,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 1052576
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 21192,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 1311469
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 689,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 959526
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "C"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "B",
+            "allocation_ns": 288208,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 2678335
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "A",
+            "allocation_ns": 66463,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 1763472
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "C",
+            "allocation_ns": 35207,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 868208
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 543,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 898554
+          }
+        ]
+      },
+      {
+        "mode": "fresh",
+        "wall_ns": 330583498,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 323713,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 47684932
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 280133,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 38503927
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 320673,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 45210821
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 312935,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 40716575
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 368016,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 39607917
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 311143,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 39902199
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 320622,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 37433377
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 598963,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 41502761
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "mode": "fresh",
+        "wall_ns": 333074044,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 336085,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 36976060
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 771258,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 41803042
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 333303,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 42214395
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 416134,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 37061919
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 312791,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 39094707
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 351023,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 47658821
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 456971,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 39388040
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 298160,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 48854302
+          }
+        ]
+      },
+      {
+        "mode": "resident",
+        "wall_ns": 51271993,
+        "rows": [
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 293757,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "wall_ns": 35468909
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A"
+            ],
+            "bytes": 1048576,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 820,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "wall_ns": 1348400
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": null,
+            "allocation_ns": 26218,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "wall_ns": 1510836
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 690,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "wall_ns": 857495
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "A",
+              "C"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "B",
+            "allocation_ns": 429080,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "wall_ns": 1551182
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "C",
+              "B"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "A",
+            "allocation_ns": 60867,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "wall_ns": 1260136
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": true,
+            "evicted": "C",
+            "allocation_ns": 45905,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "wall_ns": 908385
+          },
+          {
+            "state": "ok",
+            "active": null,
+            "waiting": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "bytes": 2097152,
+            "loaded": false,
+            "evicted": null,
+            "allocation_ns": 746,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "wall_ns": 1068470
+          }
+        ]
+      }
+    ]
+  ]
+}

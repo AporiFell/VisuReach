@@ -1,0 +1,1407 @@
+{
+  "byte_cap": 2097152,
+  "controls": [
+    [
+      "inspect",
+      "",
+      {
+        "active": null,
+        "bytes": 0,
+        "keys": [],
+        "state": "ok",
+        "waiting": null
+      }
+    ],
+    [
+      "push",
+      "A/1",
+      {
+        "active": "A/1",
+        "bytes": 0,
+        "keys": [],
+        "state": "ok",
+        "waiting": null
+      }
+    ],
+    [
+      "push",
+      "B/2",
+      {
+        "active": "A/1",
+        "bytes": 0,
+        "keys": [],
+        "state": "ok",
+        "waiting": "B/2"
+      }
+    ],
+    [
+      "push",
+      "C/3",
+      {
+        "active": "A/1",
+        "bytes": 0,
+        "keys": [],
+        "state": "busy",
+        "waiting": "B/2"
+      }
+    ],
+    [
+      "drop",
+      "B/2",
+      {
+        "active": "A/1",
+        "bytes": 0,
+        "keys": [],
+        "state": "cancelled_waiting",
+        "waiting": null
+      }
+    ],
+    [
+      "push",
+      "C/3",
+      {
+        "active": "A/1",
+        "bytes": 0,
+        "keys": [],
+        "state": "ok",
+        "waiting": "C/3"
+      }
+    ],
+    [
+      "drop",
+      "A/1",
+      {
+        "active": "C/3",
+        "bytes": 0,
+        "keys": [],
+        "state": "cancelled_active",
+        "waiting": null
+      }
+    ],
+    [
+      "commit",
+      "C/3",
+      {
+        "active": null,
+        "allocation_ns": 2995854,
+        "bytes": 1048576,
+        "evicted": null,
+        "keys": [
+          "C"
+        ],
+        "loaded": true,
+        "result": "e1ceb921953f5f834684812ff10d2d4a57d483afd41176e213a359a5088ab222",
+        "state": "ok",
+        "waiting": null
+      }
+    ],
+    [
+      "push",
+      "large/4",
+      {
+        "active": "large/4",
+        "bytes": 1048576,
+        "keys": [
+          "C"
+        ],
+        "state": "ok",
+        "waiting": null
+      }
+    ],
+    [
+      "commit",
+      "large/4",
+      {
+        "active": null,
+        "bytes": 1048576,
+        "keys": [
+          "C"
+        ],
+        "state": "denied_budget",
+        "waiting": null
+      }
+    ],
+    [
+      "push",
+      "B/fault",
+      {
+        "active": "B/fault",
+        "bytes": 1048576,
+        "keys": [
+          "C"
+        ],
+        "state": "ok",
+        "waiting": null
+      }
+    ],
+    [
+      "commit",
+      "B/fault",
+      {
+        "state": "lost_before_commit"
+      }
+    ],
+    [
+      "inspect",
+      "",
+      {
+        "active": null,
+        "bytes": 0,
+        "keys": [],
+        "state": "ok",
+        "waiting": null
+      }
+    ],
+    [
+      "push",
+      "B/retry",
+      {
+        "active": "B/retry",
+        "bytes": 0,
+        "keys": [],
+        "state": "ok",
+        "waiting": null
+      }
+    ],
+    [
+      "commit",
+      "B/retry",
+      {
+        "active": null,
+        "allocation_ns": 3215105,
+        "bytes": 1048576,
+        "evicted": null,
+        "keys": [
+          "B"
+        ],
+        "loaded": true,
+        "result": "d900d35a9654c25a9b68f4bc95c2ddb4a158c751ab300af90eace0cf13a70578",
+        "state": "ok",
+        "waiting": null
+      }
+    ]
+  ],
+  "pairs": [
+    [
+      {
+        "mode": "fresh",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 498340,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 37366133
+          },
+          {
+            "active": null,
+            "allocation_ns": 448661,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 39101471
+          },
+          {
+            "active": null,
+            "allocation_ns": 308810,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 39293948
+          },
+          {
+            "active": null,
+            "allocation_ns": 379614,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 36859552
+          },
+          {
+            "active": null,
+            "allocation_ns": 368607,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 40758028
+          },
+          {
+            "active": null,
+            "allocation_ns": 300140,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 36955998
+          },
+          {
+            "active": null,
+            "allocation_ns": 281285,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 35685660
+          },
+          {
+            "active": null,
+            "allocation_ns": 284776,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38975721
+          }
+        ],
+        "wall_ns": 305020404
+      },
+      {
+        "mode": "resident",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 286509,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 29848754
+          },
+          {
+            "active": null,
+            "allocation_ns": 943,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": false,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1130820
+          },
+          {
+            "active": null,
+            "allocation_ns": 27187,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1252592
+          },
+          {
+            "active": null,
+            "allocation_ns": 716,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 903318
+          },
+          {
+            "active": null,
+            "allocation_ns": 308169,
+            "bytes": 2097152,
+            "evicted": "B",
+            "keys": [
+              "A",
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1477911
+          },
+          {
+            "active": null,
+            "allocation_ns": 69643,
+            "bytes": 2097152,
+            "evicted": "A",
+            "keys": [
+              "C",
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1169997
+          },
+          {
+            "active": null,
+            "allocation_ns": 83898,
+            "bytes": 2097152,
+            "evicted": "C",
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 917683
+          },
+          {
+            "active": null,
+            "allocation_ns": 621,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 870587
+          }
+        ],
+        "wall_ns": 45809084
+      }
+    ],
+    [
+      {
+        "mode": "resident",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 372270,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 31499975
+          },
+          {
+            "active": null,
+            "allocation_ns": 869,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": false,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1315236
+          },
+          {
+            "active": null,
+            "allocation_ns": 26416,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1246001
+          },
+          {
+            "active": null,
+            "allocation_ns": 823,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 867834
+          },
+          {
+            "active": null,
+            "allocation_ns": 327130,
+            "bytes": 2097152,
+            "evicted": "B",
+            "keys": [
+              "A",
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1446657
+          },
+          {
+            "active": null,
+            "allocation_ns": 85267,
+            "bytes": 2097152,
+            "evicted": "A",
+            "keys": [
+              "C",
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1191844
+          },
+          {
+            "active": null,
+            "allocation_ns": 46815,
+            "bytes": 2097152,
+            "evicted": "C",
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 901957
+          },
+          {
+            "active": null,
+            "allocation_ns": 649,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 849205
+          }
+        ],
+        "wall_ns": 46800746
+      },
+      {
+        "mode": "fresh",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 367317,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 35913752
+          },
+          {
+            "active": null,
+            "allocation_ns": 361000,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 39110127
+          },
+          {
+            "active": null,
+            "allocation_ns": 313239,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 36031174
+          },
+          {
+            "active": null,
+            "allocation_ns": 318085,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 39015304
+          },
+          {
+            "active": null,
+            "allocation_ns": 321510,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38965155
+          },
+          {
+            "active": null,
+            "allocation_ns": 282090,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38475332
+          },
+          {
+            "active": null,
+            "allocation_ns": 376087,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 37330491
+          },
+          {
+            "active": null,
+            "allocation_ns": 284419,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 40468413
+          }
+        ],
+        "wall_ns": 305330522
+      }
+    ],
+    [
+      {
+        "mode": "fresh",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 429049,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 40699275
+          },
+          {
+            "active": null,
+            "allocation_ns": 280594,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38499115
+          },
+          {
+            "active": null,
+            "allocation_ns": 368600,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 37636167
+          },
+          {
+            "active": null,
+            "allocation_ns": 322608,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38881860
+          },
+          {
+            "active": null,
+            "allocation_ns": 450082,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 42005517
+          },
+          {
+            "active": null,
+            "allocation_ns": 284130,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 41748266
+          },
+          {
+            "active": null,
+            "allocation_ns": 318069,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 36752622
+          },
+          {
+            "active": null,
+            "allocation_ns": 296981,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 39077213
+          }
+        ],
+        "wall_ns": 315323021
+      },
+      {
+        "mode": "resident",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 334058,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38843458
+          },
+          {
+            "active": null,
+            "allocation_ns": 903,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": false,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1222669
+          },
+          {
+            "active": null,
+            "allocation_ns": 36056,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1451188
+          },
+          {
+            "active": null,
+            "allocation_ns": 798,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 885657
+          },
+          {
+            "active": null,
+            "allocation_ns": 347094,
+            "bytes": 2097152,
+            "evicted": "B",
+            "keys": [
+              "A",
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1442479
+          },
+          {
+            "active": null,
+            "allocation_ns": 73375,
+            "bytes": 2097152,
+            "evicted": "A",
+            "keys": [
+              "C",
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1217933
+          },
+          {
+            "active": null,
+            "allocation_ns": 50311,
+            "bytes": 2097152,
+            "evicted": "C",
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 916995
+          },
+          {
+            "active": null,
+            "allocation_ns": 667,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 863511
+          }
+        ],
+        "wall_ns": 54247458
+      }
+    ],
+    [
+      {
+        "mode": "resident",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 289606,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 32075109
+          },
+          {
+            "active": null,
+            "allocation_ns": 884,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": false,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1488733
+          },
+          {
+            "active": null,
+            "allocation_ns": 36274,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1268374
+          },
+          {
+            "active": null,
+            "allocation_ns": 767,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 966119
+          },
+          {
+            "active": null,
+            "allocation_ns": 314184,
+            "bytes": 2097152,
+            "evicted": "B",
+            "keys": [
+              "A",
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1519000
+          },
+          {
+            "active": null,
+            "allocation_ns": 64967,
+            "bytes": 2097152,
+            "evicted": "A",
+            "keys": [
+              "C",
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1211094
+          },
+          {
+            "active": null,
+            "allocation_ns": 45731,
+            "bytes": 2097152,
+            "evicted": "C",
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 917551
+          },
+          {
+            "active": null,
+            "allocation_ns": 637,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 817957
+          }
+        ],
+        "wall_ns": 47675219
+      },
+      {
+        "mode": "fresh",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 284455,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38529572
+          },
+          {
+            "active": null,
+            "allocation_ns": 381687,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 37565778
+          },
+          {
+            "active": null,
+            "allocation_ns": 389165,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 36911933
+          },
+          {
+            "active": null,
+            "allocation_ns": 281034,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 40997015
+          },
+          {
+            "active": null,
+            "allocation_ns": 297322,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 39897855
+          },
+          {
+            "active": null,
+            "allocation_ns": 371859,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 36144097
+          },
+          {
+            "active": null,
+            "allocation_ns": 364720,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 35966765
+          },
+          {
+            "active": null,
+            "allocation_ns": 304087,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 38294354
+          }
+        ],
+        "wall_ns": 304328613
+      }
+    ],
+    [
+      {
+        "mode": "fresh",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 313326,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 37975604
+          },
+          {
+            "active": null,
+            "allocation_ns": 397151,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 39163655
+          },
+          {
+            "active": null,
+            "allocation_ns": 490152,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 37168085
+          },
+          {
+            "active": null,
+            "allocation_ns": 287474,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 43399209
+          },
+          {
+            "active": null,
+            "allocation_ns": 294423,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 36785785
+          },
+          {
+            "active": null,
+            "allocation_ns": 303245,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 37941137
+          },
+          {
+            "active": null,
+            "allocation_ns": 282200,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 34986761
+          },
+          {
+            "active": null,
+            "allocation_ns": 485312,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 43416098
+          }
+        ],
+        "wall_ns": 310856963
+      },
+      {
+        "mode": "resident",
+        "rows": [
+          {
+            "active": null,
+            "allocation_ns": 281562,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": true,
+            "result": "a13576dc5c3b3dd1b0bf54b0cfadec0f24a65ede9475d9cb594c5021c32582ca",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 31357780
+          },
+          {
+            "active": null,
+            "allocation_ns": 788,
+            "bytes": 1048576,
+            "evicted": null,
+            "keys": [
+              "A"
+            ],
+            "loaded": false,
+            "result": "4f373a514ba53db5debf878574924528bebc99de58d8604e58b3ecc651e1e317",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1291217
+          },
+          {
+            "active": null,
+            "allocation_ns": 28350,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "A",
+              "B"
+            ],
+            "loaded": true,
+            "result": "bff5eddf2c3460dde3c662095c7795f8774e534bbe2d42ce073ff677102ea8f1",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1566120
+          },
+          {
+            "active": null,
+            "allocation_ns": 792,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "26645c93a070f17924001937769dfd9e05dc5eea09796700a29417a825ad543e",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 968333
+          },
+          {
+            "active": null,
+            "allocation_ns": 334301,
+            "bytes": 2097152,
+            "evicted": "B",
+            "keys": [
+              "A",
+              "C"
+            ],
+            "loaded": true,
+            "result": "0e8f7fd57535d41225c815a5aed2cd1e1d59955f6db176763ae9b0cf34e6a0ac",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1586753
+          },
+          {
+            "active": null,
+            "allocation_ns": 67458,
+            "bytes": 2097152,
+            "evicted": "A",
+            "keys": [
+              "C",
+              "B"
+            ],
+            "loaded": true,
+            "result": "a79f76d52ca4cc24b254b8e5927a667d9f6a1ab1977e0ace4c286db68d897365",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1277528
+          },
+          {
+            "active": null,
+            "allocation_ns": 50456,
+            "bytes": 2097152,
+            "evicted": "C",
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": true,
+            "result": "1c92810e9f4e578b5fb300a9d700df136710c590e258782dfcb0b77e8f22ca01",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 922235
+          },
+          {
+            "active": null,
+            "allocation_ns": 622,
+            "bytes": 2097152,
+            "evicted": null,
+            "keys": [
+              "B",
+              "A"
+            ],
+            "loaded": false,
+            "result": "9a7992d89f3469216a299da03cfac5b50eab055b93239f085163cf9699b7111f",
+            "state": "ok",
+            "waiting": null,
+            "wall_ns": 1015706
+          }
+        ],
+        "wall_ns": 47345229
+      }
+    ]
+  ],
+  "script_sha256": "0334c4a6dd8d5322ceb5c6d7b05ecceade8778ec90907cbb99bc395018e0fa5a"
+}
