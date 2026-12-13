@@ -1,86 +1,34 @@
-# VisuReach IC-01 安装与 Agent 使用指南（AGENT_USER_GUIDE）
+# 在 DSH 中核对一段视频
 
-本文档说明 **@local/dsh-video-observer (`0.7.0-rc.1` / IC-01)** 的安装、配置、卸载方法，以及 AI Agent 如何自主、无强制限制地使用 VisuReach、EvidenWeft 与可选 PrediLoom 工具。
+[安装和常见问题](../../video_observer_offline060/docs/SETUP_zh.md) · [下载与听对白](../../video_observer_offline060/docs/MEDIA_zh.md) · [独立 MCP](../../video_observer_offline060/docs/MCP_zh.md)
 
-## 1. 环境准备
+## 从一句话开始
 
-- **Node.js**：v24+（内含 `node:sqlite`）。
-- **Python**：3.12+（当前已在 Python 3.14.5 验证），安装视觉栈：
-  ```powershell
-  py -3 -m pip install numpy opencv-python-headless Pillow
-  ```
-- **FFmpeg / FFprobe**：确保 `ffmpeg` 与 `ffprobe` 在 `PATH` 中，或在插件配置中填写绝对路径 `ffmpegPath`。
-- **EvidenWeft & PrediLoom**：
-  - 安装本地包（推荐）：
-    ```powershell
-    py -3 -m pip install -e D:\path\to\EvidenWeft
-    py -3 -m pip install -e D:\path\to\PrediLoom
-    ```
-  - 或在环境变量设置 `EVIDENWEFT_PATH` / `PREDILOOM_PATH`（若 `EvidenWeft`、`PrediLoom` 与 `dsh-visureach` 处于同级目录，`python/ic01_bridge.py` 也会自动发现）。
+> 打开 `D:/videos/demo.mp4`。帮我确认点击保存后有没有报错，给出时间和画面。
 
-## 2. 安装、配置与卸载
+请把路径换成自己的视频。先说想核实的事，AI 才能据此选择画面。可以直接追问「再看提示消失前的半秒，放大右下角」。如果画面之间有空档，请让 AI 标出仍无法确认的部分。
 
-### 安装方式
+## 如何核对回答
 
-1. **源码目录直装**：在 DSH 的 **Plugins -> Add plugin** 或 `plugin_manager.install_bundle` 选择 `dsh-visureach/video_observer_offline060/`。
-2. **打包 `.tgz` 安装**：
-   ```powershell
-   cd dsh-visureach/video_observer_offline060
-   npm pack
-   ```
-   将生成的 `local-dsh-video-observer-0.7.0-rc.1.tgz` 安装到独立 prefix 或解压至目标目录（`package/` 即完整插件根目录）：
-   ```powershell
-   npm install --prefix C:/path/to/consumer --ignore-scripts --no-audit --no-fund local-dsh-video-observer-0.7.0-rc.1.tgz
-   ```
-   Python 侧打包与清洁安装：
-   ```powershell
-   py -3 -m venv C:/path/to/ic01-venv
-   C:/path/to/ic01-venv/Scripts/python.exe -m pip install numpy opencv-python-headless Pillow setuptools wheel
-   C:/path/to/ic01-venv/Scripts/python.exe -m pip wheel --no-build-isolation --no-deps --wheel-dir C:/path/to/wheels D:/path/to/EvidenWeft D:/path/to/PrediLoom
-   C:/path/to/ic01-venv/Scripts/python.exe -m pip install --no-index --no-deps C:/path/to/wheels/*.whl
-   ```
-3. **独立 MCP Stdio 启动**（默认激活 Condition C 全部 40 个工具；设置 `"experimentCondition": "B"` 为 38 工具对照臂，`"A"` 为 7 工具基线臂）：
-   ```powershell
-   node video_observer_offline060/mcp_stdio.js config.json D:/authorized_videos
-   ```
-   或直接对解包后的 `package/` 启动：
-   ```powershell
-   node C:/path/to/unpacked/package/mcp_stdio.js config.json D:/authorized_videos
-   ```
+| 问题 | 可以追问 |
+| --- | --- |
+| 回答来自哪里？ | 分开列出原图里看到的内容和对白里听到的内容。 |
+| 是否漏看了短暂的变化？ | 列出实际检查过的时间点，在空档里再取几帧。 |
+| 能否回查某张图？ | 给出这张原图的时间和证据编号，重新读取原片核对。 |
 
-### 推荐插件配置（参考 `video_observer_offline060/cordis.patch.yml`）
+## 切换或卸载
 
-```yaml
-id: '@local/dsh-video-observer'
-entry: ./ic01_plugin.js
-config:
-  ic01: true
-  disclosureMode: dynamic
-  fallbackToStatic: true
-  sampleFps: 5
-  frameLimit: 0
-```
+在 DSH 的插件列表里先停用当前版本。切换版本时，选择新目录安装并重新加载。卸载前保存仍需使用的配置、缓存记录和下载文件。
 
-> Windows 若系统默认 `python` 指向商店空壳，务必在 `config.json` 中显式设置 `"pythonPath": "C:/.../python.exe"`。
+## 为客户端开发者准备的示例
 
-### 卸载方式
+普通对话不需要手动调用工具。[工具索引](../../video_observer_offline060/docs/TOOLS.md)列出了常用参数和返回结果。
 
-1. 在 DSH 插件管理中禁用或移除 `@local/dsh-video-observer`。
-2. 删除插件安装/解压目录，以及用户自定义的 `cacheDir` 目录。IC-01 不写入系统注册表或全局后台守护进程。
+<details>
+<summary>展开查看高级工具调用</summary>
 
-## 3. Agent 自主观察工作流
-
-### 重要使用原则
-
-1. **PrediLoom 表单完全可选**：Agent 可以直接从 `video_open` -> `observation_goal` -> `catalog_search` -> `delivery_request` 开始看片，**绝不需要**每次先填写 `requirement_query`。
-2. **没有累计看图限制**：IC-01 保持 `frameLimit: 0`，可按需要随时通过 `delivery_request`（目录 `frame_id` 或真实 `pts`）或 `source_resample`（指定时间范围 `[start, end]` 与密度）获取原尺寸原生 PNG。
-3. **零自动附图**：一切目录、波形、视图、需求表、关系路线、AMR、再采样与台账查询**绝不自动附加图片**；每次看图都必须由 Agent 明确决定并陈述 `reason`。
-
-### 典型自主循环
-
-1. **打开视频并建标**：
-   - 调用 `video_open({ path })` 获取同源 `video_sha256`、`time_base` 及 D1–D6 粗检目录（IC-01 同时建立全源时钟与 `routes.json`）。
-   - 调用 `observation_goal({ goal })` 写明本次需要核验的观察问题。
+1. **打开视频并记录目标**
+   - 用 `video_open({path})` 打开文件，用 `observation_goal({goal})` 记录需要核对的问题。
 2. **元数据检索与初始取样**：
    - 用 `catalog_search` 浏览时间段、PTS 与提名维度；发现候选后调用 `delivery_request({ pts: [...], reason })` 读取原生原图。
 3. **（可选）表达进一步观察需求**：
@@ -95,3 +43,5 @@ config:
    - 调用 `observation_record({ action: 'create', kind: 'direct', content, evidence_ids, claim_scope: 'visual', reason })` 记入不可变修订链，并可用 `claim_verify({ revision_id })` 对照真实源视频独立重解码核实字节 SHA-256 与 PTS。
 
 可运行完整代码示例见 [minimal_observation_example.mjs](examples/minimal_observation_example.mjs)。
+
+</details>
