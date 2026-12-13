@@ -17,7 +17,7 @@ The default branch contains the 0.6.0 local video plugin.
 | Source | Version | Capabilities and dependencies |
 | --- | --- | --- |
 | npm package `dsh-visureach` in DSH | Follows the `latest` tag | The 0.7 candidates use the external EvidenWeft engine by default |
-| GitHub repository URL in DSH | `main`, version 0.6.0 | Bundled engine for local video. Select subtitles or speech explicitly |
+| GitHub repository URL in DSH(**don't use this yet**) | `main`, version 0.6.0 | Bundled engine for local video. Select subtitles or speech explicitly |
 | GitHub Release archive | Selected tag | A fixed build for distribution or rollback. 0.7.0-rc.4 includes video downloads and automatic transcription fallback |
 
 Version 0.7.0-rc.3 accepts local files only. **Starting with rc.4**, the plugin can open video URLs and transcribe an interval when it has no usable subtitles. **rc.5** retains these features and updates the icon and documentation. The `rc` suffix denotes a release candidate. The npm `latest` tag selects the default package. GitHub checkpoint numbers track research snapshots independently.
