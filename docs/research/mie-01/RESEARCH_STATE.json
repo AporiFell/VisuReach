@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "project": "MIE-01",
-  "phase": 4,
-  "status": "phase_04_offline_study_complete_waiting_for_coordination",
+  "phase": 5,
+  "status": "phase_05_offline_study_complete_waiting_for_coordination",
   "phase_02_started": true,
-  "checked_at_utc": "2026-12-13T14:53:14+00:00",
+  "checked_at_utc": "2026-12-13T15:16:42+00:00",
   "repository": "https://github.com/AporiFell/dsh-visureach",
   "branch": "research/mie-01-media-intelligence",
   "base_main": "b961c696e121abcf7bd72f7f55fea20b4922d655",
@@ -33,20 +33,28 @@
     "research/mie-01/phase-04/store.py",
     "research/mie-01/phase-04/study.py",
     "research/mie-01/phase-04/trace.json",
-    "research/mie-01/phase-04/verify.py"
+    "research/mie-01/phase-04/verify.py",
+    "research/mie-01/phase-05/PLAN.md",
+    "research/mie-01/phase-05/README.md",
+    "research/mie-01/phase-05/expected.json",
+    "research/mie-01/phase-05/receipts.json",
+    "research/mie-01/phase-05/study.py",
+    "research/mie-01/phase-05/verify.py",
+    "docs/research/mie-01/PHASE-05-REPORT.md",
+    "docs/research/mie-01/PHASE-05-RFC.md"
   ],
   "audit_sha256": "cb07e87c1931273e23ae904c649f556c5f3717964ffe5b39e902c85ccfef4188",
   "scope": {
-    "mode": "phase_04_offline_synthetic_acquisition_only",
+    "mode": "phase_05_synthetic_cache_only",
     "writes": "research scripts, synthetic receipts, RFC, report and research state only",
     "media_downloads": 0,
     "inference_runs": 0,
     "paid_api_calls": 0,
     "tests_run": [
-      "four acquisition arms and single-joint counterexample",
-      "11 planning / 6 query states / 5 clock relations",
-      "13 lifecycle cases",
-      "two byte-identical reruns and independent receipt accounting"
+      "25-row cache trace against full oracle and hand-authored invalidation table, 2 primary budgets plus supplementary stress",
+      "six stale ticket denials in each arm, six non-issuance rows per arm",
+      "held-entry capacity and invalid record recovery in a separate temporary directory",
+      "two byte-identical runs with independent LRU, dependency, receipt, rational clock and size checks"
     ],
     "credentials_accessed": false,
     "formal_benchmarks_started": [],
@@ -273,19 +281,31 @@
     "没有 rc.5 分段性能分布"
   ],
   "next_phase": {
-    "phase": 5,
+    "phase": 6,
     "authorized": false,
     "status": "not_started",
-    "key_constraints_only": [
-      "session or approved authority partition and policy generation",
-      "parent revision, representation digest, stream and verified clocks",
-      "covered intervals, dependency context, format and transform version",
-      "job generation, per-subscriber tickets, revalidation and revocation",
-      "downstream decoder, resampling phase, context and model versions"
+    "baseline_from_phase_01": {
+      "version": "0.7.0-rc.5",
+      "archive_sha256": "92946a7f435860d704fde6046fd75dfd0b834a1af27cc48cf6145ebf3db0cc38",
+      "integrity": "sha512-LA+kh6M4khA/v1HAWNticM7HVnojY1KfNo1YibaEIQ32OXiu76keFDC2gPckb8fnl+PlE7mzQP/LOFGAZDWHvA=="
+    },
+    "question": "At equal evidence quality and authorization, where do real verification, I/O and contention erase end-to-end gains?",
+    "proposed_control": "Measure the original rc.5 tool path separately. Pair uncached, source-level and dependency caching for the same fixed multilingual pipeline, licensed sources and tracks. Vary working set, revisit distance and true context.",
+    "acceptance_checks": [
+      "Reject stale, unauthorized, incorrect-clock or false-coverage delivery",
+      "Compare real PCM, ancestry, timing errors and WER/CER by language, weak groups and code switches",
+      "Measure DSH/MCP cold and warm time to first evidence and completion p50/p95, failures, cancellations, CPU, peak process-tree RSS, VRAM, disk and verification cost"
     ],
     "blockers": [
-      "Await separate instruction",
-      "Coordinate Full-System Evolution before production implementation or interface integration"
+      "Separate authorization required",
+      "Unfrozen licensed media with offset, multiple tracks, VFR, gaps, natural speech and time anchors",
+      "Unfrozen model, vocabulary, hashes, licenses, runtime and device",
+      "Resolve schema, revocation and ownership with Full-System Evolution before any production integration"
+    ],
+    "preserve_negatives": [
+      "Phase 3 no-halo PCM differed in all eight controls",
+      "Phase 4 selective acquisition could increase starts versus shared whole media",
+      "Phase 5 post hoc 24 KiB sequential scan yielded zero hits and added 559665 logical bytes written per cache arm"
     ]
   },
   "phase_03_started": true,
@@ -520,7 +540,7 @@
     },
     "decision": "Conditional engineering signal for overlapping windows only. Keep fixed multilingual baseline. No production or routing adoption."
   },
-  "phase_05_started": false,
+  "phase_05_started": true,
   "phase_04": {
     "status": "offline_only_no_production_approval",
     "checked_at_utc": "2026-12-13T14:53:14+00:00",
@@ -720,6 +740,192 @@
       "Resource ownership, quotas and cross-process leases",
       "Cancellation generation and revocation after publication",
       "Schema ownership, explicit scope expansion and agent choices"
+    ]
+  },
+  "phase_06_started": false,
+  "phase_05": {
+    "status": "offline_only_no_production_approval",
+    "checked_at_utc": "2026-12-13T15:16:42+00:00",
+    "phase_04_commit": "289368116e8fe2fd9c12a84d3e06a0670fbdd48a",
+    "phase_04_digests_verified": 11,
+    "phase_03_commit": "04905ad7edf407b2c64b1f171c691affbf127de6",
+    "phase_03_digests_verified": 10,
+    "compatibility_pins": {
+      "visureach_phase2": "7468673ef2918035da267b49dafb1f1861ada493",
+      "evidenweft_phase2": "9ee5cbd27ae686872eb65fb6af805c694d465053"
+    },
+    "preregistration": "e0b4acf35d51aeb1e3d837950f08c604495eb6b1",
+    "research_commit": "2300c49186b5207855115a20717247edbdb73dfa",
+    "sha256": {
+      "research/mie-01/phase-05/PLAN.md": "19477d21f92872f2d5f18a45db25f08374246286fa8832f58757745def3a70ef",
+      "research/mie-01/phase-05/README.md": "3ab93f057690de9ed8f123fe1496c93b711be8d875616c6ad8632d212b72420b",
+      "research/mie-01/phase-05/expected.json": "2765cb428076a607fc10f4814d23317317590b1f5f8c1e1c900177dfb7af7cb5",
+      "research/mie-01/phase-05/receipts.json": "e58824e7a392d0f98f4fee866d9cd8201932b48cf043e6b76ba67f151e26f73d",
+      "research/mie-01/phase-05/study.py": "103bb6ecd76f3f981e360cfe2c8d4cbbd5e9612ef0175400901f21b878e06ca8",
+      "research/mie-01/phase-05/verify.py": "42d4cd08ef4fa74b6921824e93d9f9d91c7d53e8e8b1b68c91e85306acba8a51",
+      "docs/research/mie-01/PHASE-05-REPORT.md": "cac34da73aafaea090638066f665e11226dcfd0e99e46f563eff8e3a98721e3a",
+      "docs/research/mie-01/PHASE-05-RFC.md": "1c04c4a9fade24c076d6e1df39131bcc8eeb82500e38fc9406798bc2613a6c44"
+    },
+    "reproduction": "https://github.com/AporiFell/dsh-visureach/blob/2300c49186b5207855115a20717247edbdb73dfa/research/mie-01/phase-05/README.md",
+    "seed": 50105,
+    "primary_logical_budgets_B": [
+      32768,
+      2097152
+    ],
+    "post_hoc_stress_B": 24576,
+    "results": {
+      "coarse-2097152": {
+        "admitted": 350238,
+        "corrupt": 0,
+        "evicted": 0,
+        "files": 187,
+        "header_retained": 82509,
+        "header_writes": 89630,
+        "hits": 77,
+        "payload_writes": 260608,
+        "peak": 318541,
+        "purged": 31697,
+        "recomputed": 203,
+        "retained": 318541
+      },
+      "coarse-24576": {
+        "admitted": 559665,
+        "corrupt": 0,
+        "evicted": 513315,
+        "files": 15,
+        "header_retained": 6791,
+        "header_writes": 123441,
+        "hits": 0,
+        "payload_writes": 436224,
+        "peak": 24349,
+        "purged": 23175,
+        "recomputed": 280,
+        "retained": 23175
+      },
+      "coarse-32768": {
+        "admitted": 350238,
+        "corrupt": 0,
+        "evicted": 286844,
+        "files": 16,
+        "header_retained": 7121,
+        "header_writes": 89630,
+        "hits": 77,
+        "payload_writes": 260608,
+        "peak": 32633,
+        "purged": 31697,
+        "recomputed": 203,
+        "retained": 31697
+      },
+      "fine-2097152": {
+        "admitted": 236479,
+        "corrupt": 0,
+        "evicted": 0,
+        "files": 110,
+        "header_retained": 52206,
+        "header_writes": 59327,
+        "hits": 154,
+        "payload_writes": 177152,
+        "peak": 204782,
+        "purged": 31697,
+        "recomputed": 126,
+        "retained": 204782
+      },
+      "fine-24576": {
+        "admitted": 559665,
+        "corrupt": 0,
+        "evicted": 513315,
+        "files": 15,
+        "header_retained": 6791,
+        "header_writes": 123441,
+        "hits": 0,
+        "payload_writes": 436224,
+        "peak": 24349,
+        "purged": 23175,
+        "recomputed": 280,
+        "retained": 23175
+      },
+      "fine-32768": {
+        "admitted": 236479,
+        "corrupt": 0,
+        "evicted": 173085,
+        "files": 16,
+        "header_retained": 7121,
+        "header_writes": 59327,
+        "hits": 154,
+        "payload_writes": 177152,
+        "peak": 32505,
+        "purged": 31697,
+        "recomputed": 126,
+        "retained": 31697
+      },
+      "full": {
+        "admitted": 0,
+        "corrupt": 0,
+        "evicted": 0,
+        "files": 0,
+        "header_retained": 0,
+        "header_writes": 0,
+        "hits": 0,
+        "payload_writes": 0,
+        "peak": 0,
+        "purged": 0,
+        "recomputed": 280,
+        "retained": 0
+      }
+    },
+    "boundary": {
+      "admitted": 2526,
+      "cases": [
+        "skip_held",
+        "all_held_refused",
+        "release",
+        "recipe_mismatch_rejected",
+        "short_file_rebuilt"
+      ],
+      "corrupt": 842,
+      "evicted": 842,
+      "files": 2,
+      "header_retained": 330,
+      "header_writes": 990,
+      "payload_writes": 1536,
+      "peak": 842,
+      "purged": 0,
+      "retained": 842
+    },
+    "canonical_ticket_bytes_per_arm": 30186,
+    "measured": {
+      "requests_per_arm": 25,
+      "issued_per_arm": 19,
+      "denied_per_arm": 6,
+      "stale_checks_per_arm": 6,
+      "cached_tickets_compared": 150,
+      "receipt_disagreements": 0,
+      "table_disagreements": 0,
+      "unintended_deliveries": 0,
+      "primary_nodes_saved_vs_coarse_each": 77,
+      "stress_nodes_saved_vs_coarse": 0
+    },
+    "conclusion": "Both primary gates passed only for the frozen synthetic trace. Sequential LRU thrash erased the benefit below the working set and added file writes.",
+    "limitations": [
+      "Shared synthetic recipes across arms, independently checked against the table and provenance constraints",
+      "Mock bytes and sealed independent blocks only, no media or model processing",
+      "File lengths plus headers only, index RAM and external audit receipts outside the quota",
+      "Single writer, no simultaneous lease revocation or persistent restart test"
+    ],
+    "unmeasured": {
+      "end_to_end_latency": null,
+      "quality": null,
+      "real_asr_cost": null,
+      "disk_allocation": null,
+      "migration_and_rollback": null,
+      "cross_process_recovery": null,
+      "windows": null
+    },
+    "coordination_needed": [
+      "Evidence schema versions, multi-parent provenance, real clocks and independent verification",
+      "Host ownership of quotas, retention, leases and cancellation generations",
+      "Authorization revalidation at publication and delivery, revocation and rollback barriers",
+      "No production implementation, product API change or FSE integration approved"
     ]
   }
 }
