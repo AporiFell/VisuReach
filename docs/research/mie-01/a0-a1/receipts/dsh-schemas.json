@@ -1,0 +1,485 @@
+{
+  "catalog_search": {
+    "properties": {
+      "cursor": {
+        "description": "Zero-based page offset. Defaults to 0.",
+        "type": "integer"
+      },
+      "dimension": {
+        "description": "Keep only frames nominated by this dimension. D1 local region, D2 local state difference, D3 image relation, D4 viewpoint, D5 unknown or conflict, D6 temporal coverage.",
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      },
+      "end": {
+        "description": "Latest source second. Defaults to the video end.",
+        "type": "number"
+      },
+      "mode": {
+        "description": "overview samples evenly across the range for a first look; earliest and latest page forward and backward from a cursor.",
+        "enum": [
+          "overview",
+          "earliest",
+          "latest"
+        ],
+        "type": "string"
+      },
+      "page_size": {
+        "description": "Frames per page, 1 to 30. Defaults to 12.",
+        "type": "integer"
+      },
+      "start": {
+        "description": "Earliest source second. Defaults to the video start.",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "delivery_request": {
+    "properties": {
+      "frame_ids": {
+        "description": "Frame identifiers from catalog_search. At most 8 per call.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "pts": {
+        "description": "Integer source PTS values from catalog_search. At most 8 per call.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "reason": {
+        "description": "What comparison or view this observation needs, for example \"compare cup presence before and after the pan\". A tool request alone is not an observable need.",
+        "type": "string"
+      },
+      "reuse_existing": {
+        "description": "Optional. When true and an exact PTS was already delivered in this session, reuse its evidence_id without re-attaching PNG. Defaults to false (direct targeted requests always deliver for active recheck).",
+        "type": "boolean"
+      },
+      "snap_mode": {
+        "description": "Default strict rejects non-source PTS with nearest/bilateral candidates. Explicit nearest_before/nearest_after/nearest snaps to true source frame while preserving requested_pts and delivered_pts.",
+        "enum": [
+          "strict",
+          "nearest_before",
+          "nearest_after",
+          "nearest"
+        ],
+        "type": "string"
+      }
+    },
+    "required": [
+      "reason"
+    ],
+    "type": "object"
+  },
+  "evidence_list": {
+    "properties": {
+      "end": {
+        "description": "Latest source second. Defaults to the video end.",
+        "type": "number"
+      },
+      "start": {
+        "description": "Earliest source second. Defaults to the video start.",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "observation_coverage": {
+    "properties": {
+      "end": {
+        "description": "Latest source second. Defaults to the video end.",
+        "type": "number"
+      },
+      "start": {
+        "description": "Earliest source second. Defaults to the video start.",
+        "type": "number"
+      },
+      "window_seconds": {
+        "description": "Grouping width for the windows zoom, in seconds. Defaults to the sampling interval.",
+        "type": "number"
+      },
+      "zoom": {
+        "description": "frames lists each delivered source PTS; windows groups deliveries into contiguous passes; summary reports counts only. Defaults to windows.",
+        "enum": [
+          "frames",
+          "windows",
+          "summary"
+        ],
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "observation_goal": {
+    "properties": {
+      "goal": {
+        "description": "The observation goal to record. Omit to read the ledger instead of setting a goal.",
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "observation_query": {
+    "properties": {
+      "bounds_pts": {
+        "description": "Optional explicit [lo_pts, hi_pts] source range.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "dimensions": {
+        "description": "Optional explicit dimensions; omit to let demand routing run minimal required capabilities.",
+        "items": {
+          "enum": [
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "end": {
+        "description": "Optional window end in seconds.",
+        "type": "number"
+      },
+      "goal": {
+        "description": "Free-text observation question or target.",
+        "type": "string"
+      },
+      "intent": {
+        "description": "Optional open intent hint (not limited to a fixed set; examples: change_screen, boundary_localization, motion_separation, relation_evolution, static_readout, or any phrase).",
+        "type": "string"
+      },
+      "known_pts": {
+        "description": "Optional source PTS already inspected.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "lookup_only": {
+        "description": "If true, read existing cached computations only without launching new computation.",
+        "type": "boolean"
+      },
+      "order": {
+        "description": "Candidate order by exact source time.",
+        "enum": [
+          "earliest",
+          "latest"
+        ],
+        "type": "string"
+      },
+      "page_size": {
+        "description": "Max candidate rows to preview (1..24, default 8).",
+        "type": "integer"
+      },
+      "ranking_scope": {
+        "description": "Optional spatial ranking mode when roi is set: default \"roi_local\" computes guarded ROI with global registration and global area denominator (without out-of-ROI top-k crowding); pass \"global_filtered\" for full-frame global ranking filtered to ROI.",
+        "enum": [
+          "roi_local",
+          "global_filtered"
+        ],
+        "type": "string"
+      },
+      "relation_spatial_mode": {
+        "description": "Optional calculation domain for R0/R1/R3 when roi is set (default \"global\"; R4/E always preserve full-frame global context). Guarded ROI alters local feature quotas and never silently replaces global R0/R3.",
+        "enum": [
+          "global",
+          "guarded_roi"
+        ],
+        "type": "string"
+      },
+      "relations": {
+        "description": "Optional explicit relation families. Pass ONLY when querying pairwise object motion, point-pair distance separation, reference-plane compensation, or evolution; omit for simple state, color, text, or boundary change queries.",
+        "items": {
+          "enum": [
+            "R0",
+            "R1",
+            "R3",
+            "R4",
+            "E",
+            "spatial"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "roi": {
+        "description": "Optional native [x, y, width, height] region filter.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "start": {
+        "description": "Optional window start in seconds.",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "observer_guide": {
+    "properties": {
+      "availability": {
+        "description": "Filter manifest entries by live availability.",
+        "enum": [
+          "all",
+          "available",
+          "unavailable"
+        ],
+        "type": "string"
+      },
+      "capability": {
+        "description": "Capability ID (branch or leaf) to expand on demand.",
+        "type": "string"
+      },
+      "include_schemas": {
+        "description": "Include parameter schemas when expanding a capability or tool (default true).",
+        "type": "boolean"
+      },
+      "manifest": {
+        "description": "Set true to return the complete capability manifest.",
+        "type": "boolean"
+      },
+      "tool": {
+        "description": "Exact tool name for schema, example, and recovery.",
+        "type": "string"
+      },
+      "topic": {
+        "description": "Optional workflow topic name.",
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "requirement_expand": {
+    "properties": {
+      "handle": {
+        "type": "string"
+      },
+      "include_evidence": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "handle"
+    ],
+    "type": "object"
+  },
+  "requirement_query": {
+    "properties": {
+      "excluded": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "include_inventory_frequency": {
+        "description": "Separate catalog and relation counts by unit.",
+        "type": "boolean"
+      },
+      "include_live_weights": {
+        "type": "boolean"
+      },
+      "measure_weights": {
+        "description": "Explicitly measure requested attribute predicates on one concrete weight_carrier. Otherwise use existing measurements or report unknown.",
+        "type": "boolean"
+      },
+      "mode": {
+        "enum": [
+          "progressive",
+          "full"
+        ],
+        "type": "string"
+      },
+      "priorities": {
+        "additionalProperties": {
+          "type": "number"
+        },
+        "type": "object"
+      },
+      "questions": {
+        "description": "Clauses of at most three terms with any/all and yes/no/unknown/not_needed.",
+        "items": {
+          "properties": {
+            "answer": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown",
+                "not_needed"
+              ],
+              "type": "string"
+            },
+            "operator": {
+              "enum": [
+                "any",
+                "all"
+              ],
+              "type": "string"
+            },
+            "terms": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "terms",
+            "answer"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "sort_by_priority": {
+        "type": "boolean"
+      },
+      "suggest_questions": {
+        "type": "boolean"
+      },
+      "weight_bounds_pts": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "weight_carrier": {
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      },
+      "weight_roi": {
+        "description": "Optional native-pixel [x,y,width,height] evaluation domain.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "weights_for": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "type": "object"
+  },
+  "source_resample": {
+    "properties": {
+      "allow_duplicates": {
+        "description": "When true, re-attach native PNGs even for source PTS already delivered in this session (use if earlier attachments left context or for active recheck). Default false reuses existing ev-* references on exact same-PTS overlaps.",
+        "type": "boolean"
+      },
+      "count": {
+        "description": "Number of evenly spaced requests, paginated as needed. Defaults to 4.",
+        "type": "integer"
+      },
+      "cursor": {
+        "description": "Use the returned next_cursor for the same range and sampling inputs.",
+        "type": "integer"
+      },
+      "end": {
+        "description": "Interval end in source seconds; must be after start.",
+        "type": "number"
+      },
+      "fps": {
+        "description": "Requested sampling density in frames per second. Mutually exclusive with count.",
+        "type": "number"
+      },
+      "page_size": {
+        "description": "Transport page width of 1\u20138 originals. No cumulative limit.",
+        "type": "integer"
+      },
+      "reason": {
+        "description": "What this resample is meant to establish.",
+        "type": "string"
+      },
+      "start": {
+        "description": "Interval start in source seconds.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "start",
+      "end",
+      "reason"
+    ],
+    "type": "object"
+  },
+  "video_open": {
+    "properties": {
+      "analysis": {
+        "description": "Default source binding, or explicit full analysis.",
+        "enum": [
+          "source",
+          "full"
+        ],
+        "type": "string"
+      },
+      "path": {
+        "description": "Local video file or authorized HTTP(S) video URL. Set use_cookies only with explicit permission.",
+        "type": "string"
+      },
+      "use_cookies": {
+        "description": "Use the operator-configured cookie file for this download only.",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "path"
+    ],
+    "type": "object"
+  },
+  "video_text_search": {
+    "properties": {
+      "channel": {
+        "enum": [
+          "auto",
+          "subtitle",
+          "asr"
+        ],
+        "type": "string"
+      },
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "query": {
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [],
+    "type": "object"
+  }
+}

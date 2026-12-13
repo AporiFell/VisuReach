@@ -1,0 +1,1711 @@
+{
+  "amr_query": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "detail": {
+        "enum": [
+          "node",
+          "proof",
+          "wave",
+          "links",
+          "guide"
+        ],
+        "type": "string"
+      },
+      "end": {
+        "type": "number"
+      },
+      "node_id": {
+        "type": "string"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "amr_refine": {
+    "properties": {
+      "mode": {
+        "enum": [
+          "time",
+          "space"
+        ],
+        "type": "string"
+      },
+      "native_xywh": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "node_id": {
+        "type": "string"
+      },
+      "pts": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "node_id",
+      "mode",
+      "reason"
+    ],
+    "type": "object"
+  },
+  "amr_scope": {
+    "properties": {
+      "bounds_pts": {
+        "description": "Two integer source PTS [lo_pts, hi_pts].",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "execute_measurement": {
+        "description": "Execute real child AMR refinement measurement inside the scoped node (0 images).",
+        "type": "boolean"
+      },
+      "include_dacf_advisory": {
+        "description": "Include experimental DACF cumulative-MAD gap proposal.",
+        "type": "boolean"
+      },
+      "level": {
+        "enum": [
+          "time",
+          "space",
+          "nested"
+        ],
+        "type": "string"
+      },
+      "reason": {
+        "description": "Observation purpose when execute_measurement is true.",
+        "type": "string"
+      },
+      "roi": {
+        "description": "Optional native [x, y, width, height].",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "scope_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "bounds_pts"
+    ],
+    "type": "object"
+  },
+  "appearance_search": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "pts": {
+        "type": "integer"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "pts"
+    ],
+    "type": "object"
+  },
+  "catalog_search": {
+    "properties": {
+      "cursor": {
+        "description": "Zero-based page offset. Defaults to 0.",
+        "type": "integer"
+      },
+      "dimension": {
+        "description": "Keep only frames nominated by this dimension. D1 local region, D2 local state difference, D3 image relation, D4 viewpoint, D5 unknown or conflict, D6 temporal coverage.",
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      },
+      "end": {
+        "description": "Latest source second. Defaults to the video end.",
+        "type": "number"
+      },
+      "mode": {
+        "description": "overview samples evenly across the range for a first look; earliest and latest page forward and backward from a cursor.",
+        "enum": [
+          "overview",
+          "earliest",
+          "latest"
+        ],
+        "type": "string"
+      },
+      "page_size": {
+        "description": "Frames per page, 1 to 30. Defaults to 12.",
+        "type": "integer"
+      },
+      "start": {
+        "description": "Earliest source second. Defaults to the video start.",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "change_recheck": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "fps": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "start": {
+        "type": "number"
+      },
+      "trigger_id": {
+        "type": "string"
+      },
+      "trigger_result_ref": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "trigger_result_ref",
+      "trigger_id",
+      "start",
+      "end",
+      "fps"
+    ],
+    "type": "object"
+  },
+  "change_search": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "dimension": {
+        "enum": [
+          "D2",
+          "D3",
+          "D4",
+          "D5"
+        ],
+        "type": "string"
+      },
+      "end": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "change_triggers": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "claim_verify": {
+    "properties": {
+      "evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "revision_id": {
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "compare_object_views": {
+    "properties": {
+      "ab_comparison": {
+        "description": "Legacy mode switch; prefer mode=ab.",
+        "type": "boolean"
+      },
+      "candidate_id": {
+        "type": "string"
+      },
+      "mode": {
+        "enum": [
+          "direct",
+          "ab"
+        ],
+        "type": "string"
+      },
+      "prototypes": {
+        "description": "Direct references, or legacy ordered A/B with ab_comparison.",
+        "items": {
+          "properties": {
+            "native_xywh": {
+              "items": {
+                "type": "integer"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            "pts": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "pts",
+            "native_xywh"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "reference_a": {
+        "description": "Fixed A reference, not a sample.",
+        "properties": {
+          "native_xywh": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 4,
+            "minItems": 4,
+            "type": "array"
+          },
+          "pts": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "pts",
+          "native_xywh"
+        ],
+        "type": "object"
+      },
+      "reference_b": {
+        "description": "Fixed B reference, not a sample.",
+        "properties": {
+          "native_xywh": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 4,
+            "minItems": 4,
+            "type": "array"
+          },
+          "pts": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "pts",
+          "native_xywh"
+        ],
+        "type": "object"
+      },
+      "reference_view_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "samples": {
+        "description": "Views to test against the fixed references; never used as references automatically.",
+        "items": {
+          "properties": {
+            "native_xywh": {
+              "items": {
+                "type": "integer"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            "pts": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "pts",
+            "native_xywh"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "samples"
+    ],
+    "type": "object"
+  },
+  "context_resample": {
+    "properties": {
+      "bounds_pts": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "context_pts": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "max_gap_s": {
+        "description": "Only mode C. Maximum real gap in seconds.",
+        "type": "number"
+      },
+      "mode": {
+        "enum": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "type": "string"
+      },
+      "previous_result_ref": {
+        "description": "Prior context_resample result_ref in this session and source.",
+        "type": "string"
+      },
+      "roi": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "source_dimension": {
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      },
+      "target_dimension": {
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      }
+    },
+    "required": [
+      "target_dimension"
+    ],
+    "type": "object"
+  },
+  "delivery_request": {
+    "properties": {
+      "frame_ids": {
+        "description": "Frame identifiers from catalog_search. At most 8 per call.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "pts": {
+        "description": "Integer source PTS values from catalog_search. At most 8 per call.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "reason": {
+        "description": "What comparison or view this observation needs, for example \"compare cup presence before and after the pan\". A tool request alone is not an observable need.",
+        "type": "string"
+      },
+      "reuse_existing": {
+        "description": "Optional. When true and an exact PTS was already delivered in this session, reuse its evidence_id without re-attaching PNG. Defaults to false (direct targeted requests always deliver for active recheck).",
+        "type": "boolean"
+      },
+      "snap_mode": {
+        "description": "Default strict rejects non-source PTS with nearest/bilateral candidates. Explicit nearest_before/nearest_after/nearest snaps to true source frame while preserving requested_pts and delivered_pts.",
+        "enum": [
+          "strict",
+          "nearest_before",
+          "nearest_after",
+          "nearest"
+        ],
+        "type": "string"
+      }
+    },
+    "required": [
+      "reason"
+    ],
+    "type": "object"
+  },
+  "evidence_crop": {
+    "properties": {
+      "evidence_id": {
+        "type": "string"
+      },
+      "native_xywh": {
+        "items": {
+          "type": "number"
+        },
+        "maxItems": 4,
+        "minItems": 4,
+        "type": "array"
+      },
+      "reason": {
+        "type": "string"
+      },
+      "scale": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "evidence_id",
+      "native_xywh",
+      "reason"
+    ],
+    "type": "object"
+  },
+  "evidence_detail": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "path": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "result_ref": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "result_ref"
+    ],
+    "type": "object"
+  },
+  "evidence_graph": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "frame_id": {
+        "type": "string"
+      },
+      "page_size": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "frame_id"
+    ],
+    "type": "object"
+  },
+  "evidence_list": {
+    "properties": {
+      "end": {
+        "description": "Latest source second. Defaults to the video end.",
+        "type": "number"
+      },
+      "start": {
+        "description": "Earliest source second. Defaults to the video start.",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "evidence_reference": {
+    "properties": {
+      "ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "ids"
+    ],
+    "type": "object"
+  },
+  "evidence_routes": {
+    "properties": {
+      "amr_node_id": {
+        "description": "Optional AMR tree node ID to focus routes within that node time bounds and return node context.",
+        "type": "string"
+      },
+      "anchor_pts": {
+        "type": "integer"
+      },
+      "candidate_id": {
+        "type": "string"
+      },
+      "channel": {
+        "enum": [
+          "catalogue",
+          "original",
+          "derived",
+          "ocr",
+          "asr",
+          "subtitle",
+          "semantic",
+          "computed",
+          "object",
+          "state",
+          "observation",
+          "graph",
+          "local_measurement",
+          "local_relation",
+          "relation_evolution"
+        ],
+        "type": "string"
+      },
+      "compare_to_pts": {
+        "type": "integer"
+      },
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "hops": {
+        "type": "integer"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "query": {
+        "type": "string"
+      },
+      "relation": {
+        "type": "string"
+      },
+      "relation_channel": {
+        "description": "Optional independent relation arm for channel=local_relation.",
+        "enum": [
+          "R0",
+          "R1",
+          "R3",
+          "R4"
+        ],
+        "type": "string"
+      },
+      "revision_id": {
+        "type": "string"
+      },
+      "root": {
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "evidence_search": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "dimension": {
+        "type": "string"
+      },
+      "end": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "region": {
+        "type": "string"
+      },
+      "relationship": {
+        "type": "string"
+      },
+      "role": {
+        "type": "string"
+      },
+      "root": {
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      },
+      "xywh_analysis": {
+        "description": "Region of interest in analysis image pixels, as x,y,width,height.",
+        "items": {
+          "type": "number"
+        },
+        "maxItems": 4,
+        "minItems": 4,
+        "type": "array"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "evidence_view_pack": {
+    "properties": {
+      "max_panel_height": {
+        "description": "Optional max composite panel height in pixels (default 1080, max 4096).",
+        "type": "integer"
+      },
+      "max_panel_width": {
+        "description": "Optional max composite panel width in pixels (default 1920, max 4096).",
+        "type": "integer"
+      },
+      "reason": {
+        "type": "string"
+      },
+      "scale": {
+        "description": "Scale factor >= 1. Default 1 preserves exact 1:1 native pixel fidelity; set > 1 (e.g. 2 or 3) for explicit magnified composite.",
+        "type": "number"
+      },
+      "sort_by": {
+        "description": "Default chronological sorts views by true source PTS.",
+        "enum": [
+          "chronological",
+          "input_order"
+        ],
+        "type": "string"
+      },
+      "views": {
+        "description": "List of localized ROIs on previously delivered originals (supply evidence_id or delivered pts + native_xywh).",
+        "items": {
+          "properties": {
+            "evidence_id": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            },
+            "native_xywh": {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            "pts": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "native_xywh"
+          ],
+          "type": "object"
+        },
+        "maxItems": 24,
+        "minItems": 1,
+        "type": "array"
+      }
+    },
+    "required": [
+      "views",
+      "reason"
+    ],
+    "type": "object"
+  },
+  "evidence_views": {
+    "properties": {
+      "dimension": {
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      },
+      "end_pts": {
+        "type": "integer"
+      },
+      "root": {
+        "type": "string"
+      },
+      "start_pts": {
+        "type": "integer"
+      },
+      "strategy": {
+        "description": "Optional CR-05 ordering strategy (temporal domain, shared root, endpoints, etc.) without altering default views.",
+        "enum": [
+          "default",
+          "cr05",
+          "cr05_time",
+          "cr05_dimension",
+          "cr05_temporal_domain",
+          "cr05_spatial",
+          "cr05_common_root",
+          "cr05_endpoints",
+          "cr05_combined",
+          "cr05_evolution_orders"
+        ],
+        "type": "string"
+      },
+      "view": {
+        "enum": [
+          "all",
+          "time",
+          "dimension",
+          "temporal_ranges",
+          "spatial",
+          "common_root",
+          "endpoints",
+          "combined",
+          "evolution_orders"
+        ],
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "external_source": {
+    "properties": {
+      "purpose": {
+        "description": "What the computation was for.",
+        "type": "string"
+      },
+      "supports": {
+        "description": "What it actually establishes, for example \"frames 65-67 differ from frame 0\".",
+        "type": "string"
+      },
+      "tool": {
+        "description": "Tool used, for example ops_bash.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "tool",
+      "purpose",
+      "supports"
+    ],
+    "type": "object"
+  },
+  "frame_ocr": {
+    "properties": {
+      "language": {
+        "type": "string"
+      },
+      "pts": {
+        "type": "integer"
+      },
+      "query": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "pts"
+    ],
+    "type": "object"
+  },
+  "object_candidate": {
+    "properties": {
+      "action": {
+        "enum": [
+          "add",
+          "list"
+        ],
+        "type": "string"
+      },
+      "candidate_id": {
+        "type": "string"
+      },
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "identity_id": {
+        "type": "string"
+      },
+      "label": {
+        "type": "string"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "role": {
+        "enum": [
+          "prototype",
+          "recurrence_candidate",
+          "replacement_candidate",
+          "conflict",
+          "observed_view"
+        ],
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      },
+      "view": {
+        "properties": {
+          "native_xywh": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 4,
+            "minItems": 4,
+            "type": "array"
+          },
+          "pts": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "pts",
+          "native_xywh"
+        ],
+        "type": "object"
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "type": "object"
+  },
+  "observation_coverage": {
+    "properties": {
+      "end": {
+        "description": "Latest source second. Defaults to the video end.",
+        "type": "number"
+      },
+      "start": {
+        "description": "Earliest source second. Defaults to the video start.",
+        "type": "number"
+      },
+      "window_seconds": {
+        "description": "Grouping width for the windows zoom, in seconds. Defaults to the sampling interval.",
+        "type": "number"
+      },
+      "zoom": {
+        "description": "frames lists each delivered source PTS; windows groups deliveries into contiguous passes; summary reports counts only. Defaults to windows.",
+        "enum": [
+          "frames",
+          "windows",
+          "summary"
+        ],
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "observation_dispute": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "reason": {
+        "type": "string"
+      },
+      "revision_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "revision_id"
+    ],
+    "type": "object"
+  },
+  "observation_goal": {
+    "properties": {
+      "goal": {
+        "description": "The observation goal to record. Omit to read the ledger instead of setting a goal.",
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "observation_query": {
+    "properties": {
+      "bounds_pts": {
+        "description": "Optional explicit [lo_pts, hi_pts] source range.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "dimensions": {
+        "description": "Optional explicit dimensions; omit to let demand routing run minimal required capabilities.",
+        "items": {
+          "enum": [
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "end": {
+        "description": "Optional window end in seconds.",
+        "type": "number"
+      },
+      "goal": {
+        "description": "Free-text observation question or target.",
+        "type": "string"
+      },
+      "intent": {
+        "description": "Optional open intent hint (not limited to a fixed set; examples: change_screen, boundary_localization, motion_separation, relation_evolution, static_readout, or any phrase).",
+        "type": "string"
+      },
+      "known_pts": {
+        "description": "Optional source PTS already inspected.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "lookup_only": {
+        "description": "If true, read existing cached computations only without launching new computation.",
+        "type": "boolean"
+      },
+      "order": {
+        "description": "Candidate order by exact source time.",
+        "enum": [
+          "earliest",
+          "latest"
+        ],
+        "type": "string"
+      },
+      "page_size": {
+        "description": "Max candidate rows to preview (1..24, default 8).",
+        "type": "integer"
+      },
+      "ranking_scope": {
+        "description": "Optional spatial ranking mode when roi is set: default \"roi_local\" computes guarded ROI with global registration and global area denominator (without out-of-ROI top-k crowding); pass \"global_filtered\" for full-frame global ranking filtered to ROI.",
+        "enum": [
+          "roi_local",
+          "global_filtered"
+        ],
+        "type": "string"
+      },
+      "relation_spatial_mode": {
+        "description": "Optional calculation domain for R0/R1/R3 when roi is set (default \"global\"; R4/E always preserve full-frame global context). Guarded ROI alters local feature quotas and never silently replaces global R0/R3.",
+        "enum": [
+          "global",
+          "guarded_roi"
+        ],
+        "type": "string"
+      },
+      "relations": {
+        "description": "Optional explicit relation families. Pass ONLY when querying pairwise object motion, point-pair distance separation, reference-plane compensation, or evolution; omit for simple state, color, text, or boundary change queries.",
+        "items": {
+          "enum": [
+            "R0",
+            "R1",
+            "R3",
+            "R4",
+            "E",
+            "spatial"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "roi": {
+        "description": "Optional native [x, y, width, height] region filter.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "start": {
+        "description": "Optional window start in seconds.",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "observation_record": {
+    "properties": {
+      "action": {
+        "enum": [
+          "list",
+          "create",
+          "revise"
+        ],
+        "type": "string"
+      },
+      "claim_scope": {
+        "enum": [
+          "visual",
+          "visual_region",
+          "ocr_text",
+          "transcribed_audio",
+          "subtitle_text",
+          "stream_metadata",
+          "measurement",
+          "external_statement"
+        ],
+        "type": "string"
+      },
+      "content": {
+        "type": "string"
+      },
+      "cursor": {
+        "type": "integer"
+      },
+      "depends_on_revisions": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "kind": {
+        "enum": [
+          "direct",
+          "inference",
+          "unknown",
+          "withdrawn"
+        ],
+        "type": "string"
+      },
+      "observation_id": {
+        "type": "string"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "reason": {
+        "type": "string"
+      },
+      "supersedes_revision": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "type": "object"
+  },
+  "observation_review": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "final_claims": {
+        "items": {
+          "properties": {
+            "claim_scope": {
+              "type": "string"
+            },
+            "content": {
+              "type": "string"
+            },
+            "evidence_ids": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "kind": {
+              "enum": [
+                "direct",
+                "inference",
+                "unknown"
+              ],
+              "type": "string"
+            },
+            "revision_ids": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "stated_details": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "content"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "observation_id": {
+        "type": "string"
+      },
+      "omitted_observation_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "query": {
+        "type": "string"
+      },
+      "revision_id": {
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "observer_guide": {
+    "properties": {
+      "availability": {
+        "description": "Filter manifest entries by live availability.",
+        "enum": [
+          "all",
+          "available",
+          "unavailable"
+        ],
+        "type": "string"
+      },
+      "capability": {
+        "description": "Capability ID (branch or leaf) to expand on demand.",
+        "type": "string"
+      },
+      "include_schemas": {
+        "description": "Include parameter schemas when expanding a capability or tool (default true).",
+        "type": "boolean"
+      },
+      "manifest": {
+        "description": "Set true to return the complete capability manifest.",
+        "type": "boolean"
+      },
+      "tool": {
+        "description": "Exact tool name for schema, example, and recovery.",
+        "type": "string"
+      },
+      "topic": {
+        "description": "Optional workflow topic name.",
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "reference_sample": {
+    "properties": {
+      "bounds_pts": {
+        "description": "Optional [lo_pts, hi_pts] restriction.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "dimension": {
+        "description": "Target measured predicate dimension (default D2).",
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      },
+      "known_pts": {
+        "description": "Optional source PTS already inspected/excluded from new centers.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "max_centers": {
+        "description": "Maximum separated peak change centers (1..8, default 2).",
+        "type": "integer"
+      }
+    },
+    "type": "object"
+  },
+  "relation_figure2": {
+    "properties": {
+      "context_pts": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "incremental": {
+        "type": "boolean"
+      },
+      "pts": {
+        "type": "integer"
+      },
+      "regions_native": {
+        "items": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "type": "array"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "pts"
+    ],
+    "type": "object"
+  },
+  "requirement_expand": {
+    "properties": {
+      "handle": {
+        "type": "string"
+      },
+      "include_evidence": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "handle"
+    ],
+    "type": "object"
+  },
+  "requirement_query": {
+    "properties": {
+      "excluded": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "include_inventory_frequency": {
+        "description": "Separate catalog and relation counts by unit.",
+        "type": "boolean"
+      },
+      "include_live_weights": {
+        "type": "boolean"
+      },
+      "measure_weights": {
+        "description": "Explicitly measure requested attribute predicates on one concrete weight_carrier. Otherwise use existing measurements or report unknown.",
+        "type": "boolean"
+      },
+      "mode": {
+        "enum": [
+          "progressive",
+          "full"
+        ],
+        "type": "string"
+      },
+      "priorities": {
+        "additionalProperties": {
+          "type": "number"
+        },
+        "type": "object"
+      },
+      "questions": {
+        "description": "Clauses of at most three terms with any/all and yes/no/unknown/not_needed.",
+        "items": {
+          "properties": {
+            "answer": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown",
+                "not_needed"
+              ],
+              "type": "string"
+            },
+            "operator": {
+              "enum": [
+                "any",
+                "all"
+              ],
+              "type": "string"
+            },
+            "terms": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "terms",
+            "answer"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "sort_by_priority": {
+        "type": "boolean"
+      },
+      "suggest_questions": {
+        "type": "boolean"
+      },
+      "weight_bounds_pts": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "weight_carrier": {
+        "enum": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "type": "string"
+      },
+      "weight_roi": {
+        "description": "Optional native-pixel [x,y,width,height] evaluation domain.",
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "weights_for": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "type": "object"
+  },
+  "semantic_search": {
+    "properties": {
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "query": {
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "type": "object"
+  },
+  "source_resample": {
+    "properties": {
+      "allow_duplicates": {
+        "description": "When true, re-attach native PNGs even for source PTS already delivered in this session (use if earlier attachments left context or for active recheck). Default false reuses existing ev-* references on exact same-PTS overlaps.",
+        "type": "boolean"
+      },
+      "count": {
+        "description": "Number of evenly spaced requests, paginated as needed. Defaults to 4.",
+        "type": "integer"
+      },
+      "cursor": {
+        "description": "Use the returned next_cursor for the same range and sampling inputs.",
+        "type": "integer"
+      },
+      "end": {
+        "description": "Interval end in source seconds; must be after start.",
+        "type": "number"
+      },
+      "fps": {
+        "description": "Requested sampling density in frames per second. Mutually exclusive with count.",
+        "type": "number"
+      },
+      "page_size": {
+        "description": "Transport page width of 1\u20138 originals. No cumulative limit.",
+        "type": "integer"
+      },
+      "reason": {
+        "description": "What this resample is meant to establish.",
+        "type": "string"
+      },
+      "start": {
+        "description": "Interval start in source seconds.",
+        "type": "number"
+      }
+    },
+    "required": [
+      "start",
+      "end",
+      "reason"
+    ],
+    "type": "object"
+  },
+  "state_chain": {
+    "properties": {
+      "action": {
+        "enum": [
+          "add",
+          "list"
+        ],
+        "type": "string"
+      },
+      "candidate_id": {
+        "type": "string"
+      },
+      "content": {
+        "type": "string"
+      },
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "identity_id": {
+        "type": "string"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "phase": {
+        "enum": [
+          "initial",
+          "change",
+          "interaction",
+          "final",
+          "observation",
+          "unknown"
+        ],
+        "type": "string"
+      },
+      "pts": {
+        "type": "integer"
+      },
+      "related_candidate_id": {
+        "type": "string"
+      },
+      "relationship": {
+        "type": "string"
+      },
+      "revision_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "root": {
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "type": "object"
+  },
+  "video_open": {
+    "properties": {
+      "analysis": {
+        "description": "Default source binding, or explicit full analysis.",
+        "enum": [
+          "source",
+          "full"
+        ],
+        "type": "string"
+      },
+      "path": {
+        "description": "Local video file or authorized HTTP(S) video URL. Set use_cookies only with explicit permission.",
+        "type": "string"
+      },
+      "use_cookies": {
+        "description": "Use the operator-configured cookie file for this download only.",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "path"
+    ],
+    "type": "object"
+  },
+  "video_text_search": {
+    "properties": {
+      "channel": {
+        "enum": [
+          "auto",
+          "subtitle",
+          "asr"
+        ],
+        "type": "string"
+      },
+      "cursor": {
+        "type": "integer"
+      },
+      "end": {
+        "type": "number"
+      },
+      "page_size": {
+        "type": "integer"
+      },
+      "query": {
+        "type": "string"
+      },
+      "start": {
+        "type": "number"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "visual_compare": {
+    "properties": {
+      "include_matches": {
+        "type": "boolean"
+      },
+      "pts_a": {
+        "type": "integer"
+      },
+      "pts_b": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "pts_a",
+      "pts_b"
+    ],
+    "type": "object"
+  },
+  "wave_query": {
+    "properties": {
+      "cursor": {
+        "description": "Zero-based page offset. Defaults to 0.",
+        "type": "integer"
+      },
+      "end": {
+        "description": "Latest source second. Defaults to the video end.",
+        "type": "number"
+      },
+      "page_size": {
+        "description": "Cues per page, 1 to 30. Defaults to 12.",
+        "type": "integer"
+      },
+      "signal": {
+        "description": "all returns ranked cues; rise and fall select count changes on either axis; plateau selects an unchanged relation count; equal_height_change selects a signature change at an unchanged count; peak selects a local maximum; gap selects unobserved intervals; transition is accepted for compatibility and currently yields no cues.",
+        "enum": [
+          "all",
+          "rise",
+          "fall",
+          "plateau",
+          "equal_height_change",
+          "peak",
+          "gap",
+          "transition"
+        ],
+        "type": "string"
+      },
+      "start": {
+        "description": "Earliest source second. Defaults to the video start.",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  }
+}

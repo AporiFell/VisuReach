@@ -1,0 +1,239 @@
+{
+  "absent_tool": {
+    "cache": {
+      "allocated": 20480,
+      "files": 3,
+      "logical": 16628
+    },
+    "cpu_us": 88710,
+    "exit": 0,
+    "host_files": {
+      "allocated": 0,
+      "files": 0,
+      "logical": 0
+    },
+    "inblock": 0,
+    "initial_tools": 42,
+    "oublock": 192,
+    "proc_io": {
+      "read_bytes": 0,
+      "read_chars": 522566,
+      "write_bytes": 98304,
+      "write_chars": 71224
+    },
+    "process_ns": 115134230,
+    "reported": "0.7.0-rc.5",
+    "rss_peak_B": 39104512,
+    "sampled_children": {},
+    "samples": 19,
+    "schema_sha": "4ce286ee9b3b0558002da723f0b09bc15acbdb96ff1a3b379f61fcc19fb14cf1",
+    "shutdown_ns": 3916189,
+    "start_ns": 104586719
+  },
+  "download": {
+    "cache": {
+      "allocated": 98304,
+      "files": 22,
+      "logical": 44885
+    },
+    "cpu_us": 3645924,
+    "exit": 0,
+    "host_files": {
+      "allocated": 0,
+      "files": 0,
+      "logical": 0
+    },
+    "inblock": 1728,
+    "initial_tools": 42,
+    "oublock": 1560,
+    "proc_io": {
+      "read_bytes": 884736,
+      "read_chars": 82354182,
+      "write_bytes": 798720,
+      "write_chars": 578463
+    },
+    "process_ns": 3707740809,
+    "reported": "0.7.0-rc.5",
+    "rss_peak_B": 121073664,
+    "sampled_children": {
+      "ffmpeg": 4,
+      "ffprobe": 6,
+      "file": 2,
+      "python": 6,
+      "yt-dlp": 2
+    },
+    "samples": 633,
+    "schema_sha": "4ce286ee9b3b0558002da723f0b09bc15acbdb96ff1a3b379f61fcc19fb14cf1",
+    "shutdown_ns": 7430710,
+    "start_ns": 94345045
+  },
+  "empty": {
+    "channel": "subtitle",
+    "items": [],
+    "source_sha256": "b3f4c047cf204107f5b5123e315cc04ca81d66c9750a168cd2f42855faafa656",
+    "status": "completed",
+    "stream": {
+      "codec_name": "subrip",
+      "index": 3,
+      "start_time": "5.375000",
+      "time_base": "1/1000"
+    },
+    "subtitle_status": null,
+    "total": 0,
+    "unfiltered_items": []
+  },
+  "fallback": {
+    "channel": "asr",
+    "items": null,
+    "source_sha256": "b3f4c047cf204107f5b5123e315cc04ca81d66c9750a168cd2f42855faafa656",
+    "status": "dependency_missing",
+    "stream": null,
+    "subtitle_status": "completed",
+    "total": null,
+    "unfiltered_items": null
+  },
+  "gap": {
+    "error": true,
+    "no_image": true,
+    "reason": "strict_nonframe"
+  },
+  "goal": "required",
+  "local": {
+    "cache": {
+      "allocated": 151552,
+      "files": 33,
+      "logical": 65864
+    },
+    "cpu_us": 3873402,
+    "exit": 0,
+    "host_files": {
+      "allocated": 0,
+      "files": 0,
+      "logical": 0
+    },
+    "inblock": 0,
+    "initial_tools": 42,
+    "oublock": 976,
+    "proc_io": {
+      "read_bytes": 0,
+      "read_chars": 80922801,
+      "write_bytes": 499712,
+      "write_chars": 174683
+    },
+    "process_ns": 3970261452,
+    "reported": "0.7.0-rc.5",
+    "rss_peak_B": 126939136,
+    "sampled_children": {
+      "ffmpeg": 8,
+      "ffprobe": 15,
+      "python": 13
+    },
+    "samples": 677,
+    "schema_sha": "4ce286ee9b3b0558002da723f0b09bc15acbdb96ff1a3b379f61fcc19fb14cf1",
+    "shutdown_ns": 7297976,
+    "start_ns": 88597125
+  },
+  "miss": {
+    "channel": "subtitle",
+    "items": [],
+    "source_sha256": "b3f4c047cf204107f5b5123e315cc04ca81d66c9750a168cd2f42855faafa656",
+    "status": "completed",
+    "stream": {
+      "codec_name": "subrip",
+      "index": 3,
+      "start_time": "5.375000",
+      "time_base": "1/1000"
+    },
+    "subtitle_status": null,
+    "total": 0,
+    "unfiltered_items": [
+      {
+        "end_seconds": 6.125,
+        "start_seconds": 5.375,
+        "text": "ALPHA"
+      }
+    ]
+  },
+  "missing": {
+    "channel": "subtitle",
+    "items": null,
+    "source_sha256": "6a4374428bdd913d4cab429dc01484334f46c8ef448432e83d1fa81dcb46bcb4",
+    "status": "unavailable",
+    "stream": null,
+    "subtitle_status": null,
+    "total": null,
+    "unfiltered_items": null
+  },
+  "missing_auto": {
+    "channel": "asr",
+    "items": null,
+    "source_sha256": "6a4374428bdd913d4cab429dc01484334f46c8ef448432e83d1fa81dcb46bcb4",
+    "status": "dependency_missing",
+    "stream": null,
+    "subtitle_status": "unavailable",
+    "total": null,
+    "unfiltered_items": null
+  },
+  "missing_downloader": {
+    "error": true,
+    "no_image": true,
+    "reason": "Install yt-dlp"
+  },
+  "multi": {
+    "channel": "subtitle",
+    "items": [
+      {
+        "end_seconds": 6.125,
+        "start_seconds": 5.375,
+        "text": "ALPHA"
+      }
+    ],
+    "source_sha256": "db5c5569f86ac103316b33892a9880255e0a1869851180716c445c4ee75b0068",
+    "status": "completed",
+    "stream": {
+      "codec_name": "subrip",
+      "index": 3,
+      "start_time": "5.375000",
+      "time_base": "1/1000"
+    },
+    "subtitle_status": null,
+    "total": 1,
+    "unfiltered_items": [
+      {
+        "end_seconds": 6.125,
+        "start_seconds": 5.375,
+        "text": "ALPHA"
+      }
+    ]
+  },
+  "operator_off": {
+    "error": true,
+    "no_image": true,
+    "reason": "MCP downloads require"
+  },
+  "same_url": {
+    "filename": "source.mkv",
+    "hashes": [
+      "b3f4c047cf204107f5b5123e315cc04ca81d66c9750a168cd2f42855faafa656",
+      "4a057f3ef1de6e5f1d4f857ef3b8dc8e34f6803c4eb563323a823fbb670a5028"
+    ],
+    "visits": [
+      [
+        "GET",
+        224855
+      ],
+      [
+        "GET",
+        224855
+      ],
+      [
+        "GET",
+        224867
+      ],
+      [
+        "GET",
+        224867
+      ]
+    ]
+  }
+}

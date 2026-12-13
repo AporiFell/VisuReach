@@ -1,0 +1,433 @@
+{
+  "deliveries": 84,
+  "frame_png": {
+    "A": "d1f7858ad962f9c9bb4e8194434b553b2c0a191ac351a6f76ae7ff1d8a036970",
+    "B": "c84f16ca0b36cb5ab6262ba776501d75945f3be4062f68205b026e292e9e7f03"
+  },
+  "metrics": {
+    "dsh": {
+      "adjacent": {
+        "complete_ms": {
+          "median_range": [
+            404.263,
+            434.764
+          ],
+          "p50": 423.209,
+          "p95_observed": 434.764
+        },
+        "first_ms": {
+          "median_range": [
+            281.887,
+            307.656
+          ],
+          "p50": 300.938,
+          "p95_observed": 307.656
+        },
+        "log_sd": 0.02797,
+        "planning_n": 3
+      },
+      "cold": {
+        "complete_ms": {
+          "median_range": [
+            1440.664,
+            1802.244
+          ],
+          "p50": 1535.253,
+          "p95_observed": 1802.244
+        },
+        "first_ms": {
+          "median_range": [
+            1288.501,
+            1616.624
+          ],
+          "p50": 1381.989,
+          "p95_observed": 1616.624
+        },
+        "log_sd": 0.08163,
+        "planning_n": 26
+      },
+      "fresh_resource_medians": {
+        "cache_allocated": 163840.0,
+        "cache_logical": 133282.0,
+        "cpu_us": 2593637.0,
+        "host_files_allocated": 102400.0,
+        "host_files_logical": 88258.0,
+        "inblock": 0.0,
+        "oublock": 1276.0,
+        "process_ns": 2676539583.0,
+        "read_bytes": 0.0,
+        "read_chars": 47072166.0,
+        "rss_peak_B": 167473152.0,
+        "sequence_ns": 2651207930.0,
+        "shutdown_ns": 31527796.5,
+        "write_bytes": 653312.0,
+        "write_chars": 605152.0
+      },
+      "hot": {
+        "complete_ms": {
+          "median_range": [
+            329.197,
+            372.33
+          ],
+          "p50": 348.133,
+          "p95_observed": 372.33
+        },
+        "first_ms": {
+          "median_range": [
+            285.938,
+            323.373
+          ],
+          "p50": 299.281,
+          "p95_observed": 323.373
+        },
+        "log_sd": 0.04092,
+        "planning_n": 7
+      },
+      "restart": {
+        "complete_ms": {
+          "median_range": [
+            1010.361,
+            1116.682
+          ],
+          "p50": 1061.684,
+          "p95_observed": 1116.682
+        },
+        "first_ms": {
+          "median_range": [
+            940.846,
+            1038.036
+          ],
+          "p50": 989.359,
+          "p95_observed": 1038.036
+        },
+        "log_sd": 0.03761,
+        "planning_n": 6
+      },
+      "restart_resource_medians": {
+        "cache_allocated": 200704.0,
+        "cache_logical": 151433.0,
+        "cpu_us": 1112660.0,
+        "host_files_allocated": 57344.0,
+        "host_files_logical": 44404.0,
+        "inblock": 0.0,
+        "oublock": 428.0,
+        "process_ns": 1077311694.0,
+        "read_bytes": 0.0,
+        "read_chars": 18935290.0,
+        "rss_peak_B": 153055232.0,
+        "sequence_ns": 1061684333.0,
+        "shutdown_ns": 23520965.5,
+        "write_bytes": 219136.0,
+        "write_chars": 147351.0
+      },
+      "return": {
+        "complete_ms": {
+          "median_range": [
+            327.618,
+            363.391
+          ],
+          "p50": 349.092,
+          "p95_observed": 363.391
+        },
+        "first_ms": {
+          "median_range": [
+            286.044,
+            317.809
+          ],
+          "p50": 301.051,
+          "p95_observed": 317.809
+        },
+        "log_sd": 0.04452,
+        "planning_n": 8
+      },
+      "revision": {
+        "complete_ms": {
+          "median_range": [
+            1392.09,
+            1653.082
+          ],
+          "p50": 1469.257,
+          "p95_observed": 1653.082
+        },
+        "first_ms": {
+          "median_range": [
+            1243.62,
+            1490.267
+          ],
+          "p50": 1313.543,
+          "p95_observed": 1490.267
+        },
+        "log_sd": 0.05749,
+        "planning_n": 13
+      },
+      "revision_resource_medians": {
+        "cache_allocated": 294912.0,
+        "cache_logical": 216231.0,
+        "cpu_us": 1520656.5,
+        "host_files_allocated": 57344.0,
+        "host_files_logical": 44404.0,
+        "inblock": 0.0,
+        "oublock": 544.0,
+        "process_ns": 1489069657.0,
+        "read_bytes": 0.0,
+        "read_chars": 26692035.0,
+        "rss_peak_B": 160038912.0,
+        "sequence_ns": 1469257201.5,
+        "shutdown_ns": 23627275.0,
+        "write_bytes": 278528.0,
+        "write_chars": 201530.0
+      },
+      "update": {
+        "complete_ms": {
+          "median_range": [
+            1396.982,
+            1673.278
+          ],
+          "p50": 1499.532,
+          "p95_observed": 1673.278
+        },
+        "first_ms": {
+          "median_range": [
+            1253.494,
+            1494.229
+          ],
+          "p50": 1345.817,
+          "p95_observed": 1494.229
+        },
+        "log_sd": 0.06839,
+        "planning_n": 18
+      },
+      "update_resource_medians": {
+        "cache_allocated": 151552.0,
+        "cache_logical": 94114.0,
+        "cpu_us": 1541023.5,
+        "host_files_allocated": 57344.0,
+        "host_files_logical": 44403.0,
+        "inblock": 0.0,
+        "oublock": 544.0,
+        "process_ns": 1515184251.0,
+        "read_bytes": 0.0,
+        "read_chars": 26671166.0,
+        "rss_peak_B": 159946752.0,
+        "sequence_ns": 1499531907.0,
+        "shutdown_ns": 15440366.0,
+        "write_bytes": 278528.0,
+        "write_chars": 198751.0
+      }
+    },
+    "mcp": {
+      "adjacent": {
+        "complete_ms": {
+          "median_range": [
+            386.946,
+            448.385
+          ],
+          "p50": 417.289,
+          "p95_observed": 448.385
+        },
+        "first_ms": {
+          "median_range": [
+            280.068,
+            327.1
+          ],
+          "p50": 299.444,
+          "p95_observed": 327.1
+        },
+        "log_sd": 0.05415,
+        "planning_n": 12
+      },
+      "cold": {
+        "complete_ms": {
+          "median_range": [
+            1142.218,
+            1235.431
+          ],
+          "p50": 1162.996,
+          "p95_observed": 1235.431
+        },
+        "first_ms": {
+          "median_range": [
+            1027.362,
+            1102.939
+          ],
+          "p50": 1044.54,
+          "p95_observed": 1102.939
+        },
+        "log_sd": 0.02879,
+        "planning_n": 4
+      },
+      "fresh_resource_medians": {
+        "cache_allocated": 163840.0,
+        "cache_logical": 133282.0,
+        "cpu_us": 2107852.5,
+        "host_files_allocated": 0.0,
+        "host_files_logical": 0.0,
+        "inblock": 0.0,
+        "oublock": 880.0,
+        "process_ns": 2276189520.5,
+        "read_bytes": 0.0,
+        "read_chars": 41558462.0,
+        "rss_peak_B": 121483264.0,
+        "sequence_ns": 2268726021.0,
+        "shutdown_ns": 7314933.5,
+        "write_bytes": 450560.0,
+        "write_chars": 452011.0
+      },
+      "hot": {
+        "complete_ms": {
+          "median_range": [
+            318.483,
+            364.496
+          ],
+          "p50": 339.84,
+          "p95_observed": 364.496
+        },
+        "first_ms": {
+          "median_range": [
+            280.826,
+            319.199
+          ],
+          "p50": 304.626,
+          "p95_observed": 319.199
+        },
+        "log_sd": 0.04828,
+        "planning_n": 9
+      },
+      "restart": {
+        "complete_ms": {
+          "median_range": [
+            709.165,
+            906.509
+          ],
+          "p50": 750.468,
+          "p95_observed": 906.509
+        },
+        "first_ms": {
+          "median_range": [
+            671.188,
+            868.706
+          ],
+          "p50": 713.499,
+          "p95_observed": 868.706
+        },
+        "log_sd": 0.09416,
+        "planning_n": 34
+      },
+      "restart_resource_medians": {
+        "cache_allocated": 200704.0,
+        "cache_logical": 151445.0,
+        "cpu_us": 692914.5,
+        "host_files_allocated": 0.0,
+        "host_files_logical": 0.0,
+        "inblock": 0.0,
+        "oublock": 264.0,
+        "process_ns": 758351041.5,
+        "read_bytes": 0.0,
+        "read_chars": 13638913.0,
+        "rss_peak_B": 112318464.0,
+        "sequence_ns": 750467840.0,
+        "shutdown_ns": 7338259.5,
+        "write_bytes": 135168.0,
+        "write_chars": 125296.0
+      },
+      "return": {
+        "complete_ms": {
+          "median_range": [
+            317.837,
+            381.947
+          ],
+          "p50": 340.082,
+          "p95_observed": 381.947
+        },
+        "first_ms": {
+          "median_range": [
+            285.685,
+            341.803
+          ],
+          "p50": 303.324,
+          "p95_observed": 341.803
+        },
+        "log_sd": 0.08529,
+        "planning_n": 28
+      },
+      "revision": {
+        "complete_ms": {
+          "median_range": [
+            1085.148,
+            1206.006
+          ],
+          "p50": 1155.022,
+          "p95_observed": 1206.006
+        },
+        "first_ms": {
+          "median_range": [
+            977.362,
+            1093.019
+          ],
+          "p50": 1038.394,
+          "p95_observed": 1093.019
+        },
+        "log_sd": 0.03682,
+        "planning_n": 6
+      },
+      "revision_resource_medians": {
+        "cache_allocated": 294912.0,
+        "cache_logical": 216255.0,
+        "cpu_us": 1098896.5,
+        "host_files_allocated": 0.0,
+        "host_files_logical": 0.0,
+        "inblock": 0.0,
+        "oublock": 424.0,
+        "process_ns": 1166525824.5,
+        "read_bytes": 0.0,
+        "read_chars": 21395755.0,
+        "rss_peak_B": 119126016.0,
+        "sequence_ns": 1155021978.5,
+        "shutdown_ns": 7326092.5,
+        "write_bytes": 217088.0,
+        "write_chars": 179527.0
+      },
+      "update": {
+        "complete_ms": {
+          "median_range": [
+            1112.59,
+            1307.433
+          ],
+          "p50": 1216.786,
+          "p95_observed": 1307.433
+        },
+        "first_ms": {
+          "median_range": [
+            997.728,
+            1183.907
+          ],
+          "p50": 1101.273,
+          "p95_observed": 1183.907
+        },
+        "log_sd": 0.06237,
+        "planning_n": 15
+      },
+      "update_resource_medians": {
+        "cache_allocated": 151552.0,
+        "cache_logical": 94126.0,
+        "cpu_us": 1152672.5,
+        "host_files_allocated": 0.0,
+        "host_files_logical": 0.0,
+        "inblock": 0.0,
+        "oublock": 428.0,
+        "process_ns": 1224366247.0,
+        "read_bytes": 0.0,
+        "read_chars": 21374808.0,
+        "rss_peak_B": 119275520.0,
+        "sequence_ns": 1216785698.5,
+        "shutdown_ns": 7344409.5,
+        "write_bytes": 219136.0,
+        "write_chars": 176701.0
+      }
+    }
+  },
+  "nonzero_proc_storage_reads": 0,
+  "paired_candidate_CI": null,
+  "process_count": 60,
+  "timed_failures": 0
+}

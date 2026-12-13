@@ -1,0 +1,5 @@
+# Excluded setup attempts
+
+The first fixture check rejected stream copy remuxing. Video packet duration changed from unavailable to 125 ticks. No tools were timed. The retained procedure regenerates the second revision from the identical RGB input and audio generators, varying the title tag only. It requires identical complete ffprobe packet tables, differing source digests and the same original pixel and cue truth.
+
+The subsequent one-block dry run in excluded.jsonl is not part of the six pilot blocks. Its DSH predecessor check expected video_text_search at initial disclosure. rc.3 does not include that name in IC01_CORE_AUTONOMOUS_TOOLS. That seed failed before opening the source, so its following update row cannot represent an upgrade. The final driver uses the actual installed manifest version in its temporary profile, requires only binding tools from the predecessor, and still requires all four common tools from rc.5. The predecessor only creates the original index. Any failed seed aborts collection. The whole dry run was excluded, including successful rows.
