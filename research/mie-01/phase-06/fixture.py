@@ -40,7 +40,7 @@ def build(root, archive, ew):
     tree = cmd('git','-C',ew,'rev-parse',EW+':evidenweft_runtime').decode().strip()
     assert tree == '13d7322e78955167b9862449929d0f3bd7998474'
     with (root/'runtime.tar').open('wb') as out:
-        subprocess.run(['git','-C',ew,'archive',EW,'evidenweft_runtime'],stdout=out,check=True)
+        subprocess.run(['git','-C',ew,'archive',EW,'evidenweft_runtime','p1','p224_research','vendor'],stdout=out,check=True)
     with tarfile.open(root/'runtime.tar') as f:
         f.extractall(root/'ew',filter='data')
     folder = root/'media'
