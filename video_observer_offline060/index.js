@@ -31,7 +31,7 @@ const CACHE_VERSION = 'observer-index-v5'
 const indexing = new Map()
 const archiveQueue = new Map()
 
-export const name = 'video-observer'
+export const name = 'dsh-visureach'
 export const inject = ['tools']
 
 /** Per-Session video bindings, keyed by the owning Agent id. */
@@ -206,20 +206,31 @@ function cacheRoot(config) {
 
 function resolvePython(config) {
   if (config?.pythonPath) return config.pythonPath
-  for (const candidate of [
-    'D:/codex/p1-transition/.venv/Scripts/python.exe',
-    join(
-      process.env.DSH_HOME ?? join(homedir(), '.dsh'),
-      'dsh-runtimes',
-      'dsh-primary-runtime',
-      'dependencies',
-      'python',
-      'python.exe',
-    ),
-  ]) {
-    if (existsSync(candidate)) return candidate
+  if (process.env.DSH_PYTHON) return process.env.DSH_PYTHON
+  const bundled = join(
+    process.env.DSH_HOME ?? join(homedir(), '.dsh'),
+    'dsh-runtimes', 'dsh-primary-runtime', 'dependencies', 'python', 'python.exe',
+  )
+  return existsSync(bundled) ? bundled : undefined
+}
+
+async function runPython(config, argv, signal) {
+  const configured = resolvePython(config)
+  const invoke = command => run(command, argv, signal, HERE, config.ffmpegPath)
+  if (configured) return invoke(configured)
+  try {
+    return await invoke('python')
+  } catch (error) {
+    // A Windows Store placeholder can exist on PATH but exit with 9009.
+    if (signal?.aborted || !['ENOENT', 9009].includes(error.code)) throw error
+    const fallback = process.platform === 'win32' ? 'py' : 'python3'
+    try {
+      return await invoke(fallback)
+    } catch (failure) {
+      if (signal?.aborted || !['ENOENT', 9009].includes(failure.code)) throw failure
+      throw new Error('Python unavailable. Set pythonPath to a Python interpreter with numpy, opencv-python-headless and Pillow.', {cause: failure})
+    }
   }
-  return 'python'
 }
 
 function run(command, argv, signal, cwd, ffmpegPath = '') {
@@ -249,7 +260,7 @@ function run(command, argv, signal, cwd, ffmpegPath = '') {
         return
       }
       if (code !== 0) {
-        reject(new Error(`${command} exited ${code}: ${(stderr || stdout).slice(-1500)}`))
+        reject(Object.assign(new Error(`${command} exited ${code}: ${(stderr || stdout).slice(-1500)}`), { code }))
         return
       }
       resolvePromise({ stdout, stderr })
@@ -373,7 +384,7 @@ async function indexVideo(config, videoPath, signal) {
       if (limit > 0) argv.push('--limit', String(limit))
       if (analysis) argv.push('--keep-analysis')
       if (off.length) argv.push('--disable-dimensions', ...off)
-      await run(resolvePython(config), argv, signal, HERE, config.ffmpegPath)
+      await runPython(config, argv, signal)
       const manifest = await readJson(join(stage, 'manifest.json'))
       if (manifest.video_sha256 !== digest || await sha256File(absolute) !== digest) throw new Error('Video changed while importing.')
       for (const field of ['catalog_path', 'wave_path', 'index_path', 'analysis_path']) {
@@ -671,7 +682,7 @@ export function apply(ctx, config = {}) {
   const register = registerGuided(ctx, config.guide !== false)
   ctx.effect(() => {
     const folder = join(cacheRoot(config), 'runtime-loads')
-    const marker = { version: '0.6.0', entry: fileURLToPath(import.meta.url), pid: process.pid, processLocksAvailable,
+    const marker = { version: '0.6.1', entry: fileURLToPath(import.meta.url), pid: process.pid, processLocksAvailable,
       executable: process.execPath, electron: process.versions.electron ?? null, at: new Date().toISOString() }
     mkdir(folder, { recursive: true }).then(() => writeFile(join(folder, `${randomUUID()}.json`), JSON.stringify(marker), { flag: 'wx' })).catch(() => undefined)
     return () => {}
@@ -686,7 +697,7 @@ export function apply(ctx, config = {}) {
     nativeBatch: (binding, frames, signal) => nativeBatch(binding, config, frames, signal),
     decode: (binding, frame, target, signal) => decodeFrame(binding, config, frame, target, signal),
     async worker(operation, request, signal) {
-      const { stdout } = await run(resolvePython(config), ['-B', '-X', 'utf8', EVIDENCE_WORKER, operation, request], signal, HERE, config.ffmpegPath)
+      const { stdout } = await runPython(config, ['-B', '-X', 'utf8', EVIDENCE_WORKER, operation, request], signal)
       return JSON.parse(stdout)
     },
   })

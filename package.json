@@ -1,13 +1,14 @@
 {
-  "name": "@local/dsh-video-observer",
-  "version": "0.6.0",
+  "name": "dsh-visureach",
+  "version": "0.6.1",
   "private": true,
   "type": "module",
   "description": "Video observation tools: keyframe catalogue, change hints, native-resolution frame delivery and source-video resampling for an image-capable Agent.",
   "exports": {
     ".": "./video_observer_offline060/index.js",
     "./locale/*.json": "./video_observer_offline060/locale/*.json",
-    "./icon": "./video_observer_offline060/icon.svg"
+    "./icon": "./video_observer_offline060/icon.svg",
+    "./package.json": "./package.json"
   },
   "files": [
     "video_observer_offline060/index.js",
@@ -37,5 +38,7 @@
     "bundle": {
       "patch": "./video_observer_offline060/cordis.patch.yml"
     }
-  }
+  },
+  "icon": "./video_observer_offline060/icon.svg",
+  "main": "./video_observer_offline060/index.js"
 }

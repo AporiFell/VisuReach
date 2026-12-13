@@ -16,7 +16,7 @@ VisuReach 可以通过标准输入输出（stdio）连接 MCP 客户端。已在
 
 ## 配置与权限
 
-配置文件使用 `pythonPath`、`ffmpegPath` 和 `cacheDir` 等插件设置。0.7 集成版还需让 Python 能加载 EvidenWeft，可通过 `evidenweftPath` 指定。0.6.0 自带分析引擎。
+配置文件使用 `pythonPath`、`ffmpegPath` 和 `cacheDir` 等插件设置。0.7 集成版还需让 Python 能加载 EvidenWeft，可通过 `evidenweftPath` 指定。0.6.x 自带分析引擎。
 
 服务检查文件的实际路径，符号链接的目标也必须在授权范围内。连接成功后，客户端的工具列表应包含 `video_open`。模型需要支持图片输入才能分析画面。
 

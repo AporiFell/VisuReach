@@ -12,12 +12,12 @@ The agent can search a long recording for changes, inspect the relevant frames a
 
 ## Versions and installation sources
 
-The default branch contains the 0.6.0 local video plugin.
+The default branch contains the 0.6.1 local video plugin.
 
 | Source | Version | Capabilities and dependencies |
 | --- | --- | --- |
 | npm package `dsh-visureach` in DSH | Follows the `latest` tag | The 0.7 candidates use the external EvidenWeft engine by default |
-| GitHub repository URL in DSH(**don't use this yet**) | `main`, version 0.6.0 | Bundled engine for local video. Select subtitles or speech explicitly |
+| GitHub repository URL in DSH | `main`, version 0.6.1 | Bundled engine for local video. Select subtitles or speech explicitly |
 | GitHub Release archive | Selected tag | A fixed build for distribution or rollback. 0.7.0-rc.4 includes video downloads and automatic transcription fallback |
 
 Version 0.7.0-rc.3 accepts local files only. **Starting with rc.4**, the plugin can open video URLs and transcribe an interval when it has no usable subtitles. **rc.5** retains these features and updates the icon and documentation. The `rc` suffix denotes a release candidate. The npm `latest` tag selects the default package. GitHub checkpoint numbers track research snapshots independently.
@@ -27,6 +27,8 @@ Version 0.7.0-rc.3 accepts local files only. **Starting with rc.4**, the plugin 
 1. Open **Plugins → Add plugin** in DSH.
 2. Enter the package name `dsh-visureach` or the repository URL `https://github.com/AporiFell/dsh-visureach` and click **Install**.
 3. Select **Enable now**.
+
+**Upgrading from 0.6.0** — If DSH lists `@local/dsh-video-observer`, save your settings, disable and remove that old entry, then reinstall from the repository URL. Version 0.6.1 uses `dsh-visureach`.
 
 Configure dependencies on the DSH machine, save the settings and reload the plugin. Disable the previous copy before switching versions to avoid registering duplicate tools.
 

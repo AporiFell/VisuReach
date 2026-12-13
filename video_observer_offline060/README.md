@@ -6,7 +6,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/AporiFell/dsh-visureach/main/assets/brand/logo.svg" width="88" alt="VisuReach" />
 
-**VisuReach 0.6.0 · Local video plugin for DSH and MCP**
+**VisuReach 0.6.1 · Local video plugin for DSH and MCP**
 
 This directory contains the stable plugin shipped on the default branch. It includes the video analysis engine. The 0.7 candidate builds distributed separately use an external engine.
 
@@ -16,7 +16,7 @@ The plugin indexes a local video and lets an agent choose which frames to inspec
 
 ## Text and audio
 
-Version 0.6.0 supports embedded text subtitles, local speech recognition and OCR. The agent selects the text source explicitly. Downloads from URLs and automatic fallback from subtitles to speech are available in 0.7.0-rc.4 and later candidates.
+Version 0.6.1 supports embedded text subtitles, local speech recognition and OCR. The agent selects the text source explicitly. Downloads from URLs and automatic fallback from subtitles to speech are available in 0.7.0-rc.4 and later candidates.
 
 ## Installation and runtime
 

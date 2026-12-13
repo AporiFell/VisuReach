@@ -16,7 +16,7 @@ Use Node.js 24. Set the command to `node` and pass the following arguments in or
 
 ## Configuration and access
 
-The configuration file accepts plugin settings including `pythonPath`, `ffmpegPath` and `cacheDir`. Integrated 0.7 builds require EvidenWeft in the selected Python environment or at `evidenweftPath`. Version 0.6.0 includes its own engine.
+The configuration file accepts plugin settings including `pythonPath`, `ffmpegPath` and `cacheDir`. Integrated 0.7 builds require EvidenWeft in the selected Python environment or at `evidenweftPath`. Version 0.6.x includes its own engine.
 
 The server checks resolved paths, including symlink targets. The connected client should list `video_open`. The model must accept images to inspect frames.
 
