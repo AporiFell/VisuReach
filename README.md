@@ -2,7 +2,7 @@
 
 <img align="right" src="assets/brand/logo.svg" width="88" alt="VisuReach" />
 
-**[中文使用指南](README_zh.md)** · [Setup and troubleshooting](video_observer_offline060/docs/SETUP.md) · [Downloads and speech](video_observer_offline060/docs/MEDIA.md) · [MCP](video_observer_offline060/docs/MCP.md)
+**[中文](README_zh.md)** · [Setup and troubleshooting](video_observer_offline060/docs/SETUP.md) · [Downloads and speech](video_observer_offline060/docs/MEDIA.md) · [MCP](video_observer_offline060/docs/MCP.md)
 
 **Ask about a moment in a video and get the original frames with timestamps.** Try this in DeepSeek Harness (DSH).
 
