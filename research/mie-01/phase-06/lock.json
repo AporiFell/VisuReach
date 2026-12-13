@@ -1,0 +1,91 @@
+{
+  "archive": {
+    "entry": "b8735c6595430f14f57f51fc09f8a45be1ffb2310809ad4c5705572adc19e515",
+    "files": 216,
+    "license": "Apache-2.0",
+    "name": "dsh-visureach",
+    "sha": "92946a7f435860d704fde6046fd75dfd0b834a1af27cc48cf6145ebf3db0cc38",
+    "sri": "sha512-LA+kh6M4khA/v1HAWNticM7HVnojY1KfNo1YibaEIQ32OXiu76keFDC2gPckb8fnl+PlE7mzQP/LOFGAZDWHvA==",
+    "version": "0.7.0-rc.5"
+  },
+  "bytes": 224855,
+  "ew": "323df669bb806984e18c25b3a75756504d646491",
+  "frames": [
+    5000,
+    5250,
+    5500,
+    5875,
+    6000,
+    6250,
+    6500,
+    6750,
+    7000,
+    7250,
+    7500,
+    7750
+  ],
+  "items": {
+    "A": {
+      "cue": [
+        5375,
+        6125,
+        "ALPHA"
+      ],
+      "index": 2,
+      "pts": 5500,
+      "rgb": "2cbaf1cd3937a409e3559649fa27853d31d39b4fb83436cbe2053c1b36135109"
+    },
+    "B": {
+      "cue": [
+        6375,
+        7125,
+        "BRAVO"
+      ],
+      "index": 6,
+      "pts": 6500,
+      "rgb": "13a9c6d1d2d40be125e5ef1e4788e748cb685e5b04dfe7271d83f3857e6128d2"
+    }
+  },
+  "source": "b3f4c047cf204107f5b5123e315cc04ca81d66c9750a168cd2f42855faafa656",
+  "streams": [
+    {
+      "codec_name": "ffv1",
+      "index": 0,
+      "start_pts": 5000,
+      "time_base": "1/1000"
+    },
+    {
+      "codec_name": "pcm_s16le",
+      "index": 1,
+      "start_pts": 5625,
+      "time_base": "1/1000"
+    },
+    {
+      "codec_name": "pcm_s16le",
+      "index": 2,
+      "start_pts": 5250,
+      "time_base": "1/1000"
+    },
+    {
+      "codec_name": "subrip",
+      "index": 3,
+      "start_pts": 5375,
+      "time_base": "1/1000"
+    }
+  ],
+  "tools": {
+    "ffmpeg": {
+      "sha": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a",
+      "version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "ffprobe": {
+      "sha": "cefc5f81c0b18429cdbf8fa5a89e1e9c759235e10f93f9b329ff1b2fdff26f46",
+      "version": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "node": {
+      "sha": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+      "version": "v24.22.3"
+    }
+  },
+  "tree": "13d7322e78955167b9862449929d0f3bd7998474"
+}
