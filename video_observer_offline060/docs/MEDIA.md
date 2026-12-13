@@ -1,33 +1,33 @@
-# Download video, read subtitles or transcribe speech
+# Video downloads, subtitles and speech
 
-[Setup](SETUP.md) · [中文](MEDIA_zh.md)
+[Setup](SETUP.md) · [中文](MEDIA_zh.md) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [FFmpeg](https://ffmpeg.org/download.html) · [Whisper GGML](https://huggingface.co/ggerganov/whisper.cpp/tree/main)
 
-Skip this page if you only need local frames. Configure just the feature you need and reload the plugin.
+## Video downloads
 
-## Open a link
+Starting with 0.7.0-rc.4, `video_open` accepts a single HTTP or HTTPS video URL. The local yt-dlp installation downloads the file before analysis. Versions 0.6.0 and 0.7.0-rc.3 accept local paths only.
 
-Use [0.7.0-rc.4](https://github.com/AporiFell/dsh-visureach/releases/download/v0.7.0-rc.4/dsh-visureach-0.7.0-rc.4.tgz) or a later build with URL support. On 0.6.0 or npm 0.7.0-rc.3, save the video locally first.
+Install yt-dlp in the environment selected by `pythonPath` or point `ytDlpPath` to a standalone executable. Files stay in the cache’s `downloads` directory unless `downloadDir` overrides it. Reopening the returned `downloaded_path` reuses the local file.
 
-1. From the folder used in [setup](SETUP.md), run `.venv\Scripts\python.exe -m pip install -U yt-dlp`. For a standalone executable, set `ytDlpPath` to its full path instead.
-2. Share a single video URL you have permission to download. Ask “Open this link and list the titles shown in the first 30 seconds.”
-3. Reopen the returned `downloaded_path` to avoid another download. Files stay in `downloads` under the cache unless you set `downloadDir`.
+Set `allowDownloads` to `false` to disable downloads in DSH. The standalone MCP server disables them by default.
 
-**For sign-in**, export only the target site's cookies in Netscape format. Set `cookiesFile` locally to the absolute file path. Explicitly authorize the use of your session for that call (`use_cookies: true`). Downloads are anonymous by default. Keep cookies out of chats and repositories. For HTTP 567, check session expiry and account permissions. Site restrictions can still apply.
+## Sign-in and permissions
 
-Set `allowDownloads: false` to disable DSH downloads.
+Only download content you have permission to access and save. Downloads are anonymous by default. For sign-in, set `cookiesFile` to a local Netscape file containing only the target site's cookies. Each download requires explicit authorization through `use_cookies`. The plugin works from a temporary copy. You retain the original.
 
-## Search subtitles
+Sites may restrict regions, resolution, subtitles and downloads. For HTTP 567, check session expiry and account permissions. Keep cookies out of chats, logs and public repositories.
 
-> Find “confirm” in the first minute of subtitles. Give the exact lines and timestamps.
+## Text and audio tracks
 
-The plugin reads the first embedded text subtitle track. For downloads, set `subtitleLanguages` to `zh.*,en` to request matching site subtitles. For text burned into the picture, ask for a frame or OCR.
+| Mode | Behavior |
+| --- | --- |
+| `auto` | Default since rc.4. Check subtitles in the requested interval, then transcribe the first audio track if no text is available |
+| `subtitle` | Read decodable text from the first subtitle track |
+| `asr` | Transcribe the first audio track directly when captions are incomplete |
 
-## Transcribe dialogue
+Versions 0.6.0 and rc.3 require an explicit choice between speech and subtitles. Automatic mode does not fill individual gaps in partial captions. Set `subtitleLanguages` to request selected site subtitles during download. Burned-in captions require visual inspection or OCR.
 
-> Ignore the subtitles. Listen from 10 to 25 seconds. Give me timestamped dialogue and mark unclear words.
+## Local speech recognition
 
-1. In PowerShell, run `ffmpeg -filters | Select-String whisper`. If nothing matches, choose an FFmpeg build with the `whisper` filter.
-2. Download a [multilingual Whisper model](https://huggingface.co/ggerganov/whisper.cpp/tree/main) such as `ggml-base.bin`. Set `whisperModel` to its absolute file path.
-3. With 0.7.0-rc.4, optionally set `whisperLanguage` to `en` or `zh`. The default is `auto`.
+FFmpeg must include the `whisper` filter. Set `whisperModel` to a compatible local GGML model file. For multilingual media, choose a model covering the required languages. Since rc.4, `whisperLanguage` supports automatic detection or an explicit language code.
 
-In 0.7.0-rc.4 the plugin checks subtitles first. It transcribes the first audio track if the selected interval has no usable text. For partial subtitles, explicitly request speech. On 0.6.0 and rc.3, specify subtitles or speech. Transcription runs locally and timestamps are approximate. A silent video cannot provide dialogue.
+Transcripts provide text and estimated timestamps. Background noise, overlapping speakers and language coverage affect accuracy. The plugin requires an audio track for transcription and does not perform music or acoustic analysis.

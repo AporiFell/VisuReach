@@ -1,58 +1,88 @@
 # VisuReach
 
+**[English](README.md)** · [配置与排错](video_observer_offline060/docs/SETUP_zh.md) · [下载与语音识别](video_observer_offline060/docs/MEDIA_zh.md) · [MCP](video_observer_offline060/docs/MCP_zh.md) · [工具索引](video_observer_offline060/docs/TOOLS.md) · [架构与评测](docs/RESEARCH_zh.md)
+
+[npm](https://www.npmjs.com/package/dsh-visureach) · [GitHub Releases](https://github.com/AporiFell/dsh-visureach/releases) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) · [PrediLoom](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726) · [完整评测报告](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [反馈问题](https://github.com/AporiFell/dsh-visureach/issues) · [Apache 2.0](LICENSE)
+
 <img align="right" src="assets/brand/logo.svg" width="88" alt="VisuReach" />
 
-[English](README.md) · [安装与排错](video_observer_offline060/docs/SETUP_zh.md) · [视频下载与字幕](video_observer_offline060/docs/MEDIA_zh.md) · [MCP](video_observer_offline060/docs/MCP_zh.md)
+**VisuReach 让 AI 在视频中定位事件，回看原始画面，并把判断关联到可复查的时间点。** 它可以作为 DeepSeek Harness（DSH）插件运行，也可以通过模型上下文协议（MCP）接入其他客户端。
 
-**在 DeepSeek Harness（DSH）里用一句话提问，让 AI 从视频中找出原图和时间。**
+视频较长时，模型可以先检索变化集中的时段，再调取所需画面。细节不清或事件持续时间很短时，模型可以缩小时间范围，重新从原视频取帧。回答中的画面、字幕和语音转写各自保留来源，便于判断一条结论依据的是什么。
 
-> 帮我看 `D:/videos/demo.mp4`。第一次点击“保存”后，屏幕上出现了什么？请给出点击前后的原图和时间。如果看不清，放大提示框。
+## 版本与安装来源
 
-## 快速开始
+本仓库默认分支提供 0.6.0 的本地视频插件。
 
-### 1. 安装插件
+| 获取方式 | 版本 | 功能与依赖 |
+| --- | --- | --- |
+| DSH 输入 npm 包名 `dsh-visureach` | 跟随 `latest` 标签 | 0.7 系列候选版，默认使用外部 EvidenWeft 引擎 |
+| DSH 输入 GitHub 仓库地址 | `main` 分支，0.6.0 | 自带分析引擎，读取本地文件，字幕与语音需分别指定 |
+| GitHub Release 压缩包 | 取决于所选标签 | 固定版本，适合离线分发和回退。0.7.0-rc.4 已支持视频链接和自动转写 |
 
-看本地视频，按下面三步安装。需要直接打开网址，请选[支持视频链接的版本](#视频链接版)。
+0.7.0-rc.3 仅支持本地视频。**从 rc.4 起**，插件可以下载视频，并在指定时段没有可用字幕时自动转写音轨。**rc.5** 保留这些功能，更新了图标和文档。`rc` 表示候选版。npm 的 `latest` 是默认安装标签，GitHub 的 `checkpoint` 是研究快照，两者独立编号。
+
+## 在 DSH 中安装
 
 1. 打开 DSH，进入 **插件 → 添加插件**。
-2. 输入包名 [`dsh-visureach`](https://www.npmjs.com/package/dsh-visureach)（或填入仓库地址 <https://github.com/AporiFell/dsh-visureach>），点击 **安装**。
+2. 输入包名 `dsh-visureach`（或填入仓库地址 `https://github.com/AporiFell/dsh-visureach`），点击 **安装**。
 3. 安装完成后点击 **立即启用**。
 
-<a id="视频链接版"></a>
+安装后请在运行 DSH 的电脑上配置依赖，保存后重新加载插件。切换版本时，先停用旧副本，避免同名工具重复注册。
 
-**要打开视频链接**，请下载 [0.7.0-rc.4 安装包](https://github.com/AporiFell/dsh-visureach/releases/download/v0.7.0-rc.4/dsh-visureach-0.7.0-rc.4.tgz)。解压后，在 **添加插件** 中选择 `package` 文件夹。只需安装一个版本。
+## 视频分析如何工作
 
-### 2. 配置一次
+### 定位时间与画面
 
-在 DSH 里选择能看图的模型。所有版本都需要 Python 和 FFmpeg。
+打开视频时，插件识别文件内容和源视频的时间信息。0.7 集成版默认先建立帧与时间的对应关系，模型需要检索时再进行视觉分析。插件可以根据局部变化、画面结构、视角和时间分布筛选值得检查的画面。
 
-- **用包名或上面的安装包**，还要指定视频分析引擎 EvidenWeft 的文件夹。
-- **用仓库地址安装**，默认使用自带分析引擎的 0.6.0。
+检索范围以秒表示。精确定位使用源视频的显示时间戳（PTS），其单位由视频的时间基准决定。帧率变化时，插件仍能依据原始时间戳回到对应画面。
 
-[检查环境并填写路径](video_observer_offline060/docs/SETUP_zh.md)后，保存配置并重新加载插件。
+### 调取原图与复核细节
 
-### 3. 试着问一句
+初步检索只返回时间、帧标识和变化线索。模型记录观察目标后，可以请求原始分辨率的画面、放大局部，或在指定区间增加取帧密度。即使某一帧没有进入候选目录，模型仍可直接从原片读取。
 
-把路径换成自己的短视频，发送下面这句话。看到两张带时间的原图，就可以继续追问。
+插件分别记录扫描范围、候选画面和实际交付的原图。两个已查看时间点之间仍可能有未观察到的动作。对短暂事件的判断取决于实际取到的画面。
 
-> 打开 `D:/videos/demo.mp4`，我要确认片头显示了什么。请给我前 3 秒的两张原图和时间。
+### 字幕、语音与画面文字
 
-## 可以接着问
+| 信息来源 | 读取方式 | 适用范围 |
+| --- | --- | --- |
+| 内嵌字幕 | 读取第一条字幕轨中的可解码文本 | 按时间或关键词检索台词 |
+| 语音转写 | 本机 Whisper 处理第一条音轨 | 获取对白和估计时间，结果受语言、噪声和模型影响 |
+| 画面文字 | 查看原图，或使用光学字符识别（OCR） | 识别直接出现在画面中的文字，包括硬字幕 |
 
-| 想做什么 | 可以直接这样说 |
+自动模式优先读取所选时段的字幕。字幕只覆盖部分对白时，可以指定直接转写音轨。语音识别提供文字记录，无法据此确认画面中的人物身份或动作。
+
+### 记录与验证
+
+原图记录包含源视频标识、时间戳和图像校验值。裁切图保留对应原图及裁切区域。重新验证时，插件从原视频解码并比对图像。校验结果能说明引用的画面是否一致，画面所表达的含义仍需结合上下文判断。
+
+## 运行环境
+
+| 组件 | 用途 |
 | --- | --- |
-| 找到一闪而过的提示 | 只看第 8 到 10 秒，多取几帧，读出提示文字。 |
-| 对比两处画面 | 对比开头和结尾的设置页，标出发生变化的选项。 |
-| 找到一句话 | 查找字幕里提到“导出”的位置，给我时间和前后两句。 |
+| 支持图片输入的模型 | 接收和分析原图。只支持文字的模型无法完成画面核对 |
+| Python 与 NumPy、OpenCV、Pillow | 在本机建立索引和处理图像，建议使用 Python 3.12 或更新版本 |
+| FFmpeg 与 FFprobe | 解码视频并读取音轨、字幕和时间信息，请使用同一发行包中的两个程序 |
+| EvidenWeft | 0.7 集成版的视频分析引擎。将 `evidenweftPath` 指向包含 `evidenweft_runtime` 和 `p1` 的目录 |
+| PrediLoom | 可选的结构化需求检索模块。普通视频观察无需安装 |
+| Node.js 24 | 独立运行 MCP 服务所需，DSH 插件使用宿主运行环境 |
 
-需要识别对白时，参照[本地语音转写设置](video_observer_offline060/docs/MEDIA_zh.md)。使用云端模型时，所选画面和文字可能发给模型服务商。请先确认可以分享这些内容。
+### 下载与本地转写
 
-<a id="独立-mcp"></a>
+下载功能调用本机安装的 `yt-dlp`，只处理有权访问和保存的视频。默认匿名下载。需要登录时，由用户在本机配置 Cookie 文件，并按次授权。分辨率和可用字幕取决于网站提供的资源与账号权限。
 
-## 更多帮助
+本地转写需要支持 `whisper` 滤镜的 FFmpeg 和兼容的 GGML 模型。模型文件、下载工具及登录信息均由用户自行管理。只读内嵌字幕无需语音模型。
 
-[独立 MCP](video_observer_offline060/docs/MCP_zh.md) · [常见问题](video_observer_offline060/docs/SETUP_zh.md#常见问题) · [提交问题](https://github.com/AporiFell/dsh-visureach/issues) · [下载其他版本](https://github.com/AporiFell/dsh-visureach/releases) · [工具参考](video_observer_offline060/docs/TOOLS.md)
+## 数据与隐私
 
-<a id="基准评测"></a><a id="架构与目录"></a>
+索引、解码和语音识别在本机完成。读取网络视频时会访问对应网站。使用云端模型时，提交给模型的画面和文字可能离开本机。缓存目录可能包含原图、下载文件和观察记录，请按源视频的敏感程度管理。
 
-[基准评测与架构](docs/RESEARCH_zh.md) · [Apache 2.0](LICENSE)
+独立 MCP 服务仅允许打开授权目录内的文件。网络下载默认关闭，启用后仍需指定授权范围内的下载目录。
+
+## 评测与适用范围
+
+BM02 Preview 02 使用 CP04 研究版本，在 4 个视频来源、7 项任务上比较了 3 套系统，共完成 63 次观察。VisuReach 的 21 次观察都覆盖了评测要求的事实，其中 19 次同时满足未观察到工具错误的条件。
+
+这组结果描述固定任务下的研究系统。视频样本有限，模型、硬件和工具版本也会影响结果。日常安装的插件版本没有由此获得通用准确率保证。

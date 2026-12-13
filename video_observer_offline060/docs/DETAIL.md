@@ -1,6 +1,6 @@
 # Reading video evidence
 
-[Tool index](TOOLS.md) · [Settings](INTEGRATION.md) · [中文配置指南](SETUP_zh.md)
+[Tool index](TOOLS.md) · [Settings](INTEGRATION.md) · [Storage and verification](INTEGRATION.md#source-and-stored-records) · [中文配置指南](SETUP_zh.md)
 
 ## What did the model actually see?
 
@@ -15,7 +15,7 @@ Opening a file gives the agent a way to navigate it. A search result points to a
 
 ## First image
 
-With `purposeGate` enabled, record the question using `observation_goal` before requesting images. If the plugin asks why you want to watch the video, give a concrete goal such as “check whether a confirmation appeared after Save.”
+With `purposeGate` enabled, record the question using `observation_goal` before requesting images. The goal identifies what the agent needs to verify.
 
 ## Timing and sampling
 
@@ -39,5 +39,3 @@ no entry" stays distinguishable from "the video has nothing there".
 ## Privacy and storage
 
 Local files are decoded on the host. The selected model may receive frames and text. Use `cacheDir` to choose where local indexes and session data live. Keep a copy of needed records before moving a cache or switching versions.
-
-[Storage, verification and limits](INTEGRATION.md#source-and-stored-records)

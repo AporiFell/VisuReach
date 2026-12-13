@@ -1,25 +1,27 @@
-# VisuReach 0.6.0
+# VisuReach
 
-<img align="right" src="https://raw.githubusercontent.com/AporiFell/dsh-visureach/main/assets/brand/logo.svg" width="76" alt="VisuReach" />
+**[中文](https://github.com/AporiFell/dsh-visureach/blob/main/README_zh.md)** · [Setup](https://github.com/AporiFell/dsh-visureach/blob/main/video_observer_offline060/docs/SETUP.md) · [Downloads and speech](https://github.com/AporiFell/dsh-visureach/blob/main/video_observer_offline060/docs/MEDIA.md) · [MCP](https://github.com/AporiFell/dsh-visureach/blob/main/video_observer_offline060/docs/MCP.md) · [Tools](https://github.com/AporiFell/dsh-visureach/blob/main/video_observer_offline060/docs/TOOLS.md) · [Architecture and benchmarks](https://github.com/AporiFell/dsh-visureach/blob/main/docs/RESEARCH.md)
 
-**让 AI 在视频里找到你关心的画面，并给出原图和时间。**
+[npm](https://www.npmjs.com/package/dsh-visureach) · [GitHub Releases](https://github.com/AporiFell/dsh-visureach/releases) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) · [PrediLoom](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726) · [Benchmark report](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [Issues](https://github.com/AporiFell/dsh-visureach/issues) · [Apache 2.0](https://github.com/AporiFell/dsh-visureach/blob/main/LICENSE)
 
-本目录是本地视频版。需要直接打开网址时，见[下载指南](docs/MEDIA_zh.md)。
+<img align="right" src="https://raw.githubusercontent.com/AporiFell/dsh-visureach/main/assets/brand/logo.svg" width="88" alt="VisuReach" />
 
-1. 在 DSH 的 **插件 → 添加插件** 中选择包含 `cordis.patch.yml` 的这个文件夹，安装后点击 **立即启用**。
-2. 按[配置指南](docs/SETUP_zh.md)准备运行环境，选择支持图片的模型。
-3. 换成自己的文件路径，试着问「打开 `D:/videos/demo.mp4`。点击保存后出现了什么？给我前后两张原图和时间。」
+**VisuReach 0.6.0 · Local video plugin for DSH and MCP**
 
-[下载与对白](docs/MEDIA_zh.md) · [常见问题](docs/SETUP_zh.md#常见问题) · [MCP 客户端](docs/MCP_zh.md)
+This directory contains the stable plugin shipped on the default branch. It includes the video analysis engine. The 0.7 candidate builds distributed separately use an external engine.
 
-## English
+## Video inspection
 
-**Find a moment in a video and check the original frames with timestamps.**
+The plugin indexes a local video and lets an agent choose which frames to inspect. Searches return time ranges, frame identifiers and changes in the picture. The agent can inspect native-resolution frames, enlarge specific regions and request additional frames from a short interval. Original images and derived crops retain separate records.
 
-This folder contains the local video build. For links, see [downloads](docs/MEDIA.md).
+## Text and audio
 
-1. In DSH, open **Plugins → Add plugin**, select this folder containing `cordis.patch.yml` and enable the plugin.
-2. Follow [setup](docs/SETUP.md) and choose a model that accepts images.
-3. Try a local file. “Open `D:/videos/demo.mp4`. What appeared after the Save click? Show the frames on either side with timestamps.”
+Version 0.6.0 supports embedded text subtitles, local speech recognition and OCR. The agent selects the text source explicitly. Downloads from URLs and automatic fallback from subtitles to speech are available in 0.7.0-rc.4 and later candidates.
 
-[Downloads and dialogue](docs/MEDIA.md) · [Troubleshooting](docs/SETUP.md#troubleshooting) · [MCP clients](docs/MCP.md) · [Tools](docs/TOOLS.md) · [Configuration](docs/INTEGRATION.md)
+## Installation and runtime
+
+Select the directory containing `cordis.patch.yml` in DSH under **Plugins → Add plugin**. Enable the plugin and configure a Python environment with NumPy, OpenCV and Pillow, plus FFmpeg and FFprobe. The model must accept images to inspect frames. The standalone MCP entry point uses Node.js 24 and requires an authorized source directory.
+
+## Storage and privacy
+
+Indexing runs locally. The cache stores indexes, image data and session records. When a cloud model is selected, images and text supplied to the model may reach the provider.

@@ -1,8 +1,8 @@
 # Advanced plugin settings
 
-[First installation](SETUP.md) · [中文安装](SETUP_zh.md) · [Media](MEDIA.md) · [MCP](MCP.md)
+[First installation](SETUP.md) · [中文安装](SETUP_zh.md) · [Media](MEDIA.md) · [MCP](MCP.md) · [Cordis template](../cordis.patch.yml)
 
-Use the settings below only when changing how the agent works. The [Cordis template](../cordis.patch.yml) shows the bundle defaults for this build. Save and reload after changing a setting.
+Use the settings below only when changing how the agent works. The Cordis template shows the bundle defaults for this build. Save and reload after changing a setting.
 
 | To change | Setting |
 | --- | --- |
@@ -12,38 +12,7 @@ Use the settings below only when changing how the agent works. The [Cordis templ
 | Which optional tools are available | `ocr`, `textTrack`, `semanticSearch`, `visualCompare` |
 | All extension tools together | `integration` |
 
-<details>
-<summary>Example Cordis options</summary>
-
-```yaml
-- id: dsh-video-observer
-  config:
-    sampleFps: 5
-    purposeGate: true
-    unobservedAxis: true
-    integration: true
-    denseResample: true
-    evidenceSearch: true
-    graphNavigation: true
-    changeNavigation: true
-    visualCompare: true
-    semanticSearch: true
-    semanticAssets: ""
-    semanticPythonPaths: []
-    ocr: true
-    tesseractPath: ""
-    textTrack: true
-    whisperModel: ""
-    observationRecords: true
-    claimVerification: true
-    derivedImages: true
-    disabledDimensions: []
-```
-
-</details>
-
-These booleans default to enabled. Unconfigured optional dependencies return a
-status with no inference. `disabledDimensions` masks each D1–D6 output separately.
+Optional extensions need their own dependencies. `disabledDimensions` masks each D1–D6 output separately.
 An explicit nonzero `frameLimit` is an opt-in coarse-analysis reduction; the default
 coarse index has no fixed frame limit. Per-call image pages still have up to 8
 blocks to keep transport sizes predictable, and use an explicit `next_cursor` to
