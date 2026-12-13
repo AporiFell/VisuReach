@@ -1,33 +1,33 @@
-# 下载视频、查字幕和听对白
+# 视频下载、字幕与语音识别
 
-[安装与排错](SETUP_zh.md) · [English](MEDIA.md)
+[安装与排错](SETUP_zh.md) · [English](MEDIA.md) · [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [FFmpeg](https://ffmpeg.org/download.html) · [Whisper GGML](https://huggingface.co/ggerganov/whisper.cpp/tree/main)
 
-只看本地画面可以跳过本页。下面三项按需设置，改完配置后重新加载插件。
+## 视频下载
 
-## 从链接打开视频
+0.7.0-rc.4 起，`video_open` 可以接收单个 HTTP 或 HTTPS 视频地址。插件调用本机的 yt-dlp 下载文件，再交给本地视频分析流程。0.6.0 和 0.7.0-rc.3 仅接收本地视频路径。
 
-请使用 [0.7.0-rc.4 安装包](https://github.com/AporiFell/dsh-visureach/releases/download/v0.7.0-rc.4/dsh-visureach-0.7.0-rc.4.tgz) 或支持网址的后续版本。0.6.0 和 npm 0.7.0-rc.3 需要先把视频保存到本地。
+yt-dlp 可安装在 `pythonPath` 指定的环境中，也可以用 `ytDlpPath` 指定独立可执行文件。下载文件默认保存在缓存下的 `downloads` 目录，`downloadDir` 可更改位置。返回的 `downloaded_path` 指向本地文件，后续可以直接从该路径打开。
 
-1. 在[配置指南](SETUP_zh.md)创建虚拟环境的目录下运行 `.venv\Scripts\python.exe -m pip install -U yt-dlp`。已有独立程序时，可直接把 `ytDlpPath` 设为程序的完整路径。
-2. 发送「打开这个链接，只看前 30 秒，告诉我出现了哪些标题」，附上你有权下载的单个视频链接。
-3. 想再次查看时，使用返回的 `downloaded_path`，避免重复下载。文件默认保存在缓存的 `downloads` 下，可用 `downloadDir` 指定其他目录。
+DSH 中可将 `allowDownloads` 设为 `false` 禁用下载。独立 MCP 服务默认禁用下载。
 
-**需要登录时**，仅导出目标站点的 Netscape 格式 Cookie 文件。在本机把 `cookiesFile` 设为文件的绝对路径，并明确告诉 AI 这次允许使用登录状态（`use_cookies: true`）。默认匿名。不要把 Cookie 内容发进聊天或提交到仓库。遇到 HTTP 567 时先核对登录有效期和账号权限。网站仍可能限制下载。
+## 登录与权限
 
-要完全关闭 DSH 下载功能，设置 `allowDownloads: false`。
+只下载有权访问和保存的内容。默认使用匿名请求。登录内容需要在本机设置 `cookiesFile`，指向仅包含目标网站登录信息的 Netscape 格式文件。每次使用都需明确授权 `use_cookies`。插件使用临时副本，原文件由用户保管。
 
-## 查字幕
+网站可能限制地区、画质、字幕或下载权限。遇到 HTTP 567 时应检查登录状态和账号权限。请勿把 Cookie 文件或内容发送到聊天、日志或公开仓库。
 
-> 在前一分钟的字幕里找“确认”，列出原文和时间。
+## 字幕和音轨
 
-插件读取第一条内嵌文本字幕。下载时可设 `subtitleLanguages` 为 `zh.*,en`，尝试把平台提供的字幕嵌入视频。画面里直接印出的字需要查看原图或使用 OCR。
+| 模式 | 工作方式 |
+| --- | --- |
+| `auto` | rc.4 起的默认模式。先查指定时段的字幕，没有可用文本时转写第一条音轨 |
+| `subtitle` | 只读取第一条字幕轨中的可解码文本 |
+| `asr` | 直接转写第一条音轨，适合字幕不完整的情况 |
 
-## 听对白
+0.6.0 和 rc.3 需明确选择字幕或语音。自动模式不会逐句补齐缺失的字幕。下载时可通过 `subtitleLanguages` 请求嵌入指定语言的站点字幕。直接印在画面上的硬字幕需要读图或 OCR。
 
-> 忽略字幕，听第 10 到 25 秒。按时间列出说话内容，听不清的地方请标明。
+## 本地语音识别
 
-1. 在 PowerShell 运行 `ffmpeg -filters | Select-String whisper`。没有结果时，换用支持 `whisper` 滤镜的 FFmpeg。
-2. 下载 [Whisper 多语言模型](https://huggingface.co/ggerganov/whisper.cpp/tree/main)，例如 `ggml-base.bin`。在 `whisperModel` 中填入文件的绝对路径。
-3. 使用 0.7.0-rc.4 时，可用 `whisperLanguage` 指定 `zh` 或 `en`。默认 `auto` 自动判断语言。
+FFmpeg 必须支持 `whisper` 滤镜。`whisperModel` 指向本机 GGML 模型文件，多语言内容应选择支持对应语言的模型。rc.4 起，`whisperLanguage` 默认为自动识别，也可设置语言代码。
 
-0.7.0-rc.4 默认先查指定时段的字幕，找不到可用文本才转写第一条音轨。若字幕有缺漏，明确要求直接听音轨。0.6.0 和 rc.3 要显式指定字幕或语音。转写在本机进行，时间为估计值。静音视频没有对白可供转写。
+音频转写结果包含文字与估计时间。识别质量受背景声、多人重叠讲话和模型语言覆盖影响。没有音轨时无法转写，声学特征和音乐分析也不属于这项功能。

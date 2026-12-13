@@ -1,21 +1,16 @@
 # Video tools
 
-[Setup](SETUP.md) · [中文配置指南](SETUP_zh.md) · [Evidence and coverage](DETAIL.md)
+[Setup](SETUP.md) · [中文配置指南](SETUP_zh.md) · [Evidence and coverage](DETAIL.md) · [Configuration](INTEGRATION.md) · [Media](MEDIA.md) · [0.6 reference](V060.md)
 
-In a DSH conversation, describe what to check in plain language. For a client integration, these are example tool calls. Replace the path and times with values from your session.
+## Tool availability
 
-```javascript
-video_open({path: "D:/videos/demo.mp4"})
-observation_goal({goal: "Read the message after the Save click"})
-catalog_search({start: 0, end: 5})
-source_resample({start: 1, end: 3, count: 3, reason: "Check the message before it disappears"})
-```
+The available tools depend on the plugin version, active settings and host. With dynamic registration, the host exposes core tools first. The agent can discover additional capabilities through `observer_guide`. Static registration exposes the available set at startup.
 
-The first three calls return metadata. The last requests original frames. For an exact frame, pass an integer `pts` value from the current source or a returned frame ID to `delivery_request`. Search intervals use seconds.
+## Frame selection
+
+`video_open` binds a video to the current session. `observation_goal` records the question being investigated. Search intervals use seconds. Exact frame requests use identifiers or integer presentation timestamps from the same source. `source_resample` retrieves additional original frames within a selected interval.
 
 ## Tool index
-
-The active tool list depends on your version and settings. Use `observer_guide` for available tools and schemas.
 
 | Tool | Purpose | Returns images |
 |---|---|---|
@@ -44,6 +39,3 @@ The active tool list depends on your version and settings. Use `observer_guide` 
 
 - For OCR, use `tesseractPath` or Tesseract on PATH. Windows OCR is another option.
 - For local semantic search, point `semanticAssets` to the directory containing `assets/text.onnx`, `assets/vision.onnx` and `assets/tokenizer.json`. Use `semanticPythonPaths` for an external ONNX Runtime installation.
-- For subtitles and local speech recognition see [media setup](MEDIA.md).
-
-[Configuration and records](INTEGRATION.md) · [Advanced 0.6 examples](V060.md)

@@ -1,29 +1,25 @@
-# 在 MCP 客户端中使用 VisuReach
+# 独立 MCP 服务
 
-[配置指南](SETUP_zh.md) · [English](MCP.md)
+[安装与排错](SETUP_zh.md) · [视频下载与语音](MEDIA_zh.md) · [English](MCP.md) · [Node.js](https://nodejs.org/)
 
-已经在 DSH 中启用插件的用户可以跳过本页。
+VisuReach 可以通过标准输入输出（stdio）连接 MCP 客户端。已在 DSH 中启用插件的用户无需再启动独立服务。
 
-1. 准备 Node.js 24、[Python 和 FFmpeg](SETUP_zh.md)。下载并解压 [0.6.0](https://github.com/AporiFell/dsh-visureach/releases/download/v0.6.0/local-dsh-video-observer-0.6.0.tgz) 或 [0.7.0-rc.4](https://github.com/AporiFell/dsh-visureach/releases/download/v0.7.0-rc.4/dsh-visureach-0.7.0-rc.4.tgz)。
-2. 新建 `config.json`，将示例路径换成实际路径。0.6.0 可省略 `evidenweftPath`。
+## 服务参数
 
-```json
-{
-  "pythonPath": "D:/VisuReach/.venv/Scripts/python.exe",
-  "ffmpegPath": "D:/ffmpeg/bin/ffmpeg.exe",
-  "cacheDir": "D:/VisuReach/cache",
-  "evidenweftPath": "D:/VisuReach/EvidenWeft"
-}
-```
+使用 Node.js 24。客户端的启动命令为 `node`，下列参数按顺序独立传入。路径包含空格时也应保持为一个参数。
 
-3. 在客户端添加 **stdio** 服务。命令是 `node`，参数依次为入口脚本、配置文件、允许读取的视频目录。命令行等价写法如下。
+| 顺序 | 参数 | 含义 |
+| --- | --- | --- |
+| 1 | `mcp_stdio.js` 的绝对路径 | 入口位于插件目录，解压包中为 `package` 目录 |
+| 2 | JSON 配置文件的绝对路径 | 指定运行环境、引擎与缓存位置 |
+| 3 及以后 | 视频目录的绝对路径 | 至少一个已经存在的目录，可追加多个目录 |
 
-```powershell
-node D:/VisuReach/package/mcp_stdio.js D:/VisuReach/config.json D:/videos
-```
+## 配置与权限
 
-目录必须已存在。可以追加多个目录，每个目录单独作为一个参数。使用源码时，入口改为 `video_observer_offline060/mcp_stdio.js`。
+配置文件使用 `pythonPath`、`ffmpegPath` 和 `cacheDir` 等插件设置。0.7 集成版还需让 Python 能加载 EvidenWeft，可通过 `evidenweftPath` 指定。0.6.0 自带分析引擎。
 
-4. 连接后检查工具列表里是否有 `video_open`。尝试打开授权目录下的一段视频。若提示越界，检查实际文件路径和符号链接的目标。
+服务检查文件的实际路径，符号链接的目标也必须在授权范围内。连接成功后，客户端的工具列表应包含 `video_open`。模型需要支持图片输入才能分析画面。
 
-**网络下载默认关闭。** 在支持下载的版本中，只向可信客户端开放此功能。要启用，请在配置里加入 `"allowDownloads": true`，并把 `downloadDir` 设为已创建的授权子目录，例如 `D:/videos/downloads`。另见[下载与语音识别](MEDIA_zh.md)。
+## 网络下载
+
+支持下载的版本默认仅开放本地文件。只有在客户端可信时才启用 `allowDownloads`。`downloadDir` 必须指向已存在的授权目录或其中的子目录。下载工具和登录凭据由服务所在的电脑管理。

@@ -2,7 +2,7 @@
   "name": "dsh-visureach",
   "version": "0.7.0-rc.5",
   "type": "module",
-  "description": "VisuReach IC-01 integrated video observation plugin: EvidenWeft full-source runtime, optional PrediLoom requirement retrieval, native frame delivery, and progressive capability discovery.",
+  "description": "Video analysis for DeepSeek Harness and MCP with timestamped original frames, URL downloads, subtitle search and local speech transcription.",
   "exports": {
     ".": "./index.js",
     "./ic01": "./ic01_plugin.js",

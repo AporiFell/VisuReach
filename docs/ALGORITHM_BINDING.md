@@ -98,3 +98,7 @@ video_open 通过 download.js 将授权的单视频 URL 转换为独立下载目
 ## 0.7.0-rc.5 图标更新
 
 DSH 通过包导出 ./icon 加载 icon.svg。与主分支 4235f7a 的品牌标识共用同一份双色矢量图。算法绑定与媒体处理沿用 rc.4。解包后验证图标导出路径与内容，检查 16、24、32、48 像素渲染。verify_media.mjs 与 verify_ic01.mjs 均通过，动态 12 项、静态与 MCP 各 42 项，交付原图 4 张，自动附图 0 张。
+
+### rc.5 发布前验证
+
+修改范围限于文档与包描述，P2_24 目录的 Git 树仍为 0b6c4e35de9697f4ea43a0424ddb371e63df29ea。解包检查 216 个文件，使用 EvidenWeft 323df669 和 PrediLoom 9e212088。verify_media.mjs 和 verify_ic01.mjs 通过，初始动态工具 12 项，静态与 MCP 各 42 项，交付 4 张原图，元数据自动附图 0 张。另以授权目录启动 MCP 并验证 2 张原图返回。
