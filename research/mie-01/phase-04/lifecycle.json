@@ -1,0 +1,522 @@
+{
+  "approved_full": {
+    "events": [
+      {
+        "event": "ready",
+        "offset": 91411
+      }
+    ],
+    "stats": {
+      "bytes": 91411,
+      "committed_bytes": 91411,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 91411,
+      "peak_stage": 91411,
+      "retries": 0,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "1259db25788c12fdb3750e5b4d5555fa5005510a12cc081019a1a3e99898eeeb",
+        "key": "b11148fb5e38357bee9af6787cffc4cb5c4a693f71f476a4f47748162a1cf113",
+        "object": "full",
+        "request": "1",
+        "session": "A",
+        "sha256": "d3f11bf2a44f4830cc01daac65d2a49485d85186f47ca435d7db02a9e044857d",
+        "state": "ready",
+        "via": "started"
+      }
+    ]
+  },
+  "atomic": {
+    "events": [
+      {
+        "event": "ready",
+        "offset": 65654
+      }
+    ],
+    "stats": {
+      "bytes": 65654,
+      "committed_bytes": 65654,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 65654,
+      "peak_stage": 65654,
+      "retries": 0,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "sha256": "5fc47ffe5cc4d9a798c411a90be491dfeda2e1567420af838ddad84d39cc490a",
+        "state": "ready",
+        "via": "started"
+      }
+    ]
+  },
+  "capacity": {
+    "events": [
+      {
+        "event": "last_cancel",
+        "offset": 0
+      },
+      {
+        "event": "ready",
+        "offset": 12405
+      }
+    ],
+    "stats": {
+      "bytes": 12405,
+      "committed_bytes": 12405,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 65654,
+      "peak_stage": 12405,
+      "retries": 0,
+      "started": 2,
+      "transfers": 2
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "cancelled",
+        "via": "started"
+      },
+      {
+        "id": "712011ff89273b8900a1184634461b9826980c5097b01ec45d4dacbc04ccfd78",
+        "key": "4cb56c07f31bc8fd4c5c3b10d5d615e46a9d64594eb4b527f48eba51b0bf6f4b",
+        "object": "2",
+        "request": "2",
+        "session": "A",
+        "state": "capacity"
+      },
+      {
+        "id": "726b1412dfd032bd8a094c8ec9bfb617d4ad332492e47ac9aa6d922386f3f288",
+        "key": "4cb56c07f31bc8fd4c5c3b10d5d615e46a9d64594eb4b527f48eba51b0bf6f4b",
+        "object": "2",
+        "request": "3",
+        "session": "A",
+        "sha256": "5cd6c1d7c8a5efbe2c77dd21602076ba4311671d98776ac71bd95f3c58dc46f1",
+        "state": "ready",
+        "via": "started"
+      },
+      {
+        "id": "af36bc6df9edff5dec93b02b5f743236dd16f315a79c7faa2b0dce2f6b31f48a",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "4",
+        "session": "A",
+        "state": "capacity"
+      }
+    ]
+  },
+  "integrity": {
+    "events": [
+      {
+        "event": "integrity_failed",
+        "offset": 497
+      }
+    ],
+    "stats": {
+      "bytes": 497,
+      "committed_bytes": 0,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 497,
+      "peak_stage": 497,
+      "retries": 0,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "f07ade8aa02bc49b45f860ab64d5869ee9e3dfa74ae9a1fc518c51e689b50448",
+        "key": "897d0e0d7b74a4c8f62319534dbff4afbc5be4ea98aeac6c4a323a28547b0515",
+        "object": "3",
+        "request": "1",
+        "session": "A",
+        "state": "integrity_failed",
+        "via": "started"
+      }
+    ]
+  },
+  "isolation": {
+    "events": [
+      {
+        "event": "last_cancel",
+        "offset": 0
+      },
+      {
+        "event": "ready",
+        "offset": 65654
+      },
+      {
+        "event": "ready",
+        "offset": 65654
+      }
+    ],
+    "stats": {
+      "bytes": 131308,
+      "committed_bytes": 131308,
+      "hits": 1,
+      "merged": 0,
+      "peak_reserved": 196962,
+      "peak_stage": 131190,
+      "retries": 0,
+      "started": 3,
+      "transfers": 3
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "cancelled",
+        "via": "started"
+      },
+      {
+        "id": "6c0f0ba6d829d238344dd5ffc1906fa5c5f1b2ee3147e9531c943521c12a9dfa",
+        "key": "df6b911b2bd63a813f85cc0c35e645f2cadf35f1391513e78a23a03503601c4c",
+        "object": "0",
+        "request": "1",
+        "session": "B",
+        "sha256": "5fc47ffe5cc4d9a798c411a90be491dfeda2e1567420af838ddad84d39cc490a",
+        "state": "ready",
+        "via": "started"
+      },
+      {
+        "id": "7e64f449b6ef95b9528c310bdcc62e879bd1b9de8a099c6d6e80f0dbffc78bbc",
+        "key": "db230cb4f1dd270cb7e12c4f24c9f08c93ecffa430c3c9fefcf7744cda82b243",
+        "object": "0",
+        "request": "2",
+        "session": "A",
+        "sha256": "5fc47ffe5cc4d9a798c411a90be491dfeda2e1567420af838ddad84d39cc490a",
+        "state": "ready",
+        "via": "started"
+      },
+      {
+        "id": "9ae690f1f785ae83e03cf22916a3126a8b8c01ceaff95c6e702f2ee9aa77f76e",
+        "key": "df6b911b2bd63a813f85cc0c35e645f2cadf35f1391513e78a23a03503601c4c",
+        "object": "0",
+        "request": "3",
+        "session": "B",
+        "sha256": "5fc47ffe5cc4d9a798c411a90be491dfeda2e1567420af838ddad84d39cc490a",
+        "state": "ready",
+        "via": "published"
+      }
+    ]
+  },
+  "last_cancel": {
+    "events": [
+      {
+        "event": "last_cancel",
+        "offset": 4096
+      }
+    ],
+    "stats": {
+      "bytes": 4096,
+      "committed_bytes": 0,
+      "hits": 0,
+      "merged": 1,
+      "peak_reserved": 65654,
+      "peak_stage": 4096,
+      "retries": 0,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "cancelled",
+        "via": "started"
+      },
+      {
+        "id": "7e64f449b6ef95b9528c310bdcc62e879bd1b9de8a099c6d6e80f0dbffc78bbc",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "2",
+        "session": "A",
+        "state": "cancelled",
+        "via": "joined"
+      }
+    ]
+  },
+  "lost_prefix": {
+    "events": [
+      {
+        "event": "interrupted",
+        "offset": 4096
+      },
+      {
+        "event": "prefix_failed",
+        "offset": 4096
+      }
+    ],
+    "stats": {
+      "bytes": 4096,
+      "committed_bytes": 0,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 65654,
+      "peak_stage": 4096,
+      "retries": 1,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "prefix_failed",
+        "via": "started"
+      }
+    ]
+  },
+  "new_revision": {
+    "events": [
+      {
+        "event": "interrupted",
+        "offset": 4096
+      },
+      {
+        "event": "source_changed",
+        "offset": 4096
+      }
+    ],
+    "stats": {
+      "bytes": 4096,
+      "committed_bytes": 0,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 65654,
+      "peak_stage": 4096,
+      "retries": 1,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "source_changed",
+        "via": "started"
+      }
+    ]
+  },
+  "one_cancel": {
+    "events": [
+      {
+        "event": "ready",
+        "offset": 65654
+      }
+    ],
+    "stats": {
+      "bytes": 65654,
+      "committed_bytes": 65654,
+      "hits": 0,
+      "merged": 1,
+      "peak_reserved": 65654,
+      "peak_stage": 65654,
+      "retries": 0,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "cancelled",
+        "via": "started"
+      },
+      {
+        "id": "7e64f449b6ef95b9528c310bdcc62e879bd1b9de8a099c6d6e80f0dbffc78bbc",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "2",
+        "session": "A",
+        "sha256": "5fc47ffe5cc4d9a798c411a90be491dfeda2e1567420af838ddad84d39cc490a",
+        "state": "ready",
+        "via": "joined"
+      }
+    ]
+  },
+  "resume": {
+    "events": [
+      {
+        "event": "interrupted",
+        "offset": 4096
+      },
+      {
+        "event": "resume_verified",
+        "offset": 4096
+      },
+      {
+        "event": "ready",
+        "offset": 65654
+      }
+    ],
+    "stats": {
+      "bytes": 65654,
+      "committed_bytes": 65654,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 65654,
+      "peak_stage": 65654,
+      "retries": 1,
+      "started": 1,
+      "transfers": 2
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "sha256": "5fc47ffe5cc4d9a798c411a90be491dfeda2e1567420af838ddad84d39cc490a",
+        "state": "ready",
+        "via": "started"
+      }
+    ]
+  },
+  "retry_limit": {
+    "events": [
+      {
+        "event": "interrupted",
+        "offset": 0
+      },
+      {
+        "event": "resume_verified",
+        "offset": 0
+      },
+      {
+        "event": "interrupted",
+        "offset": 0
+      },
+      {
+        "event": "resume_verified",
+        "offset": 0
+      },
+      {
+        "event": "retry_exhausted",
+        "offset": 0
+      }
+    ],
+    "stats": {
+      "bytes": 0,
+      "committed_bytes": 0,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 65654,
+      "peak_stage": 0,
+      "retries": 2,
+      "started": 1,
+      "transfers": 3
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "retry_exhausted",
+        "via": "started"
+      }
+    ]
+  },
+  "single_flight": {
+    "digest": "5fc47ffe5cc4d9a798c411a90be491dfeda2e1567420af838ddad84d39cc490a",
+    "states": [
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready",
+      "ready"
+    ],
+    "stats": {
+      "bytes": 65654,
+      "committed_bytes": 65654,
+      "hits": 0,
+      "merged": 7,
+      "peak_reserved": 65654,
+      "peak_stage": 65654,
+      "retries": 0,
+      "started": 1,
+      "transfers": 1
+    },
+    "ticket_ids": [
+      "371877648e2ffa54860fe0713e3f82da094f0d84b634bcbc6819a02d72841499",
+      "424a124c63e6ed16e6863fc48e86d01ccbe47f6e7e3d5c1bf1671cfe4f2c7732",
+      "6914aaf92779f3825c13d668907d90f2d6df65e82fd58c18032a8f87060cb96f",
+      "7e64f449b6ef95b9528c310bdcc62e879bd1b9de8a099c6d6e80f0dbffc78bbc",
+      "8a8a44bae84852f31ef79e3742723868bb35393abaf29c461803fab045a27d55",
+      "af36bc6df9edff5dec93b02b5f743236dd16f315a79c7faa2b0dce2f6b31f48a",
+      "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+      "f6c847c92f4527e75cdf2e6a56bf54bb6a121ca21f96f32ec8dd7b360523813f"
+    ]
+  },
+  "timeout": {
+    "events": [
+      {
+        "event": "interrupted",
+        "offset": 4096
+      },
+      {
+        "event": "timeout",
+        "offset": 4096
+      }
+    ],
+    "stats": {
+      "bytes": 4096,
+      "committed_bytes": 0,
+      "hits": 0,
+      "merged": 0,
+      "peak_reserved": 65654,
+      "peak_stage": 4096,
+      "retries": 1,
+      "started": 1,
+      "transfers": 1
+    },
+    "tickets": [
+      {
+        "id": "f0eb488cc6d7fbfc18b3897b94f6d7d9545e63e1282dc0826e1707ba19bd3087",
+        "key": "b6a71870012d291cfb669a516a76ba0b68108095f08a9897c86928e74c06cfdd",
+        "object": "0",
+        "request": "1",
+        "session": "A",
+        "state": "timeout",
+        "via": "started"
+      }
+    ]
+  }
+}
