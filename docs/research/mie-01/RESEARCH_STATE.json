@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "project": "MIE-01",
-  "phase": 6,
-  "status": "phase_06_local_subset_complete_asr_lid_blocked_waiting_for_coordination",
+  "phase": 7,
+  "status": "seven_phase_research_closed_partial_evidence_no_implementation_authorized",
   "phase_02_started": true,
-  "checked_at_utc": "2026-12-13T15:32:54+00:00",
+  "checked_at_utc": "2026-12-13T15:45:23+00:00",
   "repository": "https://github.com/AporiFell/dsh-visureach",
   "branch": "research/mie-01-media-intelligence",
   "base_main": "b961c696e121abcf7bd72f7f55fea20b4922d655",
@@ -55,28 +55,30 @@
     "research/mie-01/phase-06/primary.jsonl",
     "research/mie-01/phase-06/run.py",
     "research/mie-01/phase-06/summary.json",
-    "docs/research/mie-01/PHASE-06-REPORT.md"
+    "docs/research/mie-01/PHASE-06-REPORT.md",
+    "docs/research/mie-01/PHASE-07-RFC.md",
+    "docs/research/mie-01/PHASE-07-ROADMAP.md",
+    "docs/research/mie-01/DELIVERABLES.md"
   ],
   "audit_sha256": "cb07e87c1931273e23ae904c649f556c5f3717964ffe5b39e902c85ccfef4188",
   "scope": {
-    "mode": "phase_06_local_stdio_development_measurements_only",
-    "writes": "research scripts, synthetic receipts, RFC, report and research state only",
+    "mode": "phase_07_documentation_and_frozen_receipt_validation_only",
+    "writes": "research RFC, roadmap, deliverable index and state only",
     "media_downloads": 0,
     "inference_runs": 0,
     "paid_api_calls": 0,
     "tests_run": [
-      "archive SHA-256/SRI and fixture reconstruction checks",
-      "5 primary blocks, 30 sequences",
-      "5 supplementary single-frame-capacity blocks, 15 sequences",
-      "independent evidence and LRU replay",
-      "untimed capability, authorization, cancellation and unknown-boundary controls"
+      "phase 06 hashes, archived analysis byte comparison",
+      "pinned links and line spans",
+      "state and original 16-item index correspondence",
+      "research-only Git diff"
     ],
     "credentials_accessed": false,
     "formal_benchmarks_started": [],
     "model_downloads": 0,
-    "experiments_run": 2,
-    "product_tests_run": 5,
-    "product_test_unit": "timed fresh npm MCP sequences, plus separate untimed controls and setup pilots"
+    "experiments_run": 0,
+    "product_tests_run": 0,
+    "product_test_unit": "none in phase 7, see phase_06 for historical runs"
   },
   "version_evidence": {
     "registry": "https://registry.npmjs.org/dsh-visureach",
@@ -297,19 +299,15 @@
     "没有 rc.5 分段性能分布"
   ],
   "next_phase": {
-    "phase": 7,
-    "status": "not_started",
+    "phase": null,
     "authorized": false,
-    "comparison_inputs": [
-      "On-demand external tools measured for subtitle/frame only",
-      "Local resident worker measured for compute reuse and contention, no model residency ablation",
-      "Separated or hybrid services remain hypothetical, including IPC and cross-process verification"
+    "status": "no_further_phase_scheduled",
+    "conditions": [
+      "Separate explicit approval for any follow-up",
+      "Coordinate with Full-System Evolution before any production changes",
+      "Lock licensed assets, vocabulary and device before model evaluation"
     ],
-    "blockers": [
-      "Await separate instruction",
-      "Lock model licenses, weights, vocabulary, device and speech evidence before model comparisons",
-      "Coordinate FSE schemas, leases, policy generation, retention and revocation before integration"
-    ]
+    "formal_benchmarks": "BM02 and BM03/AKS remain paused"
   },
   "phase_03_started": true,
   "phase_01": {
@@ -931,7 +929,7 @@
       "No production implementation, product API change or FSE integration approved"
     ]
   },
-  "phase_07_started": false,
+  "phase_07_started": true,
   "phase_06": {
     "status": "local_subset_complete_no_production_approval",
     "checked_at_utc": "2026-12-13T15:32:54+00:00",
@@ -1247,5 +1245,167 @@
       "windows": null,
       "product_cache_speedup": null
     }
+  },
+  "phase_07": {
+    "status": "research_closed",
+    "checked_at_utc": "2026-12-13T15:45:23+00:00",
+    "phase_06_commit": "bcccdfe91c4320d25428eb0b12e220e8cb8f2063",
+    "research_commit": "f7767edebcecf1551f929c51dabb5e9d466e934b",
+    "phase_06_digests_verified": 14,
+    "archived_analysis_byte_identical": true,
+    "compatibility_pins": {
+      "visureach_phase2": "7468673ef2918035da267b49dafb1f1861ada493",
+      "evidenweft_phase2": "9ee5cbd27ae686872eb65fb6af805c694d465053"
+    },
+    "sha256": {
+      "docs/research/mie-01/PHASE-07-RFC.md": "b43066850aa6ba5c1151da14258fe421cb9d8014a325f46bd4f53c1c09f81f95",
+      "docs/research/mie-01/PHASE-07-ROADMAP.md": "408943178446e4e87c231c442e04d767218c94ff21faa43d6ed5fbedda49e512",
+      "docs/research/mie-01/DELIVERABLES.md": "bc4f768a61053089949c38b6e6c20ae8adcd2adbc9a8b9b9eb06bd244e5dc101"
+    },
+    "recommendation": "Evaluate only the reversible A subset after separate approval and FSE coordination. Retain rc.5 fallback and unchanged defaults. No new LID by default.",
+    "comparison": {
+      "A": "existing FFmpeg + Whisper and conservative per-session reuse",
+      "B": "bounded speech worker, VAD, routing and incremental state only after measured bottleneck and quality gates",
+      "C": "independent runtime only after proven cross-process need and net benefit including IPC and recovery"
+    },
+    "deliverables": [
+      {
+        "id": 1,
+        "item": "当前媒体流水线审计报告",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/4dd5cec403f808d691e9523bd0027eda65b83ddb/docs/research/mie-01/PHASE-01-AUDIT.md"
+      },
+      {
+        "id": 2,
+        "item": "实际发布版本与代码对应关系",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/4dd5cec403f808d691e9523bd0027eda65b83ddb/docs/research/mie-01/PHASE-01-AUDIT.md#L12-L31"
+      },
+      {
+        "id": 3,
+        "item": "媒体处理计算依赖 DAG",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/4dd5cec403f808d691e9523bd0027eda65b83ddb/docs/research/mie-01/PHASE-01-AUDIT.md#L82-L138"
+      },
+      {
+        "id": 4,
+        "item": "ASR Router 设计",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/02dc458a18dd89219af0d940a331e0995420b8cd/docs/research/mie-01/PHASE-02-RFC.md#L66-L103"
+      },
+      {
+        "id": 5,
+        "item": "VAD 与语种识别设计",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/02dc458a18dd89219af0d940a331e0995420b8cd/docs/research/mie-01/PHASE-02-RFC.md#L66-L91"
+      },
+      {
+        "id": 6,
+        "item": "模型注册表及候选模型评估",
+        "status": "partial",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/f7767edebcecf1551f929c51dabb5e9d466e934b/docs/research/mie-01/PHASE-07-RFC.md#L76-L88"
+      },
+      {
+        "id": 7,
+        "item": "音频解码复用方案",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/04905ad7edf407b2c64b1f171c691affbf127de6/docs/research/mie-01/PHASE-03-REPORT.md#L27-L93"
+      },
+      {
+        "id": 8,
+        "item": "模型常驻与缓存方案",
+        "status": "partial",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/04905ad7edf407b2c64b1f171c691affbf127de6/docs/research/mie-01/PHASE-03-REPORT.md#L95-L103"
+      },
+      {
+        "id": 9,
+        "item": "增量转写方案",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/04905ad7edf407b2c64b1f171c691affbf127de6/docs/research/mie-01/PHASE-03-REPORT.md#L105-L117"
+      },
+      {
+        "id": 10,
+        "item": "Media Acquisition Planner",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/289368116e8fe2fd9c12a84d3e06a0670fbdd48a/docs/research/mie-01/PHASE-04-RFC.md#L5-L59"
+      },
+      {
+        "id": 11,
+        "item": "下载可靠性与安全审计",
+        "status": "partial",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/289368116e8fe2fd9c12a84d3e06a0670fbdd48a/docs/research/mie-01/PHASE-04-RFC.md#L72-L82"
+      },
+      {
+        "id": 12,
+        "item": "Media Intelligence Cache 设计",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/921ff3a8f2c6728b4de47e9314d2174154ef6f76/docs/research/mie-01/PHASE-05-RFC.md"
+      },
+      {
+        "id": 13,
+        "item": "实验数据与性能对比",
+        "status": "partial",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/bcccdfe91c4320d25428eb0b12e220e8cb8f2063/docs/research/mie-01/PHASE-06-REPORT.md"
+      },
+      {
+        "id": 14,
+        "item": "架构 RFC",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/f7767edebcecf1551f929c51dabb5e9d466e934b/docs/research/mie-01/PHASE-07-RFC.md"
+      },
+      {
+        "id": 15,
+        "item": "与 Full-System Evolution 的依赖和冲突说明",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/f7767edebcecf1551f929c51dabb5e9d466e934b/docs/research/mie-01/PHASE-07-ROADMAP.md#L17-L27"
+      },
+      {
+        "id": 16,
+        "item": "后续实施路线图",
+        "status": "available",
+        "url": "https://github.com/AporiFell/dsh-visureach/blob/f7767edebcecf1551f929c51dabb5e9d466e934b/docs/research/mie-01/PHASE-07-ROADMAP.md"
+      }
+    ],
+    "counts": {
+      "available": 12,
+      "partial": 4
+    },
+    "blocked": {
+      "status": "BLOCKED",
+      "reason": "No jointly locked and licensed model, vocabulary and inference environment",
+      "model_load_ms": null,
+      "rtf": null,
+      "wer": null,
+      "cer": null,
+      "speech_time_error": null,
+      "lid_calibration": null,
+      "code_switching": null
+    },
+    "unverified": [
+      "production cache benefit",
+      "DSH and Windows",
+      "actual download performance",
+      "VAD and LID calibration",
+      "model residency",
+      "IPC and shared cache",
+      "dynamic authorization, lease and crash recovery"
+    ],
+    "retained_negatives": [
+      "No stable cold advantage vs bypass",
+      "Coarse global invalidation failed both update gates vs bypass",
+      "64 KiB lost a frame after one intervening frame",
+      "32 KiB logical capacity did not bound physical file allocation",
+      "Phase 3 no-halo PCM differed in all eight controls",
+      "Phase 4 selective acquisition could increase starts versus shared whole media",
+      "Phase 5 post hoc 24 KiB sequential scan yielded zero hits and added 559665 logical bytes written per cache arm"
+    ],
+    "production_approved": false,
+    "quality_gates_passed": null,
+    "coordination_required": [
+      "evidence version and multi-parent provenance",
+      "stream, integer PTS, time base, guard and unknown",
+      "authority and policy epochs, revocation ordering",
+      "ownership, leases, retention, cancellation and multi-process recovery"
+    ]
   }
 }
