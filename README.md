@@ -2,7 +2,7 @@
 
 **[中文](README_zh.md)** · [Setup](video_observer_offline060/docs/SETUP.md) · [Downloads and speech](video_observer_offline060/docs/MEDIA.md) · [MCP](video_observer_offline060/docs/MCP.md) · [Tools](video_observer_offline060/docs/TOOLS.md) · [Architecture and benchmarks](docs/RESEARCH.md)
 
-[npm](https://www.npmjs.com/package/dsh-visureach) · [GitHub Releases](https://github.com/AporiFell/dsh-visureach/releases) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) · [PrediLoom](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726) · [Benchmark report](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [Issues](https://github.com/AporiFell/dsh-visureach/issues) · [Apache 2.0](LICENSE)
+[npm](https://www.npmjs.com/package/dsh-visureach)  · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) · [Benchmark report](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) 
 
 <img align="right" src="assets/brand/logo.svg" width="88" alt="VisuReach" />
 
