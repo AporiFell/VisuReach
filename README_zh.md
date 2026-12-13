@@ -2,8 +2,7 @@
 
 **[English](README.md)** · [配置与排错](video_observer_offline060/docs/SETUP_zh.md) · [下载与语音识别](video_observer_offline060/docs/MEDIA_zh.md) · [MCP](video_observer_offline060/docs/MCP_zh.md) · [工具索引](video_observer_offline060/docs/TOOLS.md) · [架构与评测](docs/RESEARCH_zh.md)
 
-[npm](https://www.npmjs.com/package/dsh-visureach) · [GitHub Releases](https://github.com/AporiFell/dsh-visureach/releases) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) · [PrediLoom](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726) · [完整评测报告](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [反馈问题](https://github.com/AporiFell/dsh-visureach/issues) · [Apache 2.0](LICENSE)
-
+[npm](https://www.npmjs.com/package/dsh-visureach) · [GitHub Releases](https://github.com/AporiFell/dsh-visureach/releases) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491)· [完整评测报告](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) 
 <img align="right" src="assets/brand/logo.svg" width="88" alt="VisuReach" />
 
 **VisuReach 让 AI 在视频中定位事件，回看原始画面，并把判断关联到可复查的时间点。** 它可以作为 DeepSeek Harness（DSH）插件运行，也可以通过模型上下文协议（MCP）接入其他客户端。
