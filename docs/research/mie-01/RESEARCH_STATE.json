@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "project": "MIE-01",
+  "phase": 1,
+  "status": "phase_01_complete_awaiting_instructions",
+  "phase_02_started": false,
+  "checked_at_utc": "2026-12-13T13:51:38+00:00",
+  "repository": "https://github.com/AporiFell/dsh-visureach",
+  "branch": "research/mie-01-media-intelligence",
+  "base_main": "b961c696e121abcf7bd72f7f55fea20b4922d655",
+  "artifacts": [
+    "docs/research/mie-01/PHASE-01-AUDIT.md",
+    "docs/research/mie-01/RESEARCH_STATE.json"
+  ],
+  "audit_sha256": "cb07e87c1931273e23ae904c649f556c5f3717964ffe5b39e902c85ccfef4188",
+  "scope": {
+    "mode": "read_only_static_audit",
+    "writes": "research documents only",
+    "media_downloads": 0,
+    "inference_runs": 0,
+    "paid_api_calls": 0,
+    "tests_run": 0,
+    "credentials_accessed": false,
+    "formal_benchmarks_started": []
+  },
+  "version_evidence": {
+    "registry": "https://registry.npmjs.org/dsh-visureach",
+    "registry_keys": "https://registry.npmjs.org/-/npm/v1/keys",
+    "dist_tags": {
+      "latest": "0.7.0-rc.5"
+    },
+    "versions_seen": [
+      "0.0.0-stage",
+      "0.7.0-rc.3",
+      "0.7.0-rc.5"
+    ],
+    "npm_rc4_http": 404,
+    "github_rc5_release_http": 404,
+    "npm_branch": "npm/visureach",
+    "npm_branch_sha": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+    "main_manifest": "0.6.1",
+    "main_private": true,
+    "package_subdir": "video_observer_offline060",
+    "artifacts": [
+      {
+        "version": "0.7.0-rc.3",
+        "source": "npm",
+        "url": "https://registry.npmjs.org/dsh-visureach/-/dsh-visureach-0.7.0-rc.3.tgz",
+        "archive_sha256": "27f7b757ba49e3d5d8892eb5dea12aa4d0bcb0a3fb3e9d28e7033a2bd2c64fc1",
+        "bytes": 495034,
+        "file_count": 208,
+        "unpacked_bytes": 1667128,
+        "manifest_version": "0.7.0-rc.3",
+        "matching_git_candidate": "abb0995e19944dfb9a638e7296250eafe22fb402",
+        "git_plugin_tree": "67b15258f52088039d59d265ace51c483a9cbdaa",
+        "exact_file_matches": 67,
+        "after_crlf_to_lf_matches": 208,
+        "git_only": [
+          ".npmignore",
+          "verify_ic01.mjs"
+        ],
+        "raw_file_sha256": {
+          "package.json": "0ad42ef647165a060f3bddd522a19d3618a704dfb3129feb7eaf49bc5aafc425",
+          "cordis.patch.yml": "73c9fd5a32bf05dd0824a3c426a900d2fb13d10ed4ef3626c0b7a7529eab9f9c",
+          "index.js": "9c73688fe5b8e1af3e01520e59814bf02401453dc35d0f15791bcdbddf12af53",
+          "integration.js": "45133308cf28178322d795f2fce2b303c228efaced6156240839d4d5063708ad",
+          "mcp_stdio.js": "c9a61867083d5ebad498482880c1db7ebb3f1d8eccb093fe8110db525f702478",
+          "ic01_plugin.js": "6b938fc3b30b314c6bb4776eb83bbe283f5b5afc92f30532fcaedfb0fc0d94bf",
+          "python/evidence.py": "44f166effc30fc5c2f561551a62d6ba7c919f19b0d113b22e6a48318971eed87"
+        },
+        "published_utc": "2026-12-13T02:51:49.240Z",
+        "gitHead": null,
+        "integrity": "sha512-sDdmkmqbtK+6FF1tVLfIKYfyFWKQkFpOD+7Y9EaMsr6MygwA0nrV1fkdLaX0AcBo0aRJW2MR8JAa1Xd1i2HGtQ==",
+        "shasum": "f9abbccccd205d26650f7dc3477007586e91ef3e",
+        "integrity_verified": true,
+        "registry_signatures_verified": 2,
+        "keyids": [
+          "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+        ]
+      },
+      {
+        "version": "0.7.0-rc.4",
+        "source": "github_release",
+        "url": "https://github.com/AporiFell/dsh-visureach/releases/download/v0.7.0-rc.4/dsh-visureach-0.7.0-rc.4.tgz",
+        "archive_sha256": "316f683bad28ff86ed395858881b994db636fc7d4b0b7213ca8170169ed2d8c2",
+        "bytes": 499033,
+        "file_count": 209,
+        "unpacked_bytes": 1676343,
+        "manifest_version": "0.7.0-rc.4",
+        "matching_git_candidate": "0199b3f23847a7d263353f0034f9a7e7a5f9cb33",
+        "git_plugin_tree": "f95652124213ad2c6a54304c56881e108282e894",
+        "exact_file_matches": 67,
+        "after_crlf_to_lf_matches": 209,
+        "git_only": [
+          ".npmignore",
+          "verify_ic01.mjs",
+          "verify_media.mjs"
+        ],
+        "raw_file_sha256": {
+          "package.json": "6aff23e38d712d9ed94276353a3c736a70af1185abed90d3336b67097894130b",
+          "cordis.patch.yml": "feabce61d5fb3a3e390cd14386055e6239508f08872d3c2a2d5046782ebc2c12",
+          "download.js": "35afc988aed918cf834d769ae90720e8920d8bfd1baba90e952eac0612a0ff52",
+          "index.js": "2ef2c9c5e8ae2de5b0461e7732d10fb168b95c820fadc614c411f1e906ed2f92",
+          "integration.js": "71edfaed012e96f086dd1f47eea9e4bdb06dee018cb5e4fad4ef7845620b5358",
+          "mcp_stdio.js": "3232a7567ff09e2b48cbed9bd054bcca2e842e365f6bc76ea56dbe6d6b83ff86",
+          "ic01_plugin.js": "323dd665d4b36d023244bbbc9eeb42562b2310097a1d31df6362a60ba2186cd9",
+          "python/evidence.py": "5664a9260a03e4d37b9462cc0545d0e2030643529d3f30962b76567321e8a662"
+        },
+        "release_id": 480047984,
+        "tag": "v0.7.0-rc.4",
+        "published_utc": "2026-12-13T03:12:47Z",
+        "prerelease": true,
+        "target_commitish": "0199b3f23847a7d263353f0034f9a7e7a5f9cb33",
+        "digest_verified": true,
+        "asset_id": 872819113
+      },
+      {
+        "version": "0.7.0-rc.5",
+        "source": "npm",
+        "url": "https://registry.npmjs.org/dsh-visureach/-/dsh-visureach-0.7.0-rc.5.tgz",
+        "archive_sha256": "92946a7f435860d704fde6046fd75dfd0b834a1af27cc48cf6145ebf3db0cc38",
+        "bytes": 501652,
+        "file_count": 216,
+        "unpacked_bytes": 1681440,
+        "manifest_version": "0.7.0-rc.5",
+        "matching_git_candidate": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+        "git_plugin_tree": "3893ff5268ae9f69bd6bd15975630997eb85f1e3",
+        "exact_file_matches": 79,
+        "after_crlf_to_lf_matches": 216,
+        "git_only": [
+          ".npmignore",
+          "verify_ic01.mjs",
+          "verify_media.mjs"
+        ],
+        "raw_file_sha256": {
+          "package.json": "ad971ed65cd79d554d2fe0b88d85095f86cabfe6ec5004b453bbd01a508028ce",
+          "cordis.patch.yml": "feabce61d5fb3a3e390cd14386055e6239508f08872d3c2a2d5046782ebc2c12",
+          "download.js": "616b3cfdc43361068663db0862b0a32879f5cd488493b731a8e406320ef3dba0",
+          "index.js": "2ef2c9c5e8ae2de5b0461e7732d10fb168b95c820fadc614c411f1e906ed2f92",
+          "integration.js": "71edfaed012e96f086dd1f47eea9e4bdb06dee018cb5e4fad4ef7845620b5358",
+          "mcp_stdio.js": "b8735c6595430f14f57f51fc09f8a45be1ffb2310809ad4c5705572adc19e515",
+          "ic01_plugin.js": "323dd665d4b36d023244bbbc9eeb42562b2310097a1d31df6362a60ba2186cd9",
+          "python/evidence.py": "5664a9260a03e4d37b9462cc0545d0e2030643529d3f30962b76567321e8a662"
+        },
+        "published_utc": "2026-12-13T07:27:57.404Z",
+        "gitHead": null,
+        "integrity": "sha512-LA+kh6M4khA/v1HAWNticM7HVnojY1KfNo1YibaEIQ32OXiu76keFDC2gPckb8fnl+PlE7mzQP/LOFGAZDWHvA==",
+        "shasum": "5d52a70ee8f5517dcae0aceda0a9c9a0d1929d73",
+        "integrity_verified": true,
+        "registry_signatures_verified": 2,
+        "keyids": [
+          "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+        ]
+      }
+    ],
+    "provenance_limit": "No npm gitHead. Registry signatures bind name, version and integrity. Source candidates matched by path and content after CRLF normalization."
+  },
+  "findings": {
+    "auto": "First subtitle stream items before JS query. Empty normal result triggers first audio stream. Exceptions may stop fallback.",
+    "track_selectors": [
+      "s:0",
+      "a:0"
+    ],
+    "language_track_selection": false,
+    "subtitleLanguages": "download only",
+    "whisperLanguage": "recognizer only, default auto",
+    "asr": "FFmpeg whisper, queue 15 s, CPU, GGML, SRT, estimated timestamps",
+    "references": [
+      "index.js:974-1029",
+      "download.js:4-42",
+      "mcp_stdio.js:49-66",
+      "integration.js:432-446",
+      "python/evidence.py:167-232"
+    ]
+  },
+  "dependencies": {
+    "evidenweft": {
+      "repository": "AporiFell/EvidenWeft",
+      "documented_ref": "integration/isi-01-02-candidate",
+      "commit": "323df669bb806984e18c25b3a75756504d646491",
+      "runtime_tree": "13d7322e78955167b9862449929d0f3bd7998474",
+      "main_observed": "f3330a0a586adc794bc44794d8196b33f7d929e9",
+      "installation_verified": false
+    },
+    "vendor_P2_24_git_tree": "0b6c4e35de9697f4ea43a0424ddb371e63df29ea",
+    "runtime": [
+      "Node",
+      "Python",
+      "NumPy",
+      "OpenCV",
+      "Pillow",
+      "FFmpeg",
+      "FFprobe"
+    ],
+    "download": [
+      "yt-dlp"
+    ],
+    "asr": [
+      "FFmpeg whisper filter",
+      "local GGML"
+    ],
+    "upstream_examples_only": {
+      "FFmpeg_n9.0": "d32b387f2b0a484599d4587d651891f0c63c4238",
+      "whisper.cpp_v1.8.3": "2eeeba56e9edd762b4b38467bab96c2517163158"
+    },
+    "PrediLoom": "only relevant to requirement planning, outside execution path"
+  },
+  "full_system_evolution": {
+    "relationship": "independent read-only references, no merges",
+    "branch": "research/visureach-system-evolution",
+    "visureach_phase1": "3e165cfcd69232e7bdd3a8bac7a70cb63f22bb6a",
+    "visureach_phase2": "7468673ef2918035da267b49dafb1f1861ada493",
+    "evidenweft_phase1": "130cc68fc23d750a9fbc909ea5e81b8a558f9c41",
+    "evidenweft_phase2": "9ee5cbd27ae686872eb65fb6af805c694d465053",
+    "conflicts": [
+      "Different offline 0.6.0 baseline vs IC-01 engine",
+      "Synthetic receipt schema carries packet and PCM anchors missing from product",
+      "Auto fallback, track selection and caching changes would affect previous assertions and provenance"
+    ]
+  },
+  "baseline": {
+    "npm_rc5_status": "unmeasured",
+    "download_ms": null,
+    "open_cold_ms": null,
+    "open_warm_ms": null,
+    "subtitle_ms": null,
+    "asr_rtf": null,
+    "timestamp_error_ms": null,
+    "historical_context_only": {
+      "source": "3e165cfcd69232e7bdd3a8bac7a70cb63f22bb6a:docs/research/visureach-system-evolution/phase-1/measurements.md#L9-L32",
+      "product": "88d7bfed8f00f789d9249eb2f57b89075ee62c41",
+      "runs": 5,
+      "cold_open_median_ms": 1784.9,
+      "reopen_median_ms": 14.4
+    }
+  },
+  "known_gaps": [
+    "用户实际安装与二进制版本未核验",
+    "无 npm gitHead 或独立构建证明",
+    "未验证远端站点、授权与实际重试",
+    "未测多轨、多语言、VFR、空白字幕、滤镜和真实模型误差",
+    "没有 rc.5 分段性能分布"
+  ],
+  "next_phase": {
+    "authorized": false,
+    "experiments_proposed": [
+      "固定包和引擎，分开 DSH 与 MCP",
+      "获准合成源的冷开、同进程重开、持久缓存重启",
+      "按通道、时间窗、轨序、语种和失败分支核对包 PTS 与 PCM",
+      "如另获授权，隔离匿名下载和本地 Whisper 计量"
+    ],
+    "instruction_adjustments": [
+      "定义字幕有效性与查询未命中的回退策略",
+      "明确选轨优先级、可接受错误和时间误差",
+      "单独确认样本、模型及执行范围，保持正式 BM02、BM03/AKS 暂停"
+    ]
+  }
+}
