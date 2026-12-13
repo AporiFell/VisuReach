@@ -12,6 +12,8 @@
 
 VisuReach is an offline video observation toolkit for AI agents, available as a DeepSeek Harness (DSH) plugin and a standalone MCP server. Instead of treating a video as a fixed stack of sampled images, it lets agents navigate a searchable evidence catalog, retrieve original frames, compare local details and revisit uncertain intervals.
 
+[Download and transcribe video with npm 0.7.0-rc.4](#download-video-and-transcribe-speech-npm-070-rc4) · [Release](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.7.0-rc.4)
+
 ## How it works
 
 ```mermaid
@@ -78,6 +80,17 @@ ffprobe -version
 3. Once installation finishes, click **Enable now**.
 
 Use npm for the latest candidate. The repository defaults to the stable branch. For the candidate, set `evidenweftPath` to the [EvidenWeft directory](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) containing `evidenweft_runtime`. For optional requirement retrieval, set `prediloomPath` to the [PrediLoom directory](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726).
+
+### Download video and transcribe speech (npm 0.7.0-rc.4)
+
+Ask DSH to download a video link and summarize the first minute with timestamps. Local paths still work.
+
+- **Download** Install `python -m pip install -U yt-dlp` in the plugin’s Python environment or set `ytDlpPath` to an absolute executable path. Use `video_open({path: "https://…"})` for one authorized video. Reopen the returned `downloaded_path` to avoid another download. Files stay in `downloadDir` (default `downloads` under the cache). Set `subtitleLanguages` to `zh.*,en` to request embedded site subtitles.
+- **Sign-in** Export only the target site’s cookies in Netscape format. Set `cookiesFile` to the absolute local path and explicitly authorize `use_cookies: true` per download. Never paste cookies into chat or commit them. Check account access and expiry if Bilibili returns HTTP 567.
+- **Listen** Use `video_text_search({channel: "auto", start: 0, end: 60})` to read the first embedded subtitle track and fall back to local speech recognition if the interval lacks text. Choose `asr` for the first audio track or `subtitle` for subtitles only. Results include the source and timestamps in seconds. Speech timing is approximate.
+- **Local ASR** Check that `ffmpeg -filters` lists `whisper`. Set `whisperModel` to the absolute path of a [multilingual GGML model](https://huggingface.co/ggerganov/whisper.cpp/tree/main) such as `ggml-base.bin`. Set `whisperLanguage` to `auto`, `en` or `zh` and reload. Subtitles work without a model.
+
+Set `allowDownloads: false` to disable downloads in DSH. Standalone MCP requires explicit `allowDownloads: true` and an existing `downloadDir` under an authorized source root. Enable network access only for trusted clients.
 
 ### Manual installation (v0.6.0)
 
