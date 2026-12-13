@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "MIE-01",
-  "phase": 2,
-  "status": "phase_02_design_complete_awaiting_scheduling",
+  "phase": 3,
+  "status": "phase_03_engineering_complete_waiting_for_coordination",
   "phase_02_started": true,
   "checked_at_utc": "2026-12-13T13:51:38+00:00",
   "repository": "https://github.com/AporiFell/dsh-visureach",
@@ -12,20 +12,36 @@
     "docs/research/mie-01/PHASE-01-AUDIT.md",
     "docs/research/mie-01/RESEARCH_STATE.json",
     "docs/research/mie-01/PHASE-02-RFC.md",
-    "docs/research/mie-01/PHASE-02-EXPERIMENTS.md"
+    "docs/research/mie-01/PHASE-02-EXPERIMENTS.md",
+    "docs/research/mie-01/PHASE-03-REPORT.md",
+    "research/mie-01/phase-03/PLAN.md",
+    "research/mie-01/phase-03/README.md",
+    "research/mie-01/phase-03/pcm-receipts.json",
+    "research/mie-01/phase-03/pcm.py",
+    "research/mie-01/phase-03/replay-deltas.json",
+    "research/mie-01/phase-03/replay.py",
+    "research/mie-01/phase-03/summarize.py",
+    "research/mie-01/phase-03/worker-receipts.json",
+    "research/mie-01/phase-03/worker.py"
   ],
   "audit_sha256": "cb07e87c1931273e23ae904c649f556c5f3717964ffe5b39e902c85ccfef4188",
   "scope": {
-    "mode": "phase_02_architecture_and_experiment_design_only",
+    "mode": "isolated_synthetic_pcm_and_mock_worker_only",
     "writes": "research documents only",
     "media_downloads": 0,
     "inference_runs": 0,
     "paid_api_calls": 0,
-    "tests_run": 0,
+    "tests_run": [
+      "sample/PTS equivalence",
+      "cache receipt verification",
+      "worker control assertions",
+      "independent replay"
+    ],
     "credentials_accessed": false,
     "formal_benchmarks_started": [],
     "model_downloads": 0,
-    "experiments_run": 0
+    "experiments_run": 2,
+    "product_tests_run": 0
   },
   "version_evidence": {
     "registry": "https://registry.npmjs.org/dsh-visureach",
@@ -246,44 +262,24 @@
     "没有 rc.5 分段性能分布"
   ],
   "next_phase": {
-    "phase": 3,
+    "phase": 4,
     "authorized": false,
-    "status": "awaiting_schedule_and_scope",
-    "acceptance_questions": [
-      {
-        "question": "不运行推理时，能否逐项复核 T01–T16 的兼容决策、选轨、回退和预算？",
-        "acceptance": "先用静态状态表覆盖全部适用断言，明确每个未运行分支及原因，越权和静默换轨均为零。"
-      },
-      {
-        "question": "能否建立获准且可重复的样本与时钟清单？",
-        "acceptance": "逐条锁许可、源与派生摘要、分区、流索引、时间锚和标注。无自然混语或独立簇不足时明确标未决。"
-      },
-      {
-        "question": "能否在同后端获得可审计的语种概率与成本指纹？",
-        "acceptance": "冻结注册表、精度、许可和资产哈希，明确分数接口与重复编码。未获执行授权时不采集运行成本。"
-      }
-    ],
+    "status": "not_started_waiting_for_coordination",
     "blockers": [
-      "等待下一阶段明确调度与授权，当前仅限设计",
-      "实际样本、说话人隔离、自然混语标注、功效与时间锚尚未核验",
-      "模型与运行库未锁定，内置 LID 分数和编码复用能力未验证",
-      "可比研究适配器、硬件和冷/热实测均缺失"
+      "Full-System Evolution schema, resource ownership, cancellation and policy coordination",
+      "No approved locked models, natural mixed-language corpus or product runtime measurements",
+      "Non-integer resampling, compressed sources, Windows and host lifecycle not validated"
     ],
-    "requires_separate_authorization": [
-      "media acquisition or processing",
-      "model acquisition and local inference",
-      "implementation or dependency changes",
-      "formal benchmarks"
-    ],
-    "paused": [
-      "BM02",
-      "BM03/AKS",
-      "paid APIs",
-      "merge",
-      "release"
+    "restrictions": [
+      "No production integration",
+      "No dependency changes",
+      "No model or media acquisition",
+      "No formal benchmarks",
+      "No paid APIs",
+      "No merge or release"
     ]
   },
-  "phase_03_started": false,
+  "phase_03_started": true,
   "phase_01": {
     "commit": "4dd5cec403f808d691e9523bd0027eda65b83ddb",
     "checked_via": "GitHub fetch_file and local Git tree",
@@ -376,5 +372,143 @@
       "Preserve phase2.v1 and rc.5 compatibility assertions",
       "Agree on multitrack roots, unknown guards, real ASR refs and query supplement policy before integration"
     ]
+  },
+  "phase_04_started": false,
+  "phase_03": {
+    "checked_at_utc": "2026-12-13T14:15:13+00:00",
+    "phase_02_commit": "02dc458a18dd89219af0d940a331e0995420b8cd",
+    "phase_02_github_blobs": {
+      "PHASE-02-RFC.md": "5f55a13735551824c99e1477f08fc51e7fa0b7fc",
+      "PHASE-02-EXPERIMENTS.md": "a3202f9b28e991ea192975d8f4c45267f1bbf67f",
+      "RESEARCH_STATE.json": "fd272e6490271053b617134ae1d809e5051a5c6b"
+    },
+    "npm_rc5_sri_sha256_rechecked": true,
+    "npm_runtime_executed": false,
+    "research_commit": "78bd816f0d34834e16d7f5b099bca2151e85c466",
+    "reproduction": "https://github.com/AporiFell/dsh-visureach/blob/78bd816f0d34834e16d7f5b099bca2151e85c466/research/mie-01/phase-03/README.md",
+    "sha256": {
+      "docs/research/mie-01/PHASE-03-REPORT.md": "92a1abe28c78cf1bd583d271f963e5bb05e8a709f63b485e84f2cec4b9c3f1d2",
+      "research/mie-01/phase-03/PLAN.md": "8d9c7f77637bee17c4ede0707f62e95d2867ba749a8f106e25cb4c7b734d372e",
+      "research/mie-01/phase-03/README.md": "078cafa8a81dbc097f6f9e354e7caf90650ad526a1e099728c1ffb7f7710580b",
+      "research/mie-01/phase-03/pcm-receipts.json": "96877ff9d793e6a8d31167efda1d7b0a3e2ea696d8ddd4686881f9ea28d3b649",
+      "research/mie-01/phase-03/pcm.py": "8a278307f3c8f433fe5f058979974c72f3317fc4615f54f10bd6da2ecfc933d2",
+      "research/mie-01/phase-03/replay-deltas.json": "2f64986acab08a620fe1ae3813fb23fb5160416236073b4a55fdd4d3d549c736",
+      "research/mie-01/phase-03/replay.py": "32f30bef5fe1b4e700747e8faea080285e8bae71abd9f05e00142878d0e343ae",
+      "research/mie-01/phase-03/summarize.py": "5f080addf8191460006a8b3282b20da828464cc665277ef6609524924d327c77",
+      "research/mie-01/phase-03/worker-receipts.json": "df430121ab402094231ff1b2f733bb4966ec56f68b283e134b4f0235ac077192",
+      "research/mie-01/phase-03/worker.py": "0334c4a6dd8d5322ceb5c6d7b05ecceade8778ec90907cbb99bc395018e0fa5a"
+    },
+    "study": "PCM only. No inference or end-to-end product speedup measured.",
+    "source_sha256": "744a053103576637af9a8e0687e0fe282639badf9ab6262f0451903b4ebd82ca",
+    "clock_sha256": "dfb74c064fc24c0996215b55b99c68d5b13d63e62674ea40d576fda90ac5d0f1",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "python": "3.12.14",
+    "platform": "Linux x86_64",
+    "cpu_quota_cores": 2,
+    "memory_cap_gib": 8,
+    "pairs_per_batch": 5,
+    "independent_batches": 2,
+    "windows_compared_per_batch": 200,
+    "samples_mismatching_with_halo": 0,
+    "no_halo_failures_samples": [
+      32,
+      30,
+      31,
+      30,
+      30,
+      31,
+      31,
+      32
+    ],
+    "seek_failures": [
+      "Absolute seek skipped selected interval",
+      "Explicit zero seek lost early samples of track 1"
+    ],
+    "pcm": {
+      "I": {
+        "peak_kib_self_max_child": [
+          27496,
+          34048
+        ],
+        "empty_start": {
+          "wall_ms_median": 816.269069,
+          "cpu_ms_median": 881.624,
+          "starts": 11,
+          "graph_input_samples": 1465440,
+          "resampler_input_samples": 1039557,
+          "output_before_crop": 346519,
+          "padding_samples": 33050,
+          "cache_payload_bytes": 0,
+          "replay_batch_wall_ms_median": 833.564813
+        },
+        "replay": {
+          "wall_ms_median": 805.61598,
+          "cpu_ms_median": 873.087,
+          "starts": 11,
+          "graph_input_samples": 1465440,
+          "resampler_input_samples": 1039557,
+          "output_before_crop": 346519,
+          "padding_samples": 33050,
+          "cache_payload_bytes": 0,
+          "replay_batch_wall_ms_median": 835.910717
+        }
+      },
+      "C": {
+        "peak_kib_self_max_child": [
+          27496,
+          33920
+        ],
+        "empty_start": {
+          "wall_ms_median": 609.968444,
+          "cpu_ms_median": 674.569,
+          "starts": 8,
+          "graph_input_samples": 1233120,
+          "resampler_input_samples": 848448,
+          "output_before_crop": 282816,
+          "padding_samples": 33050,
+          "cache_payload_bytes": 560000,
+          "replay_batch_wall_ms_median": 607.528369
+        },
+        "replay": {
+          "wall_ms_median": 1.7709,
+          "cpu_ms_median": 1.774,
+          "starts": 0,
+          "graph_input_samples": 0,
+          "resampler_input_samples": 0,
+          "output_before_crop": 0,
+          "padding_samples": 33050,
+          "cache_payload_bytes": 560000,
+          "replay_batch_wall_ms_median": 2.729036
+        }
+      }
+    },
+    "worker": {
+      "kind": "deterministic subprocess mock",
+      "capacity_bytes": 2097152,
+      "concurrency": 1,
+      "waiting": 1,
+      "sequence_wall_ms_median": {
+        "fresh": 305.330522,
+        "resident": 47.345229
+      },
+      "validated": [
+        "lazy allocation",
+        "LRU",
+        "budget refusal",
+        "bounded admission",
+        "cooperative cancellation before execution",
+        "failure before publish and one explicit retry"
+      ]
+    },
+    "unmeasured": {
+      "model_load_ms": null,
+      "vad_ms": null,
+      "lid_ms": null,
+      "asr_ms": null,
+      "asr_quality": null,
+      "product_end_to_end_ms": null,
+      "host_delivery_ms": null
+    },
+    "decision": "Conditional engineering signal for overlapping windows only. Keep fixed multilingual baseline. No production or routing adoption."
   }
 }
