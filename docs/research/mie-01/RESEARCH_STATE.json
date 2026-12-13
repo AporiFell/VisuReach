@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "project": "MIE-01",
-  "phase": 5,
-  "status": "phase_05_offline_study_complete_waiting_for_coordination",
+  "phase": 6,
+  "status": "phase_06_local_subset_complete_asr_lid_blocked_waiting_for_coordination",
   "phase_02_started": true,
-  "checked_at_utc": "2026-12-13T15:16:42+00:00",
+  "checked_at_utc": "2026-12-13T15:32:54+00:00",
   "repository": "https://github.com/AporiFell/dsh-visureach",
   "branch": "research/mie-01-media-intelligence",
   "base_main": "b961c696e121abcf7bd72f7f55fea20b4922d655",
@@ -41,26 +41,42 @@
     "research/mie-01/phase-05/study.py",
     "research/mie-01/phase-05/verify.py",
     "docs/research/mie-01/PHASE-05-REPORT.md",
-    "docs/research/mie-01/PHASE-05-RFC.md"
+    "docs/research/mie-01/PHASE-05-RFC.md",
+    "research/mie-01/phase-06/PLAN.md",
+    "research/mie-01/phase-06/README.md",
+    "research/mie-01/phase-06/adapter.py",
+    "research/mie-01/phase-06/analyze.py",
+    "research/mie-01/phase-06/controls.json",
+    "research/mie-01/phase-06/controls.py",
+    "research/mie-01/phase-06/fixture.py",
+    "research/mie-01/phase-06/lock.json",
+    "research/mie-01/phase-06/pilots.json",
+    "research/mie-01/phase-06/pressure.jsonl",
+    "research/mie-01/phase-06/primary.jsonl",
+    "research/mie-01/phase-06/run.py",
+    "research/mie-01/phase-06/summary.json",
+    "docs/research/mie-01/PHASE-06-REPORT.md"
   ],
   "audit_sha256": "cb07e87c1931273e23ae904c649f556c5f3717964ffe5b39e902c85ccfef4188",
   "scope": {
-    "mode": "phase_05_synthetic_cache_only",
+    "mode": "phase_06_local_stdio_development_measurements_only",
     "writes": "research scripts, synthetic receipts, RFC, report and research state only",
     "media_downloads": 0,
     "inference_runs": 0,
     "paid_api_calls": 0,
     "tests_run": [
-      "25-row cache trace against full oracle and hand-authored invalidation table, 2 primary budgets plus supplementary stress",
-      "six stale ticket denials in each arm, six non-issuance rows per arm",
-      "held-entry capacity and invalid record recovery in a separate temporary directory",
-      "two byte-identical runs with independent LRU, dependency, receipt, rational clock and size checks"
+      "archive SHA-256/SRI and fixture reconstruction checks",
+      "5 primary blocks, 30 sequences",
+      "5 supplementary single-frame-capacity blocks, 15 sequences",
+      "independent evidence and LRU replay",
+      "untimed capability, authorization, cancellation and unknown-boundary controls"
     ],
     "credentials_accessed": false,
     "formal_benchmarks_started": [],
     "model_downloads": 0,
     "experiments_run": 2,
-    "product_tests_run": 0
+    "product_tests_run": 5,
+    "product_test_unit": "timed fresh npm MCP sequences, plus separate untimed controls and setup pilots"
   },
   "version_evidence": {
     "registry": "https://registry.npmjs.org/dsh-visureach",
@@ -281,31 +297,18 @@
     "没有 rc.5 分段性能分布"
   ],
   "next_phase": {
-    "phase": 6,
-    "authorized": false,
+    "phase": 7,
     "status": "not_started",
-    "baseline_from_phase_01": {
-      "version": "0.7.0-rc.5",
-      "archive_sha256": "92946a7f435860d704fde6046fd75dfd0b834a1af27cc48cf6145ebf3db0cc38",
-      "integrity": "sha512-LA+kh6M4khA/v1HAWNticM7HVnojY1KfNo1YibaEIQ32OXiu76keFDC2gPckb8fnl+PlE7mzQP/LOFGAZDWHvA=="
-    },
-    "question": "At equal evidence quality and authorization, where do real verification, I/O and contention erase end-to-end gains?",
-    "proposed_control": "Measure the original rc.5 tool path separately. Pair uncached, source-level and dependency caching for the same fixed multilingual pipeline, licensed sources and tracks. Vary working set, revisit distance and true context.",
-    "acceptance_checks": [
-      "Reject stale, unauthorized, incorrect-clock or false-coverage delivery",
-      "Compare real PCM, ancestry, timing errors and WER/CER by language, weak groups and code switches",
-      "Measure DSH/MCP cold and warm time to first evidence and completion p50/p95, failures, cancellations, CPU, peak process-tree RSS, VRAM, disk and verification cost"
+    "authorized": false,
+    "comparison_inputs": [
+      "On-demand external tools measured for subtitle/frame only",
+      "Local resident worker measured for compute reuse and contention, no model residency ablation",
+      "Separated or hybrid services remain hypothetical, including IPC and cross-process verification"
     ],
     "blockers": [
-      "Separate authorization required",
-      "Unfrozen licensed media with offset, multiple tracks, VFR, gaps, natural speech and time anchors",
-      "Unfrozen model, vocabulary, hashes, licenses, runtime and device",
-      "Resolve schema, revocation and ownership with Full-System Evolution before any production integration"
-    ],
-    "preserve_negatives": [
-      "Phase 3 no-halo PCM differed in all eight controls",
-      "Phase 4 selective acquisition could increase starts versus shared whole media",
-      "Phase 5 post hoc 24 KiB sequential scan yielded zero hits and added 559665 logical bytes written per cache arm"
+      "Await separate instruction",
+      "Lock model licenses, weights, vocabulary, device and speech evidence before model comparisons",
+      "Coordinate FSE schemas, leases, policy generation, retention and revocation before integration"
     ]
   },
   "phase_03_started": true,
@@ -742,7 +745,7 @@
       "Schema ownership, explicit scope expansion and agent choices"
     ]
   },
-  "phase_06_started": false,
+  "phase_06_started": true,
   "phase_05": {
     "status": "offline_only_no_production_approval",
     "checked_at_utc": "2026-12-13T15:16:42+00:00",
@@ -927,5 +930,322 @@
       "Authorization revalidation at publication and delivery, revocation and rollback barriers",
       "No production implementation, product API change or FSE integration approved"
     ]
+  },
+  "phase_07_started": false,
+  "phase_06": {
+    "status": "local_subset_complete_no_production_approval",
+    "checked_at_utc": "2026-12-13T15:32:54+00:00",
+    "phase_05_commit": "921ff3a8f2c6728b4de47e9314d2174154ef6f76",
+    "phase_05_digests_verified": 8,
+    "compatibility_pins": {
+      "visureach_phase2": "7468673ef2918035da267b49dafb1f1861ada493",
+      "evidenweft_phase2": "9ee5cbd27ae686872eb65fb6af805c694d465053"
+    },
+    "preregistration": "9e7ecdac369949376c93d8d90a2f6eb06be29911",
+    "fixture_lock": "a4c9d980a420b5b92bd2f2b8593777b8b1b829f1",
+    "primary_runner": "695b4d22626ed2c5fcbf7f5ea8faeac5d74dbd1a",
+    "research_commit": "6eb61f52af36131b7abc0ad78915f1a82a265771",
+    "sha256": {
+      "research/mie-01/phase-06/PLAN.md": "4703b76c545e8bce55bb1446b0527c035a40f0b5900968a29bdc1a22999e0a8b",
+      "research/mie-01/phase-06/README.md": "3055c20edc163393d2d6fcb700bc8c73e5e7abc057b621b71e82690cb183656e",
+      "research/mie-01/phase-06/adapter.py": "243980a8595e07950bb6eb4d33a18749c3e96530120e46682f9a86ad0de821c2",
+      "research/mie-01/phase-06/analyze.py": "964570535bcdc95b56b5a0e34dad9b071e2cd586e5880b10e830050c7a1a6910",
+      "research/mie-01/phase-06/controls.json": "c5a2a35c21a299f95a7227d103c859de8c27e04b6fac0e577a788cae1f305bdd",
+      "research/mie-01/phase-06/controls.py": "8dcf48bfa3149c6fb35c9c99b4905e55020750ae38173157ad891cfb5f8e4ffb",
+      "research/mie-01/phase-06/fixture.py": "5606894a9796bc3ee4b89144834d14f4e9da91677bf6922b911c6486913474be",
+      "research/mie-01/phase-06/lock.json": "9c44036d49b7da29049b06375411680ab6bff35d8ba93938d9d3d52bc7f14210",
+      "research/mie-01/phase-06/pilots.json": "9974228990cbbfa5d064833642dc47db3c15f783a58d56f960de00982a088e7f",
+      "research/mie-01/phase-06/pressure.jsonl": "c4d8b4bf55235f9c2aca76344155a5eb54a6dd896a2db437fc134c5239705af8",
+      "research/mie-01/phase-06/primary.jsonl": "1e3fee92d25b3b768859c6be33f885a2f6b9d24ae3217a031363ffbcecaa2b5a",
+      "research/mie-01/phase-06/run.py": "50b6bb77f30d5b56c73818cebaca4b06cc612b7f576205d520127ec6054cd6fd",
+      "research/mie-01/phase-06/summary.json": "45957e7ded3ec558545917a61428e8c6c58814d2a2cb404705b288c267e1040e",
+      "docs/research/mie-01/PHASE-06-REPORT.md": "bb94c507af0667155aca6e95805500b33f7538c875e506b8e340fb2ff441c8ca"
+    },
+    "reproduction": "https://github.com/AporiFell/dsh-visureach/blob/6eb61f52af36131b7abc0ad78915f1a82a265771/research/mie-01/phase-06/README.md",
+    "inputs": {
+      "archive": {
+        "entry": "b8735c6595430f14f57f51fc09f8a45be1ffb2310809ad4c5705572adc19e515",
+        "files": 216,
+        "license": "Apache-2.0",
+        "name": "dsh-visureach",
+        "sha": "92946a7f435860d704fde6046fd75dfd0b834a1af27cc48cf6145ebf3db0cc38",
+        "sri": "sha512-LA+kh6M4khA/v1HAWNticM7HVnojY1KfNo1YibaEIQ32OXiu76keFDC2gPckb8fnl+PlE7mzQP/LOFGAZDWHvA==",
+        "version": "0.7.0-rc.5"
+      },
+      "bytes": 224855,
+      "ew": "323df669bb806984e18c25b3a75756504d646491",
+      "frames": [
+        5000,
+        5250,
+        5500,
+        5875,
+        6000,
+        6250,
+        6500,
+        6750,
+        7000,
+        7250,
+        7500,
+        7750
+      ],
+      "items": {
+        "A": {
+          "cue": [
+            5375,
+            6125,
+            "ALPHA"
+          ],
+          "index": 2,
+          "pts": 5500,
+          "rgb": "2cbaf1cd3937a409e3559649fa27853d31d39b4fb83436cbe2053c1b36135109"
+        },
+        "B": {
+          "cue": [
+            6375,
+            7125,
+            "BRAVO"
+          ],
+          "index": 6,
+          "pts": 6500,
+          "rgb": "13a9c6d1d2d40be125e5ef1e4788e748cb685e5b04dfe7271d83f3857e6128d2"
+        }
+      },
+      "source": "b3f4c047cf204107f5b5123e315cc04ca81d66c9750a168cd2f42855faafa656",
+      "streams": [
+        {
+          "codec_name": "ffv1",
+          "index": 0,
+          "start_pts": 5000,
+          "time_base": "1/1000"
+        },
+        {
+          "codec_name": "pcm_s16le",
+          "index": 1,
+          "start_pts": 5625,
+          "time_base": "1/1000"
+        },
+        {
+          "codec_name": "pcm_s16le",
+          "index": 2,
+          "start_pts": 5250,
+          "time_base": "1/1000"
+        },
+        {
+          "codec_name": "subrip",
+          "index": 3,
+          "start_pts": 5375,
+          "time_base": "1/1000"
+        }
+      ],
+      "tools": {
+        "ffmpeg": {
+          "sha": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a",
+          "version": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+        },
+        "ffprobe": {
+          "sha": "cefc5f81c0b18429cdbf8fa5a89e1e9c759235e10f93f9b329ff1b2fdff26f46",
+          "version": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+        },
+        "node": {
+          "sha": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa",
+          "version": "v24.22.3"
+        }
+      },
+      "tree": "13d7322e78955167b9862449929d0f3bd7998474"
+    },
+    "execution": "unmodified extracted npm stdio entry with pinned external EvidenWeft export, separate isolated stdio adapters",
+    "pilot": {
+      "scope": "untimed, own fixture, npm rc.5 archive",
+      "attempts": [
+        {
+          "initialize": "0.7.0-rc.5",
+          "tools": 42,
+          "video_open": "failed",
+          "reason": "ic01_bridge runtime identity requires p1, missing from runtime-only export",
+          "correction": "export all four Python package trees at the same pinned commit"
+        },
+        {
+          "video_open": "ok",
+          "subtitle": "ALPHA",
+          "delivery_request": "failed",
+          "reason": "observation_goal required",
+          "correction": "record goal after video_open"
+        },
+        {
+          "video_open": "ok",
+          "observation_goal": "ok",
+          "subtitle": "ALPHA",
+          "delivery_request": "PNG 160x96",
+          "evidence_reference": [
+            "track_metadata",
+            "subtitle",
+            "original"
+          ]
+        }
+      ],
+      "excluded_from_timing": true,
+      "archive_mutated": false
+    },
+    "controls": {
+      "no_authorized_roots_exit": 1,
+      "goal_required_no_image": true,
+      "non_frame_5600_no_image": true,
+      "non_frame_isError": true,
+      "valid_subtitle_no_match": {
+        "total": 0,
+        "channel": "subtitle",
+        "available": "ALPHA"
+      },
+      "off": {
+        "no_delivery": [
+          "denied",
+          "cancelled",
+          "unknown"
+        ],
+        "new_epoch_cold": true
+      },
+      "coarse": {
+        "no_delivery": [
+          "denied",
+          "cancelled",
+          "unknown"
+        ],
+        "new_epoch_cold": true
+      },
+      "fine": {
+        "no_delivery": [
+          "denied",
+          "cancelled",
+          "unknown"
+        ],
+        "new_epoch_cold": true
+      }
+    },
+    "n_per_cell": 5,
+    "primary_B": [
+      2097152,
+      32768
+    ],
+    "supplementary_B": [
+      65536
+    ],
+    "measured": {
+      "process_sequences": 45,
+      "timed_failures": 0,
+      "timed_cancellations": 0,
+      "product_deliveries": 20,
+      "adapter_deliveries": 320,
+      "evidence_mismatches": 0,
+      "product_median_ms": {
+        "cold": 1235.237,
+        "cold_first": 1121.448,
+        "hot": 348.313,
+        "hot_first": 312.718,
+        "other": 428.411,
+        "other_first": 302.885,
+        "return": 348.678,
+        "return_first": 312.704,
+        "sequence": 2396.899
+      },
+      "adapter_six_request_median_ms": {
+        "primary": {
+          "coarse-room": 913.192,
+          "coarse-small": 1074.766,
+          "fine-room": 590.633,
+          "fine-small": 774.74,
+          "off": 1411.818
+        },
+        "supplement": {
+          "coarse-mid": 969.022,
+          "fine-mid": 651.61,
+          "off": 1419.338
+        }
+      },
+      "six_request_paired_contrasts": {
+        "primary": {
+          "coarse-room vs off": {
+            "wins": 5,
+            "median_saved_ms": 494.303,
+            "passes": true
+          },
+          "coarse-small vs off": {
+            "wins": 5,
+            "median_saved_ms": 353.379,
+            "passes": true
+          },
+          "fine-room vs off": {
+            "wins": 5,
+            "median_saved_ms": 816.153,
+            "passes": true
+          },
+          "fine-room vs coarse-room": {
+            "wins": 5,
+            "median_saved_ms": 317.527,
+            "passes": true
+          },
+          "fine-small vs off": {
+            "wins": 5,
+            "median_saved_ms": 646.47,
+            "passes": true
+          },
+          "fine-small vs coarse-small": {
+            "wins": 5,
+            "median_saved_ms": 319.948,
+            "passes": true
+          }
+        },
+        "supplement": {
+          "coarse-mid vs off": {
+            "wins": 5,
+            "median_saved_ms": 458.927,
+            "passes": true
+          },
+          "fine-mid vs off": {
+            "wins": 5,
+            "median_saved_ms": 768.312,
+            "passes": true
+          },
+          "fine-mid vs coarse-mid": {
+            "wins": 5,
+            "median_saved_ms": 309.385,
+            "passes": true
+          }
+        }
+      }
+    },
+    "limits": [
+      "Different tool semantics, do not assign product-adapter gap to cache",
+      "No cold physical disk measurement or p95, sampled RSS and child counts",
+      "Synchronous single-process node lock and pre-dispatch cancellation only",
+      "Synthetic subtitle and original frame evidence, no speech or model workloads"
+    ],
+    "negative_results": [
+      "No stable cold advantage vs bypass",
+      "Coarse global invalidation failed both update gates vs bypass",
+      "64 KiB lost a frame after one intervening frame",
+      "32 KiB logical capacity did not bound physical file allocation",
+      "Phase 3 no-halo PCM differed in all eight controls",
+      "Phase 4 selective acquisition could increase starts versus shared whole media",
+      "Phase 5 post hoc 24 KiB sequential scan yielded zero hits and added 559665 logical bytes written per cache arm"
+    ],
+    "blocked": {
+      "status": "BLOCKED",
+      "reason": "No jointly locked and licensed model, vocabulary and inference environment",
+      "model_load_ms": null,
+      "rtf": null,
+      "wer": null,
+      "cer": null,
+      "speech_time_error": null,
+      "lid_calibration": null,
+      "code_switching": null
+    },
+    "unmeasured": {
+      "external_transfer": null,
+      "download_latency": null,
+      "dsh_host": null,
+      "real_user_concurrency": null,
+      "windows": null,
+      "product_cache_speedup": null
+    }
   }
 }
