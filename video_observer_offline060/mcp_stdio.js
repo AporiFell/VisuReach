@@ -39,7 +39,7 @@ const trustedInputPath = async (path) => {
 
 async function dispatch(method, params) {
   if (method === 'initialize') return { protocolVersion: params.protocolVersion ?? '2025-11-25',
-    capabilities: { tools: { listChanged: false } }, serverInfo: { name: live?'video-observer-live':'video-observer', version: live ? '0.5.0' : (config.ic01 === false ? '0.6.0' : '0.7.0-ic01') } }
+    capabilities: { tools: { listChanged: false } }, serverInfo: { name: live?'video-observer-live':'video-observer', version: live ? '0.5.0' : (config.ic01 === false ? '0.6.0' : '0.7.0-rc.4') } }
   if (method === 'ping') return {}
   if (method === 'tools/list') return { tools: [...tools.values()].map((tool) => ({ name: tool.name, description: tool.description, inputSchema: tool.parameters })) }
   if (method !== 'tools/call') return null
@@ -47,7 +47,12 @@ async function dispatch(method, params) {
   if (!tool) return { isError: true, content: [{ type: 'text', text: 'Unknown observation tool.' }] }
   try {
     const args = { ...params.arguments }
-    if (tool.name === 'video_open') args.path = await trustedInputPath(args.path)
+    if (tool.name === 'video_open') {
+      if (/^https?:\/\//i.test(String(args.path).trim())) {
+        if (config.allowDownloads !== true || !config.downloadDir) throw new Error('MCP downloads require allowDownloads and an authorized downloadDir.')
+        await trustedInputPath(config.downloadDir)
+      } else args.path = await trustedInputPath(args.path)
+    }
     const value = await tool.execute(args, exec)
     const blocks = tool.output?.render?.(args, value) ?? [{ type: 'text', text: JSON.stringify(value) }]
     return { content: blocks.map((block) => {

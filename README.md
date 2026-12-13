@@ -1,19 +1,19 @@
 # VisuReach for DeepSeek Harness (IC-01 Integrated Candidate)
 
-[![IC-01 Branch](https://img.shields.io/badge/candidate-IC--01%20(0.7.0--rc.1)-0b6e4f)](docs/ic01/INTEGRATION_MANIFEST.md)
+[![IC-01 Branch](https://img.shields.io/badge/candidate-IC--01%20(0.7.0--rc.4)-0b6e4f)](docs/ic01/INTEGRATION_MANIFEST.md)
 [![Stable 0.6.0](https://img.shields.io/badge/stable-v0.6.0-2b7a4b)](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.6.0)
 [![Research Directory](https://img.shields.io/badge/base-4b600cc-5865F2)](RESEARCH_INVENTORY.md)
 [![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
-VisuReach 是 DeepSeek Harness（DSH）与独立 MCP 客户端的离线视频观察插件。当前分支 `integration/visureach-ic01` 基于阶段 18/19 与统一能力目录基准 `4b600cc`，集成 **EvidenWeft 统一运行时**（`04ba762`）与 **PrediLoom 纯标准库需求检索核心**（`f55faec`），形成完整可安装运行的 **Integrated Candidate 01（IC-01 / `0.7.0-rc.1`）**。
+VisuReach 是 DeepSeek Harness（DSH）与独立 MCP 客户端的视频观察插件。npm 分支 0.7.0-rc.4 支持下载视频、读取字幕和本地语音转写。
 
-- `main` 分支保留既有 **v0.6.0** 稳定版本；本分支未合入主线、未发布正式 Release，待独立审计通过后再合入。
+- 主分支保留 v0.6.0，使用 npm 安装最新候选版。
 - 所有历史实验脚本、脱敏汇总、协议锁与测试夹具统一归档于 [EvidenWeft-Archive (`integration/visureach-ic01@579735f`)](https://github.com/AporiFell/EvidenWeft-Archive/tree/integration/visureach-ic01)。
 
 ## 核心能力（IC-01）
 
 1. **打开视频与全源真时钟索引**：自动构建或复用基于 `sha256`、`time_base` 与真实整数 PTS 的全源索引，区分 `catalog`、`full_source` 与未观察区间；关闭累计观看数量限制（`frameLimit: 0`）。
-2. **自主与渐进工具发现（动态披露 + 静态回退）**：在支持 Cordis `ScopedLayers` 时默认初始暴露 10 个核心自主工具，其余能力按 `observer_guide` / `capability` 树按需展开；宿主不支持动态注册时自动合法回退为 37 工具静态模式，全程零自动附图。
+2. **自主与渐进工具发现（动态披露 + 静态回退）**：在支持 Cordis `ScopedLayers` 时默认初始暴露 12 个核心自主工具，其余能力按 `observer_guide` / `capability` 树按需展开；宿主不支持动态注册时自动合法回退为 42 工具静态模式，全程零自动附图。
 3. **可选 PrediLoom 结构化需求表达（`requirement_query` / `requirement_expand`）**：支持 `yes`/`no`/`unknown`/`not_needed` 与明确排除、未知属性联合可满足性判定、保留全部兼容能力及当前视频动态权重（`unknown` / `n=0 -> None` 与理论属性分离），Agent 亦可跳过需求表直接调用工具。
 4. **多维证据检索与只读视图（`evidence_views` / `evidence_routes`）**：在不交付原图的前提下支持 `by_time`、`by_dimension`、`by_interval`、`by_space`、`common_root`、`by_endpoint`、`combined` 与关系拓扑视图。
 5. **在已有观察 A 基础上自主选择 B 与跨维再采样（`context_resample`）**：保留筛选上下文、显式回退入口，并支持基于稀疏阈值 `max_gap_s` 或原片范围的局部再采样。
@@ -42,6 +42,17 @@ ffprobe -version
 3. 安装完成后点击 **立即启用**。
 
 要使用最新候选版，请选择 npm 包名。仓库地址默认指向稳定分支。候选版需要在插件配置中将 `evidenweftPath` 指向包含 `evidenweft_runtime` 的 [EvidenWeft 目录](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491)。如需需求检索，将 `prediloomPath` 指向 [PrediLoom 目录](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726)。
+
+### 下载视频与听取对白（npm 0.7.0-rc.4）
+
+在 DSH 中试试「下载这个链接的视频，告诉我前一分钟讲了什么，并列出每段对白的时间」。已有本地文件时直接给出路径。
+
+- **下载**　在插件使用的 Python 环境运行 `python -m pip install -U yt-dlp`，或将 `ytDlpPath` 设为可执行文件的绝对路径。调用 `video_open({path: "https://…"})` 下载单个视频并打开。文件保存在 `downloadDir`（默认缓存下的 `downloads`），返回 `downloaded_path`。再次打开这个路径可避免重复下载。可设置 `subtitleLanguages` 为 `zh.*,en`，尝试嵌入平台提供的字幕。
+- **需要登录的视频**　仅下载有权访问和保存的内容。将目标网站的登录 Cookie 导出为 Netscape 格式，在本机插件配置里把 `cookiesFile` 设为该文件的绝对路径，再明确要求本次使用登录状态（`use_cookies: true`）。默认匿名。不要把 Cookie 内容发给模型或提交到仓库。遇到 B 站 HTTP 567 时请检查登录有效期、访问权限和站点限制。
+- **听对白**　`video_text_search({channel: "auto", start: 0, end: 60})` 优先读取该段第一条内嵌文本字幕，无可用字幕时转写第一条音轨。用 `asr` 强制听音频，或用 `subtitle` 只读字幕。时间单位为秒，返回原文、时间范围和来源。语音时间是估计值。
+- **本地语音识别**　确认 `ffmpeg -filters` 列出 `whisper`。下载 [whisper.cpp 多语言 GGML 模型](https://huggingface.co/ggerganov/whisper.cpp/tree/main)（如 `ggml-base.bin`），将 `whisperModel` 设为绝对路径，`whisperLanguage` 可选 `auto`、`zh` 或 `en`。保存并重载插件。音频在本机处理。只读字幕无需模型。
+
+DSH 可用 `allowDownloads: false` 禁止下载。独立 MCP 默认禁止下载，需显式设置 `allowDownloads: true`，并将 `downloadDir` 设为授权目录下已存在的文件夹。仅向可信客户端开放网络下载。
 
 ### 手动安装（v0.6.0）
 

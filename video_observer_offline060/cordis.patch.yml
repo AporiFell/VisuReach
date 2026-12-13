@@ -3,6 +3,13 @@
       name: 'dsh-visureach'
       config:
         pythonPath: ""
+        allowDownloads: true
+        ytDlpPath: ""
+        cookiesFile: ""
+        downloadDir: ""
+        subtitleLanguages: ""
+        whisperModel: ""
+        whisperLanguage: "auto"
         cacheDir: ""
         ffmpegPath: ""
         evidenweftPath: ""

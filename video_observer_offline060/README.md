@@ -19,6 +19,28 @@ Use npm for the latest candidate. The repository defaults to the stable branch. 
 A DeepSeek Harness bundle for offline observation of a local video. A session may
 switch videos. Each video has separate source evidence and task history.
 
+### 下载视频与听取对白（npm 0.7.0-rc.4）
+
+在 DSH 中试试「下载这个链接的视频，告诉我前一分钟讲了什么，并列出每段对白的时间」。已有本地文件时直接给出路径。
+
+- **下载**　在插件使用的 Python 环境运行 `python -m pip install -U yt-dlp`，或将 `ytDlpPath` 设为可执行文件的绝对路径。调用 `video_open({path: "https://…"})` 下载单个视频并打开。文件保存在 `downloadDir`（默认缓存下的 `downloads`），返回 `downloaded_path`。再次打开这个路径可避免重复下载。可设置 `subtitleLanguages` 为 `zh.*,en`，尝试嵌入平台提供的字幕。
+- **需要登录的视频**　仅下载有权访问和保存的内容。将目标网站的登录 Cookie 导出为 Netscape 格式，在本机插件配置里把 `cookiesFile` 设为该文件的绝对路径，再明确要求本次使用登录状态（`use_cookies: true`）。默认匿名。不要把 Cookie 内容发给模型或提交到仓库。遇到 B 站 HTTP 567 时请检查登录有效期、访问权限和站点限制。
+- **听对白**　`video_text_search({channel: "auto", start: 0, end: 60})` 优先读取该段第一条内嵌文本字幕，无可用字幕时转写第一条音轨。用 `asr` 强制听音频，或用 `subtitle` 只读字幕。时间单位为秒，返回原文、时间范围和来源。语音时间是估计值。
+- **本地语音识别**　确认 `ffmpeg -filters` 列出 `whisper`。下载 [whisper.cpp 多语言 GGML 模型](https://huggingface.co/ggerganov/whisper.cpp/tree/main)（如 `ggml-base.bin`），将 `whisperModel` 设为绝对路径，`whisperLanguage` 可选 `auto`、`zh` 或 `en`。保存并重载插件。音频在本机处理。只读字幕无需模型。
+
+DSH 可用 `allowDownloads: false` 禁止下载。独立 MCP 默认禁止下载，需显式设置 `allowDownloads: true`，并将 `downloadDir` 设为授权目录下已存在的文件夹。仅向可信客户端开放网络下载。
+
+### Download video and transcribe speech (npm 0.7.0-rc.4)
+
+Ask DSH to download a video link and summarize the first minute with timestamps. Local paths still work.
+
+- **Download** Install `python -m pip install -U yt-dlp` in the plugin’s Python environment or set `ytDlpPath` to an absolute executable path. Use `video_open({path: "https://…"})` for one authorized video. Reopen the returned `downloaded_path` to avoid another download. Files stay in `downloadDir` (default `downloads` under the cache). Set `subtitleLanguages` to `zh.*,en` to request embedded site subtitles.
+- **Sign-in** Export only the target site’s cookies in Netscape format. Set `cookiesFile` to the absolute local path and explicitly authorize `use_cookies: true` per download. Never paste cookies into chat or commit them. Check account access and expiry if Bilibili returns HTTP 567.
+- **Listen** Use `video_text_search({channel: "auto", start: 0, end: 60})` to read the first embedded subtitle track and fall back to local speech recognition if the interval lacks text. Choose `asr` for the first audio track or `subtitle` for subtitles only. Results include the source and timestamps in seconds. Speech timing is approximate.
+- **Local ASR** Check that `ffmpeg -filters` lists `whisper`. Set `whisperModel` to the absolute path of a [multilingual GGML model](https://huggingface.co/ggerganov/whisper.cpp/tree/main) such as `ggml-base.bin`. Set `whisperLanguage` to `auto`, `en` or `zh` and reload. Subtitles work without a model.
+
+Set `allowDownloads: false` to disable downloads in DSH. Standalone MCP requires explicit `allowDownloads: true` and an existing `downloadDir` under an authorized source root. Enable network access only for trusted clients.
+
 ## What it does
 
 One video is indexed once into a keyframe catalogue. The Agent then queries

@@ -17,6 +17,7 @@ export const inject = ['tools']
 
 export const IC01_CORE_AUTONOMOUS_TOOLS = new Set([
   'video_open',
+  'video_text_search',
   'observation_goal',
   'observation_coverage',
   'catalog_search',

@@ -430,10 +430,10 @@ export function installExtensions(ctx, config, backend) {
     })
 
   if (config.textTrack !== false) tool('video_text_search',
-    'Find embedded subtitle text or optional local ASR in the video time range. Source type is labelled separately from visual evidence.',
-    { ...range, channel: { type: 'string', enum: ['subtitle', 'asr'] }, query: text }, ['channel'], async (b, a, exec) => {
+    'Listen to dialogue in a time range. Auto tries embedded subtitles then local Whisper ASR. Set channel=asr to hear speech directly. Source type is labelled separately from visual evidence.',
+    { ...range, channel: { type: 'string', enum: ['auto', 'subtitle', 'asr'] }, query: text }, [], async (b, a, exec) => {
       const time = backend.selection(b, a.start, a.end)
-      const result = await compute(b, exec, 'text', { source: b.manifest.video_path, channel: a.channel,
+      const result = await compute(b, exec, 'text', { source: b.manifest.video_path, channel: a.channel ?? 'auto', language: config.whisperLanguage || 'auto',
         ffmpeg: backend.ffmpeg, ffprobe: backend.ffprobe, model: config.whisperModel, start: time.lo, end: time.hi })
       const items = result.items?.filter((r) => !a.query || r.text.toLowerCase().includes(a.query.toLowerCase()))
       return {

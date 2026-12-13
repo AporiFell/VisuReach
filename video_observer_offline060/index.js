@@ -11,6 +11,7 @@
  * model receives the real PNG rather than a text placeholder. The plugin imports
  * no Harness package: it only uses services available on the context.
  */
+import { downloadVideo } from './download.js'
 import { spawn } from 'node:child_process'
 import { createHash, randomUUID } from 'node:crypto'
 import { appendFile, mkdir, mkdtemp, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises'
@@ -921,15 +922,16 @@ export function apply(ctx, config = {}) {
   register({
     name: 'video_open',
     description:
-      'Bind a local video and its exact source clock. Original frame access and time navigation are available immediately. '
+      'Open a local video or download an authorized HTTP(S) video URL with yt-dlp. Use video_text_search after opening for subtitles or speech. Original frame access and time navigation are available immediately. '
       + 'Visual measurements run when requested. Use analysis=full only for explicit full analysis.',
     parameters: {
       type: 'object',
       properties: {
         path: {
           type: 'string',
-          description: 'Absolute path to a local video file that ffmpeg can decode.',
+          description: 'Local video file or authorized HTTP(S) video URL. Set use_cookies only with explicit permission.',
         },
+        use_cookies: { type: 'boolean', description: 'Use the operator-configured cookie file for this download only.' },
         analysis: { type: 'string', enum: ['source', 'full'], description: 'Default source binding, or explicit full analysis.' },
       },
       required: ['path'],
@@ -939,6 +941,7 @@ export function apply(ctx, config = {}) {
         type: 'object',
         properties: {
           video_sha256: { type: 'string' },
+          downloaded_path: { type: 'string' },
           duration_seconds: { type: 'number' },
           source_frames: { type: 'integer' },
           sampled_frames: { type: 'integer' },
@@ -955,7 +958,7 @@ export function apply(ctx, config = {}) {
       },
       render: (_args, value) => [{
         type: 'text',
-        text: `Video bound: ${value.duration_seconds}s, ${value.width}x${value.height}, `
+        text: (value.downloaded_path ? 'Downloaded: ' + value.downloaded_path + '\n' : '') + `Video bound: ${value.duration_seconds}s, ${value.width}x${value.height}, `
           + (value.visual_computation === 'uncomputed'
             ? `${value.source_frames} exact source frames available. Visual measurements are uncomputed. `
             : `${value.source_frames} source frames, ${value.catalog_frames} catalogued keyframes. `)
@@ -971,7 +974,10 @@ export function apply(ctx, config = {}) {
       if (typeof args?.path !== 'string' || args.path.trim().length === 0) {
         throw new Error('path must be a non-empty string')
       }
-      const { manifest, catalog, wave, evidence, reused } = await indexVideo(config, args.path, exec.signal, args.analysis)
+      const downloaded = /^https?:\/\//i.test(args.path.trim())
+        ? await downloadVideo(config, args, cacheRoot(config), resolvePython(config), run, exec.signal)
+        : null
+      const { manifest, catalog, wave, evidence, reused } = await indexVideo(config, downloaded ?? args.path, exec.signal, args.analysis)
       const agentId = exec.agent?.id
       const root = cacheRoot(config)
       const legacy = ledger(root, agentId)
@@ -1011,6 +1017,7 @@ export function apply(ctx, config = {}) {
         .join(' ')
       return {
         video_sha256: manifest.video_sha256,
+        ...(downloaded ? { downloaded_path: downloaded } : {}),
         duration_seconds: seconds(manifest.end - manifest.start),
         source_frames: manifest.source_frame_count,
         sampled_frames: manifest.sampled_frame_count,

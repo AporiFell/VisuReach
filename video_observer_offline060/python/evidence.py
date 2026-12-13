@@ -29,7 +29,10 @@ FEATURES = json.loads((VENDOR / "p14_scene_prototypes/protocol.json").read_text(
 
 def file_hash(path):
     with Path(path).open("rb") as handle:
-        return sha256(handle.read()).hexdigest()
+        digest = sha256()
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+        return digest.hexdigest()
 
 
 def inspect_pair(args):
@@ -165,6 +168,15 @@ def get_text_track(args):
     ffmpeg = args["ffmpeg"]
     ffprobe = args["ffprobe"]
     kind = args["channel"]
+    if kind == "auto":
+        subtitles = get_text_track(dict(args, channel="subtitle"))
+        if subtitles.get("items"):
+            return subtitles
+        speech = get_text_track(dict(args, channel="asr"))
+        speech["subtitle_status"] = subtitles["status"]
+        return speech
+    if kind not in ("subtitle", "asr"):
+        raise ValueError("Expected auto, subtitle or asr")
     selector = "s:0" if kind == "subtitle" else "a:0"
     source_info = json.loads(command([ffprobe, "-v", "error", "-select_streams", selector, "-show_entries",
                                       "stream=index,start_time,time_base,codec_name:format=start_time", "-of", "json", args["source"]]))
@@ -175,7 +187,10 @@ def get_text_track(args):
     with text_workdir() as scratch:
         target = scratch / "text.srt"
         if kind == "subtitle":
-            command([ffmpeg, "-v", "error", "-i", args["source"], "-map", "0:s:0", "-c:s", "srt", str(target)])
+            try:
+                command([ffmpeg, "-v", "error", "-i", args["source"], "-map", "0:s:0", "-c:s", "srt", str(target)])
+            except subprocess.CalledProcessError:
+                return {"status": "unsupported", "channel": kind, "reason": "Cannot decode this subtitle as text. Try ASR."}
         else:
             if not args.get("model") or not Path(args["model"]).is_file():
                 return {"status": "dependency_missing", "channel": kind, "reason": "Configure a local whisper.cpp model (GGML)."}
@@ -184,8 +199,21 @@ def get_text_track(args):
                 (scratch / "model.bin").hardlink_to(Path(args["model"]).resolve())
             except OSError:
                 shutil.copyfile(args["model"], scratch / "model.bin")
-            command([ffmpeg, "-v", "error", "-i", args["source"], "-map", "0:a:0", "-af",
-                     "whisper=model=model.bin:destination=text.srt:format=srt:queue=30:use_gpu=false", "-f", "null", "-"], cwd=scratch)
+            language = args.get("language") or "auto"
+            if not re.fullmatch(r"auto|[a-z]{2,3}", language):
+                raise ValueError("Use auto or a Whisper language code.")
+            start = max(offset, args["start"], float(stream.get("start_time", offset)))
+            duration = args["end"] - start
+            if duration <= 0:
+                return {"status": "unavailable", "channel": kind, "reason": "No audio in this range."}
+            try:
+                command([ffmpeg, "-v", "error", "-ss", str(start - offset), "-i", args["source"],
+                         "-map", "0:a:0", "-af", f"atrim=duration={duration},asetpts=PTS-STARTPTS,"
+                         f"whisper=model=model.bin:language={language}:destination=text.srt:format=srt:queue=15:use_gpu=false",
+                         "-f", "null", "-"], cwd=scratch)
+            except subprocess.CalledProcessError:
+                return {"status": "failed", "channel": kind, "reason": "Check FFmpeg whisper filter, language and GGML model."}
+            offset = start
         srt = target.read_text(encoding="utf-8-sig") if target.exists() else ""
     def second(stamp):
         hours, minutes, tail = stamp.replace(",", ".").split(":")
@@ -195,7 +223,9 @@ def get_text_track(args):
     time = r"(\d+:\d+:\d+[,.]\d+)"
     for cue in re.finditer(rf"(?m)^{time} --> {time}[^\n]*\n(.*?)(?=\n\n|\Z)", srt, re.S):
         lo, hi = second(cue.group(1)), second(cue.group(2))
-        if lo <= args["end"] and hi >= args["start"]:
+        if kind == "asr":
+            hi = min(hi, args["end"])
+        if lo < args["end"] and hi > args["start"] and hi > lo:
             blocks.append({"start_seconds": lo, "end_seconds": hi, "text": cue.group(3).strip()})
     return {"status": "completed", "channel": kind, "stream": stream, "items": blocks, "source_time_offset": offset,
             "model_sha256": file_hash(args["model"]) if kind == "asr" else None,

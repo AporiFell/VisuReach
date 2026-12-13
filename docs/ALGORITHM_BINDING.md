@@ -88,3 +88,9 @@ EvidenWeft `0.7.0rc3`，不能用 CP03 的 `0.7.0rc2` 代替。
 ## npm 0.7.0-rc.3
 
 插件基于 25dc37a，使用 ce96d08 的图标。打包时把历史实验的本机目录改为相对路径，P2_24 子树为 0b6c4e35de9697f4ea43a0424ddb371e63df29ea。运行时通过显式路径加载 EvidenWeft 323df669 和 PrediLoom 9e212088。使用 Node 24、Python 3.14 和 FFmpeg 执行 verify_ic01.mjs 通过，动态入口 11 项，静态和 MCP 各 42 项，交付 4 张原图，元数据自动附图 0 张。
+
+## 0.7.0-rc.4 媒体输入
+
+video_open 通过 download.js 将授权的单视频 URL 转换为独立下载目录中的文件，再使用既有 SHA-256 和 PTS 索引。MCP 先验证操作员授权的下载目录。video_text_search 在字幕缺失时通过 FFmpeg whisper 处理指定范围，结果按实际来源进入原有证据账本。算法绑定沿用 rc.3。
+
+解压 npm 包，使用 Node 24、Python 3.14、yt-dlp、FFmpeg 9 和多语言 GGML tiny 运行 verify_media.mjs，验证本机 HTTP 下载、Cookie 文件清理、字幕优先和英语合成语音。verify_ic01.mjs 首次检查发现旧版 MCP 版本断言，改用 package.json 后复测通过，动态 12 项、静态与 MCP 各 42 项、显式原图 4 张、自动附图 0 张。

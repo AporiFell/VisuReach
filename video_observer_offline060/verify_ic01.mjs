@@ -518,7 +518,7 @@ const mcpProc = spawnSync('node', [join(HERE, 'mcp_stdio.js'), mcpCfgPath, out],
 })
 assert.equal(mcpProc.status, 0, mcpProc.stderr)
 const mcpResponses = mcpProc.stdout.trim().split('\n').map((l) => JSON.parse(l))
-assert.equal(mcpResponses[0].result.serverInfo.version, '0.7.0-ic01')
+assert.equal(mcpResponses[0].result.serverInfo.version, JSON.parse(await readFile(join(HERE, 'package.json'), 'utf8')).version)
 assert.equal(mcpResponses[1].result.tools.length, 42)
 assert.deepEqual(mcpResponses[1].result.tools.map(tool => tool.name).sort(),
   [...staticHost.visible(staticAgent).keys()].sort(), 'MCP and static fallback must expose the same tools')
