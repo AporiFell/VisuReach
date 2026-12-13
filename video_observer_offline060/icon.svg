@@ -1,11 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Video observer">
-  <rect x="4" y="10" width="56" height="40" rx="5" fill="none" stroke="#2f6fdb" stroke-width="3"/>
-  <path d="M27 22 L43 30 L27 38 Z" fill="#2f6fdb"/>
-  <rect x="4" y="50" width="56" height="8" rx="4" fill="#9dbcff"/>
-  <g fill="#2f6fdb">
-    <rect x="9" y="52" width="7" height="4" rx="1.5"/>
-    <rect x="22" y="52" width="7" height="4" rx="1.5"/>
-    <rect x="35" y="52" width="7" height="4" rx="1.5" opacity="0.55"/>
-    <rect x="48" y="52" width="7" height="4" rx="1.5" opacity="0.25"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="VisuReach">
+  <rect width="128" height="128" rx="31" fill="#61E5CC"/>
+  <path fill="#101C2D" d="M12 72 15 24Q15 17 21 21L46 36Q64 30 82 36L107 21Q113 17 113 24L116 72C118 98 95 112 64 112S10 98 12 72Z"/>
+  <circle cx="43" cy="68" r="22" fill="#FFF1C9"/>
+  <path fill="#101C2D" d="M37 58Q37 55 40 57L55 66Q58 68 55 70L40 79Q37 81 37 78Z"/>
+  <path fill="none" stroke="#61E5CC" stroke-width="8" stroke-linecap="round" d="M76 71Q89 57 103 71"/>
+  <path fill="#FF633F" d="M58 90Q56 87 60 87H70Q74 87 72 90L67 95Q65 97 63 95Z"/>
 </svg>
