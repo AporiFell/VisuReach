@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "project": "MIE-01",
-  "phase": 3,
-  "status": "phase_03_engineering_complete_waiting_for_coordination",
+  "phase": 4,
+  "status": "phase_04_offline_study_complete_waiting_for_coordination",
   "phase_02_started": true,
-  "checked_at_utc": "2026-12-13T13:51:38+00:00",
+  "checked_at_utc": "2026-12-13T14:53:14+00:00",
   "repository": "https://github.com/AporiFell/dsh-visureach",
   "branch": "research/mie-01-media-intelligence",
   "base_main": "b961c696e121abcf7bd72f7f55fea20b4922d655",
@@ -22,20 +22,31 @@
     "research/mie-01/phase-03/replay.py",
     "research/mie-01/phase-03/summarize.py",
     "research/mie-01/phase-03/worker-receipts.json",
-    "research/mie-01/phase-03/worker.py"
+    "research/mie-01/phase-03/worker.py",
+    "docs/research/mie-01/PHASE-04-RFC.md",
+    "docs/research/mie-01/PHASE-04-REPORT.md",
+    "research/mie-01/phase-04/PLAN.md",
+    "research/mie-01/phase-04/README.md",
+    "research/mie-01/phase-04/lifecycle.json",
+    "research/mie-01/phase-04/lifecycle.py",
+    "research/mie-01/phase-04/planner.py",
+    "research/mie-01/phase-04/store.py",
+    "research/mie-01/phase-04/study.py",
+    "research/mie-01/phase-04/trace.json",
+    "research/mie-01/phase-04/verify.py"
   ],
   "audit_sha256": "cb07e87c1931273e23ae904c649f556c5f3717964ffe5b39e902c85ccfef4188",
   "scope": {
-    "mode": "isolated_synthetic_pcm_and_mock_worker_only",
-    "writes": "research documents only",
+    "mode": "phase_04_offline_synthetic_acquisition_only",
+    "writes": "research scripts, synthetic receipts, RFC, report and research state only",
     "media_downloads": 0,
     "inference_runs": 0,
     "paid_api_calls": 0,
     "tests_run": [
-      "sample/PTS equivalence",
-      "cache receipt verification",
-      "worker control assertions",
-      "independent replay"
+      "four acquisition arms and single-joint counterexample",
+      "11 planning / 6 query states / 5 clock relations",
+      "13 lifecycle cases",
+      "two byte-identical reruns and independent receipt accounting"
     ],
     "credentials_accessed": false,
     "formal_benchmarks_started": [],
@@ -262,21 +273,19 @@
     "没有 rc.5 分段性能分布"
   ],
   "next_phase": {
-    "phase": 4,
+    "phase": 5,
     "authorized": false,
-    "status": "not_started_waiting_for_coordination",
-    "blockers": [
-      "Full-System Evolution schema, resource ownership, cancellation and policy coordination",
-      "No approved locked models, natural mixed-language corpus or product runtime measurements",
-      "Non-integer resampling, compressed sources, Windows and host lifecycle not validated"
+    "status": "not_started",
+    "key_constraints_only": [
+      "session or approved authority partition and policy generation",
+      "parent revision, representation digest, stream and verified clocks",
+      "covered intervals, dependency context, format and transform version",
+      "job generation, per-subscriber tickets, revalidation and revocation",
+      "downstream decoder, resampling phase, context and model versions"
     ],
-    "restrictions": [
-      "No production integration",
-      "No dependency changes",
-      "No model or media acquisition",
-      "No formal benchmarks",
-      "No paid APIs",
-      "No merge or release"
+    "blockers": [
+      "Await separate instruction",
+      "Coordinate Full-System Evolution before production implementation or interface integration"
     ]
   },
   "phase_03_started": true,
@@ -373,7 +382,7 @@
       "Agree on multitrack roots, unknown guards, real ASR refs and query supplement policy before integration"
     ]
   },
-  "phase_04_started": false,
+  "phase_04_started": true,
   "phase_03": {
     "checked_at_utc": "2026-12-13T14:15:13+00:00",
     "phase_02_commit": "02dc458a18dd89219af0d940a331e0995420b8cd",
@@ -510,5 +519,207 @@
       "host_delivery_ms": null
     },
     "decision": "Conditional engineering signal for overlapping windows only. Keep fixed multilingual baseline. No production or routing adoption."
+  },
+  "phase_05_started": false,
+  "phase_04": {
+    "status": "offline_only_no_production_approval",
+    "checked_at_utc": "2026-12-13T14:53:14+00:00",
+    "phase_03_commit": "04905ad7edf407b2c64b1f171c691affbf127de6",
+    "phase_03_digests_verified": 10,
+    "research_commit": "cf485bef4aa3dda94aaa70162837e0619c9f857c",
+    "reproduction": "https://github.com/AporiFell/dsh-visureach/blob/cf485bef4aa3dda94aaa70162837e0619c9f857c/research/mie-01/phase-04/README.md",
+    "sha256": {
+      "docs/research/mie-01/PHASE-04-RFC.md": "c9373cdb2283ca28102235d7f67e5b7ac7a5df45bdd17a69e22c6ae04e825b66",
+      "docs/research/mie-01/PHASE-04-REPORT.md": "2e1913156b023c7a9daf76744a80632d03cd03ba0c532c0a0d53b9f1533ed109",
+      "research/mie-01/phase-04/PLAN.md": "8fa8f3572dfe087e39031f640c8c8199ba41b31a8a0c4f54004f3f521a755aa8",
+      "research/mie-01/phase-04/README.md": "7f9a2409d8f203e0bcdbf6c8132be184af9a4edd7434797061ee71e728ab7c8c",
+      "research/mie-01/phase-04/lifecycle.json": "91a6fa751544498f83a3cce284d6aca2231ac17d1f8bca880e73617b1faaef6c",
+      "research/mie-01/phase-04/lifecycle.py": "2eaacd6b8aee3d3e1ef89223f6988a5d7b57baa23fc504358d6d8dd1d549a930",
+      "research/mie-01/phase-04/planner.py": "368e24c2dfae4b8df48451da60d636628050ba968fd95221adeca288683f3774",
+      "research/mie-01/phase-04/store.py": "f3b9fce8cfdc802cb13c96cca9fcf24a344ba440aa29258502b9be383f783542",
+      "research/mie-01/phase-04/study.py": "f1b9eecd23f419b5852b2184a5be05bed22f5ada1dfec1dd7fd33f7732587e94",
+      "research/mie-01/phase-04/trace.json": "16bfb02ab7f97364ec1b41532e640c29de314fabe93a5bfb7614369f2312f1a9",
+      "research/mie-01/phase-04/verify.py": "8ae3d3573b6ec9626e52562b0f612771e948768461ba0813db4bfc72e6383f70"
+    },
+    "python": "3.12.14",
+    "platform": "Linux",
+    "evidence_contracts_read": {
+      "product": "7468673ef2918035da267b49dafb1f1861ada493:docs/research/visureach-system-evolution/phase-2/handoff.md",
+      "EvidenWeft": "9ee5cbd27ae686872eb65fb6af805c694d465053:docs/research/visureach-system-evolution/phase-2/rfc.md"
+    },
+    "source_sha256": "d3f11bf2a44f4830cc01daac65d2a49485d85186f47ca435d7db02a9e044857d",
+    "catalog_bytes_excluded": 1169,
+    "primary_endpoint": "Logical delivery bytes and task starts strictly below whole-per-request with equal proof sets.",
+    "main_trace": {
+      "select": {
+        "bytes": 236165,
+        "committed_bytes": 236165,
+        "hits": 0,
+        "merged": 0,
+        "peak_reserved": 236165,
+        "peak_stage": 196726,
+        "retries": 0,
+        "started": 10,
+        "transfers": 10,
+        "tickets": 10,
+        "records": 10
+      },
+      "select_shared": {
+        "bytes": 91458,
+        "committed_bytes": 91458,
+        "hits": 1,
+        "merged": 4,
+        "peak_reserved": 91458,
+        "peak_stage": 65654,
+        "retries": 0,
+        "started": 5,
+        "transfers": 5,
+        "tickets": 10,
+        "records": 10
+      },
+      "whole": {
+        "bytes": 822699,
+        "committed_bytes": 822699,
+        "hits": 0,
+        "merged": 0,
+        "peak_reserved": 822699,
+        "peak_stage": 541971,
+        "retries": 0,
+        "started": 9,
+        "transfers": 9,
+        "tickets": 9,
+        "records": 10
+      },
+      "whole_shared": {
+        "bytes": 182822,
+        "committed_bytes": 182822,
+        "hits": 1,
+        "merged": 6,
+        "peak_reserved": 182822,
+        "peak_stage": 91411,
+        "retries": 0,
+        "started": 2,
+        "transfers": 2,
+        "tickets": 9,
+        "records": 10
+      }
+    },
+    "primary_comparison_passed": true,
+    "proof_set_sha256": "95ef3bf0c1f0e69be6afcea17857f19fb149c0b4ce60f360debd680bcd07570d",
+    "single_joint": {
+      "select": {
+        "bytes": 78059,
+        "committed_bytes": 78059,
+        "hits": 0,
+        "merged": 0,
+        "peak_reserved": 78059,
+        "peak_stage": 65654,
+        "retries": 0,
+        "started": 2,
+        "transfers": 2,
+        "tickets": 2,
+        "records": 2
+      },
+      "select_shared": {
+        "bytes": 78059,
+        "committed_bytes": 78059,
+        "hits": 0,
+        "merged": 0,
+        "peak_reserved": 78059,
+        "peak_stage": 65654,
+        "retries": 0,
+        "started": 2,
+        "transfers": 2,
+        "tickets": 2,
+        "records": 2
+      },
+      "whole": {
+        "bytes": 91411,
+        "committed_bytes": 91411,
+        "hits": 0,
+        "merged": 0,
+        "peak_reserved": 91411,
+        "peak_stage": 91411,
+        "retries": 0,
+        "started": 1,
+        "transfers": 1,
+        "tickets": 1,
+        "records": 2
+      },
+      "whole_shared": {
+        "bytes": 91411,
+        "committed_bytes": 91411,
+        "hits": 0,
+        "merged": 0,
+        "peak_reserved": 91411,
+        "peak_stage": 91411,
+        "retries": 0,
+        "started": 1,
+        "transfers": 1,
+        "tickets": 1,
+        "records": 2
+      }
+    },
+    "lifecycle_cases_passed": [
+      "approved_full",
+      "atomic",
+      "capacity",
+      "integrity",
+      "isolation",
+      "last_cancel",
+      "lost_prefix",
+      "new_revision",
+      "one_cancel",
+      "resume",
+      "retry_limit",
+      "single_flight",
+      "timeout"
+    ],
+    "controlled_failures": {
+      "new_revision": [
+        "source_changed"
+      ],
+      "lost_prefix": [
+        "prefix_failed"
+      ],
+      "integrity": [
+        "integrity_failed"
+      ],
+      "last_cancel": [
+        "cancelled",
+        "cancelled"
+      ],
+      "timeout": [
+        "timeout"
+      ],
+      "retry_limit": [
+        "retry_exhausted"
+      ],
+      "capacity": [
+        "cancelled",
+        "capacity",
+        "ready",
+        "capacity"
+      ]
+    },
+    "limitations": [
+      "Whole container sharing took fewer starts than selective sharing",
+      "Synthetic byte records and known manifest only",
+      "Cooperative scheduler and single-process locking",
+      "No real transport, credential, media, host or model tests"
+    ],
+    "unmeasured": {
+      "network_bytes": null,
+      "download_speedup": null,
+      "real_clock_mapping": null,
+      "host_latency": null,
+      "asr_speedup": null
+    },
+    "coordination_needed": [
+      "Origin proofs for independent representations and unknown guards",
+      "Resource ownership, quotas and cross-process leases",
+      "Cancellation generation and revocation after publication",
+      "Schema ownership, explicit scope expansion and agent choices"
+    ]
   }
 }
