@@ -157,7 +157,7 @@ def measure(root,python,host,n,arm,result):
     cache = host/'cache'
     cache.mkdir()
     base = arm.split('-')[0]
-    cap = 32768 if 'small' in arm else 2097152 if 'room' in arm else 0
+    cap = 32768 if 'small' in arm else 65536 if 'mid' in arm else 2097152 if 'room' in arm else 0
     if arm=='npm':
         cfg = host/'config.json'
         cfg.write_text(json.dumps(dict(pythonPath=str(python),ffmpegPath='/usr/bin/ffmpeg',
@@ -231,7 +231,8 @@ def controls(root):
 def main():
     if not __debug__:
         raise RuntimeError('Assertions required')
-    archive,ew,python=map(lambda s:Path(s).absolute(),sys.argv[1:])
+    extra = sys.argv[1:2]==['--mid']
+    archive,ew,python=map(lambda s:Path(s).absolute(),sys.argv[2 if extra else 1:])
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp)/'inputs'
         assert build(root,archive,ew)==LOCK
@@ -239,6 +240,9 @@ def main():
         for n in range(5):
             order=NAMES[n:]+NAMES[:n]
             order.insert(n,'npm')
+            if extra:
+                names=['off','coarse-mid','fine-mid']
+                order=names[n%3:]+names[:n%3]
             for arm in order:
                 result={}
                 with tempfile.TemporaryDirectory() as work:

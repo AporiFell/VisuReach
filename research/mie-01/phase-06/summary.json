@@ -1,0 +1,935 @@
+{
+  "primary": {
+    "n": 5,
+    "failures": [],
+    "delivered": 220,
+    "product_png": {
+      "A": "d1f7858ad962f9c9bb4e8194434b553b2c0a191ac351a6f76ae7ff1d8a036970",
+      "B": "c84f16ca0b36cb5ab6262ba776501d75945f3be4062f68205b026e292e9e7f03"
+    },
+    "stats": {
+      "coarse-room": {
+        "cpu_us": 741583,
+        "rss_peak_B": 48230400,
+        "disk_B": 211861,
+        "allocated_B": 258048,
+        "inblock": 0,
+        "oublock": 504,
+        "read_chars": 9751225,
+        "write_chars": 973046,
+        "read_bytes": 0,
+        "write_bytes": 258048,
+        "sampled_ffmpeg": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "sampled_ffprobe": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 19,
+        "misses": 13,
+        "D": 3,
+        "S": 3,
+        "U": 3,
+        "K": 4,
+        "selected_frames": 5,
+        "written": 211861,
+        "read": 229859,
+        "evicted": 0,
+        "sync_ns": 13582626,
+        "wait_ns": 26798,
+        "median_ms": {
+          "cold": 280.387,
+          "cold_first": 181.249,
+          "hot": 27.793,
+          "hot_first": 0.878,
+          "other": 99.529,
+          "other_first": 0.665,
+          "return": 26.689,
+          "return_first": 0.775,
+          "parser": 238.354,
+          "parser_first": 133.853,
+          "context": 238.762,
+          "context_first": 129.609,
+          "sequence": 913.192,
+          "pair": 56.691
+        }
+      },
+      "coarse-small": {
+        "cpu_us": 1051415,
+        "rss_peak_B": 48685056,
+        "disk_B": 26997,
+        "allocated_B": 61440,
+        "inblock": 0,
+        "oublock": 120,
+        "read_chars": 11479443,
+        "write_chars": 1064723,
+        "read_bytes": 0,
+        "write_bytes": 61440,
+        "sampled_ffmpeg": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "sampled_ffprobe": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 15,
+        "misses": 17,
+        "D": 3,
+        "S": 3,
+        "U": 3,
+        "K": 8,
+        "selected_frames": 11,
+        "written": 26997,
+        "read": 44995,
+        "evicted": 0,
+        "sync_ns": 9377094,
+        "wait_ns": 79968451,
+        "median_ms": {
+          "cold": 283.644,
+          "cold_first": 175.786,
+          "hot": 103.199,
+          "hot_first": 0.902,
+          "other": 101.259,
+          "other_first": 0.766,
+          "return": 104.111,
+          "return_first": 1.069,
+          "parser": 250.034,
+          "parser_first": 140.642,
+          "context": 233.825,
+          "context_first": 133.735,
+          "sequence": 1074.766,
+          "pair": 207.06
+        }
+      },
+      "fine-room": {
+        "cpu_us": 415438,
+        "rss_peak_B": 48046080,
+        "disk_B": 147824,
+        "allocated_B": 172032,
+        "inblock": 0,
+        "oublock": 336,
+        "read_chars": 7706326,
+        "write_chars": 845807,
+        "read_bytes": 0,
+        "write_bytes": 172032,
+        "sampled_ffmpeg": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "sampled_ffprobe": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 25,
+        "misses": 7,
+        "D": 1,
+        "S": 1,
+        "U": 2,
+        "K": 3,
+        "selected_frames": 4,
+        "written": 147824,
+        "read": 293896,
+        "evicted": 0,
+        "sync_ns": 7281459,
+        "wait_ns": 1150919,
+        "median_ms": {
+          "cold": 275.307,
+          "cold_first": 179.994,
+          "hot": 25.717,
+          "hot_first": 0.708,
+          "other": 108.064,
+          "other_first": 0.688,
+          "return": 27.073,
+          "return_first": 0.738,
+          "parser": 27.845,
+          "parser_first": 2.194,
+          "context": 105.017,
+          "context_first": 0.658,
+          "sequence": 590.633,
+          "pair": 56.901
+        }
+      },
+      "fine-small": {
+        "cpu_us": 766447,
+        "rss_peak_B": 48758784,
+        "disk_B": 9176,
+        "allocated_B": 24576,
+        "inblock": 0,
+        "oublock": 48,
+        "read_chars": 9843556,
+        "write_chars": 1029753,
+        "read_bytes": 0,
+        "write_bytes": 24576,
+        "sampled_ffmpeg": [
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "sampled_ffprobe": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 20,
+        "misses": 12,
+        "D": 1,
+        "S": 1,
+        "U": 2,
+        "K": 8,
+        "selected_frames": 11,
+        "written": 9176,
+        "read": 62816,
+        "evicted": 0,
+        "sync_ns": 4273056,
+        "wait_ns": 77992457,
+        "median_ms": {
+          "cold": 274.357,
+          "cold_first": 174.438,
+          "hot": 96.855,
+          "hot_first": 0.697,
+          "other": 99.641,
+          "other_first": 0.643,
+          "return": 102.255,
+          "return_first": 0.812,
+          "parser": 103.95,
+          "parser_first": 1.703,
+          "context": 95.032,
+          "context_first": 0.68,
+          "sequence": 774.74,
+          "pair": 200.235
+        }
+      },
+      "npm": {
+        "cpu_us": 2219509,
+        "rss_peak_B": 121311232,
+        "disk_B": 133259,
+        "allocated_B": 163840,
+        "inblock": 0,
+        "oublock": 880,
+        "read_chars": 41557917,
+        "write_chars": 450759,
+        "read_bytes": 0,
+        "write_bytes": 450560,
+        "sampled_ffmpeg": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "sampled_ffprobe": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "sampled_python": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "median_ms": {
+          "cold": 1235.237,
+          "cold_first": 1121.448,
+          "hot": 348.313,
+          "hot_first": 312.718,
+          "other": 428.411,
+          "other_first": 302.885,
+          "return": 348.678,
+          "return_first": 312.704,
+          "sequence": 2396.899
+        }
+      },
+      "off": {
+        "cpu_us": 1633460,
+        "rss_peak_B": 48676864,
+        "disk_B": 0,
+        "allocated_B": 0,
+        "inblock": 0,
+        "oublock": 0,
+        "read_chars": 15568706,
+        "write_chars": 1080145,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "sampled_ffmpeg": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "sampled_ffprobe": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 0,
+        "misses": 32,
+        "D": 8,
+        "S": 8,
+        "U": 8,
+        "K": 8,
+        "selected_frames": 11,
+        "written": 0,
+        "read": 0,
+        "evicted": 0,
+        "sync_ns": 0,
+        "wait_ns": 332161294,
+        "median_ms": {
+          "cold": 276.545,
+          "cold_first": 178.891,
+          "hot": 225.935,
+          "hot_first": 123.569,
+          "other": 231.425,
+          "other_first": 124.929,
+          "return": 228.638,
+          "return_first": 123.994,
+          "parser": 225.219,
+          "parser_first": 127.956,
+          "context": 219.796,
+          "context_first": 123.715,
+          "sequence": 1411.818,
+          "pair": 456.337
+        }
+      }
+    },
+    "paired": {
+      "coarse-room vs off": {
+        "cold": {
+          "wins": 2,
+          "median_saved_ms": -3.842,
+          "passes": false
+        },
+        "hot": {
+          "wins": 5,
+          "median_saved_ms": 198.442,
+          "passes": true
+        },
+        "other": {
+          "wins": 5,
+          "median_saved_ms": 128.158,
+          "passes": true
+        },
+        "return": {
+          "wins": 5,
+          "median_saved_ms": 202.241,
+          "passes": true
+        },
+        "parser": {
+          "wins": 1,
+          "median_saved_ms": -5.184,
+          "passes": false
+        },
+        "context": {
+          "wins": 0,
+          "median_saved_ms": -18.078,
+          "passes": false
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 494.303,
+          "passes": true
+        },
+        "pair": {
+          "wins": 5,
+          "median_saved_ms": 399.927,
+          "passes": true
+        }
+      },
+      "coarse-small vs off": {
+        "cold": {
+          "wins": 2,
+          "median_saved_ms": -8.216,
+          "passes": false
+        },
+        "hot": {
+          "wins": 5,
+          "median_saved_ms": 113.137,
+          "passes": true
+        },
+        "other": {
+          "wins": 5,
+          "median_saved_ms": 131.111,
+          "passes": true
+        },
+        "return": {
+          "wins": 5,
+          "median_saved_ms": 124.528,
+          "passes": true
+        },
+        "parser": {
+          "wins": 1,
+          "median_saved_ms": -11.596,
+          "passes": false
+        },
+        "context": {
+          "wins": 0,
+          "median_saved_ms": -12.669,
+          "passes": false
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 353.379,
+          "passes": true
+        },
+        "pair": {
+          "wins": 5,
+          "median_saved_ms": 249.277,
+          "passes": true
+        }
+      },
+      "fine-room vs off": {
+        "cold": {
+          "wins": 2,
+          "median_saved_ms": -1.04,
+          "passes": false
+        },
+        "hot": {
+          "wins": 5,
+          "median_saved_ms": 199.749,
+          "passes": true
+        },
+        "other": {
+          "wins": 5,
+          "median_saved_ms": 117.3,
+          "passes": true
+        },
+        "return": {
+          "wins": 5,
+          "median_saved_ms": 200.456,
+          "passes": true
+        },
+        "parser": {
+          "wins": 5,
+          "median_saved_ms": 197.28,
+          "passes": true
+        },
+        "context": {
+          "wins": 5,
+          "median_saved_ms": 114.779,
+          "passes": true
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 816.153,
+          "passes": true
+        },
+        "pair": {
+          "wins": 5,
+          "median_saved_ms": 390.478,
+          "passes": true
+        }
+      },
+      "fine-room vs coarse-room": {
+        "cold": {
+          "wins": 4,
+          "median_saved_ms": 7.157,
+          "passes": true
+        },
+        "hot": {
+          "wins": 3,
+          "median_saved_ms": 2.076,
+          "passes": false
+        },
+        "other": {
+          "wins": 1,
+          "median_saved_ms": -15.451,
+          "passes": false
+        },
+        "return": {
+          "wins": 2,
+          "median_saved_ms": -0.06,
+          "passes": false
+        },
+        "parser": {
+          "wins": 5,
+          "median_saved_ms": 209.416,
+          "passes": true
+        },
+        "context": {
+          "wins": 5,
+          "median_saved_ms": 123.864,
+          "passes": true
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 317.527,
+          "passes": true
+        },
+        "pair": {
+          "wins": 2,
+          "median_saved_ms": -1.287,
+          "passes": false
+        }
+      },
+      "fine-small vs off": {
+        "cold": {
+          "wins": 2,
+          "median_saved_ms": -3.301,
+          "passes": false
+        },
+        "hot": {
+          "wins": 5,
+          "median_saved_ms": 122.47,
+          "passes": true
+        },
+        "other": {
+          "wins": 5,
+          "median_saved_ms": 132.47,
+          "passes": true
+        },
+        "return": {
+          "wins": 5,
+          "median_saved_ms": 127.926,
+          "passes": true
+        },
+        "parser": {
+          "wins": 5,
+          "median_saved_ms": 120.328,
+          "passes": true
+        },
+        "context": {
+          "wins": 5,
+          "median_saved_ms": 124.764,
+          "passes": true
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 646.47,
+          "passes": true
+        },
+        "pair": {
+          "wins": 5,
+          "median_saved_ms": 252.061,
+          "passes": true
+        }
+      },
+      "fine-small vs coarse-small": {
+        "cold": {
+          "wins": 4,
+          "median_saved_ms": 4.915,
+          "passes": true
+        },
+        "hot": {
+          "wins": 4,
+          "median_saved_ms": 6.314,
+          "passes": true
+        },
+        "other": {
+          "wins": 3,
+          "median_saved_ms": 1.481,
+          "passes": false
+        },
+        "return": {
+          "wins": 3,
+          "median_saved_ms": 2.41,
+          "passes": false
+        },
+        "parser": {
+          "wins": 5,
+          "median_saved_ms": 142.94,
+          "passes": true
+        },
+        "context": {
+          "wins": 5,
+          "median_saved_ms": 136.847,
+          "passes": true
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 319.948,
+          "passes": true
+        },
+        "pair": {
+          "wins": 4,
+          "median_saved_ms": 7.97,
+          "passes": true
+        }
+      }
+    }
+  },
+  "supplement": {
+    "n": 5,
+    "failures": [],
+    "delivered": 120,
+    "product_png": {},
+    "stats": {
+      "coarse-mid": {
+        "cpu_us": 789619,
+        "rss_peak_B": 48041984,
+        "disk_B": 55215,
+        "allocated_B": 69632,
+        "inblock": 0,
+        "oublock": 600,
+        "read_chars": 10160283,
+        "write_chars": 1065356,
+        "read_bytes": 0,
+        "write_bytes": 307200,
+        "sampled_ffmpeg": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sampled_ffprobe": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 18,
+        "misses": 14,
+        "D": 3,
+        "S": 3,
+        "U": 3,
+        "K": 5,
+        "selected_frames": 6,
+        "written": 258077,
+        "read": 183643,
+        "evicted": 202862,
+        "sync_ns": 14444489,
+        "wait_ns": 1190255,
+        "median_ms": {
+          "cold": 302.564,
+          "cold_first": 186.056,
+          "hot": 28.164,
+          "hot_first": 0.965,
+          "other": 101.486,
+          "other_first": 0.616,
+          "return": 100.355,
+          "return_first": 0.645,
+          "parser": 221.275,
+          "parser_first": 125.589,
+          "context": 225.575,
+          "context_first": 128.296,
+          "sequence": 969.022,
+          "pair": 57.728
+        }
+      },
+      "fine-mid": {
+        "cpu_us": 488301,
+        "rss_peak_B": 48103424,
+        "disk_B": 55215,
+        "allocated_B": 69632,
+        "inblock": 0,
+        "oublock": 432,
+        "read_chars": 8115366,
+        "write_chars": 938085,
+        "read_bytes": 0,
+        "write_bytes": 221184,
+        "sampled_ffmpeg": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "sampled_ffprobe": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 24,
+        "misses": 8,
+        "D": 1,
+        "S": 1,
+        "U": 2,
+        "K": 4,
+        "selected_frames": 5,
+        "written": 194040,
+        "read": 247680,
+        "evicted": 138825,
+        "sync_ns": 9745251,
+        "wait_ns": 179626,
+        "median_ms": {
+          "cold": 284.62,
+          "cold_first": 189.876,
+          "hot": 27.714,
+          "hot_first": 0.66,
+          "other": 103.548,
+          "other_first": 0.649,
+          "return": 102.934,
+          "return_first": 0.653,
+          "parser": 29.171,
+          "parser_first": 1.889,
+          "context": 101.045,
+          "context_first": 0.651,
+          "sequence": 651.61,
+          "pair": 57.893
+        }
+      },
+      "off": {
+        "cpu_us": 1617031,
+        "rss_peak_B": 48730112,
+        "disk_B": 0,
+        "allocated_B": 0,
+        "inblock": 0,
+        "oublock": 0,
+        "read_chars": 15568808,
+        "write_chars": 1080155,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "sampled_ffmpeg": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "sampled_ffprobe": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sampled_python": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hits": 0,
+        "misses": 32,
+        "D": 8,
+        "S": 8,
+        "U": 8,
+        "K": 8,
+        "selected_frames": 11,
+        "written": 0,
+        "read": 0,
+        "evicted": 0,
+        "sync_ns": 0,
+        "wait_ns": 324116968,
+        "median_ms": {
+          "cold": 295.561,
+          "cold_first": 173.476,
+          "hot": 227.941,
+          "hot_first": 131.941,
+          "other": 231.773,
+          "other_first": 129.011,
+          "return": 222.549,
+          "return_first": 126.397,
+          "parser": 218.904,
+          "parser_first": 127.411,
+          "context": 222.908,
+          "context_first": 130.637,
+          "sequence": 1419.338,
+          "pair": 448.759
+        }
+      }
+    },
+    "paired": {
+      "coarse-mid vs off": {
+        "cold": {
+          "wins": 2,
+          "median_saved_ms": -1.887,
+          "passes": false
+        },
+        "hot": {
+          "wins": 5,
+          "median_saved_ms": 199.777,
+          "passes": true
+        },
+        "other": {
+          "wins": 5,
+          "median_saved_ms": 124.227,
+          "passes": true
+        },
+        "return": {
+          "wins": 5,
+          "median_saved_ms": 122.194,
+          "passes": true
+        },
+        "parser": {
+          "wins": 1,
+          "median_saved_ms": -0.744,
+          "passes": false
+        },
+        "context": {
+          "wins": 2,
+          "median_saved_ms": -3.499,
+          "passes": false
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 458.927,
+          "passes": true
+        },
+        "pair": {
+          "wins": 5,
+          "median_saved_ms": 391.624,
+          "passes": true
+        }
+      },
+      "fine-mid vs off": {
+        "cold": {
+          "wins": 3,
+          "median_saved_ms": 20.126,
+          "passes": false
+        },
+        "hot": {
+          "wins": 5,
+          "median_saved_ms": 201.201,
+          "passes": true
+        },
+        "other": {
+          "wins": 5,
+          "median_saved_ms": 125.088,
+          "passes": true
+        },
+        "return": {
+          "wins": 5,
+          "median_saved_ms": 121.434,
+          "passes": true
+        },
+        "parser": {
+          "wins": 5,
+          "median_saved_ms": 186.811,
+          "passes": true
+        },
+        "context": {
+          "wins": 5,
+          "median_saved_ms": 123.507,
+          "passes": true
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 768.312,
+          "passes": true
+        },
+        "pair": {
+          "wins": 5,
+          "median_saved_ms": 395.427,
+          "passes": true
+        }
+      },
+      "fine-mid vs coarse-mid": {
+        "cold": {
+          "wins": 3,
+          "median_saved_ms": 19.389,
+          "passes": false
+        },
+        "hot": {
+          "wins": 3,
+          "median_saved_ms": 1.424,
+          "passes": false
+        },
+        "other": {
+          "wins": 3,
+          "median_saved_ms": 1.288,
+          "passes": false
+        },
+        "return": {
+          "wins": 2,
+          "median_saved_ms": -0.557,
+          "passes": false
+        },
+        "parser": {
+          "wins": 5,
+          "median_saved_ms": 192.781,
+          "passes": true
+        },
+        "context": {
+          "wins": 5,
+          "median_saved_ms": 126.371,
+          "passes": true
+        },
+        "sequence": {
+          "wins": 5,
+          "median_saved_ms": 309.385,
+          "passes": true
+        },
+        "pair": {
+          "wins": 3,
+          "median_saved_ms": 3.744,
+          "passes": false
+        }
+      }
+    }
+  }
+}

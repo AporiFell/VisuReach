@@ -1,0 +1,10 @@
+{
+  "scope": "untimed, own fixture, npm rc.5 archive",
+  "attempts": [
+    {"initialize":"0.7.0-rc.5","tools":42,"video_open":"failed","reason":"ic01_bridge runtime identity requires p1, missing from runtime-only export","correction":"export all four Python package trees at the same pinned commit"},
+    {"video_open":"ok","subtitle":"ALPHA","delivery_request":"failed","reason":"observation_goal required","correction":"record goal after video_open"},
+    {"video_open":"ok","observation_goal":"ok","subtitle":"ALPHA","delivery_request":"PNG 160x96","evidence_reference":["track_metadata","subtitle","original"]}
+  ],
+  "excluded_from_timing":true,
+  "archive_mutated":false
+}

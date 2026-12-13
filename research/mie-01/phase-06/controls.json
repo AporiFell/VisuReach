@@ -1,0 +1,35 @@
+{
+  "no_authorized_roots_exit": 1,
+  "goal_required_no_image": true,
+  "non_frame_5600_no_image": true,
+  "non_frame_isError": true,
+  "valid_subtitle_no_match": {
+    "total": 0,
+    "channel": "subtitle",
+    "available": "ALPHA"
+  },
+  "off": {
+    "no_delivery": [
+      "denied",
+      "cancelled",
+      "unknown"
+    ],
+    "new_epoch_cold": true
+  },
+  "coarse": {
+    "no_delivery": [
+      "denied",
+      "cancelled",
+      "unknown"
+    ],
+    "new_epoch_cold": true
+  },
+  "fine": {
+    "no_delivery": [
+      "denied",
+      "cancelled",
+      "unknown"
+    ],
+    "new_epoch_cold": true
+  }
+}
