@@ -71,6 +71,16 @@ ffmpeg -version
 ffprobe -version
 ```
 
+### Install via npm or GitHub
+
+1. Open DSH and go to **Plugins → Add plugin**.
+2. Enter the npm package name `dsh-visureach` or the repository URL <https://github.com/AporiFell/dsh-visureach>, then click **Install**.
+3. Once installation finishes, click **Enable now**.
+
+Use npm for the latest candidate. The repository defaults to the stable branch. For the candidate, set `evidenweftPath` to the [EvidenWeft directory](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) containing `evidenweft_runtime`. For optional requirement retrieval, set `prediloomPath` to the [PrediLoom directory](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726).
+
+### Manual installation (v0.6.0)
+
 1. Download `local-dsh-video-observer-0.6.0.tgz` from [v0.6.0 Releases](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.6.0). Extract it; the `package/` directory is the plugin root.
 2. In DSH, select **Plugins → Add plugin**, or use the host's `plugin_manager` with `install_bundle`. For manual configuration, see the [Cordis template](video_observer_offline060/cordis.patch.yml).
 3. If needed, set `pythonPath` and `ffmpegPath` in the plugin configuration, then reload it.

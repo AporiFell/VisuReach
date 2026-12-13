@@ -1,0 +1,41 @@
+{
+  "name": "@local/dsh-video-observer",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Video observation tools: keyframe catalogue, change hints, native-resolution frame delivery and source-video resampling for an image-capable Agent.",
+  "exports": {
+    ".": "./video_observer_offline060/index.js",
+    "./locale/*.json": "./video_observer_offline060/locale/*.json",
+    "./icon": "./video_observer_offline060/icon.svg"
+  },
+  "files": [
+    "video_observer_offline060/index.js",
+    "video_observer_offline060/integration.js",
+    "video_observer_offline060/journal.js",
+    "video_observer_offline060/proof.js",
+    "video_observer_offline060/process_lock.js",
+    "video_observer_offline060/observation_tools.js",
+    "video_observer_offline060/navigation_links.js",
+    "video_observer_offline060/guide.js",
+    "video_observer_offline060/live_plugin.js",
+    "video_observer_offline060/viewer.js",
+    "video_observer_offline060/mcp_stdio.js",
+    "video_observer_offline060/stream_contract.schema.json",
+    "video_observer_offline060/cordis.patch.yml",
+    "video_observer_offline060/README.md",
+    "video_observer_offline060/locale/*.json",
+    "video_observer_offline060/docs",
+    "video_observer_offline060/icon.svg",
+    "video_observer_offline060/python/**/*",
+    "video_observer_offline060/vendor/**/*",
+    "video_observer_offline060/package.json",
+    "assets",
+    "README_zh.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./video_observer_offline060/cordis.patch.yml"
+    }
+  }
+}
