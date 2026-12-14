@@ -64,7 +64,9 @@ def stats(d,event):
         return dict(event=event,epochs=job[:3],clock=job[3],expires=job[4],held=job[5],
                     A=a,R=r,disk=sum(x.stat().st_blocks*512 for x in d.glob('obj.*')),
                     subscribers=count('live'),manifest=count('manifest'),index=count('idx'),
-                    deliveries=count('delivery'))
+                    deliveries=count('delivery'),
+                    committed_objects=db.execute('SELECT task,owner,policy,hash,parent FROM manifest ORDER BY task').fetchall(),
+                    subscriber_slots=db.execute('SELECT task,user,slot,hash FROM delivery ORDER BY task,user,slot').fetchall())
 
 
 def journal(d,db):
@@ -222,6 +224,8 @@ def exercise():
         cancel(d,'a')
         assert deliver(d,'a')=='denied' and deliver(d,'b')=='submitted'
         log.append(stats(d,'separate job: cancel a after publish before submit'))
+        for step in (log[2],log[3]):
+            assert step['manifest']==1 and step['subscriber_slots']==[(1,'b',0,SHA)]
         out['E1']=log
 
         d=new('last')

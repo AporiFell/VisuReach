@@ -4,6 +4,7 @@
       "A": 0,
       "R": 8192,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 0,
       "epochs": [
@@ -16,12 +17,14 @@
       "held": 0,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 2
     },
     {
       "A": 0,
       "R": 8192,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 0,
       "epochs": [
@@ -34,12 +37,22 @@
       "held": 0,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 1
     },
     {
       "A": 4096,
       "R": 0,
       "clock": 0,
+      "committed_objects": [
+        [
+          1,
+          1,
+          1,
+          "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+          "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+        ]
+      ],
       "deliveries": 1,
       "disk": 4096,
       "epochs": [
@@ -52,12 +65,29 @@
       "held": 0,
       "index": 1,
       "manifest": 1,
+      "subscriber_slots": [
+        [
+          1,
+          "b",
+          0,
+          "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9"
+        ]
+      ],
       "subscribers": 1
     },
     {
       "A": 4096,
       "R": 0,
       "clock": 0,
+      "committed_objects": [
+        [
+          1,
+          1,
+          1,
+          "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+          "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+        ]
+      ],
       "deliveries": 1,
       "disk": 4096,
       "epochs": [
@@ -70,6 +100,14 @@
       "held": 0,
       "index": 1,
       "manifest": 1,
+      "subscriber_slots": [
+        [
+          1,
+          "b",
+          0,
+          "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9"
+        ]
+      ],
       "subscribers": 1
     }
   ],
@@ -78,6 +116,7 @@
       "A": 0,
       "R": 8192,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 0,
       "epochs": [
@@ -90,12 +129,14 @@
       "held": 0,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 0
     },
     {
       "A": 0,
       "R": 8192,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 0,
       "epochs": [
@@ -108,12 +149,14 @@
       "held": 0,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 0
     },
     {
       "A": 0,
       "R": 0,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 0,
       "epochs": [
@@ -126,6 +169,7 @@
       "held": 0,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 1
     }
   ],
@@ -139,6 +183,15 @@
         "A": 4096,
         "R": 0,
         "clock": 0,
+        "committed_objects": [
+          [
+            1,
+            1,
+            1,
+            "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+            "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+          ]
+        ],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -151,12 +204,14 @@
         "held": 0,
         "index": 1,
         "manifest": 1,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       {
         "A": 0,
         "R": 8192,
         "clock": 2,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -169,12 +224,22 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       {
         "A": 4096,
         "R": 0,
         "clock": 2,
+        "committed_objects": [
+          [
+            1,
+            2,
+            1,
+            "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+            "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+          ]
+        ],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -187,12 +252,22 @@
         "held": 0,
         "index": 1,
         "manifest": 1,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       {
         "A": 4096,
         "R": 0,
         "clock": 2,
+        "committed_objects": [
+          [
+            1,
+            2,
+            1,
+            "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+            "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+          ]
+        ],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -205,6 +280,7 @@
         "held": 0,
         "index": 1,
         "manifest": 1,
+        "subscriber_slots": [],
         "subscribers": 2
       }
     ]
@@ -215,6 +291,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -227,12 +304,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -245,6 +324,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -266,6 +346,15 @@
         "A": 4096,
         "R": 0,
         "clock": 0,
+        "committed_objects": [
+          [
+            1,
+            1,
+            1,
+            "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+            "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+          ]
+        ],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -278,12 +367,22 @@
         "held": 0,
         "index": 1,
         "manifest": 1,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 4096,
         "R": 0,
         "clock": 0,
+        "committed_objects": [
+          [
+            1,
+            1,
+            1,
+            "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+            "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+          ]
+        ],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -296,6 +395,7 @@
         "held": 0,
         "index": 1,
         "manifest": 1,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "896712bb6b7177d24617e291211463e3df827bf08e7537adffc77242f2f069e9",
@@ -317,6 +417,15 @@
       "A": 4096,
       "R": 0,
       "clock": 0,
+      "committed_objects": [
+        [
+          1,
+          1,
+          1,
+          "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+          "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+        ]
+      ],
       "deliveries": 0,
       "disk": 4096,
       "epochs": [
@@ -329,6 +438,7 @@
       "held": 0,
       "index": 1,
       "manifest": 1,
+      "subscriber_slots": [],
       "subscribers": 2
     },
     "create": {
@@ -336,6 +446,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -348,12 +459,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -366,6 +479,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -380,6 +494,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -392,12 +507,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -410,6 +527,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -428,6 +546,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -440,12 +559,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -458,6 +579,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -478,6 +600,15 @@
         "A": 4096,
         "R": 0,
         "clock": 0,
+        "committed_objects": [
+          [
+            1,
+            1,
+            1,
+            "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+            "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+          ]
+        ],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -490,12 +621,22 @@
         "held": 0,
         "index": 1,
         "manifest": 1,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 4096,
         "R": 0,
         "clock": 0,
+        "committed_objects": [
+          [
+            1,
+            1,
+            1,
+            "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+            "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+          ]
+        ],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -508,6 +649,7 @@
         "held": 0,
         "index": 1,
         "manifest": 1,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "896712bb6b7177d24617e291211463e3df827bf08e7537adffc77242f2f069e9",
@@ -531,6 +673,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -543,12 +686,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -561,6 +706,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -579,6 +725,15 @@
       "A": 4096,
       "R": 0,
       "clock": 0,
+      "committed_objects": [
+        [
+          1,
+          1,
+          1,
+          "5e854a99b212e6ef773b36cc836e07343b98a7919e542b930df0cb115164eda9",
+          "e47125968b3b71049fbc4802d1e40a71ea1359decfabacf70b34588037d4ff0c"
+        ]
+      ],
       "deliveries": 0,
       "disk": 4096,
       "epochs": [
@@ -591,6 +746,7 @@
       "held": 0,
       "index": 1,
       "manifest": 1,
+      "subscriber_slots": [],
       "subscribers": 2
     },
     "publish_file": {
@@ -598,6 +754,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -610,12 +767,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -628,6 +787,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -645,6 +805,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -657,12 +818,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -675,6 +838,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -690,6 +854,7 @@
         "A": 0,
         "R": 0,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 0,
         "epochs": [
@@ -702,12 +867,14 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "before": {
         "A": 0,
         "R": 8192,
         "clock": 0,
+        "committed_objects": [],
         "deliveries": 0,
         "disk": 4096,
         "epochs": [
@@ -720,6 +887,7 @@
         "held": 0,
         "index": 0,
         "manifest": 0,
+        "subscriber_slots": [],
         "subscribers": 2
       },
       "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -737,6 +905,7 @@
       "A": 0,
       "R": 8192,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 4096,
       "epochs": [
@@ -749,12 +918,14 @@
       "held": 1,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 0
     },
     {
       "A": 0,
       "R": 8192,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 4096,
       "epochs": [
@@ -767,12 +938,14 @@
       "held": 1,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 0
     },
     {
       "A": 0,
       "R": 0,
       "clock": 0,
+      "committed_objects": [],
       "deliveries": 0,
       "disk": 0,
       "epochs": [
@@ -785,6 +958,7 @@
       "held": 0,
       "index": 0,
       "manifest": 0,
+      "subscriber_slots": [],
       "subscribers": 0
     }
   ]
