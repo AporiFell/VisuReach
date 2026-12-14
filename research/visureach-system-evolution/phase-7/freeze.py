@@ -49,11 +49,17 @@ def make(root, name, frames, pts, rate, tracks=(), audio=False):
         streams.append(lang)
     for j in range(len(streams)):
         args += ["-map", str(j)]
-    if name == "H1":
+    if name.startswith("H1"):
         opts += ["-vf", "setpts=PTS+2*gte(N\\,2)+3*gte(N\\,5)+gte(N\\,8)"]
     command(*args, *opts, "-fps_mode", "passthrough", "-c:v", "ffv1", "-pix_fmt", "bgr0",
             "-threads", "1", "-flags:v", "+bitexact", "-fflags", "+bitexact",
             "-c:a", "pcm_s16le", "-c:s", "srt", path, data=raw)
+    if name == "H1":
+        # A second lossless pass carries a nominal duration while preserving every VFR PTS.
+        draft = root / "key" / "vfr-stage.mkv"
+        path.rename(draft)
+        command("ffmpeg", "-v", "error", "-copyts", "-i", draft, "-fps_mode", "passthrough",
+                "-c:v", "ffv1", "-threads", "1", "-flags:v", "+bitexact", "-fflags", "+bitexact", path)
     probe = json.loads(command("ffprobe", "-v", "error", "-show_data_hash", "sha256",
         "-show_entries", "packet=pts,duration,stream_index,data_hash:stream=index,codec_type,"
         "time_base:stream_tags=language", "-of", "json", path))
@@ -87,8 +93,10 @@ def generate(root, seed):
         draw.line((84, 50, 344, 50), ink, 7)
         return im
 
-    manifest = {"H1": make(root, "H1", [card(i) for i in range(12)],
+    manifest = {"H1": make(root, "H1", [card(i+5) for i in range(12)],
         [3000 + 50*(i+2*(i>=2)+3*(i>=5)+(i>=8)) for i in range(12)], "20")}
+    manifest["H1-no-duration"] = make(root, "H1-no-duration", [card(i) for i in range(12)],
+                                      manifest["H1"]["pts"], "20")
     tracks = []
     for lang, word in (("fra", "lune"), ("deu", "Mond")):
         cues = [(4000+500*i, 4250+500*i, word if i in (0, 2, 3, 5, 6, 7) else "pause")
