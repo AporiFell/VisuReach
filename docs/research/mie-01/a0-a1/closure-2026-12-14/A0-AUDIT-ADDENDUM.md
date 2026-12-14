@@ -1,6 +1,6 @@
 # A0 复核增补 · 2026-12-14 UTC
 
-**保留限定 PASS。** 只接受 Linux 独立 MCP 与官方 DSH 临时自定义 profile 在锁定合成轨迹上重复交付一致这一历史结论。审计复算收据、重建原件与夹具，未再次运行插件、宿主、下载或整个 pilot。Windows、冷盘、桌面配置、动态撤销、推理、真实并发资源上限仍未知。原版 npm 0.7.0-rc.5 仍是唯一回退路径。保留[旧验收](../../A0-A1-ACCEPTANCE.md)和[旧状态](../STATUS.json)原字节。
+**保留限定 PASS。** 只接受 Linux 独立 MCP 与官方 DSH 临时自定义 profile 在锁定合成轨迹上重复交付一致这一历史结论。审计复算收据、重建原件与夹具，未再次运行插件、宿主、下载或整个 pilot。Windows、冷盘、桌面配置、动态撤销、推理、真实并发资源上限仍未知。原版 npm 0.7.0-rc.5 仍是唯一回退路径。保留[旧验收](../../A0-A1-ACCEPTANCE.md)原字节。[原状态](https://github.com/AporiFell/dsh-visureach/blob/fc5062704c1f13d3e6095ae4587e9b1046f5cec6/docs/research/mie-01/a0-a1/STATUS.json)的字段不变，当前入口仅追加本轮状态指针。
 
 ## 前序评估
 
@@ -23,6 +23,7 @@ python3 -B verify.py
 
 ```sh
 cd closure-2026-12-14
+python3 -B verify_closure.py
 python3 -B audit.py
 python3 -B audit.py "$S" "$PRODUCT_PY" "$EW" | cmp - audit.json
 python3 -B io_barrier.py

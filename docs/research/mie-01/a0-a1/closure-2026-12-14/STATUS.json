@@ -1,0 +1,149 @@
+{
+  "date_utc": "2026-12-14",
+  "stage": "FSE coordination and A0 audit closure",
+  "branch": "research/mie-01-a0-a1",
+  "predecessor": "fc5062704c1f13d3e6095ae4587e9b1046f5cec6",
+  "decision": "READY FOR FSE REVIEW",
+  "fallback": "dsh-visureach@0.7.0-rc.5",
+  "product_authorization": false,
+  "remote_at_review": {
+    "dsh-visureach": {
+      "main": "b961c696e121abcf7bd72f7f55fea20b4922d655",
+      "fse": "0f7bcc76b103dc1061158ccfccd20e828da4c254",
+      "visible_issues": 0,
+      "visible_prs": 3
+    },
+    "EvidenWeft": {
+      "main": "f3330a0a586adc794bc44794d8196b33f7d929e9",
+      "fse": "44bb951d51fbf0de272376a2d13255f0f52adc73",
+      "visible_issues": 0,
+      "visible_prs": 5
+    },
+    "PrediLoom": {
+      "main": "94847b1235caaeb28fa48026fdd9b9fa178d37fc",
+      "fse": "92ba4128f3ffb2a328408923cefff536b4d17df1",
+      "visible_issues": 0,
+      "visible_prs": 6
+    },
+    "EvidenWeft-Archive": {
+      "main": "e4cacc25cde6c054dc13502efc87228bc4dee6ef",
+      "fse": "b5062da5353084a6aa518ad736d2e37ffe4491e5",
+      "visible_issues": 0,
+      "visible_prs": 5
+    }
+  },
+  "coordination": {
+    "A": {
+      "request": "versioned evidence DAG and legacy projection",
+      "proposal": "PROPOSED",
+      "approval": "NOT FOUND",
+      "approver": null,
+      "regression_spec": "A1-A4",
+      "evidence": "FSE-COORDINATION-ADDENDUM.md",
+      "blocking": true
+    },
+    "B": {
+      "request": "stream and clock mapping",
+      "proposal": "PROPOSED",
+      "approval": "NOT FOUND",
+      "approver": null,
+      "regression_spec": "B1-B6",
+      "evidence": "FSE-COORDINATION-ADDENDUM.md",
+      "blocking": true
+    },
+    "C": {
+      "request": "host authority and revocation boundary",
+      "proposal": "PROPOSED",
+      "approval": "NOT FOUND",
+      "approver": null,
+      "regression_spec": "C1-C4",
+      "evidence": "FSE-COORDINATION-ADDENDUM.md",
+      "blocking": true
+    },
+    "D": {
+      "request": "quotas, leases, retention and cleanup",
+      "proposal": "PROPOSED",
+      "approval": "NOT FOUND",
+      "approver": null,
+      "regression_spec": "D1-D5",
+      "evidence": "FSE-COORDINATION-ADDENDUM.md",
+      "blocking": true
+    },
+    "E": {
+      "request": "subscriber cancellation and fenced recovery",
+      "proposal": "PROPOSED",
+      "approval": "NOT FOUND",
+      "approver": null,
+      "regression_spec": "E1-E5",
+      "evidence": "FSE-COORDINATION-ADDENDUM.md",
+      "blocking": true
+    }
+  },
+  "A0": {
+    "verdict": "PASS",
+    "scope": "Linux local standalone MCP and official DSH custom profile with real Agent and native executor, metadata-only offline image route",
+    "review": "A0-AUDIT-ADDENDUM.md",
+    "audit": "audit.json",
+    "calibration": "io-barrier.json",
+    "historical_pilot_rerun": false,
+    "limits": [
+      "attested delivery fields, no raw attachment replay",
+      "no causal cancellation proof",
+      "root thread group plus already waited children before shutdown, no full-tree storage inference",
+      "sampling misses, no dedicated cgroup validation",
+      "Windows",
+      "cold_disk",
+      "desktop profile",
+      "dynamic permission races",
+      "physical disk peak",
+      "inference",
+      "MCP concurrent cancellation"
+    ]
+  },
+  "A1": {
+    "verdict": "BLOCKED",
+    "layers": {
+      "probe": "BLOCKED",
+      "subtitle_raw": "BLOCKED",
+      "subtitle_parse": "BLOCKED",
+      "original_frame": "BLOCKED"
+    },
+    "candidate_runs": 0,
+    "implemented": false
+  },
+  "planning_only": {
+    "report": "A1-COST-FEASIBILITY.md",
+    "zero_event_minimum": 2151,
+    "full": {
+      "cpu_hours": 408.7714123750267,
+      "days_at_80pct": 20.366055710266668,
+      "disk_if_each_launch_retains_max_GiB": 253.96875,
+      "launches": 774144,
+      "m": 2400,
+      "n": 2304,
+      "paired_blocks": 184320,
+      "receipt_GiB": 2.4435482025146484,
+      "treatment_cells": 552960,
+      "wall_hours": 391.0282696371201,
+      "zero_bound": 0.004667439935013963
+    },
+    "assumptions": "A0 prices for all arms, DSH pair proxy for unobserved MCP capabilities, isolated padded prefixes",
+    "confirmatory_n": null,
+    "approved_budget": null,
+    "candidate_variance": null
+  },
+  "next": "Review five decisions and per-cell claims. Separately authorize a reference-only metering reconciliation if appropriate.",
+  "followup_started": false,
+  "sha256": {
+    "A0-AUDIT-ADDENDUM.md": "817ec163c7a22f790342debb481732b3ffc10626d2e3044b17a0a7816d0997f9",
+    "A1-COST-FEASIBILITY.md": "c75bfc764f489a41cdd719ebff0c43bba3ea9ee7c9e7ecc1ff218d8cc5d9436d",
+    "FSE-COORDINATION-ADDENDUM.md": "d2fc655ac357bffed90535534cdbe99771f2e30249c4d05f2922a730d1a54c80",
+    "audit.json": "0ca27aa3fbea50bb50afc0fe7e362df5a65c14295ed147b269ca030277f0db66",
+    "audit.py": "5176b4cf9aa70963d7e0d91ddd58f72c5222c6bcc27f0a2a4c8f7cd797839d97",
+    "cost.json": "6921e282650f1d756c2b5fb7a7674eca90a68a7a8d1bbee27976d91030e0d3cf",
+    "cost.py": "d7e2910a07d526bb250df0dc23dfbdc09fabfa0bb029099040167a6eeaf08068",
+    "io-barrier.json": "106f72549fcf4e1c09044355f6d011109edd0380a75fcfed118591b23bd65a79",
+    "io_barrier.py": "5254a0f14def8bdbc826bfc33b419422b296ec3e15182858171748a155c703a4",
+    "verify_closure.py": "4ab3311acbd79dcc522fb3d9c4f94aa70c65544b3b156b35d81ce320d21ee353"
+  }
+}

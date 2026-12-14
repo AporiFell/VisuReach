@@ -125,5 +125,12 @@
     "summarize.py": "c5bde16df89a80d2ed242e2df0beddaf93f04c16ac485a224a4480b6ce3360a5",
     "verify.py": "1f11cd93eff46868ba57632ca2a7e3cfc5ef6e95c0e85fa9f0e2239472489271",
     "../A0-A1-ACCEPTANCE.md": "71909e301d3884fdb9339affa091fd4575333b46ff9979541ab3d70d9ae95893"
-  }
+  },
+  "addenda": [
+    {
+      "date_utc": "2026-12-14",
+      "file": "closure-2026-12-14/STATUS.json",
+      "sha256": "858abaf1616d231e808242f6c0ffd8db4eeaa5d1eb11476cad83bb0bc5e7736d"
+    }
+  ]
 }
