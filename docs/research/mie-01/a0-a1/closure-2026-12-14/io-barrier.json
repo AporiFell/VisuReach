@@ -1,0 +1,117 @@
+{
+  "kernel": "6.18.64",
+  "payload_B": 1048576,
+  "trials": [
+    {
+      "before": {
+        "rchar": 0,
+        "wchar": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "root_live": {
+        "rchar": 287,
+        "wchar": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "child_live": {
+        "rchar": 1048576,
+        "wchar": 1048584,
+        "read_bytes": 0,
+        "write_bytes": 1048576,
+        "cancelled_write_bytes": 0
+      },
+      "root_zombie": {
+        "rchar": 287,
+        "wchar": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "root_reaped": {
+        "rchar": 1048865,
+        "wchar": 1048586,
+        "read_bytes": 0,
+        "write_bytes": 1048576,
+        "cancelled_write_bytes": 0
+      }
+    },
+    {
+      "before": {
+        "rchar": 0,
+        "wchar": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "root_live": {
+        "rchar": 287,
+        "wchar": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "child_live": {
+        "rchar": 1048576,
+        "wchar": 1048584,
+        "read_bytes": 0,
+        "write_bytes": 1048576,
+        "cancelled_write_bytes": 0
+      },
+      "root_zombie": {
+        "rchar": 287,
+        "wchar": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "root_reaped": {
+        "rchar": 1048865,
+        "wchar": 1048586,
+        "read_bytes": 0,
+        "write_bytes": 1048576,
+        "cancelled_write_bytes": 0
+      }
+    },
+    {
+      "before": {
+        "rchar": 0,
+        "wchar": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "root_live": {
+        "rchar": 287,
+        "wchar": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "child_live": {
+        "rchar": 1048576,
+        "wchar": 1048584,
+        "read_bytes": 0,
+        "write_bytes": 1048576,
+        "cancelled_write_bytes": 0
+      },
+      "root_zombie": {
+        "rchar": 287,
+        "wchar": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "root_reaped": {
+        "rchar": 1048865,
+        "wchar": 1048586,
+        "read_bytes": 0,
+        "write_bytes": 1048576,
+        "cancelled_write_bytes": 0
+      }
+    }
+  ]
+}

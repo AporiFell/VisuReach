@@ -1,0 +1,57 @@
+{
+  "deliveries": {
+    "dsh/A": 36,
+    "dsh/B": 6,
+    "mcp/A": 36,
+    "mcp/B": 6
+  },
+  "excluded": 10,
+  "outcomes": {
+    "cancelled": 18,
+    "issued": 18
+  },
+  "pairs": 18,
+  "png": {
+    "A": [
+      "d1f7858ad962f9c9bb4e8194434b553b2c0a191ac351a6f76ae7ff1d8a036970",
+      43079
+    ],
+    "B": [
+      "c84f16ca0b36cb5ab6262ba776501d75945f3be4062f68205b026e292e9e7f03",
+      43854
+    ]
+  },
+  "process_io_matches_wait_blocks": 60,
+  "processes": 60,
+  "seeds": 12,
+  "software": {
+    "derived_sources": [
+      "multi",
+      "missing"
+    ],
+    "environment_equal": true,
+    "files": 216,
+    "installed": 669,
+    "locked_install_locations": 741,
+    "pipeline_sha": "679072e59502fc211ac2336f5b3146a96c98636b30846ec70433db42d82a7abb",
+    "relative_absolute_srt": [
+      [
+        "00:00:00,375",
+        "00:00:01,125",
+        "00:00:01,375",
+        "00:00:02,125"
+      ],
+      [
+        "00:00:05,375",
+        "00:00:06,125",
+        "00:00:06,375",
+        "00:00:07,125"
+      ]
+    ]
+  },
+  "unique_reference_digests": [
+    2,
+    3,
+    60
+  ]
+}
