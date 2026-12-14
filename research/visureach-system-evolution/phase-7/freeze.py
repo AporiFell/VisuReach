@@ -125,6 +125,13 @@ def generate(root, seed):
     moved.paste(base, (18, 0))
     manifest["H4"] = make(root, "H4", [base, moved, Image.new("RGB", base.size, ink),
                                       Image.new("RGB", base.size, "#777777")], [0, 500, 1000, 1500], "2")
+    plain = Image.new("RGB", base.size, "white")
+    pen = ImageDraw.Draw(plain)
+    pen.text((360, 180), "NORTH", font=ImageFont.truetype("DejaVuSans-Bold.ttf", 96),
+             fill="black", anchor="mm")
+    manifest["H4plain"] = make(root, "H4plain", [plain, card(1).resize(base.size),
+                               Image.new("RGB", base.size, "black"), Image.new("RGB", base.size, "black")],
+                               [0, 500, 1000, 1500], "2")
     manifest["H5"] = make(root, "H5", [card(i) for i in range(33)], list(range(0, 66000, 2000)), "1/2")
     save(root/"key"/"expected.json", answers)
     save(root/"lock.json", dict(inputs=manifest, key_commitment=sha((root/"key"/"expected.json").read_bytes())))
