@@ -19,7 +19,7 @@ class Point:
         require(type(self.base) is F and self.base>0,'time_base')
 
     def record(self):
-        return {**asdict(self),'base':str(self.base)}
+        return {**asdict(self),'base':f'{self.base.numerator}/{self.base.denominator}'}
 
 
 def coverage(point, raw_ticks, estimate=None):

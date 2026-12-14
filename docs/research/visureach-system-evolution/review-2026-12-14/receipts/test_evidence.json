@@ -158,6 +158,36 @@
       "role": "ae745cccb7837a5be1f4880f591817487d2da926f52b3614f8d6025475519725",
       "second": "588813eab4d9ddc08b1fad98243cb95fdff8141913f07dd675a9cccfbe619155"
     },
+    "pngs": {
+      "127816dd8b1e3de99d1ef9d2f8c36c63681874374cb2e13e5cc810938d2a07e6": {
+        "frame": 2,
+        "height": 96,
+        "level": 9,
+        "rgb": "2cbaf1cd3937a409e3559649fa27853d31d39b4fb83436cbe2053c1b36135109",
+        "width": 160
+      },
+      "44466ee76c9ff1cce962a964f5e7312949e0d082f8882374bd4a0d2380b59b86": {
+        "frame": 2,
+        "height": 96,
+        "level": 1,
+        "rgb": "2cbaf1cd3937a409e3559649fa27853d31d39b4fb83436cbe2053c1b36135109",
+        "width": 160
+      },
+      "56bce079e4d74bbbda4802a24f5f074a894031ba4b28d542d72712fd716aad41": {
+        "frame": 6,
+        "height": 96,
+        "level": 1,
+        "rgb": "13a9c6d1d2d40be125e5ef1e4788e748cb685e5b04dfe7271d83f3857e6128d2",
+        "width": 160
+      },
+      "5f9e6f39392005fce41ee6376f6d70949555efe49371a7cf6894106d4d93d586": {
+        "frame": 2,
+        "height": 8,
+        "level": 1,
+        "rgb": "1755f6aac148461e55c44d52a45f9844aa7676afa40e087ea2c767dea6aeb11e",
+        "width": 8
+      }
+    },
     "vectors": {
       "algorithm": {
         "algorithm": "rgb.v2",
@@ -568,6 +598,7 @@
     }
   },
   "A3": {
+    "cross_source": "scope",
     "refusals": [
       {
         "candidate": "f75b0464eed4966153f57210db078dbeb8f856e269c5c37ac02d9e9583984013",
@@ -638,7 +669,8 @@
       "cycle",
       "scope",
       "inputs"
-    ]
+    ],
+    "wrong_parent": "legacy_parent"
   },
   "A4": {
     "counts": {

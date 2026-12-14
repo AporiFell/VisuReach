@@ -86,13 +86,18 @@ def bind_import(raw, node, clock, validated, graph):
     roots(graph)
     require(identity(node) in graph, "graph")
     a = row["anchor"]
-    require(node["revision"]==row["asset"]==validated["source"] and
+    require(node["source"]==node["revision"]==row["asset"]==validated["source"] and
             node["base"]==a["time_base"] and all(node[k]==a[k] for k in
             ("stream","pts","duration")), "anchor")
     if row["channel"]=="visual":
         require(node["operation"]=="original" and row["raw"]["source_frame"]==node["sequence"]
                 and node["output"]==row["payload"]["png_sha256"], "visual")
     elif row["channel"]=="ocr":
+        require(node["operation"]=="ocr", "ocr")
+        visuals=[r for r in validated["observations"] if r["id"]==row["parent"] and r["channel"]=="visual"]
+        require(len(visuals)==1 and visuals[0]["anchor"]==a and visuals[0]["asset"]==row["asset"] and
+                visuals[0]["payload"]["png_sha256"]==row["raw"]["png_sha256"] and
+                visuals[0]["raw"]["source_frame"]==row["raw"]["frame"], "legacy_parent")
         parent = graph[node["parents"][0]["node"]]
         require(node["operation"]=="ocr" and node["output"]==digest(canonical(row["payload"]["items"]))
                 and row["raw"]["frame"]==node["sequence"] and parent["operation"]=="original"

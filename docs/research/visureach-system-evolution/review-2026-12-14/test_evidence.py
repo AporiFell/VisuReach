@@ -15,6 +15,9 @@ src = f['source']
 clock = [dict(segment=0,pts=x) for x in f['frames']]
 
 
+pngs={}
+
+
 def png(i, level, crop=False):
     rgb = bytes(c%256 for y in range(96) for x in range(160) for c in (x+7*i,2*y+i,x+y+11*i))
     assert digest(rgb)==f['items']['A' if i==2 else 'B']['rgb']
@@ -24,7 +27,9 @@ def png(i, level, crop=False):
         im=im.crop((1,1,9,9))
     im.save(b,'PNG',compress_level=level)
     assert Image.open(b).tobytes()==im.tobytes()
-    return digest(b.getvalue())
+    sha=digest(b.getvalue())
+    pngs[sha]=dict(width=im.width,height=im.height,level=level,rgb=digest(im.tobytes()),frame=i)
+    return sha
 
 
 a=dict(schema='mie.evidence.v2.draft1',domain='fixture',source=src,revision=src,stream=0,
@@ -52,6 +57,7 @@ after=counts(graph,cluster,[original,original])
 assert before==dict(objects=4,visual=1,clusters=1,deliveries=1)
 assert after==dict(before,deliveries=2)
 assert counts(graph,{},[])['clusters']=='UNKNOWN'
+assert pngs[a['output']]['rgb']==pngs[attachment['output']]['rgb']
 assert len({n['output'] for n in (a,crop,attachment)})==3
 
 # Synthetic legacy envelope and row bytes. Historical constants are required by the EW schema.
@@ -96,6 +102,9 @@ with TemporaryDirectory() as t:
         restored.append(json.loads(data))
     assert validate(dict(legacy,observations=restored))=='1 local synthetic receipts validated'
 
+wrong=dict(ocr,parent='0'*64)
+bad_parent=reject('legacy_parent',bind_import,canonical(wrong),o,clock,
+                  dict(legacy,observations=[visual,wrong]),graph)
 refusals=[]
 for n,c,code in [
     (pair,clock,'multiple_parents'),(dict(a,duration=None),clock,'unknown_duration'),
@@ -123,6 +132,9 @@ reject('schema',identity,{k:v for k,v in a.items() if k!='roi'})
 reject('base',identity,dict(a,base='2/2000'))
 reject('duplicate_key',lambda:json.loads('{"x":2,"x":3}',object_pairs_hook=unique))
 failures=[]
+foreign=dict(b,source=digest(b'other-root'))
+cross=derive('pair',a,foreign)
+assert reject('scope',roots,{**graph,identity(foreign):foreign,identity(cross):cross})=='scope'
 for code,n,extra in [('orphan',pair,{}),('cycle',dict(pair,parents=[dict(role='self',node=ids['ordered'])]*2),{}),
                      ('scope',derive('pair',a,vectors['revision']),{ids['revision']:vectors['revision']}),
                      ('inputs',dict(pair,inputs=[src,src]),{identity(b):b})]:
@@ -138,6 +150,6 @@ gate.revoke('one')
 assert not gate.submit(ticket,b'old')
 emit(dict(synthetic=True,ew=W,legacy_hashes=hashes,
           A1=dict(legacy=legacy,raw_rows=[x.decode() for x in rows],projections=projections,before=before,after=after),
-          A2=dict(vectors=vectors,ids=ids,canonical_original=canonical(a).decode()),
-          A3=dict(refusals=refusals,rejected=failures),
+          A2=dict(pngs=pngs,vectors=vectors,ids=ids,canonical_original=canonical(a).decode()),
+          A3=dict(cross_source="scope",wrong_parent=bad_parent,refusals=refusals,rejected=failures),
           A4=dict(events=events,counts=after,ticket_trace=gate.log,unverified_cluster='UNKNOWN')))
