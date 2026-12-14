@@ -73,6 +73,10 @@ def verify(folder, row, lock, source):
     assert all(e['video_sha256']==lock['sha256'] for e in events[:3])
     assert goal['task_id']==delivery['task_id']
     frame, = delivery['frames']
+    assert delivery['requested']==delivery['images_delivered']==1
+    assert opening['event']=='video_open' and goal['event']=='goal' and delivery['event']=='delivery_request'
+    assert [q['name'] for q in row['trace']]==['video_open','observation_goal','delivery_request','claim_verify']
+    assert row['trace'][2]['args']['pts']==[3050]
     assert not frame['in_catalog'] and frame['presentation']=='native_rgb_png'
     result = json.loads(row['trace'][3]['blocks'][0]['text'])
     assert result['video_sha256']==lock['sha256'] and result['source_integrity']=='verified'
@@ -84,7 +88,10 @@ def verify(folder, row, lock, source):
     assert all(frame[k]==v for k,v in item['frame'].items())
     native, = row['after']['native']
     png = (cache/native).read_bytes()
-    _, attachment = row['trace'][2]['blocks']
+    header, attachment = row['trace'][2]['blocks']
+    assert frame['evidence_id'] in header['text'] and 'pts=3050 source_frame=1' in header['text']
+    assert attachment['mimeType']=='image/png'
+    assert row['after']['native'][native][2]==freeze.sha(png)
     data = base64.b64decode(attachment['data'], validate=True)
     assert freeze.sha(data)==frame['attachment_sha256']
     assert freeze.sha(png)==frame['png_sha256']==item['original_sha256']==item['redecoded_sha256']
@@ -154,7 +161,8 @@ def run(folder, plugin, source, lock, row):
 
 
 def main(root, phase):
-    assert __debug__ and sys.platform=='linux' and phase in ('aa','profile','ac')
+    if not __debug__ or sys.platform!='linux' or phase not in ('aa','profile','ac'):
+        raise RuntimeError('Use Linux without -O and specify aa, profile or ac')
     if phase=='aa':
         root.mkdir(mode=0o700)
         fixture(root)

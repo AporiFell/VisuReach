@@ -1,13 +1,15 @@
 """Retrospective, read-only decomposition of the eight old direct pairs, no tool launches."""
 from pathlib import Path
-import json,sys,hashlib,itertools
+import base64, json, sys, hashlib, itertools
+from collections import Counter
 from statistics import median, mean
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 src=Path(sys.argv[1])
-assert __debug__
+if not __debug__:
+    raise RuntimeError('Assertions required')
 assert sha((src/'judged.json').read_bytes())=='fd5aac5d6bbf1e26d4fa8a284d70d67a11becd5041219d70d44421edaf1dc67f'
 summary=json.loads((src/'judged.json').read_bytes())
 costs=dict(summary['costs'])
@@ -25,7 +27,6 @@ for a,r in summary['packages'].items():
 expected='03e7eb39ded5da38b58d374ec33868969a9c22de5885f4cbb71534cea83908a2'
 assert sha((src/'sealed3/media/H1.mkv').read_bytes())==expected
 data={}
-from collections import Counter
 root=src/'measured'
 raw=(root/'rows.jsonl').read_bytes()
 assert sha(raw)=='1d2691d0762d14e4be3df68d6ed076d207a072657a0bdda0469ba6ec7c3be9fe'
@@ -38,6 +39,36 @@ assert Counter(r['mode'] for r in rows)==summary['checks']
 arms=('audit','candidate')
 assert list(costs)[:48]==[f'P-{i}-{m}-{a}-{t}' for i in range(1,5)
     for m in ['direct','stop','full'] for a in (arms if i%2 else arms[::-1]) for t in ('empty','restart')]
+slots=sum(len(q['blocks'])-1 for r in rows for q in r.get('trace',[]) if q['name']=='delivery_request')
+slots+=sum(len(r['adapter']) for r in rows if r['mode']=='owner')
+assert slots==summary['slots']==296
+assert sum(bool(r.get('rejected')) for r in rows)==2
+assert sum(q['name']=='frame_ocr' and 'uninstalled' in str(q['args'])
+           for r in rows for q in r.get('trace',[]))==4
+assert not summary['failures'] and len(report)==6
+# Cross-check the published medians, round tables, and seven supplemental rows.
+docs=Path(__file__).resolve().parents[3]/'docs/research/visureach-system-evolution/phase-7'
+fields=('image_ms','proof_ms','total_ms','cpu_ms','rss_kib','launches','cache_bytes')
+checked=Counter()
+for line in (docs/'results.md').read_text().splitlines():
+    if not line.startswith('| '):
+        continue
+    name,*vals=[s.strip() for s in line.strip('|').split('|')]
+    if name in report and vals[0] in arms:
+        arm=report[name][vals[0]]
+        assert [round(arm[f],3) for f in fields]==list(map(float,vals[1:]))
+        checked['medians']+=1
+    elif name in report:
+        times=report[name]['total_ms_by_round']
+        assert list(zip(*[map(float,v.split('/')) for v in vals[:4]]))==list(map(tuple,times))
+        checked['pairs']+=1
+    elif name in ('negative','H2a','H2b','H4','H4plain','H5','cancel'):
+        for i,a in enumerate(arms):
+            actual=costs[name+'-'+a].copy()
+            actual['launches']=sum(actual['launches'].values())
+            assert [actual[f] for f in fields]==[None if v=='无' else float(v.split('/')[i]) for v in vals]
+        checked['supplement']+=1
+assert checked==dict(medians=12,pairs=6,supplement=7)
 last={}
 for r in rows:
     c=r['cost']
@@ -52,6 +83,9 @@ for r in rows:
         hit=label.endswith('restart')
         assert r['new'][0]['reused_index']==hit
         assert bool(r['before']['journals'])==hit
+    if r['mode']=='H5':
+        print(label, {k:round(sum(q['elapsed'] for q in r['trace'] if q['name']==k),2)
+            for k in ('video_open','delivery_request','claim_verify','catalog_search')})
     if r['mode']=='H2':
         times=[q['elapsed'] for q in r['trace'] if q['name']=='video_text_search']
         print(label,'search',times,round(sum(times),2))
@@ -80,9 +114,9 @@ for key,record in report.items():
         all(right[k]<=left[k] for k in ('image_ms','proof_ms','cpu_ms')))
     assert ok== (not record['failed'])
     print(key,a,b,round(b-a,3),wins,ok)
-for line in (src/'measured/rows.jsonl').read_bytes().splitlines():
-    if b'"mode": "direct"' not in line:continue
-    r=json.loads(line)
+for r in rows:
+    if r['mode']!='direct':
+        continue
     l=r['label']
     assert r['cost']==costs[l]
     _,i,mode,arm,cache=l.split('-')
@@ -90,6 +124,7 @@ for line in (src/'measured/rows.jsonl').read_bytes().splitlines():
     calls=r['trace']
     assert [q['name'] for q in calls]==['video_open','observation_goal','delivery_request','claim_verify']
     assert calls[2]['args']['pts']==[3050]
+    assert sha(base64.b64decode(calls[2]['blocks'][1]['data']))=='ee1fff5588a4f16b3fbe9409fd351fea4d4c1d3fa54109634276305f278da458'
     p=json.loads(calls[3]['blocks'][0]['text'])
     assert p['video_sha256']==expected and p['source_integrity']=='verified'
     item,=p['items']
