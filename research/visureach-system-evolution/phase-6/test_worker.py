@@ -63,6 +63,27 @@ class Worker(unittest.TestCase):
         result = self.invoke("semantic", assets=self.root)
         self.assertEqual(result["status"], "dependency_missing")
 
+    def test_worker_without_site_packages(self):
+        # Only a worker diagnostic. A normal full index still needs the vision dependencies.
+        clip = generate(self.root / "input", SHIFT)
+        other = self.root / "other.png"
+        Image.new("RGB", (16, 16), "green").save(other)
+        requests = {
+            "text": dict(source=clip.path, channel="subtitle", start=5, end=8,
+                         ffmpeg=shutil.which("ffmpeg"), ffprobe=shutil.which("ffprobe")),
+            "ocr": dict(path=self.png, language="eng"),
+            "crop": dict(path=self.png, native_xywh=[0, 0, 4, 4], scale=1, out=self.root / "out.png"),
+            "pair": dict(paths=[self.png, other], root="dependency-check"),
+        }
+        path = self.root / "request.json"
+        for name, request in requests.items():
+            with self.subTest(operation=name):
+                path.write_text(json.dumps(request, default=str))
+                output = subprocess.check_output([sys.executable, "-B", "-E", "-S", WORKER, name, path],
+                                                 cwd=self.root, timeout=45)
+                expected = "completed" if name in ("text", "ocr") else "dependency_missing"
+                self.assertEqual(json.loads(output)["status"], expected)
+
 
 if __name__ == "__main__":
     unittest.main()
