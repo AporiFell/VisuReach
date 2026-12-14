@@ -58,7 +58,7 @@ function parse(sheet) {
 }
 
 export async function textQuery(b, args, run, signal) {
-  if (args.channel==='asr') return run(args)
+  if (args.channel==='asr' || !b.taskId) return run(args)
   signal?.throwIfAborted()
   const start = performance.now()
   const key = JSON.stringify([b.manifest.video_sha256,b.taskId,args.source,'s:0',args.ffmpeg,

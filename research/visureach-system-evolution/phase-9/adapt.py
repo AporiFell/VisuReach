@@ -32,7 +32,8 @@ def build(root, arm):
         shutil.copy(HERE/'clock9.py',p/'python')
         for name in ('index_video.py','ic01_bridge.py'):
             script=p/'python'/name
-            replace(script,'if __name__ == "__main__":','if __name__ == "__main__":\n    import clock9')
+            replace(script,'if __name__ == "__main__":\n    main()',
+                    'if __name__ == "__main__":\n    import clock9\n    main()\n    clock9.publish()')
         replace(index,'  const buildInStage = async () => {','  let cdeClock\n  const buildInStage = async () => {')
         key="(argv, s) => run(resolvePython(config), argv, s, HERE, config.ffmpegPath),\n          config,\n          'index_full'"
         replace(index,key,key.replace('ffmpegPath),','ffmpegPath).then(r=>{ cdeClock ??= captureClock(r.stderr); return r }),'))

@@ -7,9 +7,17 @@ import sys
 import time
 
 original = subprocess.run
+pending = None
+
+
+def publish():
+    # Called only after a successful main(). Never attach the clock to an error.
+    if pending is not None:
+        print('CDE_CLOCK '+pending, file=sys.stderr)
 
 
 def capture(argv, *args, **kw):
+    global pending
     if (not isinstance(argv, list) or '-show_frames' not in argv or
             '-show_entries' not in argv or 'v:0' not in argv):
         return original(argv, *args, **kw)
@@ -32,8 +40,8 @@ def capture(argv, *args, **kw):
                         source=os.environ['CDE_SOURCE'], digest=hashlib.sha256(body.encode()).hexdigest(),
                         body=body, missing=sum(r[2] is None for r in rows))
             seal['producer_ms'] = (time.monotonic_ns()-start)/1e6
-            if len(body) <= 524288:
-                print('CDE_CLOCK '+json.dumps(seal, separators=(',', ':')), file=sys.stderr)
+            if pending is None and len(body) <= 524288:
+                pending = json.dumps(seal, separators=(',', ':'))
         except (KeyError, TypeError, ValueError):
             pass  # Product still validates its probe and can use its ordinary path.
     return p
