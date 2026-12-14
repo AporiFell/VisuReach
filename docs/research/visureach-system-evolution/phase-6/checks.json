@@ -1,0 +1,195 @@
+{
+  "phase5_original_run": {
+    "sha256": "29a439c9dafe7ebf76fd0bd4a19e27afdef7d0411ab39fb0ca8ee48f278b416a",
+    "passed": 37,
+    "failed": {}
+  },
+  "source_comparison": [
+    "audit",
+    "source"
+  ],
+  "installed_and_source": {
+    "matching": [
+      "audit",
+      "candidate",
+      "source"
+    ],
+    "checks": {
+      "visual": {
+        "forward": "8f184b525142f7cb2b6a5bc5f96f4a8e64503325850f06dc47f046985fb568d8",
+        "reverse": "003fc7a061abe9e4e7b877de5ee6585c4300daa5eeac425cd5d4a88abad66495",
+        "views": "32e9d111cbd20759616aade32c45e1a14bce9842e4b74e8b6c181f3dbe6d0f0b"
+      },
+      "evidence": {
+        "pts": 7000,
+        "png_sha256": "0e473d6cc3c06bf3118214d4a14876fa190cf2e9c62f1bbba9e6ff46a825b644",
+        "attachment_sha256": "ae950ecb70c6082040123e0d8007a200882d797d4623c6146a0009a58ea42236",
+        "crop_attachment_sha256": "002e660e974638e3ff77be1bd1c42b450684426778f7686581a944c905ff19e9",
+        "text_box": [
+          175,
+          129,
+          299,
+          60
+        ],
+        "claim": [
+          "verified",
+          "mixed_evidence_scope"
+        ],
+        "semantic_support": "requires_independent_review"
+      },
+      "compact": {
+        "hits": 0,
+        "first_track_cues": 2,
+        "returned_channel": "subtitle"
+      },
+      "order": [
+        {
+          "first": "eng",
+          "reused": false,
+          "hits": [
+            1,
+            0
+          ]
+        },
+        {
+          "first": "eng",
+          "reused": true,
+          "hits": [
+            1,
+            0
+          ]
+        },
+        {
+          "first": "zho",
+          "reused": false,
+          "hits": [
+            0,
+            1
+          ]
+        },
+        {
+          "first": "zho",
+          "reused": true,
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "edges": {
+        "edge_hits": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "with_audio": "dependency_missing",
+        "no_audio": "unavailable"
+      },
+      "missing": {
+        "status": "dependency_missing",
+        "retried_eng": false
+      },
+      "retry": {
+        "status": "failed",
+        "retried_eng": true
+      }
+    },
+    "source_recovery": [
+      "cancel",
+      "deadline"
+    ]
+  },
+  "trigger_hash_equal_within_each_run": true,
+  "shadow": {
+    "earlier": {
+      "sha256": "51cbfc679fef0e6257b65f92f3a118d5fc2864d1964f41d272a67fd497f7e4c2",
+      "caption_only": {
+        "exists": "unknown",
+        "first": "unknown",
+        "earliest_seen": null,
+        "gaps": [
+          [
+            5000,
+            6750
+          ]
+        ],
+        "unreadable": [],
+        "persistence": "unknown"
+      },
+      "witness": {
+        "exists": "present",
+        "first": "unknown",
+        "earliest_seen": 5750,
+        "gaps": [
+          [
+            5000,
+            5500
+          ],
+          [
+            6000,
+            6750
+          ]
+        ],
+        "unreadable": [],
+        "persistence": "unknown"
+      },
+      "complete": {
+        "exists": "present",
+        "first": "first",
+        "earliest_seen": 5250,
+        "gaps": [],
+        "unreadable": [],
+        "persistence": "unknown"
+      },
+      "old_view_preserved": true,
+      "generation_change_rejected": true
+    },
+    "obscured": {
+      "sha256": "990733fa93284172a6b505a82a2c42cce575a65726cc582cffa200862beb9c11",
+      "caption_only": {
+        "exists": "unknown",
+        "first": "unknown",
+        "earliest_seen": null,
+        "gaps": [
+          [
+            5000,
+            6750
+          ]
+        ],
+        "unreadable": [],
+        "persistence": "unknown"
+      },
+      "witness": {
+        "exists": "present",
+        "first": "unknown",
+        "earliest_seen": 5750,
+        "gaps": [
+          [
+            5000,
+            5500
+          ],
+          [
+            6000,
+            6750
+          ]
+        ],
+        "unreadable": [],
+        "persistence": "unknown"
+      },
+      "complete": {
+        "exists": "present",
+        "first": "unknown",
+        "earliest_seen": 5750,
+        "gaps": [],
+        "unreadable": [
+          5250
+        ],
+        "persistence": "unknown"
+      },
+      "old_view_preserved": true,
+      "generation_change_rejected": true
+    }
+  }
+}
