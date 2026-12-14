@@ -1,0 +1,181 @@
+{
+  "B1": {
+    "double": "already_source",
+    "mapped": [
+      "43/8",
+      "49/8"
+    ],
+    "offset": "5",
+    "relative": "1\n00:00:00,375 --> 00:00:01,125\nALPHA\n\n2\n00:00:01,375 --> 00:00:02,125\nBRAVO\n\n",
+    "source": "1\n00:00:05,375 --> 00:00:06,125\nALPHA\n\n2\n00:00:06,375 --> 00:00:07,125\nBRAVO\n\n"
+  },
+  "B2": {
+    "closed": [
+      {
+        "actual": [
+          {
+            "base": "1/1000",
+            "pts": 5500,
+            "revision": "78d38da187435401bdf3ee1cadf2973cedac5e34ae088755c23b10ec1a86b0dc",
+            "segment": 0,
+            "sequence": 2,
+            "stream": 2
+          },
+          {
+            "base": "1/1000",
+            "pts": 5875,
+            "revision": "78d38da187435401bdf3ee1cadf2973cedac5e34ae088755c23b10ec1a86b0dc",
+            "segment": 0,
+            "sequence": 3,
+            "stream": 2
+          }
+        ],
+        "closed": [
+          5500,
+          5875
+        ]
+      }
+    ],
+    "empty_calls": 0,
+    "expanded": "expanded_or_changed",
+    "legacy_none_control": [
+      5000,
+      7750
+    ],
+    "negative": [
+      "expanded_or_changed",
+      "expanded_or_changed",
+      "expanded_or_changed",
+      "expanded_or_changed",
+      "expanded_or_changed",
+      "expanded_or_changed"
+    ],
+    "split": [
+      {
+        "actual": [
+          {
+            "base": "1/1000",
+            "pts": 5500,
+            "revision": "78d38da187435401bdf3ee1cadf2973cedac5e34ae088755c23b10ec1a86b0dc",
+            "segment": 0,
+            "sequence": 2,
+            "stream": 2
+          }
+        ],
+        "closed": [
+          5500,
+          5500
+        ]
+      },
+      {
+        "actual": [
+          {
+            "base": "1/1000",
+            "pts": 6000,
+            "revision": "78d38da187435401bdf3ee1cadf2973cedac5e34ae088755c23b10ec1a86b0dc",
+            "segment": 0,
+            "sequence": 4,
+            "stream": 2
+          }
+        ],
+        "closed": [
+          6000,
+          6000
+        ]
+      }
+    ]
+  },
+  "B3": [
+    "none",
+    "possible"
+  ],
+  "B4": {
+    "contract": {
+      "estimated_seconds": "1/4",
+      "internal_end": "8",
+      "observed_span": "UNKNOWN",
+      "observed_ticks": null,
+      "point": {
+        "base": "1/1000",
+        "pts": 7750,
+        "revision": "78d38da187435401bdf3ee1cadf2973cedac5e34ae088755c23b10ec1a86b0dc",
+        "segment": 0,
+        "sequence": 11,
+        "stream": 2
+      }
+    },
+    "discontinuity": "domain",
+    "duplicate": "legacy_clock",
+    "ew_internal": 8.0,
+    "missing": "unknown_point",
+    "raw_last": {
+      "pts": 7750,
+      "stream_index": 2
+    },
+    "reversal": "legacy_clock"
+  },
+  "B5": {
+    "audio": {
+      "index": 0,
+      "time_base": "1/48000"
+    },
+    "independent": "d188e7abbb50da351a4e7c8c5e28fb3dbd8f2736a50ad580cd191fe0c884dfa3",
+    "mapped": "25/4",
+    "revision": "78d38da187435401bdf3ee1cadf2973cedac5e34ae088755c23b10ec1a86b0dc",
+    "selected": {
+      "index": 2,
+      "time_base": "1/1000"
+    },
+    "streams": [
+      {
+        "codec_type": "audio",
+        "index": 0,
+        "start_pts": 5625,
+        "time_base": "1/1000"
+      },
+      {
+        "codec_type": "audio",
+        "index": 1,
+        "start_pts": 5250,
+        "time_base": "1/1000"
+      },
+      {
+        "codec_type": "video",
+        "index": 2,
+        "start_pts": 5000,
+        "time_base": "1/1000"
+      },
+      {
+        "codec_type": "video",
+        "index": 3,
+        "start_pts": 5000,
+        "time_base": "1/1000"
+      },
+      {
+        "codec_type": "subtitle",
+        "index": 4,
+        "start_pts": 5375,
+        "time_base": "1/1000"
+      }
+    ],
+    "synthetic_anchor_seconds": "21/4",
+    "unverified": "no_anchor"
+  },
+  "B6": {
+    "between": "UNKNOWN",
+    "delivered": [
+      5500,
+      6000
+    ],
+    "unseen": [
+      5875
+    ]
+  },
+  "ew": {
+    "commit": "323df669bb806984e18c25b3a75756504d646491",
+    "files": {
+      "clock.py": "cbcd838844dc9934caf9ed7e73eae825e346b09daffe2335f0d73cad246a8fb6",
+      "demand.py": "04c1afa3bbf3757fea4f22bc3d081fe5f8151968419b4c506b65a3a6b68df12b"
+    }
+  }
+}
