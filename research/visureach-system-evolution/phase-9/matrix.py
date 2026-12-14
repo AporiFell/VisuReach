@@ -38,16 +38,23 @@ def decoding():
     yield 'joint-demand',['combined','original'],dict(name='text',indices=[1,3,5,7],requests=queries(8))
 
 
+def boundary():
+    # Hold the first PTS and the position within the GOP fixed.
+    for gap,arms in [(4,['batch','original']),(6,['original','batch']),
+                     (8,['group','batch','original'])]:
+        yield 'decode-gap'+str(gap),arms,dict(name='long',indices=[910,910+gap*10])
+
+
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('stage',choices=['primary','decoding'])
+    parser.add_argument('stage',choices=['primary','decoding','boundary'])
     for arg in ('root','out','ew','pl'):
         parser.add_argument(arg,type=lambda x:Path(x).resolve())
     parser.add_argument('--only',nargs='+')
     a=parser.parse_args()
     lab=Lab(a.root,a.out,a.ew,a.pl)
     errors=0
-    for label,arms,kw in (primary if a.stage=='primary' else decoding)():
+    for label,arms,kw in {'primary':primary,'decoding':decoding,'boundary':boundary}[a.stage]():
         if a.only and label not in a.only:
             continue
         results=[]

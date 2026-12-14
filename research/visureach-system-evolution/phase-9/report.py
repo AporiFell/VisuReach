@@ -7,7 +7,7 @@ import re
 import subprocess
 import sys
 from adapt import RC, EW, PL, HERE, ROOT, PLUGIN
-from matrix import primary,decoding
+from matrix import primary, decoding, boundary
 from observe import cost, check, digest
 from media import sha
 
@@ -112,7 +112,7 @@ def collect(root, folders):
         inputs={n:dict(**v['seal'],bytes=v['bytes'],missing=v['missing'],rgb_digest=digest(v['rgb']),
                        keyframes=len(v['keys'])) for n,v in oracle.items()},
         receipts=[sha((f/'rows.jsonl').read_bytes()) for f in folders],order=order,
-        audio=read(folders[-1]/'audio.json'),runs=data)
+        audio=read(folders[-1]/'audio.json') if (folders[-1]/'audio.json').exists() else None,runs=data)
 
 
 def verify(result):
@@ -128,10 +128,13 @@ def verify(result):
         design=[row for row in design if row[0] in
                 ('clock-noduration-classic','clock-vfr-classic','sub-change','local')]
         assert not any(r.get('error_clock_body') for r in result['runs'])
+    if result.get('boundary'):
+        design=list(boundary())
     assert result['order']==[[label,a] for label,arms,_ in design for a in arms]
     assert [(r['label'],r['arm']) for r in result['runs']]==[tuple(x) for x in result['order']]
     assert len(result['inputs'])==9
-    assert all(t['samples']==32000 for t in result['audio']['tests'])
+    if not result.get('boundary'):
+        assert len(result['audio']['tests'])==3 and all(t['samples']==32000 for t in result['audio']['tests'])
     for label,arms,_ in design:
         g=groups[label]
         assert list(g)==arms
@@ -163,7 +166,7 @@ def verify(result):
                 assert 'single-verify' in r['fallbacks']
             if label=='cancel':
                 assert r['cancel_ms']>0
-    for label in ([] if result.get('recheck') else ['cancel','decode-drop']):
+    for label in ([] if result.get('recheck') or result.get('boundary') else ['cancel','decode-drop']):
         assert groups[label]['group']['signature']==groups['decode-near']['original']['signature']
     print('verified',len(groups),'groups',len(result['runs']),'runs')
 
@@ -172,15 +175,17 @@ if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('Enable assertions')
     args=sys.argv[1:]
-    recheck=args[:1]==['--recheck']
-    paths=list(map(Path,args[1:] if recheck else args))
+    subset=args.pop(0)[2:] if args and args[0] in ('--boundary','--recheck') else None
+    paths=list(map(Path,args))
     saved=ROOT/'docs/research/visureach-system-evolution/phase-9'
     if not paths:
         main=read(saved/'measurements.json')
         verify(main)
         patch=read(saved/'recheck.json')
         verify(patch)
-        assert patch['inputs']==main['inputs']
+        gaps=read(saved/'boundary.json')
+        verify(gaps)
+        assert patch['inputs']==main['inputs']==gaps['inputs']
         by_case={(r['label'],r['arm']):r for r in main['runs']}
         for r in patch['runs']:
             before=by_case[r['label'],r['arm']]
@@ -189,7 +194,7 @@ if __name__=='__main__':
                 assert r.get(field)==before.get(field), (r['label'],r['arm'],field)
     else:
         result=collect(paths[0],paths[2:])
-        if recheck:
-            result['recheck']=True
+        if subset:
+            result[subset]=True
         verify(result)
         paths[1].write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
