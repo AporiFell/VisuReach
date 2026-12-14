@@ -11,20 +11,9 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-import cv2
-import numpy as np
-from PIL import Image
-
 HERE = Path(__file__).resolve().parent
 VENDOR = HERE.parent / "vendor" / "P2_24"
 sys.path.insert(0, str(VENDOR))
-from if16_research.nominate import regions
-from if16_research.common import RULES
-from p1.core import Parameters, pair_metrics, quality
-from p1.photometric import brightness_metrics
-from p14_scene_prototypes.features import histogram, sift_pair
-
-FEATURES = json.loads((VENDOR / "p14_scene_prototypes/protocol.json").read_text(encoding="utf-8"))
 
 
 def file_hash(path):
@@ -33,6 +22,17 @@ def file_hash(path):
 
 
 def inspect_pair(args):
+    # Each operation runs in a fresh process. Keep the measurement stack off the text and crop paths.
+    import cv2
+    import numpy as np
+    from PIL import Image
+    from if16_research.nominate import regions
+    from if16_research.common import RULES
+    from p1.core import Parameters, pair_metrics, quality
+    from p1.photometric import brightness_metrics
+    from p14_scene_prototypes.features import histogram, sift_pair
+
+    features = json.loads((VENDOR / "p14_scene_prototypes/protocol.json").read_text(encoding="utf-8"))
     raw = [Image.open(p).convert("RGB") for p in args["paths"]]
     native = raw[0].size
     width, height = 320, max(8, round(320 * native[1] / native[0]))
@@ -41,13 +41,13 @@ def inspect_pair(args):
     params = Parameters()
     motion = pair_metrics(first, second, params)
     light = brightness_metrics(first, second, motion, params)
-    detector = cv2.SIFT_create(nfeatures=FEATURES["sift"]["nfeatures"])
+    detector = cv2.SIFT_create(nfeatures=features["sift"]["nfeatures"])
     try:
         sift = sift_pair(detector.detectAndCompute(first, None), detector.detectAndCompute(second, None),
-                         first.shape, second.shape, FEATURES["sift"], args["root"])
+                         first.shape, second.shape, features["sift"], args["root"])
     except cv2.error as exc:
         sift = {"verified": False, "reason": str(exc), "inlier_pairs": []}
-    hue = [histogram(c, FEATURES["histogram"]) for c in colors]
+    hue = [histogram(c, features["histogram"]) for c in colors]
     edge = [cv2.Canny(gray, 48, 124) > 0 for gray in (first, second)]
     local = {"state": "unassessable", "reason": "no supported 2D alignment", "regions": []}
     if motion["registration_valid"]:
@@ -81,6 +81,9 @@ def inspect_pair(args):
 
 
 def semantic(args):
+    import numpy as np
+    from PIL import Image
+
     assets = Path(args["assets"])
     for dependency in args.get("python_paths", []):
         sys.path.append(dependency)
@@ -184,6 +187,8 @@ def get_text_track(args):
 
 
 def crop(args):
+    from PIL import Image
+
     with Image.open(args["path"]) as source:
         x, y, width, height = args["native_xywh"]
         if x < 0 or y < 0 or width < 1 or height < 1 or x + width > source.width or y + height > source.height:
