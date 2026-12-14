@@ -66,7 +66,7 @@ def verify(folder, row, lock, source):
                                   {'node':1,'python':1,'ffprobe':3,'ffmpeg':3})
     cache = folder/'cache'
     journal, = row['after']['journals'].keys()-row['before']['journals'].keys()
-    events = [json.loads(line) for line in (cache/'active-journal-v3'/journal).read_text().splitlines()]
+    events = [json.loads(line) for line in (cache/'active-journal-v3'/journal).read_text().splitlines() if line.strip()]
     opening, goal, delivery = events[:3]
     assert opening['reused_index'] == restart and opening['sampling']['fps'] == 5
     assert opening['sampling']['downgrade'] is None and opening['catalog_frames']==6
