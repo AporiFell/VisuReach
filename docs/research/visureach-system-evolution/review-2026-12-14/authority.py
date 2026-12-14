@@ -41,6 +41,15 @@ class Gate:
     def allowed(self,t):
         return t[1] not in self.revoked and t==self.ticket(t[1])
 
+    def operation(self,t,op,action):
+        with self.lock:
+            if not self.allowed(t):
+                self.event(op+'_denied',t)
+                return False
+            action()
+            self.event(op,t)
+            return True
+
     def submit(self,t,body):
         # Only fixture-sized records. No yield to competing policy changes within the lock.
         assert 0<len(body)<=512
@@ -68,6 +77,7 @@ def scenario(channel,case):
     other=g.ticket('two')
     barrier=Barrier(2,timeout=5)
     result=[]
+    actions=[]
 
     def worker():
         g.event('running',t)
@@ -83,8 +93,7 @@ def scenario(channel,case):
         barrier.wait()
         barrier.wait()
         if case in ('C1','C2'):
-            assert not g.allowed(t)
-            g.event('read_denied' if case=='C1' else 'publication_denied',t)
+            assert not g.operation(t,'read' if case=='C1' else 'publication',lambda:actions.append(BODY))
         if channel=='DSH':
             g.event('readImage_requested',t)
         result.append(g.submit(t,BODY))
@@ -97,13 +106,17 @@ def scenario(channel,case):
     barrier.wait()
     thread.join(5)
     assert not thread.is_alive() and result==[False]
-    assert g.submit(other,BODY)==scoped
+    assert not actions and g.submit(other,BODY)==scoped
     # Explicit regrant of the new epoch in this model.
     new=g.ticket('one')
     assert not g.submit(new,BODY)
     g.revoked.remove('one')
     g.event('grant',new)
     assert not g.submit(t,BODY) and g.submit(new,BODY)
+    for idx,val in [(3,'other-channel'),(4,'fixture-r2'),(5,1)]:
+        wrong=list(new)
+        wrong[idx]=val
+        assert not g.submit(tuple(wrong),BODY)
     assert g.outputs==[BODY.hex()]*(1+int(scoped)+int(case=='C4'))
     return dict(events=g.log,pipe_hex=g.outputs,real_host='NOT_RUN')
 

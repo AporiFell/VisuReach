@@ -1,0 +1,791 @@
+{
+  "E1": [
+    {
+      "A": 0,
+      "R": 8192,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 0,
+      "epochs": [
+        1,
+        1,
+        1
+      ],
+      "event": "start",
+      "expires": 2,
+      "held": 0,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 2
+    },
+    {
+      "A": 0,
+      "R": 8192,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 0,
+      "epochs": [
+        1,
+        1,
+        1
+      ],
+      "event": "a left",
+      "expires": 2,
+      "held": 0,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 1
+    },
+    {
+      "A": 4096,
+      "R": 0,
+      "clock": 0,
+      "deliveries": 1,
+      "disk": 4096,
+      "epochs": [
+        1,
+        1,
+        1
+      ],
+      "event": "b only",
+      "expires": 2,
+      "held": 0,
+      "index": 1,
+      "manifest": 1,
+      "subscribers": 1
+    },
+    {
+      "A": 4096,
+      "R": 0,
+      "clock": 0,
+      "deliveries": 1,
+      "disk": 4096,
+      "epochs": [
+        1,
+        1,
+        1
+      ],
+      "event": "separate job: cancel a after publish before submit",
+      "expires": 2,
+      "held": 0,
+      "index": 1,
+      "manifest": 1,
+      "subscribers": 1
+    }
+  ],
+  "E2": [
+    {
+      "A": 0,
+      "R": 8192,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 0,
+      "epochs": [
+        1,
+        2,
+        1
+      ],
+      "event": "last cancelled",
+      "expires": 2,
+      "held": 0,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 0
+    },
+    {
+      "A": 0,
+      "R": 8192,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 0,
+      "epochs": [
+        1,
+        2,
+        1
+      ],
+      "event": "late refused and writer reaped",
+      "expires": 2,
+      "held": 0,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 0
+    },
+    {
+      "A": 0,
+      "R": 0,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 0,
+      "epochs": [
+        1,
+        2,
+        1
+      ],
+      "event": "no revival",
+      "expires": 2,
+      "held": 0,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 1
+    }
+  ],
+  "E3": {
+    "contenders": [
+      "exists",
+      "published"
+    ],
+    "events": [
+      {
+        "A": 4096,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "one commit for two contenders and retry",
+        "expires": 2,
+        "held": 0,
+        "index": 1,
+        "manifest": 1,
+        "subscribers": 2
+      },
+      {
+        "A": 0,
+        "R": 8192,
+        "clock": 2,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "expired even before replacement",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      {
+        "A": 4096,
+        "R": 0,
+        "clock": 2,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          2
+        ],
+        "event": "old resumed after new commit",
+        "expires": 4,
+        "held": 0,
+        "index": 1,
+        "manifest": 1,
+        "subscribers": 2
+      },
+      {
+        "A": 4096,
+        "R": 0,
+        "clock": 2,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          2,
+          1,
+          2
+        ],
+        "event": "policy advanced independently",
+        "expires": 4,
+        "held": 0,
+        "index": 1,
+        "manifest": 1,
+        "subscribers": 2
+      }
+    ]
+  },
+  "E4": {
+    "account": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create",
+        "sync",
+        "verify",
+        "publish_file",
+        "directory",
+        "manifest",
+        "index",
+        "account"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    },
+    "commit": {
+      "after": {
+        "A": 4096,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 1,
+        "manifest": 1,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 4096,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 1,
+        "manifest": 1,
+        "subscribers": 2
+      },
+      "journal_sha": "896712bb6b7177d24617e291211463e3df827bf08e7537adffc77242f2f069e9",
+      "reached": [
+        "create",
+        "sync",
+        "verify",
+        "publish_file",
+        "directory",
+        "manifest",
+        "index",
+        "account",
+        "commit"
+      ],
+      "recovery": "consistent",
+      "replay_equal": true
+    },
+    "corrupt": {
+      "A": 4096,
+      "R": 0,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 4096,
+      "epochs": [
+        1,
+        1,
+        1
+      ],
+      "event": "quarantine",
+      "expires": 2,
+      "held": 0,
+      "index": 1,
+      "manifest": 1,
+      "subscribers": 2
+    },
+    "create": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    },
+    "directory": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create",
+        "sync",
+        "verify",
+        "publish_file",
+        "directory"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    },
+    "index": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create",
+        "sync",
+        "verify",
+        "publish_file",
+        "directory",
+        "manifest",
+        "index"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    },
+    "jsonl": {
+      "after": {
+        "A": 4096,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 1,
+        "manifest": 1,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 4096,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 1,
+        "manifest": 1,
+        "subscribers": 2
+      },
+      "journal_sha": "896712bb6b7177d24617e291211463e3df827bf08e7537adffc77242f2f069e9",
+      "reached": [
+        "create",
+        "sync",
+        "verify",
+        "publish_file",
+        "directory",
+        "manifest",
+        "index",
+        "account",
+        "commit",
+        "jsonl"
+      ],
+      "recovery": "consistent",
+      "replay_equal": true
+    },
+    "manifest": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create",
+        "sync",
+        "verify",
+        "publish_file",
+        "directory",
+        "manifest"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    },
+    "missing_parent": {
+      "A": 4096,
+      "R": 0,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 4096,
+      "epochs": [
+        1,
+        1,
+        1
+      ],
+      "event": "quarantine",
+      "expires": 2,
+      "held": 0,
+      "index": 1,
+      "manifest": 1,
+      "subscribers": 2
+    },
+    "publish_file": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create",
+        "sync",
+        "verify",
+        "publish_file"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    },
+    "sync": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create",
+        "sync"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    },
+    "verify": {
+      "after": {
+        "A": 0,
+        "R": 0,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 0,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "reconciled",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "before": {
+        "A": 0,
+        "R": 8192,
+        "clock": 0,
+        "deliveries": 0,
+        "disk": 4096,
+        "epochs": [
+          1,
+          1,
+          1
+        ],
+        "event": "after exit",
+        "expires": 2,
+        "held": 0,
+        "index": 0,
+        "manifest": 0,
+        "subscribers": 2
+      },
+      "journal_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reached": [
+        "create",
+        "sync",
+        "verify"
+      ],
+      "recovery": "rolled_back",
+      "replay_equal": true
+    }
+  },
+  "E5": [
+    {
+      "A": 0,
+      "R": 8192,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 4096,
+      "epochs": [
+        2,
+        2,
+        1
+      ],
+      "event": "coordinator gone, child alive, task fenced",
+      "expires": 2,
+      "held": 1,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 0
+    },
+    {
+      "A": 0,
+      "R": 8192,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 4096,
+      "epochs": [
+        2,
+        2,
+        1
+      ],
+      "event": "confirmed single descendant exit, still charged",
+      "expires": 2,
+      "held": 1,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 0
+    },
+    {
+      "A": 0,
+      "R": 0,
+      "clock": 0,
+      "deliveries": 0,
+      "disk": 0,
+      "epochs": [
+        2,
+        2,
+        1
+      ],
+      "event": "fixture continuity proven, cleaned",
+      "expires": 2,
+      "held": 0,
+      "index": 0,
+      "manifest": 0,
+      "subscribers": 0
+    }
+  ]
+}
