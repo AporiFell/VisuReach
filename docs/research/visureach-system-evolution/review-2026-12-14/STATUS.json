@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-14",
+  "branch": "research/mie-01-a0-a1",
+  "predecessor": "ec85772b0112c6e372e472924148b3c6a992db72",
+  "task_sha256": "557fe0f0698a1d5f77f5b3aba906066a0bc3fbdcfaba4f47a385509615bc19b0",
+  "review_read_text_sha256": "2887437fe4cc5f5bf0d046ebdbcdc81646be0a91b8b8169e5eb2501755af9813",
+  "review": "REQUEST_CHANGES",
+  "decision": "READY FOR SECOND REVIEW",
+  "product_authorized": false,
+  "joint_signatures": 0,
+  "remote_at_review": {
+    "dsh-visureach": {
+      "main": "0671c60fa2dd60ed10b5085593f254bd66580c2f",
+      "fse": "b84b161dd1c86af999f07113496a25e23745b98a"
+    },
+    "EvidenWeft": {
+      "main": "f3330a0a586adc794bc44794d8196b33f7d929e9",
+      "fse": "44bb951d51fbf0de272376a2d13255f0f52adc73"
+    },
+    "PrediLoom": {
+      "main": "225e505d818229e9ab719f389441d7e7ae703459",
+      "fse": "92ba4128f3ffb2a328408923cefff536b4d17df1"
+    },
+    "EvidenWeft-Archive": {
+      "main": "e4cacc25cde6c054dc13502efc87228bc4dee6ef",
+      "fse": "b5062da5353084a6aa518ad736d2e37ffe4491e5"
+    }
+  },
+  "refs": {
+    "V": "b84b161dd1c86af999f07113496a25e23745b98a",
+    "W": "44bb951d51fbf0de272376a2d13255f0f52adc73",
+    "P": "92ba4128f3ffb2a328408923cefff536b4d17df1",
+    "R": "b5062da5353084a6aa518ad736d2e37ffe4491e5",
+    "T": "323df669bb806984e18c25b3a75756504d646491",
+    "H": "@deepseek-ai/dsh@0.2.2-rc.5",
+    "N": "dsh-visureach@0.7.0-rc.5",
+    "N_source": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf"
+  },
+  "fallback": "dsh-visureach@0.7.0-rc.5",
+  "npm_sha256": "92946a7f435860d704fde6046fd75dfd0b834a1af27cc48cf6145ebf3db0cc38",
+  "fixture_commit": "1963c4261644ad1b6a929bc6be3f14765fd484ba",
+  "approvals": {
+    "A": {
+      "identity": null,
+      "approval": "NOT_FOUND",
+      "scope": "EW validator, product image evidence and host tickets",
+      "refs": [
+        "W",
+        "V",
+        "N",
+        "H"
+      ],
+      "document": "EVIDENCE-CONTRACT-v2.md",
+      "fixtures": {
+        "A1": "ISOLATED_VERIFIED",
+        "A2": "ISOLATED_VERIFIED",
+        "A3": "ISOLATED_VERIFIED",
+        "A4": "ISOLATED_VERIFIED"
+      },
+      "remaining": "legacy projection domain, identity and roots",
+      "technical_review": "ACCEPT_WITH_CONDITIONS"
+    },
+    "B": {
+      "identity": null,
+      "approval": "NOT_FOUND",
+      "scope": "EW clock and demand, product decode and subtitle mapping, host integration",
+      "refs": [
+        "W",
+        "T",
+        "V",
+        "N",
+        "H"
+      ],
+      "document": "TEMPORAL-CONTRACT-v2.md",
+      "fixtures": {
+        "B1": "ISOLATED_VERIFIED",
+        "B2": "ISOLATED_VERIFIED",
+        "B3": "ISOLATED_VERIFIED",
+        "B4": "ISOLATED_VERIFIED",
+        "B5": "ISOLATED_VERIFIED",
+        "B6": "ISOLATED_VERIFIED"
+      },
+      "remaining": "anchors, stream identity and interval refusal",
+      "technical_review": "ACCEPT_WITH_CONDITIONS"
+    },
+    "C": {
+      "identity": null,
+      "approval": "NOT_FOUND",
+      "scope": "MCP output, DSH authorization and attachment service",
+      "refs": [
+        "V",
+        "N",
+        "H"
+      ],
+      "document": "HOST-AUTHORITY-CONTRACT.md",
+      "fixtures": {
+        "C1": "ISOLATED_VERIFIED",
+        "C2": "ISOLATED_VERIFIED",
+        "C3": "ISOLATED_VERIFIED",
+        "C4": "ISOLATED_VERIFIED"
+      },
+      "remaining": "host linearization points and subsequent reads",
+      "technical_review": "REQUEST_CHANGES"
+    },
+    "D": {
+      "identity": null,
+      "approval": "NOT_FOUND",
+      "scope": "both host volume, memory and lifecycle authorities, writer, exclusive cleanup and archive boundary",
+      "refs": [
+        "V",
+        "N",
+        "H",
+        "R"
+      ],
+      "document": "RESOURCE-LIFECYCLE-CONTRACT.md",
+      "fixtures": {
+        "D1": "ISOLATED_VERIFIED",
+        "D2": "ISOLATED_VERIFIED",
+        "D3": "ISOLATED_VERIFIED",
+        "D4": "ISOLATED_VERIFIED",
+        "D5": "ISOLATED_VERIFIED"
+      },
+      "remaining": "unsigned quotas, leases, retention and cleanup",
+      "technical_review": "REQUEST_CHANGES"
+    },
+    "E": {
+      "identity": null,
+      "approval": "NOT_FOUND",
+      "scope": "both host supervisors, product shared tasks, storage, recovery and scheduling boundary",
+      "refs": [
+        "V",
+        "N",
+        "H",
+        "P"
+      ],
+      "document": "CANCELLATION-RECOVERY-PROTOCOL.md",
+      "fixtures": {
+        "E1": "ISOLATED_VERIFIED",
+        "E2": "ISOLATED_VERIFIED",
+        "E3": "ISOLATED_VERIFIED",
+        "E4": "ISOLATED_VERIFIED",
+        "E5": "ISOLATED_VERIFIED"
+      },
+      "remaining": "real clocks, tree termination, session continuity, transport recovery",
+      "technical_review": "REQUEST_CHANGES"
+    }
+  },
+  "host_tests": {
+    "MCP": "NOT_RUN",
+    "DSH": "NOT_RUN"
+  },
+  "host_parameters": {
+    "MCP": {
+      "Q": null,
+      "memory": null,
+      "filesystem_reserve": null,
+      "lease_clock": null,
+      "lease_duration": null,
+      "renewal": null,
+      "owner_loss": null,
+      "cleanup_deadline": null,
+      "retention": null,
+      "cleanup_owner": null
+    },
+    "DSH": {
+      "Q": null,
+      "memory": null,
+      "filesystem_reserve": null,
+      "lease_clock": null,
+      "lease_duration": null,
+      "renewal": null,
+      "owner_loss": null,
+      "cleanup_deadline": null,
+      "retention": null,
+      "cleanup_owner": null
+    }
+  },
+  "A0": "LIMITED PASS",
+  "A0_scope": "locked Linux synthetic receipts only",
+  "device_IO": "UNVERIFIED",
+  "A1": {
+    "status": "BLOCKED",
+    "candidate_runs": 0,
+    "layers": {
+      "probe": "BLOCKED",
+      "subtitle_raw": "BLOCKED",
+      "subtitle_parse": "BLOCKED",
+      "original_frame": "BLOCKED"
+    },
+    "csv_sha256": "2f48b559426a7782668da44da3682476978572f0216966d8c49e07be56031293",
+    "independent_clusters": null,
+    "final_n": null,
+    "budget": null,
+    "alternative": "MCP probe cold and hot L/P only, not approved"
+  },
+  "next": "Independent A/B review only, not initiated",
+  "sha256": {
+    "A0-METERING-RECONCILIATION.md": "bf40469dba223b62302fe9909040bdaf907764030d3f68eaf1b856e6d7ec494d",
+    "A1-REVISED-PREREGISTRATION.md": "19014fb6cee8268ceeeb331e3fca0a475ba0fdab06f2090827f194ca9b1dc4e1",
+    "CANCELLATION-RECOVERY-PROTOCOL.md": "64aae5f38ccf89c1ab7b3f14e4f33c1fe4ce81702b3f2817400b8cc98a11ea63",
+    "EVIDENCE-CONTRACT-v2.md": "9272ed3ad5b037045ff6239f51d191183b3173a5f6c7fda58ce0e9ed1a3c1a97",
+    "FSE-REVIEW-RESPONSE.md": "64fdd0756fdb0a744acf4e6a53eada64c22757678dd517584d06f6d39fecf1c9",
+    "HOST-AUTHORITY-CONTRACT.md": "d839002cd6f30229e2541ab78d2bc0d783de1118b9c7379d6ae9d176088d82f2",
+    "REGRESSION-MATRIX.md": "ecf864a5d8ca66ba1c8e1a39cbcd485d9e4525bf17c6913d42f1229dde5be8bd",
+    "RESOURCE-LIFECYCLE-CONTRACT.md": "e5b564dfa65814fef85c6c6edda5fc904c92f660c4d727846a3f61fc06227891",
+    "TEMPORAL-CONTRACT-v2.md": "3ccd79dcc50e79fde75286b765125a8dbd2f080e2120b6e9d2313f7d792907c4",
+    "authority.py": "c479939d51a0491da8d3c1600d78584793a0897457b0fb3c1a219c1958a0ac09",
+    "evidence.py": "156dca8989e94e5992377dec1360d50e4da303fb7076350988a62d83478cbc97",
+    "evidence.schema.json": "e67968a3f326760af18bf88488ea99f9ecf0b730035acb357d67813dd4fa8178",
+    "lab.py": "95805eb4bc4785d463bf87e7d505e3d1f681c9728ffa43824ec67d07bc08385f",
+    "meter.py": "3e053f8aadd97dd172a8cbd44e1b03dc38d758c2b497ae206be5c5bc7af9999d",
+    "plan.py": "97823ddf1fe601a40f941c359ba015b59f58f56feeab531960c2b1607ad34b0a",
+    "receipts/analysis-resource.json": "90844c6a19b92f8bfda53ff4465e8e3b15ecfec1d752b4a5a5785dd4f5809e91",
+    "receipts/authority.json": "fff6f500c8bde9505f531a16d4fafd323631cd148b8205f61b038f5bf96bd0b5",
+    "receipts/combined/combined.py": "5c7c648a754e0ec8eb9abcd03a75cb76ad48b88fec75b8a70ad1a778610900e0",
+    "receipts/combined/initial.json": "cb2b1ef3b4ea61583c19026b50eef99907fd7b049047a8193dc4d94adb266f0d",
+    "receipts/meter.json": "321c6a67449216ced68d28f42b1b54bc168d2ed82a0ea7a7a0b14f8e5802b455",
+    "receipts/plan.json": "97f2dd69c6a460cc83b97ee13edc00189b790094ed76661c1b2a4040ef3d0232",
+    "receipts/recovery.json": "b68807c8a610aa56df13632164f6afe6301afcb7731a72d6b2ff8194da3f8961",
+    "receipts/resources.json": "981dfdf4e6c991e3545f6ef12c33c5aa2b9a18bc8ed2961d98beba4c660d32ee",
+    "receipts/test_evidence.json": "40af6d8a79112b3441d7c4f234a5c4241f1759dde843d4aed8a1dea0b604f2a0",
+    "receipts/test_time.json": "054d7b4f2446418d3d57e882d17bcfa53ba40d412a5a0d81d84b2a75e5c7827f",
+    "recovery.py": "5ddbc13edeb6ece9172767f84de9eec5199ba44543d0a99a7f3ec741caf47f8e",
+    "resources.py": "523d2ff2e90a5cdbb0d8092610257878c07deac3c66c7949f947eeb034aa9749",
+    "temporal.py": "150cd4a0a0d9b6cbe27ba6c20f3f8c702af38c652f6fb02ead839bffe8ee48b4",
+    "test_evidence.py": "6b1d4b2e6ba766a875aec91a59f0bc2935494bc243bbc6a4db0e625af9127b39",
+    "test_time.py": "db07feb649374dd35ecfee00e38d678286eb193910c939267ab6dee36ffa7d62",
+    "verify.py": "aa3c751ce1a68e05e79b2fae6c5839b7ecad988ac3712c8c6aa16edfbbc07720"
+  }
+}
