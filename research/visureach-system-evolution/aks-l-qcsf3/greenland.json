@@ -1,0 +1,77 @@
+{
+  "case": "greenland_nasa",
+  "request": {
+    "sha256": "82302e2c8596403a3cad4e7a79ae096947544c7f9032cff8be21a4652bf33061",
+    "time_base": [
+      1,
+      1000
+    ],
+    "stream": 0,
+    "span": [
+      0,
+      225500
+    ],
+    "low_below": 0.2,
+    "queries": [
+      {
+        "id": "channel",
+        "object": "ice",
+        "hypothesis": "meltwater",
+        "text": "an aerial view of a turquoise meltwater channel winding through ice"
+      },
+      {
+        "id": "cockpit",
+        "object": "helicopter",
+        "hypothesis": "interior_visible",
+        "text": "a glacier viewed through a helicopter window with black cockpit framing visible"
+      },
+      {
+        "id": "hangar",
+        "object": "building",
+        "hypothesis": "red_hangar",
+        "text": "a large red airport hangar building on the ground in Greenland"
+      },
+      {
+        "id": "icewall",
+        "object": "ice",
+        "hypothesis": "calving_face",
+        "text": "a tall vertical glacier front or ice cliff meeting dark water"
+      }
+    ],
+    "budget": {
+      "broad": 120,
+      "local": 0,
+      "radius_pts": 2000,
+      "per_query": 4,
+      "pairs": 480
+    }
+  },
+  "labels": [
+    [
+      230,
+      360,
+      "channel"
+    ],
+    [
+      670,
+      690,
+      "channel"
+    ],
+    [
+      1010,
+      1090,
+      "cockpit"
+    ],
+    [
+      1270,
+      1310,
+      "hangar"
+    ],
+    [
+      2140,
+      2230,
+      "icewall"
+    ]
+  ],
+  "attribution": "NASA Goddard Space Flight Center, Aerials over Greenland (SVS 11982), https://svs.gsfc.nasa.gov/11982/. Manual conservative positive visibility brackets frozen before model scoring after viewing a 5s contact sheet and 1s transition checks; omissions are unknown. No media distributed. 640x360 10fps derivative of real 2015 aerial footage."
+}

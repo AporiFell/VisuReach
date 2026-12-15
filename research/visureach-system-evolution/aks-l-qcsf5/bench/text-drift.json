@@ -1,0 +1,200 @@
+{
+  "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+  "status": "REJECT_EXACT",
+  "same_addresses_and_ranks": true,
+  "off": {
+    "image_encodings": 32,
+    "model_loads": 2,
+    "feature_hits": 0,
+    "text_encodings": 4
+  },
+  "on": {
+    "image_encodings": 16,
+    "model_loads": 1,
+    "feature_hits": 16,
+    "text_encodings": 3,
+    "text_hits": 1
+  },
+  "changes": [
+    {
+      "path": "/1/candidates/0/matches/q0/hypothesis_rival/delta",
+      "off": 0.0017559230327606201,
+      "on": 0.0017558783292770386
+    },
+    {
+      "path": "/1/candidates/0/matches/q0/object_rival/delta",
+      "off": 0.0017559230327606201,
+      "on": 0.0017558783292770386
+    },
+    {
+      "path": "/1/candidates/0/matches/q1/cosine",
+      "off": 0.23712624609470367,
+      "on": 0.23712629079818726
+    },
+    {
+      "path": "/1/candidates/0/matches/q1/hypothesis_rival/delta",
+      "off": -0.0017559230327606201,
+      "on": -0.0017558783292770386
+    },
+    {
+      "path": "/1/candidates/0/matches/q1/object_rival/delta",
+      "off": -0.0017559230327606201,
+      "on": -0.0017558783292770386
+    },
+    {
+      "path": "/1/candidates/2/matches/q0/hypothesis_rival/delta",
+      "off": 0.0018142461776733398,
+      "on": 0.0018142163753509521
+    },
+    {
+      "path": "/1/candidates/2/matches/q0/object_rival/delta",
+      "off": 0.0018142461776733398,
+      "on": 0.0018142163753509521
+    },
+    {
+      "path": "/1/candidates/2/matches/q1/cosine",
+      "off": 0.2332090437412262,
+      "on": 0.23320907354354858
+    },
+    {
+      "path": "/1/candidates/2/matches/q1/hypothesis_rival/delta",
+      "off": -0.0018142461776733398,
+      "on": -0.0018142163753509521
+    },
+    {
+      "path": "/1/candidates/2/matches/q1/object_rival/delta",
+      "off": -0.0018142461776733398,
+      "on": -0.0018142163753509521
+    },
+    {
+      "path": "/1/candidates/3/matches/q0/hypothesis_rival/delta",
+      "off": -0.00047779083251953125,
+      "on": -0.00047782063484191895
+    },
+    {
+      "path": "/1/candidates/3/matches/q0/object_rival/delta",
+      "off": -0.00047779083251953125,
+      "on": -0.00047782063484191895
+    },
+    {
+      "path": "/1/candidates/3/matches/q1/cosine",
+      "off": 0.23066791892051697,
+      "on": 0.23066794872283936
+    },
+    {
+      "path": "/1/candidates/3/matches/q1/hypothesis_rival/delta",
+      "off": 0.00047779083251953125,
+      "on": 0.00047782063484191895
+    },
+    {
+      "path": "/1/candidates/3/matches/q1/object_rival/delta",
+      "off": 0.00047779083251953125,
+      "on": 0.00047782063484191895
+    },
+    {
+      "path": "/1/candidates/4/matches/q0/hypothesis_rival/delta",
+      "off": -0.000125005841255188,
+      "on": -0.00012502074241638184
+    },
+    {
+      "path": "/1/candidates/4/matches/q0/object_rival/delta",
+      "off": -0.000125005841255188,
+      "on": -0.00012502074241638184
+    },
+    {
+      "path": "/1/candidates/4/matches/q1/cosine",
+      "off": 0.2376791387796402,
+      "on": 0.2376791536808014
+    },
+    {
+      "path": "/1/candidates/4/matches/q1/hypothesis_rival/delta",
+      "off": 0.000125005841255188,
+      "on": 0.00012502074241638184
+    },
+    {
+      "path": "/1/candidates/4/matches/q1/object_rival/delta",
+      "off": 0.000125005841255188,
+      "on": 0.00012502074241638184
+    },
+    {
+      "path": "/1/candidates/5/matches/q0/hypothesis_rival/delta",
+      "off": -0.010370716452598572,
+      "on": -0.010370731353759766
+    },
+    {
+      "path": "/1/candidates/5/matches/q0/object_rival/delta",
+      "off": -0.010370716452598572,
+      "on": -0.010370731353759766
+    },
+    {
+      "path": "/1/candidates/5/matches/q1/cosine",
+      "off": 0.23595908284187317,
+      "on": 0.23595909774303436
+    },
+    {
+      "path": "/1/candidates/5/matches/q1/hypothesis_rival/delta",
+      "off": 0.010370716452598572,
+      "on": 0.010370731353759766
+    },
+    {
+      "path": "/1/candidates/5/matches/q1/object_rival/delta",
+      "off": 0.010370716452598572,
+      "on": 0.010370731353759766
+    },
+    {
+      "path": "/1/candidates/6/matches/q0/hypothesis_rival/delta",
+      "off": -0.005482837557792664,
+      "on": -0.005482867360115051
+    },
+    {
+      "path": "/1/candidates/6/matches/q0/object_rival/delta",
+      "off": -0.005482837557792664,
+      "on": -0.005482867360115051
+    },
+    {
+      "path": "/1/candidates/6/matches/q1/cosine",
+      "off": 0.23497386276721954,
+      "on": 0.23497389256954193
+    },
+    {
+      "path": "/1/candidates/6/matches/q1/hypothesis_rival/delta",
+      "off": 0.005482837557792664,
+      "on": 0.005482867360115051
+    },
+    {
+      "path": "/1/candidates/6/matches/q1/object_rival/delta",
+      "off": 0.005482837557792664,
+      "on": 0.005482867360115051
+    },
+    {
+      "path": "/1/candidates/7/matches/q0/hypothesis_rival/delta",
+      "off": -0.010860443115234375,
+      "on": -0.010860472917556763
+    },
+    {
+      "path": "/1/candidates/7/matches/q0/object_rival/delta",
+      "off": -0.010860443115234375,
+      "on": -0.010860472917556763
+    },
+    {
+      "path": "/1/candidates/7/matches/q1/cosine",
+      "off": 0.23465833067893982,
+      "on": 0.2346583604812622
+    },
+    {
+      "path": "/1/candidates/7/matches/q1/hypothesis_rival/delta",
+      "off": 0.010860443115234375,
+      "on": 0.010860472917556763
+    },
+    {
+      "path": "/1/candidates/7/matches/q1/object_rival/delta",
+      "off": 0.010860443115234375,
+      "on": 0.010860472917556763
+    },
+    {
+      "path": "/1/field_sha256",
+      "off": "cff7cd98ee3c57c976d12b6c4cac263d70cf3ea0474818ffcd572d793ecdff1b",
+      "on": "52ae5c62ed79c1ebccc7896184b353306b3752eeca66f8c1b6d9b29641cec2d6"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "method": "equal",
+  "source": "923c74202209ac9d0db93bc554c670f3c0d898d1eb1694ba1754b2d8b9172045",
+  "counts": {
+    "probes": 1,
+    "decoder_starts": 3,
+    "frames_walked": 732,
+    "decoded_frames": 46,
+    "image_encodings": 46,
+    "model_loads": 1,
+    "clock_hits": 2,
+    "rgb_hits": 0,
+    "read_bytes": 9077089,
+    "hash_checks": 6,
+    "decode_ns": 1967168239,
+    "probe_ns": 446117715,
+    "feature_hits": 19,
+    "text_encodings": 2,
+    "wire_bytes": 12430,
+    "selector_starts": 0,
+    "feature_misses": 46,
+    "rgb_misses": 46,
+    "locator_calls": 3,
+    "vision_ns": 3296083680,
+    "preprocess_ns": 138785215,
+    "hash_ns": 33321432,
+    "clock_frames": 256,
+    "diagnostic_bytes": 219813,
+    "model_ns": 5820862580,
+    "pair_calls": 0,
+    "field_pairs": 130,
+    "qcsf_calls": 3,
+    "text_misses": 2,
+    "text_ns": 90827946,
+    "image_batches": 6,
+    "text_hits": 4,
+    "rgb_bytes": 9043968,
+    "feature_bytes": 94208,
+    "text_bytes": 4096
+  },
+  "focus_probe": null,
+  "amr_adds": [],
+  "budgets": {
+    "limits": {
+      "calls": 6,
+      "candidates": 64,
+      "samples": 512,
+      "features": 130,
+      "observations": 0,
+      "context_bytes": 262144,
+      "context_images": 0,
+      "parallel": 2
+    },
+    "discovery": {
+      "calls": 3,
+      "candidates": 24,
+      "samples": 65,
+      "features": 130
+    },
+    "observation": {
+      "attempts": 0
+    },
+    "context": {
+      "bytes": 3573,
+      "images": 0,
+      "views": 4
+    }
+  },
+  "wall_s": 12.385183200998654,
+  "worker_cpu_s": 12.681984,
+  "child_cpu_s": 2.721627,
+  "worker_peak_kib": 979048,
+  "largest_child_kib": 976116,
+  "rounds": [
+    {
+      "addresses": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          8000
+        ],
+        [
+          32,
+          16000
+        ],
+        [
+          48,
+          24000
+        ],
+        [
+          64,
+          32000
+        ],
+        [
+          80,
+          40000
+        ],
+        [
+          96,
+          48000
+        ],
+        [
+          112,
+          56000
+        ],
+        [
+          128,
+          64000
+        ],
+        [
+          144,
+          72000
+        ],
+        [
+          160,
+          80000
+        ],
+        [
+          176,
+          88000
+        ],
+        [
+          192,
+          96000
+        ],
+        [
+          208,
+          104000
+        ],
+        [
+          224,
+          112000
+        ],
+        [
+          240,
+          120000
+        ]
+      ],
+      "gap_seconds": 8.0,
+      "short_brackets": 3,
+      "hit": [],
+      "all_hits": 5,
+      "wall_ns": 7530611389,
+      "metrics": {
+        "clock_frames": 256,
+        "decode_ns": 374985171,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 72404,
+        "feature_misses": 16,
+        "field_pairs": 32,
+        "frames_walked": 241,
+        "hash_checks": 2,
+        "hash_ns": 4798738,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 1,
+        "model_loads": 1,
+        "model_ns": 5820862580,
+        "preprocess_ns": 49435141,
+        "probe_ns": 446117715,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 3178849,
+        "rgb_misses": 16,
+        "text_encodings": 2,
+        "text_misses": 2,
+        "text_ns": 90827946,
+        "vision_ns": 690951097,
+        "wire_bytes": 3567
+      },
+      "digest": "ad881dda614bac55af1174f5cc3fa6c5dbce9681533e912b9549fccd727b0bf4"
+    },
+    {
+      "addresses": [
+        [
+          0,
+          0
+        ],
+        [
+          16,
+          8000
+        ],
+        [
+          31,
+          15500
+        ],
+        [
+          46,
+          23000
+        ],
+        [
+          61,
+          30500
+        ],
+        [
+          76,
+          38000
+        ],
+        [
+          91,
+          45500
+        ],
+        [
+          106,
+          53000
+        ],
+        [
+          121,
+          60500
+        ],
+        [
+          136,
+          68000
+        ],
+        [
+          151,
+          75500
+        ],
+        [
+          166,
+          83000
+        ],
+        [
+          181,
+          90500
+        ],
+        [
+          196,
+          98000
+        ],
+        [
+          211,
+          105500
+        ],
+        [
+          226,
+          113000
+        ],
+        [
+          241,
+          120500
+        ]
+      ],
+      "gap_seconds": 8.0,
+      "short_brackets": 3,
+      "hit": [],
+      "all_hits": 5,
+      "wall_ns": 2093705404,
+      "metrics": {
+        "clock_hits": 1,
+        "decode_ns": 830136710,
+        "decoded_frames": 15,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 72693,
+        "feature_hits": 2,
+        "feature_misses": 15,
+        "field_pairs": 34,
+        "frames_walked": 242,
+        "hash_checks": 2,
+        "hash_ns": 6833545,
+        "image_batches": 2,
+        "image_encodings": 15,
+        "locator_calls": 1,
+        "preprocess_ns": 38220647,
+        "qcsf_calls": 1,
+        "read_bytes": 2949120,
+        "rgb_misses": 15,
+        "text_hits": 2,
+        "vision_ns": 1207778023,
+        "wire_bytes": 3576
+      },
+      "digest": "79ca6651b369d10e6f3d7ca035ddea16ff55dcb0a021629221cec2d83b024781"
+    },
+    {
+      "addresses": [
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          4000
+        ],
+        [
+          16,
+          8000
+        ],
+        [
+          24,
+          12000
+        ],
+        [
+          32,
+          16000
+        ],
+        [
+          40,
+          20000
+        ],
+        [
+          48,
+          24000
+        ],
+        [
+          56,
+          28000
+        ],
+        [
+          64,
+          32000
+        ],
+        [
+          72,
+          36000
+        ],
+        [
+          80,
+          40000
+        ],
+        [
+          88,
+          44000
+        ],
+        [
+          96,
+          48000
+        ],
+        [
+          104,
+          52000
+        ],
+        [
+          112,
+          56000
+        ],
+        [
+          120,
+          60000
+        ],
+        [
+          128,
+          64000
+        ],
+        [
+          136,
+          68000
+        ],
+        [
+          144,
+          72000
+        ],
+        [
+          152,
+          76000
+        ],
+        [
+          160,
+          80000
+        ],
+        [
+          168,
+          84000
+        ],
+        [
+          176,
+          88000
+        ],
+        [
+          184,
+          92000
+        ],
+        [
+          192,
+          96000
+        ],
+        [
+          200,
+          100000
+        ],
+        [
+          208,
+          104000
+        ],
+        [
+          216,
+          108000
+        ],
+        [
+          224,
+          112000
+        ],
+        [
+          232,
+          116000
+        ],
+        [
+          240,
+          120000
+        ],
+        [
+          248,
+          124000
+        ]
+      ],
+      "gap_seconds": 4.0,
+      "short_brackets": 3,
+      "hit": [],
+      "all_hits": 6,
+      "wall_ns": 2243203273,
+      "metrics": {
+        "clock_hits": 1,
+        "decode_ns": 762046358,
+        "decoded_frames": 15,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 74716,
+        "feature_hits": 17,
+        "feature_misses": 15,
+        "field_pairs": 64,
+        "frames_walked": 249,
+        "hash_checks": 2,
+        "hash_ns": 21689149,
+        "image_batches": 2,
+        "image_encodings": 15,
+        "locator_calls": 1,
+        "preprocess_ns": 51129427,
+        "qcsf_calls": 1,
+        "read_bytes": 2949120,
+        "rgb_misses": 15,
+        "text_hits": 2,
+        "vision_ns": 1397354560,
+        "wire_bytes": 5287
+      },
+      "digest": "32d09d583cfababc794542a0ae7305cf8d995971f1249cdcb57b0d8581af8f78"
+    }
+  ],
+  "limitation": "one fresh process per arm; synthetic photo timeline, no actual observation or semantic evaluation"
+}

@@ -1,0 +1,1314 @@
+{
+  "C_star_posthoc": {
+    "changed_tasks": {
+      "T11": {
+        "final": [
+          "camera:62-79"
+        ],
+        "first_call": [
+          "camera:216-224",
+          "camera:62-79"
+        ],
+        "first_wave": [
+          "camera:216-224",
+          "camera:62-79"
+        ]
+      },
+      "T19": {
+        "final": [
+          "camera:62-79"
+        ],
+        "first_call": [
+          "camera:216-224",
+          "camera:62-79"
+        ],
+        "first_wave": [
+          "camera:216-224",
+          "camera:62-79"
+        ]
+      },
+      "T21": {
+        "final": [],
+        "first_call": [
+          "channel:670-690"
+        ],
+        "first_wave": []
+      },
+      "T22": {
+        "final": [],
+        "first_call": [
+          "cockpit:1010-1090"
+        ],
+        "first_wave": [
+          "cockpit:1010-1090"
+        ]
+      }
+    },
+    "counts": {
+      "final_hits": 26,
+      "first_call_hits": 30,
+      "first_wave_calls": 26,
+      "first_wave_hits": 29,
+      "new_uncapped_vs_first_call": 0,
+      "second_wave_tasks": 10
+    }
+  },
+  "D_rotation_coverage": [
+    23,
+    23,
+    24,
+    26,
+    25
+  ],
+  "T13_mcp": {
+    "arms": {
+      "A": {
+        "bracket_hits": 2,
+        "cpu_s": 36.844,
+        "host_kib": 22352,
+        "max_child_kib": 194540,
+        "mcp_control_s": 24.621,
+        "verified": 4,
+        "wall_s": 24.924
+      },
+      "B": {
+        "bracket_hits": 1,
+        "cpu_s": 35.799,
+        "host_kib": 22644,
+        "max_child_kib": 194444,
+        "mcp_control_s": 23.646,
+        "verified": 4,
+        "wall_s": 23.779
+      },
+      "C*": {
+        "bracket_hits": 2,
+        "cpu_s": 36.626,
+        "host_kib": 22788,
+        "max_child_kib": 194108,
+        "mcp_control_s": 24.592,
+        "verified": 4,
+        "wall_s": 24.757
+      },
+      "D": {
+        "bracket_hits": 2,
+        "cpu_s": 36.801,
+        "host_kib": 22644,
+        "max_child_kib": 194228,
+        "mcp_control_s": 25.127,
+        "verified": 4,
+        "wall_s": 25.35
+      },
+      "D+": {
+        "bracket_hits": 2,
+        "cpu_s": 35.659,
+        "host_kib": 22772,
+        "max_child_kib": 195016,
+        "mcp_control_s": 24.349,
+        "verified": 4,
+        "wall_s": 24.603
+      }
+    },
+    "unique_addresses": 12
+  },
+  "arms": {
+    "A": {
+      "by_case": {
+        "apollo124": [
+          2,
+          4
+        ],
+        "bunny298": [
+          6,
+          13
+        ],
+        "controlled128": [
+          6,
+          9
+        ],
+        "controlled256": [
+          7,
+          9
+        ],
+        "controlled96+32": [
+          6,
+          9
+        ],
+        "greenland_nasa": [
+          0,
+          5
+        ]
+      },
+      "calls_by_name": {
+        "aks": 24
+      },
+      "chain_apollo": {
+        "complete": false,
+        "first_gap": [
+          "T03",
+          0
+        ],
+        "prefix": [
+          1453,
+          2585
+        ]
+      },
+      "chain_greenland": {
+        "complete": false,
+        "first_gap": [
+          "T21",
+          0
+        ],
+        "prefix": []
+      },
+      "max_child_kib": 20480,
+      "max_host_kib": 19332,
+      "medians": {
+        "cpu_ms": 194.966,
+        "dispatch_ms": 92.796,
+        "engine_ms": 93.128,
+        "host_kib": 19332.0,
+        "max_child_kib": 20480.0,
+        "request_ms": 195.684,
+        "worker_ms": 96.622
+      },
+      "per_task": {
+        "T01": {
+          "hit": [
+            "ladder:990-1711"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T02": {
+          "hit": [
+            "helmet:1890-2611"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T03": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T04": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T05": {
+          "hit": [
+            "bird:14160-14257",
+            "bird:384-481",
+            "bird:9168-9361"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T06": {
+          "hit": [
+            "butterfly:1824-1921",
+            "butterfly:4464-4513"
+          ],
+          "reachable": 5,
+          "total": 5
+        },
+        "T07": {
+          "hit": [
+            "apple:2112-2113"
+          ],
+          "reachable": 2,
+          "total": 2
+        },
+        "T08": {
+          "hit": [],
+          "reachable": 3,
+          "total": 3
+        },
+        "T09": {
+          "hit": [
+            "cat:10-26",
+            "cat:157-174"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T10": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T11": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T12": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T13": {
+          "hit": [
+            "cat:10-26",
+            "cat:157-174"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T14": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:55-56",
+            "coffee:87-100"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T15": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T16": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T17": {
+          "hit": [
+            "cat:10-26",
+            "cat:157-174"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T18": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T19": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T20": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T21": {
+          "hit": [],
+          "reachable": 2,
+          "total": 2
+        },
+        "T22": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T23": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T24": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        }
+      },
+      "totals": {
+        "any_hit": 14,
+        "brackets": 49,
+        "calls": 24,
+        "calls_on_labeled_tasks": 21,
+        "complete": 4,
+        "coverage": 27,
+        "full_tasks_within_support": 9,
+        "parallel": 0,
+        "pre_cap_distinct": 96,
+        "pre_cap_hits": 27,
+        "reachable": 44,
+        "selected": 96,
+        "tasks_with_labels": 21,
+        "unanswered": 24,
+        "unchanged_hit_set_if_omitted": 7,
+        "unchanged_if_omitted": 0
+      }
+    },
+    "B": {
+      "by_case": {
+        "apollo124": [
+          2,
+          4
+        ],
+        "bunny298": [
+          1,
+          13
+        ],
+        "controlled128": [
+          1,
+          9
+        ],
+        "controlled256": [
+          1,
+          9
+        ],
+        "controlled96+32": [
+          1,
+          9
+        ],
+        "greenland_nasa": [
+          0,
+          5
+        ]
+      },
+      "calls_by_name": {
+        "overview": 24
+      },
+      "chain_apollo": {
+        "complete": false,
+        "first_gap": [
+          "T03",
+          0
+        ],
+        "prefix": [
+          1191,
+          2382
+        ]
+      },
+      "chain_greenland": {
+        "complete": false,
+        "first_gap": [
+          "T21",
+          0
+        ],
+        "prefix": []
+      },
+      "max_child_kib": 0,
+      "max_host_kib": 19332,
+      "medians": {
+        "cpu_ms": 94.232,
+        "dispatch_ms": 0.483,
+        "engine_ms": 0.874,
+        "host_kib": 19332.0,
+        "max_child_kib": 0.0,
+        "request_ms": 95.329,
+        "worker_ms": 3.26
+      },
+      "per_task": {
+        "T01": {
+          "hit": [
+            "ladder:990-1711"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T02": {
+          "hit": [
+            "helmet:1890-2611"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T03": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T04": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T05": {
+          "hit": [
+            "bird:14160-14257"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T06": {
+          "hit": [],
+          "reachable": 5,
+          "total": 5
+        },
+        "T07": {
+          "hit": [],
+          "reachable": 2,
+          "total": 2
+        },
+        "T08": {
+          "hit": [],
+          "reachable": 3,
+          "total": 3
+        },
+        "T09": {
+          "hit": [
+            "cat:157-174"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T10": {
+          "hit": [],
+          "reachable": 2,
+          "total": 3
+        },
+        "T11": {
+          "hit": [],
+          "reachable": 2,
+          "total": 3
+        },
+        "T12": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T13": {
+          "hit": [
+            "cat:157-174"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T14": {
+          "hit": [],
+          "reachable": 3,
+          "total": 3
+        },
+        "T15": {
+          "hit": [],
+          "reachable": 3,
+          "total": 3
+        },
+        "T16": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T17": {
+          "hit": [
+            "cat:157-174"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T18": {
+          "hit": [],
+          "reachable": 2,
+          "total": 3
+        },
+        "T19": {
+          "hit": [],
+          "reachable": 2,
+          "total": 3
+        },
+        "T20": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T21": {
+          "hit": [],
+          "reachable": 2,
+          "total": 2
+        },
+        "T22": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T23": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T24": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        }
+      },
+      "totals": {
+        "any_hit": 6,
+        "brackets": 49,
+        "calls": 24,
+        "calls_on_labeled_tasks": 21,
+        "complete": 2,
+        "coverage": 6,
+        "full_tasks_within_support": 2,
+        "parallel": 0,
+        "pre_cap_distinct": 96,
+        "pre_cap_hits": 6,
+        "reachable": 44,
+        "selected": 96,
+        "tasks_with_labels": 21,
+        "unanswered": 24,
+        "unchanged_hit_set_if_omitted": 15,
+        "unchanged_if_omitted": 0
+      }
+    },
+    "C*": {
+      "by_case": {
+        "apollo124": [
+          2,
+          4
+        ],
+        "bunny298": [
+          6,
+          13
+        ],
+        "controlled128": [
+          5,
+          9
+        ],
+        "controlled256": [
+          7,
+          9
+        ],
+        "controlled96+32": [
+          5,
+          9
+        ],
+        "greenland_nasa": [
+          1,
+          5
+        ]
+      },
+      "calls_by_name": {
+        "aks": 9,
+        "events": 15,
+        "peaks": 12
+      },
+      "chain_apollo": {
+        "complete": false,
+        "first_gap": [
+          "T03",
+          0
+        ],
+        "prefix": [
+          1453,
+          2585
+        ]
+      },
+      "chain_greenland": {
+        "complete": false,
+        "first_gap": [
+          "T21",
+          0
+        ],
+        "prefix": []
+      },
+      "max_child_kib": 20480,
+      "max_host_kib": 19332,
+      "medians": {
+        "cpu_ms": 105.252,
+        "dispatch_ms": 1.612,
+        "engine_ms": 2.235,
+        "host_kib": 19332.0,
+        "max_child_kib": 0.0,
+        "request_ms": 105.689,
+        "worker_ms": 5.815
+      },
+      "per_task": {
+        "T01": {
+          "hit": [
+            "ladder:990-1711"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T02": {
+          "hit": [
+            "helmet:1890-2611"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T03": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T04": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T05": {
+          "hit": [
+            "bird:14160-14257",
+            "bird:384-481"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T06": {
+          "hit": [
+            "butterfly:1824-1921",
+            "butterfly:4464-4513"
+          ],
+          "reachable": 5,
+          "total": 5
+        },
+        "T07": {
+          "hit": [
+            "apple:2112-2113",
+            "apple:2208-2305"
+          ],
+          "reachable": 2,
+          "total": 2
+        },
+        "T08": {
+          "hit": [],
+          "reachable": 3,
+          "total": 3
+        },
+        "T09": {
+          "hit": [
+            "cat:10-26",
+            "cat:157-174"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T10": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T11": {
+          "hit": [
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T12": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T13": {
+          "hit": [
+            "cat:10-26",
+            "cat:157-174"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T14": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:55-56",
+            "coffee:87-100"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T15": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T16": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T17": {
+          "hit": [
+            "cat:10-26",
+            "cat:157-174"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T18": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T19": {
+          "hit": [
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T20": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T21": {
+          "hit": [],
+          "reachable": 2,
+          "total": 2
+        },
+        "T22": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T23": {
+          "hit": [
+            "hangar:1270-1310"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T24": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        }
+      },
+      "totals": {
+        "any_hit": 15,
+        "brackets": 49,
+        "calls": 36,
+        "calls_on_labeled_tasks": 32,
+        "complete": 5,
+        "coverage": 26,
+        "full_tasks_within_support": 8,
+        "parallel": 2,
+        "pre_cap_distinct": 119,
+        "pre_cap_hits": 30,
+        "reachable": 44,
+        "selected": 96,
+        "tasks_with_labels": 21,
+        "unanswered": 24,
+        "unchanged_hit_set_if_omitted": 18,
+        "unchanged_if_omitted": 2
+      }
+    },
+    "D": {
+      "by_case": {
+        "apollo124": [
+          2,
+          4
+        ],
+        "bunny298": [
+          6,
+          13
+        ],
+        "controlled128": [
+          4,
+          9
+        ],
+        "controlled256": [
+          5,
+          9
+        ],
+        "controlled96+32": [
+          6,
+          9
+        ],
+        "greenland_nasa": [
+          0,
+          5
+        ]
+      },
+      "calls_by_name": {
+        "aks": 24,
+        "delta": 24,
+        "events": 24,
+        "overview": 24,
+        "peaks": 24
+      },
+      "chain_apollo": {
+        "complete": false,
+        "first_gap": [
+          "T03",
+          0
+        ],
+        "prefix": [
+          1453,
+          2585
+        ]
+      },
+      "chain_greenland": {
+        "complete": false,
+        "first_gap": [
+          "T21",
+          0
+        ],
+        "prefix": []
+      },
+      "max_child_kib": 20608,
+      "max_host_kib": 19332,
+      "medians": {
+        "cpu_ms": 195.903,
+        "dispatch_ms": 95.931,
+        "engine_ms": 96.646,
+        "host_kib": 19332.0,
+        "max_child_kib": 20480.0,
+        "request_ms": 198.572,
+        "worker_ms": 99.559
+      },
+      "per_task": {
+        "T01": {
+          "hit": [
+            "ladder:990-1711"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T02": {
+          "hit": [
+            "helmet:1890-2611"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T03": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T04": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T05": {
+          "hit": [
+            "bird:14160-14257",
+            "bird:384-481"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T06": {
+          "hit": [
+            "butterfly:1824-1921",
+            "butterfly:4464-4513"
+          ],
+          "reachable": 5,
+          "total": 5
+        },
+        "T07": {
+          "hit": [
+            "apple:2112-2113",
+            "apple:2208-2305"
+          ],
+          "reachable": 2,
+          "total": 2
+        },
+        "T08": {
+          "hit": [],
+          "reachable": 3,
+          "total": 3
+        },
+        "T09": {
+          "hit": [
+            "cat:10-26"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T10": {
+          "hit": [
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T11": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T12": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T13": {
+          "hit": [
+            "cat:10-26",
+            "cat:131-132"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T14": {
+          "hit": [
+            "coffee:55-56",
+            "coffee:87-100"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T15": {
+          "hit": [
+            "camera:62-79"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T16": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T17": {
+          "hit": [
+            "cat:10-26",
+            "cat:131-132"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T18": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T19": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T20": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T21": {
+          "hit": [],
+          "reachable": 2,
+          "total": 2
+        },
+        "T22": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T23": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T24": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        }
+      },
+      "totals": {
+        "any_hit": 14,
+        "brackets": 49,
+        "calls": 120,
+        "calls_on_labeled_tasks": 105,
+        "complete": 3,
+        "coverage": 23,
+        "full_tasks_within_support": 6,
+        "parallel": 0,
+        "pre_cap_distinct": 353,
+        "pre_cap_hits": 38,
+        "reachable": 44,
+        "selected": 96,
+        "tasks_with_labels": 21,
+        "unanswered": 24,
+        "unchanged_hit_set_if_omitted": 85,
+        "unchanged_if_omitted": 26
+      }
+    },
+    "D+": {
+      "by_case": {
+        "apollo124": [
+          2,
+          4
+        ],
+        "bunny298": [
+          6,
+          13
+        ],
+        "controlled128": [
+          4,
+          9
+        ],
+        "controlled256": [
+          5,
+          9
+        ],
+        "controlled96+32": [
+          6,
+          9
+        ],
+        "greenland_nasa": [
+          0,
+          5
+        ]
+      },
+      "calls_by_name": {
+        "aks": 24,
+        "delta": 24,
+        "events": 24,
+        "overview": 24,
+        "peaks": 24
+      },
+      "chain_apollo": {
+        "complete": false,
+        "first_gap": [
+          "T03",
+          0
+        ],
+        "prefix": [
+          1453,
+          2585
+        ]
+      },
+      "chain_greenland": {
+        "complete": false,
+        "first_gap": [
+          "T21",
+          0
+        ],
+        "prefix": []
+      },
+      "max_child_kib": 20608,
+      "max_host_kib": 19332,
+      "medians": {
+        "cpu_ms": 207.721,
+        "dispatch_ms": 108.658,
+        "engine_ms": 109.594,
+        "host_kib": 19332.0,
+        "max_child_kib": 20480.0,
+        "request_ms": 206.14,
+        "worker_ms": 112.675
+      },
+      "per_task": {
+        "T01": {
+          "hit": [
+            "ladder:990-1711"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T02": {
+          "hit": [
+            "helmet:1890-2611"
+          ],
+          "reachable": 1,
+          "total": 1
+        },
+        "T03": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T04": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T05": {
+          "hit": [
+            "bird:14160-14257",
+            "bird:384-481"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T06": {
+          "hit": [
+            "butterfly:1824-1921",
+            "butterfly:4464-4513"
+          ],
+          "reachable": 5,
+          "total": 5
+        },
+        "T07": {
+          "hit": [
+            "apple:2112-2113",
+            "apple:2208-2305"
+          ],
+          "reachable": 2,
+          "total": 2
+        },
+        "T08": {
+          "hit": [],
+          "reachable": 3,
+          "total": 3
+        },
+        "T09": {
+          "hit": [
+            "cat:10-26"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T10": {
+          "hit": [
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T11": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T12": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T13": {
+          "hit": [
+            "cat:10-26",
+            "cat:131-132"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T14": {
+          "hit": [
+            "coffee:55-56",
+            "coffee:87-100"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T15": {
+          "hit": [
+            "camera:62-79"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T16": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T17": {
+          "hit": [
+            "cat:10-26",
+            "cat:131-132"
+          ],
+          "reachable": 3,
+          "total": 3
+        },
+        "T18": {
+          "hit": [
+            "coffee:190-204",
+            "coffee:87-100"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T19": {
+          "hit": [
+            "camera:216-224",
+            "camera:62-79"
+          ],
+          "reachable": 2,
+          "total": 3
+        },
+        "T20": {
+          "hit": [],
+          "reachable": 0,
+          "total": 0
+        },
+        "T21": {
+          "hit": [],
+          "reachable": 2,
+          "total": 2
+        },
+        "T22": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T23": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        },
+        "T24": {
+          "hit": [],
+          "reachable": 1,
+          "total": 1
+        }
+      },
+      "totals": {
+        "any_hit": 14,
+        "brackets": 49,
+        "calls": 120,
+        "calls_on_labeled_tasks": 105,
+        "complete": 3,
+        "coverage": 23,
+        "full_tasks_within_support": 6,
+        "parallel": 24,
+        "pre_cap_distinct": 353,
+        "pre_cap_hits": 38,
+        "reachable": 44,
+        "selected": 96,
+        "tasks_with_labels": 21,
+        "unanswered": 24,
+        "unchanged_hit_set_if_omitted": 85,
+        "unchanged_if_omitted": 26
+      }
+    }
+  },
+  "decodes_in_matrix": 0,
+  "encodings": 0,
+  "historical_Q3_only": {
+    "decoded_frames": 1054,
+    "frame_query_pairs": 4216,
+    "image_encodings": 1054,
+    "model_loads": 6
+  },
+  "independent_online_C": "BLOCKED",
+  "model_loads": 0,
+  "parallel_minus_serial": {
+    "faster": 17,
+    "median_ms": 14.514,
+    "pairs": 48
+  },
+  "tasks": 24
+}

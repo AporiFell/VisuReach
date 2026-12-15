@@ -1,0 +1,42 @@
+{
+  "compiler": [
+    "rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)",
+    "binary: rustc",
+    "commit-hash: 4eb161250e340c8f48f66e2b929ef4a5bed7c181",
+    "commit-date: 2025-03-15",
+    "host: x86_64-unknown-linux-gnu",
+    "release: 1.85.1",
+    "LLVM version: 19.1.7"
+  ],
+  "compiler_sha256": "b4e139165f4f075f9a3fb4b20e7e4898472f08304961706072752d4aa11522b1",
+  "source_sha256": "038c53dcecb3d2e71f43dc606ee07b4687226a402e42704507c0e608392e81f4",
+  "passing": {
+    "valid": 32,
+    "invalid_rejected": 19
+  },
+  "link_mode": "isolated stdin/stdout prototype; code remains opt-in, no default scheduling or speed claim",
+  "temporary_compiler_distribution": {
+    "release": "Debian trixie",
+    "archive_signer_fingerprint": "41587F7DB8C774BCCF131416762F67A0B2C39DE4",
+    "packages": [
+      {
+        "package": "libstd-rust-1.85",
+        "version": "1.85.1+dfsg1-1+deb13u1",
+        "sha256": "880a7ccc84ac9ed5964379ff2f2c2de2763dc87cb2c812963cefb44008306587",
+        "url": "https://deb.debian.org/debian/pool/main/r/rustc/libstd-rust-1.85_1.85.1+dfsg1-1+deb13u1_amd64.deb"
+      },
+      {
+        "package": "libstd-rust-dev",
+        "version": "1.85.1+dfsg1-1+deb13u1",
+        "sha256": "f10847d21f156e700c16fede486e404d078183197187406b4b512ccc92468adb",
+        "url": "https://deb.debian.org/debian/pool/main/r/rustc/libstd-rust-dev_1.85.1+dfsg1-1+deb13u1_amd64.deb"
+      },
+      {
+        "package": "rustc",
+        "version": "1.85.1+dfsg1-1+deb13u1",
+        "sha256": "8dc8db527ef0e4e64c1361281c123c461b768c148d5308f841ef47c7b90b19d4",
+        "url": "https://deb.debian.org/debian/pool/main/r/rustc/rustc_1.85.1+dfsg1-1+deb13u1_amd64.deb"
+      }
+    ]
+  }
+}

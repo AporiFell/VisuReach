@@ -1,0 +1,425 @@
+{
+  "T01": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Locate the act of descending rather than merely a ladder in view.",
+          "Event-sensitive support can propose distinct candidate moments; an original sequence would still be needed."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T02": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find a head-scale close view rather than an astronaut at any scale.",
+          "Query-specific peaks nominate characteristic helmet appearances."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "events",
+          "Three views cluster before 23 seconds, leaving later close-up possibilities untested.",
+          "Seek visual diversity that a concentrated helmet score may miss."
+        ]
+      ]
+    ],
+    "Event proposals add times around 47 and 110 seconds, not a confirmed close-up. Continue with original review, not another ranker; UNKNOWN."
+  ],
+  "T03": [
+    [
+      false,
+      [
+        [
+          "aks",
+          "Find wide lunar compositions that could contain standing astronauts across the clip.",
+          "A query-aware temporal split can sample distinct temporal segments."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T04": [
+    [
+      true,
+      [
+        [
+          "events",
+          "Find the raising moment rather than any later stationary flag.",
+          "Event nominations may surface a visually distinct transition."
+        ],
+        [
+          "peaks",
+          "Retain visually strong flag-and-astronaut candidates independently of event judgments.",
+          "A separate query-conditioned queue can preserve recognizable context."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T05": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find a bird-and-blue-sky composition in the long animation.",
+          "Semantic peaks are more targeted than query-blind scene changes."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "events",
+          "Two peaks are only four seconds apart at the extreme end of the long clip.",
+          "Try a group-aware queue for temporally distinct visual appearances."
+        ]
+      ]
+    ],
+    "Distinct groups add a middle candidate around 186 seconds; nearby late duplicates are still possible. Stop nominations; the bird remains UNKNOWN."
+  ],
+  "T06": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Find short or visually distinct appearances of the butterfly rather than crowding near one scene.",
+          "Visual-group diversity may retain distinct butterfly appearances."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "aks",
+          "Two event proposals are two seconds apart, with a long unrepresented middle span.",
+          "Use query-aware temporal segments to test other candidate times."
+        ]
+      ]
+    ],
+    "The alternate queue adds a candidate around 354 seconds between long gaps; butterfly identity remains UNKNOWN pending source review."
+  ],
+  "T07": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find co-appearance of the rabbit and red apple.",
+          "The joint object phrase can retrieve candidates without asserting that the rabbit holds it."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "events",
+          "Three peaks cluster within eight seconds and do not distinguish separate episodes.",
+          "A visually diverse queue may add a different rabbit-and-apple candidate."
+        ]
+      ]
+    ],
+    "The event queue adds a separate window around 192 seconds and also repeats the early cluster. Holding is still UNKNOWN without observing the original."
+  ],
+  "T08": [
+    [
+      false,
+      [
+        [
+          "aks",
+          "Find different scene compositions with a group at the base of a tree.",
+          "Semantic temporal split may surface separate scenes; counts still require inspection."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T09": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find still cat imagery over the sparse grid.",
+          "A semantic queue directly targets the distinctive subject."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "events",
+          "Three proposals cluster within seven seconds, limiting evidence of distinct occurrences.",
+          "Try a different grouping of cat candidates, without asserting old ones redundant."
+        ]
+      ]
+    ],
+    "New candidate windows around 39 and 108 seconds expand options, but selected labels and distinct occurrences require original review; UNKNOWN."
+  ],
+  "T10": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Find a likely coffee scene despite visual ambiguity with another cup.",
+          "The event queue can use competition and group diversity while leaving drink identity uncertain."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T11": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find the photographer and recognizable tripod arrangement.",
+          "Semantic peaks are more targeted than motion on photo clips."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "aks",
+          "Three supports lie in a seven-second early block.",
+          "Use temporal split to see whether a third scene can be proposed."
+        ]
+      ]
+    ],
+    "The alternate temporal queue adds an approximately 83-second option; the photographer and tripod are still not observed. Stop with UNKNOWN."
+  ],
+  "T12": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Find a potentially distinct tea scene without treating coffee-like appearance as rejection.",
+          "The competitive group-aware queue may nominate different view types."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T13": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find cat imagery at separated positions on the dense support.",
+          "Semantic response with separation can propose distinct occurrences."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T14": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Avoid spending all coffee proposals on visually repetitive adjacent frames.",
+          "Event diversity may spread candidates on denser support."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T15": [
+    [
+      false,
+      [
+        [
+          "aks",
+          "Find distinct stretches with a photographer and tripod over dense samples.",
+          "Temporal splitting may avoid giving all proposals to a long repeated photograph."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T16": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Find distinct views that could be tea instead of measuring cupness only.",
+          "Group-aware proposals may preserve more than one potential appearance."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Coffee and tea event proposals nearly coincide on early and mid-clip candidates; cup appearance alone cannot resolve the alternative.",
+          "Ask for coffee-specific contrast as an independent query to see whether it yields a different address; no exclusion on score.",
+          "coffee"
+        ]
+      ]
+    ],
+    "The competing coffee query proposes near the roughly 49.5- and 95.5-second tea proposals, plus other addresses. This does not exclude tea or establish coffee. Preserve the alternative and report UNKNOWN."
+  ],
+  "T17": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find strong cat candidates on limited support.",
+          "Use a targeted semantic locator before spending extra calls."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T18": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Find contrasting possible coffee occurrences without presuming beverage identity.",
+          "The event queue can retain visually different candidates."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T19": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find pixels likely to show both a tripod and a person.",
+          "Phrase-conditioned nominations prioritize the compound visual query."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "aks",
+          "Three candidates cluster within six seconds.",
+          "Separate temporal queries can nominate a distinct photographer scene."
+        ]
+      ]
+    ],
+    "The alternate queue proposes around 81.5 seconds where previous suggestions had a long gap. Stop with UNKNOWN until source review."
+  ],
+  "T20": [
+    [
+      false,
+      [
+        [
+          "events",
+          "Find the tea-like table scene despite coffee similarity.",
+          "Use independent group-aware candidates to expose visual ambiguities for review."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T21": [
+    [
+      true,
+      [
+        [
+          "events",
+          "Find potentially distinct passes over a meltwater channel rather than repeated views of one point.",
+          "Event grouping may spread nominations across appearances."
+        ],
+        [
+          "aks",
+          "Find query-similar views in distinct temporal segments.",
+          "Temporal semantic segmentation may surface alternatives the event queue skips."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ],
+  "T22": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find actual cockpit framing rather than merely glacier imagery.",
+          "Target the explicit visual boundary with the original request."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "events",
+          "Three of four candidates fall within roughly ten seconds.",
+          "Try grouped diversity for another potential cockpit framing."
+        ]
+      ]
+    ],
+    "Three exact addresses agree and one earlier alternative appears near 70 seconds. Agreement adds no independent source evidence; cockpit visibility stays UNKNOWN."
+  ],
+  "T23": [
+    [
+      false,
+      [
+        [
+          "peaks",
+          "Find the visually specific red hangar rather than a generic airport view.",
+          "A query-specific semantic score is the most direct available proposal signal."
+        ]
+      ]
+    ],
+    [
+      false,
+      [
+        [
+          "aks",
+          "The visible proposals occupy two narrow neighboring stretches.",
+          "Try query-conditioned split to retain independently ordered context before and after those clusters."
+        ]
+      ]
+    ],
+    "Temporal segmentation adds earlier options around 23 and 66 seconds; neither new nor original proposals establish that the building is a red hangar. UNKNOWN."
+  ],
+  "T24": [
+    [
+      false,
+      [
+        [
+          "aks",
+          "Find glacier fronts across temporal segments rather than repeating one strong cliff view.",
+          "Semantic temporal sampling can support disjoint appearances."
+        ]
+      ]
+    ],
+    "The proposals already spread across multiple windows or views; without independently reviewed original imagery, the target or sequence remains unknown. Stop proposal-only search and reserve observation budget for originals."
+  ]
+}

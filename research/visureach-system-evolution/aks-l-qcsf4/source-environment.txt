@@ -1,0 +1,8 @@
+Baseline original-frame regression; research only
+3.12.16 Linux x86_64
+v24.24.0
+ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers
+numpy 2.3.5
+Pillow 13.0.0
+opencv-python-headless 5.1.0.95 (isolated dependency)

@@ -1,0 +1,32 @@
+{
+  "plugin_tree": "3ab0ddd45badd4cc913182ca11a0706f5ea39953",
+  "source": "82302e2c8596403a3cad4e7a79ae096947544c7f9032cff8be21a4652bf33061",
+  "stream": 0,
+  "time_base": [
+    1,
+    1000
+  ],
+  "rejected": [
+    "outside_allowed_root",
+    "no_goal",
+    "unobserved_pts",
+    "diagnostic_token_not_evidence"
+  ],
+  "verified": [
+    {
+      "ordinal": 677,
+      "pts": 67700,
+      "rgb_sha256": "adb38406a90dbb3d82fda549f801b37e2c4c3081e64ecd844b6cfb241d2e7837"
+    },
+    {
+      "ordinal": 1034,
+      "pts": 103400,
+      "rgb_sha256": "b9f6329d65da8c67f296b9bb11055fc7da17ede8d40ba508e62a48d9fe3720b8"
+    },
+    {
+      "ordinal": 2162,
+      "pts": 216200,
+      "rgb_sha256": "68f79c6a4dd2e5d99f8dc1a414cb1da40fa08dee10d700f789d2a2e9252a77eb"
+    }
+  ]
+}

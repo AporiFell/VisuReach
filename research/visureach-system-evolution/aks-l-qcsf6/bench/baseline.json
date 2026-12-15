@@ -1,0 +1,3541 @@
+{
+  "cases": {
+    "cold_semantic": {
+      "capacity": 4194304,
+      "order": [
+        "qcsf",
+        "qcsf",
+        "events"
+      ],
+      "parallel": false,
+      "reuse": false,
+      "source": "short"
+    },
+    "composed": {
+      "capacity": 4194304,
+      "order": [
+        "overview",
+        "navigation",
+        "full",
+        "dacf",
+        "relations",
+        "prediloom",
+        "retrieve",
+        "ew",
+        "amr",
+        "fine",
+        "delta",
+        "qcsf",
+        "events",
+        "aks",
+        "qcsf"
+      ],
+      "parallel": false,
+      "reuse": true,
+      "source": "short"
+    },
+    "single": {
+      "capacity": 4194304,
+      "order": [
+        "delta"
+      ],
+      "parallel": false,
+      "reuse": true,
+      "source": "short"
+    },
+    "text_original": {
+      "capacity": 4194304,
+      "order": [
+        "overview",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle"
+      ],
+      "parallel": false,
+      "reuse": true,
+      "source": "subtitle"
+    },
+    "tight_parallel": {
+      "capacity": 65536,
+      "order": [
+        "delta",
+        "ew",
+        "delta"
+      ],
+      "parallel": true,
+      "reuse": true,
+      "source": "short"
+    },
+    "warm_semantic": {
+      "capacity": 4194304,
+      "order": [
+        "qcsf",
+        "qcsf",
+        "events"
+      ],
+      "parallel": false,
+      "reuse": true,
+      "source": "short"
+    },
+    "wide": {
+      "capacity": 4194304,
+      "order": [
+        "delta",
+        "delta"
+      ],
+      "parallel": false,
+      "reuse": true,
+      "source": "hour"
+    }
+  },
+  "fixtures": {
+    "hour": {
+      "codec_name": "h264",
+      "first_sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+      "fps": 2,
+      "frame_count": 7200,
+      "height": 96,
+      "index": 0,
+      "name": "hour",
+      "seconds": 3600,
+      "source": "663d17d9da29688c125f12146a6e238006876f19a7dbf5374dd107f742fd74ff",
+      "source_bytes": 24269949,
+      "time_base": "1/1000",
+      "width": 128
+    },
+    "short": {
+      "codec_name": "h264",
+      "first_sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+      "fps": 5,
+      "frame_count": 60,
+      "height": 96,
+      "index": 0,
+      "name": "short",
+      "seconds": 12,
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "source_bytes": 154096,
+      "time_base": "1/1000",
+      "width": 128
+    },
+    "subtitle": {
+      "codec_name": "h264",
+      "first_sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+      "fps": 5,
+      "frame_count": 60,
+      "height": 96,
+      "index": 0,
+      "name": "pinned-on-run-synthetic-subtitle",
+      "seconds": 12,
+      "source": "ead63fe4754f7055fe72eb14f6a5eb819b6f7a9baa22fbaf3f93d8340a61b187",
+      "source_bytes": 154355,
+      "time_base": "1/1000",
+      "width": 128
+    }
+  },
+  "protocol": "qcsf6-checkpoint-protocol-v1",
+  "rows": [
+    {
+      "budgets": {
+        "context": {
+          "bytes": 1166,
+          "images": 0,
+          "views": 2
+        },
+        "discovery": {
+          "calls": 1,
+          "candidates": 4,
+          "features": 0,
+          "samples": 16
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "single",
+      "cost": {
+        "cpu_ns": 318300000,
+        "monitor_cpu_ns": 18145861,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 355,
+        "response_bytes": 1779,
+        "rss_samples": 72,
+        "sample_max_gap_ns": 6519366,
+        "tree_rss_peak_bytes": 65490944,
+        "wall_ns": 313932060
+      },
+      "metrics": {
+        "calls": 1,
+        "candidates": 4,
+        "elapsed_ns": 193452862,
+        "inspections": 0,
+        "process_cpu_ns": 46868881,
+        "provider_ns": 365834,
+        "runtime_ns": 193492530,
+        "schedule_ns": 192739801,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 192702604,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 0,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 0,
+          "decode_ns": 77230758,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 1,
+          "diagnostic_bytes": 19602,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 0,
+          "field_pairs": 0,
+          "frames_walked": 58,
+          "hash_checks": 2,
+          "hash_ns": 736403,
+          "image_encodings": 0,
+          "locator_calls": 1,
+          "model_loads": 0,
+          "model_ns": 0,
+          "pair_calls": 0,
+          "preprocess_ns": 0,
+          "probe_ns": 73766361,
+          "probes": 1,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 0,
+          "vision_ns": 0,
+          "wire_bytes": 704
+        },
+        "extensions": {
+          "delta_call_ns": 192527583,
+          "delta_calls": 1,
+          "delta_reply_bytes": 989
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 56699,
+          "images": 1,
+          "views": 18
+        },
+        "discovery": {
+          "calls": 15,
+          "candidates": 76,
+          "features": null,
+          "samples": null
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 1
+        }
+      },
+      "case": "composed",
+      "cost": {
+        "cpu_ns": 30967139000,
+        "monitor_cpu_ns": 2140785090,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 8,
+          "ffprobe": 11,
+          "git": 6,
+          "python": 3
+        },
+        "packet_bytes": 357,
+        "response_bytes": 7402,
+        "rss_samples": 5780,
+        "sample_max_gap_ns": 84465546,
+        "tree_rss_peak_bytes": 1088266240,
+        "wall_ns": 26128716237
+      },
+      "metrics": {
+        "calls": 15,
+        "candidates": 76,
+        "elapsed_ns": 25212433357,
+        "inspections": 1,
+        "process_cpu_ns": 22248336731,
+        "provider_ns": 21322317,
+        "runtime_ns": 25212666160,
+        "schedule_ns": 24736833329,
+        "verify_ns": 442955060,
+        "work": 0
+      },
+      "observed": [
+        {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        }
+      ],
+      "operations": [
+        {
+          "algorithm": "overview",
+          "elapsed_ns": 4146287194,
+          "eligible": [
+            "0",
+            "20",
+            "39",
+            "59"
+          ],
+          "result_keys": [
+            "candidates",
+            "origin",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "OBSERVED"
+        },
+        {
+          "algorithm": "navigation",
+          "elapsed_ns": 5019393,
+          "eligible": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "result_keys": [
+            "candidates",
+            "metadata_only",
+            "origin",
+            "page",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "full",
+          "elapsed_ns": 4276624386,
+          "eligible": [
+            "0",
+            "2",
+            "3",
+            "4"
+          ],
+          "result_keys": [
+            "candidates",
+            "dimensions",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "nomination_counts",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "dacf",
+          "elapsed_ns": 253549729,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "full_frames",
+            "plan",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "relations",
+          "elapsed_ns": 7631240927,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "channel",
+            "coordinate_scope",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "records",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "prediloom",
+          "elapsed_ns": 39876606,
+          "eligible": [],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "declarations",
+            "metrics",
+            "plan",
+            "predictions_only",
+            "proposal_only",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "retrieve",
+          "elapsed_ns": 7955447,
+          "eligible": [],
+          "result_keys": [
+            "advisory_only",
+            "candidates",
+            "catalog_pin",
+            "catalog_scope",
+            "conditional",
+            "form",
+            "matches",
+            "possible",
+            "predicates",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "ew",
+          "elapsed_ns": 198333939,
+          "eligible": [
+            "30",
+            "45",
+            "27",
+            "34"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "metrics",
+            "pairs",
+            "physical_identity",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "amr",
+          "elapsed_ns": 650933,
+          "eligible": [
+            "0",
+            "15",
+            "29",
+            "43"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "binding",
+            "bounds_pts",
+            "candidates",
+            "metrics",
+            "proposal_only",
+            "scope_frames",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "fine",
+          "elapsed_ns": 2025765903,
+          "eligible": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "candidates",
+            "level",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "status",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 1627096,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 6040071926,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 4053297,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "aks",
+          "elapsed_ns": 103178284,
+          "eligible": [
+            "12",
+            "27",
+            "30",
+            "53",
+            "8",
+            "19",
+            "38",
+            "49"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "depth",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "selector",
+            "selector_sha256",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 1582109,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 0,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "aks_calls": 1,
+          "amr_calls": 1,
+          "clock_frames": 60,
+          "clock_hits": 6,
+          "decode_ns": 83436686,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 1,
+          "diagnostic_bytes": 19602,
+          "events_calls": 1,
+          "ew_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 48,
+          "feature_misses": 16,
+          "field_pairs": 128,
+          "frames_walked": 58,
+          "hash_checks": 16,
+          "hash_ns": 4959481,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 8,
+          "model_loads": 1,
+          "model_ns": 5266108447,
+          "pair_calls": 15,
+          "prediloom_calls": 1,
+          "preprocess_ns": 32900733,
+          "probe_ns": 78675640,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 32,
+          "rgb_misses": 16,
+          "selector_input_bytes": 726,
+          "selector_ns": 99844801,
+          "selector_starts": 1,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 6,
+          "text_misses": 2,
+          "text_ns": 31273655,
+          "vision_ns": 702070582,
+          "wire_bytes": 35832
+        },
+        "extensions": {
+          "adjacent_registration_and_residual_pairs": 59,
+          "aks_call_ns": 102815366,
+          "aks_calls": 1,
+          "aks_reply_bytes": 5461,
+          "amr_call_ns": 544564,
+          "amr_calls": 1,
+          "amr_reply_bytes": 760,
+          "complete_nominator_calls": 1,
+          "dacf_call_ns": 253299445,
+          "dacf_calls": 1,
+          "dacf_edges": 59,
+          "dacf_frames": 60,
+          "dacf_reply_bytes": 2594,
+          "delta_call_ns": 1452850,
+          "delta_calls": 1,
+          "delta_reply_bytes": 831,
+          "events_call_ns": 3705743,
+          "events_calls": 1,
+          "events_reply_bytes": 4727,
+          "evolution_records": 0,
+          "ew_binding_probes": 1,
+          "ew_call_ns": 197634541,
+          "ew_calls": 1,
+          "ew_reply_bytes": 14472,
+          "ew_stream_probes": 1,
+          "fine_call_ns": 2025274821,
+          "fine_calls": 1,
+          "fine_output_frames": 6,
+          "fine_reply_bytes": 10475,
+          "fine_support_frames": 60,
+          "full_builds": 1,
+          "full_call_ns": 4276090930,
+          "full_calls": 1,
+          "full_frames": 60,
+          "full_hits": 2,
+          "full_ns": 4034452563,
+          "full_reply_bytes": 7005,
+          "full_windows": 1,
+          "navigation_call_ns": 4841717,
+          "navigation_calls": 1,
+          "navigation_reply_bytes": 1147,
+          "overview_call_ns": 4146153416,
+          "overview_calls": 1,
+          "overview_reply_bytes": 297,
+          "prediloom_call_ns": 39538875,
+          "prediloom_calls": 1,
+          "prediloom_reply_bytes": 430,
+          "qcsf_call_ns": 6040981634,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10676,
+          "relation_frames": 60,
+          "relation_roots": 117,
+          "relations_call_ns": 7630937481,
+          "relations_calls": 1,
+          "relations_reply_bytes": 1035,
+          "retrieve_call_ns": 7771265,
+          "retrieve_calls": 1,
+          "retrieve_reply_bytes": 1742
+        },
+        "mcp": {
+          "calls": 6,
+          "image_bytes": 7322,
+          "opens": 1,
+          "originals": 1,
+          "request_bytes": 1082,
+          "response_bytes": 14212,
+          "source_checks": 8
+        },
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 3726,
+          "images": 0,
+          "views": 4
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 24,
+          "features": 96,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "warm_semantic",
+      "cost": {
+        "cpu_ns": 7956229000,
+        "monitor_cpu_ns": 433267644,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 362,
+        "response_bytes": 2760,
+        "rss_samples": 1589,
+        "sample_max_gap_ns": 65398712,
+        "tree_rss_peak_bytes": 992337920,
+        "wall_ns": 7048677353
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 24,
+        "elapsed_ns": 6349340848,
+        "inspections": 0,
+        "process_cpu_ns": 7055055773,
+        "provider_ns": 3751065,
+        "runtime_ns": 6349421401,
+        "schedule_ns": 6342493837,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 6323456680,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 4821636,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 14015750,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 0,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 2,
+          "decode_ns": 91667316,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "diagnostic_bytes": 19602,
+          "events_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 32,
+          "feature_misses": 16,
+          "field_pairs": 96,
+          "frames_walked": 58,
+          "hash_checks": 6,
+          "hash_ns": 2469839,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 3,
+          "model_loads": 1,
+          "model_ns": 5067220209,
+          "pair_calls": 0,
+          "preprocess_ns": 44475572,
+          "probe_ns": 116268968,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 4,
+          "text_misses": 2,
+          "text_ns": 35832715,
+          "vision_ns": 908970927,
+          "wire_bytes": 14756
+        },
+        "extensions": {
+          "events_call_ns": 12538987,
+          "events_calls": 1,
+          "events_reply_bytes": 4732,
+          "qcsf_call_ns": 6325342588,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10848
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 3726,
+          "images": 0,
+          "views": 4
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 24,
+          "features": 96,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "cold_semantic",
+      "cost": {
+        "cpu_ns": 13825956000,
+        "monitor_cpu_ns": 643279094,
+        "observed_processes": {
+          "ffmpeg": 3,
+          "ffprobe": 3,
+          "python": 1
+        },
+        "packet_bytes": 362,
+        "response_bytes": 2760,
+        "rss_samples": 2529,
+        "sample_max_gap_ns": 69148591,
+        "tree_rss_peak_bytes": 996425728,
+        "wall_ns": 11165815684
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 24,
+        "elapsed_ns": 10531738553,
+        "inspections": 0,
+        "process_cpu_ns": 12675482872,
+        "provider_ns": 2003811,
+        "runtime_ns": 10531834054,
+        "schedule_ns": 10528359922,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 6125854189,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 2180055160,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 2222316918,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 0,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 180,
+          "clock_hits": 0,
+          "decode_ns": 263202094,
+          "decoded_frames": 48,
+          "decoder_starts": 3,
+          "diagnostic_bytes": 58806,
+          "events_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 48,
+          "field_pairs": 96,
+          "frames_walked": 174,
+          "hash_checks": 6,
+          "hash_ns": 2384056,
+          "image_batches": 6,
+          "image_encodings": 48,
+          "locator_calls": 3,
+          "model_loads": 3,
+          "model_ns": 7146078192,
+          "pair_calls": 0,
+          "preprocess_ns": 122776166,
+          "probe_ns": 249668566,
+          "probes": 3,
+          "qcsf_calls": 2,
+          "read_bytes": 1793121,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 48,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 6,
+          "text_misses": 6,
+          "text_ns": 98836865,
+          "vision_ns": 2546253029,
+          "wire_bytes": 14756
+        },
+        "extensions": {
+          "events_call_ns": 2221823665,
+          "events_calls": 1,
+          "events_reply_bytes": 5072,
+          "qcsf_call_ns": 8304932206,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 11186
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 1975,
+          "images": 0,
+          "views": 3
+        },
+        "discovery": {
+          "calls": 2,
+          "candidates": 8,
+          "features": 0,
+          "samples": 32
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "wide",
+      "cost": {
+        "cpu_ns": 2628194000,
+        "monitor_cpu_ns": 146426117,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 352,
+        "response_bytes": 2048,
+        "rss_samples": 508,
+        "sample_max_gap_ns": 56472533,
+        "tree_rss_peak_bytes": 68853760,
+        "wall_ns": 2304746907
+      },
+      "metrics": {
+        "calls": 2,
+        "candidates": 8,
+        "elapsed_ns": 2146282511,
+        "inspections": 0,
+        "process_cpu_ns": 279357868,
+        "provider_ns": 930671,
+        "runtime_ns": 2146333453,
+        "schedule_ns": 2144541440,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 2102614284,
+          "eligible": [
+            "6300",
+            "4500",
+            "2700",
+            "900"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 41842967,
+          "eligible": [
+            "6300",
+            "4500",
+            "2700",
+            "900"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 0,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "663d17d9da29688c125f12146a6e238006876f19a7dbf5374dd107f742fd74ff",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 7200,
+          "clock_hits": 1,
+          "decode_ns": 1065672312,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 2,
+          "diagnostic_bytes": 1947182,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 0,
+          "field_pairs": 0,
+          "frames_walked": 6751,
+          "hash_checks": 4,
+          "hash_ns": 85308228,
+          "image_encodings": 0,
+          "locator_calls": 2,
+          "model_loads": 0,
+          "model_ns": 0,
+          "pair_calls": 0,
+          "preprocess_ns": 0,
+          "probe_ns": 946507697,
+          "probes": 1,
+          "read_bytes": 1516720,
+          "rgb_bytes": 0,
+          "rgb_hits": 16,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 0,
+          "vision_ns": 0,
+          "wire_bytes": 1528
+        },
+        "extensions": {
+          "delta_call_ns": 2144070608,
+          "delta_calls": 2,
+          "delta_reply_bytes": 1952
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 2500,
+          "images": 0,
+          "views": 3
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 12,
+          "features": 0,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "tight_parallel",
+      "cost": {
+        "cpu_ns": 893504000,
+        "monitor_cpu_ns": 49780456,
+        "observed_processes": {
+          "ffmpeg": 3,
+          "ffprobe": 1,
+          "git": 1,
+          "python": 1
+        },
+        "packet_bytes": 363,
+        "response_bytes": 2385,
+        "rss_samples": 173,
+        "sample_max_gap_ns": 6484514,
+        "tree_rss_peak_bytes": 103845888,
+        "wall_ns": 756027249
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 12,
+        "elapsed_ns": 616423129,
+        "inspections": 0,
+        "process_cpu_ns": 353812214,
+        "provider_ns": 2852546,
+        "runtime_ns": 616507274,
+        "schedule_ns": 611573085,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 270009105,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "ew",
+          "elapsed_ns": 527366987,
+          "eligible": [
+            "30",
+            "45",
+            "27",
+            "34"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "metrics",
+            "pairs",
+            "physical_identity",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 81501300,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 0,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 2,
+          "decode_ns": 299704719,
+          "decoded_frames": 46,
+          "decoder_starts": 3,
+          "delta_calls": 2,
+          "diagnostic_bytes": 57654,
+          "ew_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 0,
+          "field_pairs": 0,
+          "frames_walked": 170,
+          "hash_checks": 6,
+          "hash_ns": 3345491,
+          "image_encodings": 0,
+          "locator_calls": 3,
+          "model_loads": 0,
+          "model_ns": 0,
+          "pair_calls": 15,
+          "preprocess_ns": 0,
+          "probe_ns": 90253094,
+          "probes": 1,
+          "read_bytes": 1703627,
+          "rgb_bytes": 0,
+          "rgb_evictions": 45,
+          "rgb_hits": 2,
+          "rgb_misses": 46,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 0,
+          "vision_ns": 0,
+          "wire_bytes": 15602
+        },
+        "extensions": {
+          "delta_call_ns": 351095295,
+          "delta_calls": 2,
+          "delta_reply_bytes": 2013,
+          "ew_call_ns": 526672940,
+          "ew_calls": 1,
+          "ew_reply_bytes": 14477
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 26562,
+          "images": 1,
+          "views": 12
+        },
+        "discovery": {
+          "calls": 9,
+          "candidates": 36,
+          "features": 0,
+          "samples": 4
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 1
+        }
+      },
+      "case": "text_original",
+      "cost": {
+        "cpu_ns": 9151083000,
+        "monitor_cpu_ns": 677172538,
+        "observed_processes": {
+          "MainThread": 2,
+          "ffmpeg": 5,
+          "ffprobe": 7,
+          "git": 5,
+          "python": 12,
+          "tar": 1
+        },
+        "packet_bytes": 365,
+        "response_bytes": 3283,
+        "rss_samples": 1601,
+        "sample_max_gap_ns": 44471243,
+        "tree_rss_peak_bytes": 224636928,
+        "wall_ns": 7280388013
+      },
+      "metrics": {
+        "calls": 9,
+        "candidates": 36,
+        "elapsed_ns": 7116439724,
+        "inspections": 1,
+        "process_cpu_ns": 135782996,
+        "provider_ns": 5021533,
+        "runtime_ns": 7116510023,
+        "schedule_ns": 6815829120,
+        "verify_ns": 290942962,
+        "work": 0
+      },
+      "observed": [
+        {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        }
+      ],
+      "operations": [
+        {
+          "algorithm": "overview",
+          "elapsed_ns": 3834795962,
+          "eligible": [
+            "0",
+            "20",
+            "39",
+            "59"
+          ],
+          "result_keys": [
+            "candidates",
+            "origin",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "OBSERVED"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 1437430662,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 270995318,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 213194938,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 244479074,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 173185840,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 228199708,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 170622006,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 242550332,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 0,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "ead63fe4754f7055fe72eb14f6a5eb819b6f7a9baa22fbaf3f93d8340a61b187",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {},
+        "extensions": {
+          "overview_call_ns": 3834538291,
+          "overview_calls": 1,
+          "overview_reply_bytes": 297,
+          "subtitle_call_ns": 2978783301,
+          "subtitle_calls": 8,
+          "subtitle_reply_bytes": 7286
+        },
+        "mcp": {
+          "calls": 5,
+          "image_bytes": 7322,
+          "opens": 1,
+          "originals": 1,
+          "request_bytes": 944,
+          "response_bytes": 13309,
+          "source_checks": 6
+        },
+        "subtitle": {
+          "audioprobes": 0,
+          "failed": 0,
+          "ledger": [
+            [
+              "completed",
+              "subtitle",
+              null,
+              1,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              0,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              1,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ]
+          ],
+          "statistics": {
+            "clock_probes": 1,
+            "decoders": 0,
+            "extract": 1,
+            "ffmpeg": 2,
+            "ffprobe": 3,
+            "python": 10,
+            "seeks": 0,
+            "starts": 16
+          },
+          "subprobes": 1,
+          "track_refs": 8,
+          "worker_cpu_s": 2.873531
+        }
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 26562,
+          "images": 1,
+          "views": 12
+        },
+        "discovery": {
+          "calls": 9,
+          "candidates": 36,
+          "features": 0,
+          "samples": 4
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 1
+        }
+      },
+      "case": "text_original",
+      "cost": {
+        "cpu_ns": 11954190000,
+        "monitor_cpu_ns": 1210976115,
+        "observed_processes": {
+          "MainThread": 2,
+          "ffmpeg": 5,
+          "ffprobe": 7,
+          "git": 5,
+          "python": 12,
+          "tar": 1
+        },
+        "packet_bytes": 365,
+        "response_bytes": 3282,
+        "rss_samples": 1957,
+        "sample_max_gap_ns": 85018524,
+        "tree_rss_peak_bytes": 224927744,
+        "wall_ns": 9479892206
+      },
+      "metrics": {
+        "calls": 9,
+        "candidates": 36,
+        "elapsed_ns": 9302020994,
+        "inspections": 1,
+        "process_cpu_ns": 168536941,
+        "provider_ns": 4591243,
+        "runtime_ns": 9302085141,
+        "schedule_ns": 8971993254,
+        "verify_ns": 321397454,
+        "work": 0
+      },
+      "observed": [
+        {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        }
+      ],
+      "operations": [
+        {
+          "algorithm": "overview",
+          "elapsed_ns": 5334202789,
+          "eligible": [
+            "0",
+            "20",
+            "39",
+            "59"
+          ],
+          "result_keys": [
+            "candidates",
+            "origin",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "OBSERVED"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 1632904354,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 369488168,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 456128451,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 314181451,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 189582659,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 288919965,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 206195578,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "subtitle",
+          "elapsed_ns": 179944731,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "status",
+            "subtitle"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 1,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "ead63fe4754f7055fe72eb14f6a5eb819b6f7a9baa22fbaf3f93d8340a61b187",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {},
+        "extensions": {
+          "overview_call_ns": 5334063009,
+          "overview_calls": 1,
+          "overview_reply_bytes": 297,
+          "subtitle_call_ns": 3635584293,
+          "subtitle_calls": 8,
+          "subtitle_reply_bytes": 7286
+        },
+        "mcp": {
+          "calls": 5,
+          "image_bytes": 7322,
+          "opens": 1,
+          "originals": 1,
+          "request_bytes": 944,
+          "response_bytes": 13309,
+          "source_checks": 6
+        },
+        "subtitle": {
+          "audioprobes": 0,
+          "failed": 0,
+          "ledger": [
+            [
+              "completed",
+              "subtitle",
+              null,
+              1,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              0,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              1,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ],
+            [
+              "completed",
+              "subtitle",
+              null,
+              2,
+              null,
+              0
+            ]
+          ],
+          "statistics": {
+            "clock_probes": 1,
+            "decoders": 0,
+            "extract": 1,
+            "ffmpeg": 2,
+            "ffprobe": 3,
+            "python": 10,
+            "seeks": 0,
+            "starts": 16
+          },
+          "subprobes": 1,
+          "track_refs": 8,
+          "worker_cpu_s": 3.48925
+        }
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 2500,
+          "images": 0,
+          "views": 3
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 12,
+          "features": 0,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "tight_parallel",
+      "cost": {
+        "cpu_ns": 1061514000,
+        "monitor_cpu_ns": 62774142,
+        "observed_processes": {
+          "ffmpeg": 3,
+          "ffprobe": 1,
+          "git": 1,
+          "python": 1
+        },
+        "packet_bytes": 363,
+        "response_bytes": 2386,
+        "rss_samples": 208,
+        "sample_max_gap_ns": 9904648,
+        "tree_rss_peak_bytes": 103825408,
+        "wall_ns": 920718706
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 12,
+        "elapsed_ns": 676520788,
+        "inspections": 0,
+        "process_cpu_ns": 379650227,
+        "provider_ns": 3544068,
+        "runtime_ns": 676661737,
+        "schedule_ns": 670638744,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 325879324,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "ew",
+          "elapsed_ns": 586813021,
+          "eligible": [
+            "30",
+            "45",
+            "27",
+            "34"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "metrics",
+            "pairs",
+            "physical_identity",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 80467149,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 1,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 2,
+          "decode_ns": 241489202,
+          "decoded_frames": 46,
+          "decoder_starts": 3,
+          "delta_calls": 2,
+          "diagnostic_bytes": 57654,
+          "ew_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 0,
+          "field_pairs": 0,
+          "frames_walked": 170,
+          "hash_checks": 6,
+          "hash_ns": 4624559,
+          "image_encodings": 0,
+          "locator_calls": 3,
+          "model_loads": 0,
+          "model_ns": 0,
+          "pair_calls": 15,
+          "preprocess_ns": 0,
+          "probe_ns": 197769965,
+          "probes": 1,
+          "read_bytes": 1703627,
+          "rgb_bytes": 0,
+          "rgb_evictions": 45,
+          "rgb_hits": 2,
+          "rgb_misses": 46,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 0,
+          "vision_ns": 0,
+          "wire_bytes": 15602
+        },
+        "extensions": {
+          "delta_call_ns": 405641898,
+          "delta_calls": 2,
+          "delta_reply_bytes": 2013,
+          "ew_call_ns": 585999784,
+          "ew_calls": 1,
+          "ew_reply_bytes": 14477
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 1975,
+          "images": 0,
+          "views": 3
+        },
+        "discovery": {
+          "calls": 2,
+          "candidates": 8,
+          "features": 0,
+          "samples": 32
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "wide",
+      "cost": {
+        "cpu_ns": 2984021000,
+        "monitor_cpu_ns": 208519143,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 352,
+        "response_bytes": 2049,
+        "rss_samples": 592,
+        "sample_max_gap_ns": 11842740,
+        "tree_rss_peak_bytes": 68788224,
+        "wall_ns": 2632201756
+      },
+      "metrics": {
+        "calls": 2,
+        "candidates": 8,
+        "elapsed_ns": 2455614050,
+        "inspections": 0,
+        "process_cpu_ns": 295321119,
+        "provider_ns": 596483,
+        "runtime_ns": 2455663188,
+        "schedule_ns": 2454290125,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 2406112952,
+          "eligible": [
+            "6300",
+            "4500",
+            "2700",
+            "900"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 48097677,
+          "eligible": [
+            "6300",
+            "4500",
+            "2700",
+            "900"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 1,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "663d17d9da29688c125f12146a6e238006876f19a7dbf5374dd107f742fd74ff",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 7200,
+          "clock_hits": 1,
+          "decode_ns": 1163554598,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 2,
+          "diagnostic_bytes": 1947182,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 0,
+          "field_pairs": 0,
+          "frames_walked": 6751,
+          "hash_checks": 4,
+          "hash_ns": 88692246,
+          "image_encodings": 0,
+          "locator_calls": 2,
+          "model_loads": 0,
+          "model_ns": 0,
+          "pair_calls": 0,
+          "preprocess_ns": 0,
+          "probe_ns": 1158323322,
+          "probes": 1,
+          "read_bytes": 1516720,
+          "rgb_bytes": 0,
+          "rgb_hits": 16,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 0,
+          "vision_ns": 0,
+          "wire_bytes": 1528
+        },
+        "extensions": {
+          "delta_call_ns": 2453812171,
+          "delta_calls": 2,
+          "delta_reply_bytes": 1953
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 3726,
+          "images": 0,
+          "views": 4
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 24,
+          "features": 96,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "cold_semantic",
+      "cost": {
+        "cpu_ns": 14087184000,
+        "monitor_cpu_ns": 576632327,
+        "observed_processes": {
+          "ffmpeg": 3,
+          "ffprobe": 3,
+          "python": 1
+        },
+        "packet_bytes": 362,
+        "response_bytes": 2760,
+        "rss_samples": 2601,
+        "sample_max_gap_ns": 58194867,
+        "tree_rss_peak_bytes": 997142528,
+        "wall_ns": 11387801276
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 24,
+        "elapsed_ns": 10709822156,
+        "inspections": 0,
+        "process_cpu_ns": 12764055811,
+        "provider_ns": 1920442,
+        "runtime_ns": 10710010058,
+        "schedule_ns": 10705776695,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 6184713930,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 2037592103,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 2483288534,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 1,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 180,
+          "clock_hits": 0,
+          "decode_ns": 303060579,
+          "decoded_frames": 48,
+          "decoder_starts": 3,
+          "diagnostic_bytes": 58806,
+          "events_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 48,
+          "field_pairs": 96,
+          "frames_walked": 174,
+          "hash_checks": 6,
+          "hash_ns": 2540939,
+          "image_batches": 6,
+          "image_encodings": 48,
+          "locator_calls": 3,
+          "model_loads": 3,
+          "model_ns": 7073989027,
+          "pair_calls": 0,
+          "preprocess_ns": 90384128,
+          "probe_ns": 335845984,
+          "probes": 3,
+          "qcsf_calls": 2,
+          "read_bytes": 1793121,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 48,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 6,
+          "text_misses": 6,
+          "text_ns": 100956893,
+          "vision_ns": 2703079658,
+          "wire_bytes": 14756
+        },
+        "extensions": {
+          "events_call_ns": 2482736059,
+          "events_calls": 1,
+          "events_reply_bytes": 5074,
+          "qcsf_call_ns": 8221106548,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 11187
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 3726,
+          "images": 0,
+          "views": 4
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 24,
+          "features": 96,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "warm_semantic",
+      "cost": {
+        "cpu_ns": 7623369000,
+        "monitor_cpu_ns": 438265178,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 362,
+        "response_bytes": 2758,
+        "rss_samples": 1532,
+        "sample_max_gap_ns": 41619020,
+        "tree_rss_peak_bytes": 991973376,
+        "wall_ns": 6841448022
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 24,
+        "elapsed_ns": 6116343789,
+        "inspections": 0,
+        "process_cpu_ns": 6633183884,
+        "provider_ns": 1571225,
+        "runtime_ns": 6116451100,
+        "schedule_ns": 6113412970,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 6104837598,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 2038657,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 6417318,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 1,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 2,
+          "decode_ns": 83429282,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "diagnostic_bytes": 19602,
+          "events_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 32,
+          "feature_misses": 16,
+          "field_pairs": 96,
+          "frames_walked": 58,
+          "hash_checks": 6,
+          "hash_ns": 1878607,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 3,
+          "model_loads": 1,
+          "model_ns": 4980173848,
+          "pair_calls": 0,
+          "preprocess_ns": 32959916,
+          "probe_ns": 184455591,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 4,
+          "text_misses": 2,
+          "text_ns": 39377896,
+          "vision_ns": 734010706,
+          "wire_bytes": 14756
+        },
+        "extensions": {
+          "events_call_ns": 5879201,
+          "events_calls": 1,
+          "events_reply_bytes": 4732,
+          "qcsf_call_ns": 6106205995,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10847
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 56699,
+          "images": 1,
+          "views": 18
+        },
+        "discovery": {
+          "calls": 15,
+          "candidates": 76,
+          "features": null,
+          "samples": null
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 1
+        }
+      },
+      "case": "composed",
+      "cost": {
+        "cpu_ns": 32565112000,
+        "monitor_cpu_ns": 2675672339,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 8,
+          "ffprobe": 11,
+          "git": 4,
+          "python": 3
+        },
+        "packet_bytes": 357,
+        "response_bytes": 7401,
+        "rss_samples": 5816,
+        "sample_max_gap_ns": 92147724,
+        "tree_rss_peak_bytes": 1088262144,
+        "wall_ns": 27015745975
+      },
+      "metrics": {
+        "calls": 15,
+        "candidates": 76,
+        "elapsed_ns": 26283905187,
+        "inspections": 1,
+        "process_cpu_ns": 24024265842,
+        "provider_ns": 19429371,
+        "runtime_ns": 26284130585,
+        "schedule_ns": 25959903849,
+        "verify_ns": 293052518,
+        "work": 0
+      },
+      "observed": [
+        {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        }
+      ],
+      "operations": [
+        {
+          "algorithm": "overview",
+          "elapsed_ns": 4175358654,
+          "eligible": [
+            "0",
+            "20",
+            "39",
+            "59"
+          ],
+          "result_keys": [
+            "candidates",
+            "origin",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "OBSERVED"
+        },
+        {
+          "algorithm": "navigation",
+          "elapsed_ns": 2093471,
+          "eligible": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "result_keys": [
+            "candidates",
+            "metadata_only",
+            "origin",
+            "page",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "full",
+          "elapsed_ns": 3969696733,
+          "eligible": [
+            "0",
+            "2",
+            "3",
+            "4"
+          ],
+          "result_keys": [
+            "candidates",
+            "dimensions",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "nomination_counts",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "dacf",
+          "elapsed_ns": 257619909,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "full_frames",
+            "plan",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "relations",
+          "elapsed_ns": 8601502134,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "channel",
+            "coordinate_scope",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "records",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "prediloom",
+          "elapsed_ns": 44249267,
+          "eligible": [],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "declarations",
+            "metrics",
+            "plan",
+            "predictions_only",
+            "proposal_only",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "retrieve",
+          "elapsed_ns": 10006145,
+          "eligible": [],
+          "result_keys": [
+            "advisory_only",
+            "candidates",
+            "catalog_pin",
+            "catalog_scope",
+            "conditional",
+            "form",
+            "matches",
+            "possible",
+            "predicates",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "ew",
+          "elapsed_ns": 214246516,
+          "eligible": [
+            "30",
+            "45",
+            "27",
+            "34"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "metrics",
+            "pairs",
+            "physical_identity",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "amr",
+          "elapsed_ns": 667803,
+          "eligible": [
+            "0",
+            "15",
+            "29",
+            "43"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "binding",
+            "bounds_pts",
+            "candidates",
+            "metrics",
+            "proposal_only",
+            "scope_frames",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "fine",
+          "elapsed_ns": 2058491801,
+          "eligible": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "candidates",
+            "level",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "status",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 2068361,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 6518759193,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 7235545,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "aks",
+          "elapsed_ns": 95374523,
+          "eligible": [
+            "12",
+            "27",
+            "30",
+            "53",
+            "8",
+            "19",
+            "38",
+            "49"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "depth",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "selector",
+            "selector_sha256",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 1664694,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 1,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "aks_calls": 1,
+          "amr_calls": 1,
+          "clock_frames": 60,
+          "clock_hits": 6,
+          "decode_ns": 72669107,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 1,
+          "diagnostic_bytes": 19602,
+          "events_calls": 1,
+          "ew_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 48,
+          "feature_misses": 16,
+          "field_pairs": 128,
+          "frames_walked": 58,
+          "hash_checks": 16,
+          "hash_ns": 6165602,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 8,
+          "model_loads": 1,
+          "model_ns": 5478817258,
+          "pair_calls": 15,
+          "prediloom_calls": 1,
+          "preprocess_ns": 28284359,
+          "probe_ns": 97994723,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 32,
+          "rgb_misses": 16,
+          "selector_input_bytes": 726,
+          "selector_ns": 93418943,
+          "selector_starts": 1,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 6,
+          "text_misses": 2,
+          "text_ns": 33834491,
+          "vision_ns": 968429283,
+          "wire_bytes": 35832
+        },
+        "extensions": {
+          "adjacent_registration_and_residual_pairs": 59,
+          "aks_call_ns": 95022611,
+          "aks_calls": 1,
+          "aks_reply_bytes": 5461,
+          "amr_call_ns": 555629,
+          "amr_calls": 1,
+          "amr_reply_bytes": 760,
+          "complete_nominator_calls": 1,
+          "dacf_call_ns": 257372501,
+          "dacf_calls": 1,
+          "dacf_edges": 59,
+          "dacf_frames": 60,
+          "dacf_reply_bytes": 2594,
+          "delta_call_ns": 1879640,
+          "delta_calls": 1,
+          "delta_reply_bytes": 831,
+          "events_call_ns": 6894143,
+          "events_calls": 1,
+          "events_reply_bytes": 4727,
+          "evolution_records": 0,
+          "ew_binding_probes": 1,
+          "ew_call_ns": 213441275,
+          "ew_calls": 1,
+          "ew_reply_bytes": 14472,
+          "ew_stream_probes": 1,
+          "fine_call_ns": 2058172121,
+          "fine_calls": 1,
+          "fine_output_frames": 6,
+          "fine_reply_bytes": 10475,
+          "fine_support_frames": 60,
+          "full_builds": 1,
+          "full_call_ns": 3969421872,
+          "full_calls": 1,
+          "full_frames": 60,
+          "full_hits": 2,
+          "full_ns": 3710982446,
+          "full_reply_bytes": 7005,
+          "full_windows": 1,
+          "navigation_call_ns": 1973747,
+          "navigation_calls": 1,
+          "navigation_reply_bytes": 1147,
+          "overview_call_ns": 4175211996,
+          "overview_calls": 1,
+          "overview_reply_bytes": 297,
+          "prediloom_call_ns": 44064746,
+          "prediloom_calls": 1,
+          "prediloom_reply_bytes": 430,
+          "qcsf_call_ns": 6519651950,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10677,
+          "relation_frames": 60,
+          "relation_roots": 117,
+          "relations_call_ns": 8600977184,
+          "relations_calls": 1,
+          "relations_reply_bytes": 1035,
+          "retrieve_call_ns": 9799494,
+          "retrieve_calls": 1,
+          "retrieve_reply_bytes": 1742
+        },
+        "mcp": {
+          "calls": 6,
+          "image_bytes": 7322,
+          "opens": 1,
+          "originals": 1,
+          "request_bytes": 1082,
+          "response_bytes": 14212,
+          "source_checks": 8
+        },
+        "subtitle": {}
+      }
+    },
+    {
+      "budgets": {
+        "context": {
+          "bytes": 1166,
+          "images": 0,
+          "views": 2
+        },
+        "discovery": {
+          "calls": 1,
+          "candidates": 4,
+          "features": 0,
+          "samples": 16
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "single",
+      "cost": {
+        "cpu_ns": 338234000,
+        "monitor_cpu_ns": 20074082,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 355,
+        "response_bytes": 1779,
+        "rss_samples": 78,
+        "sample_max_gap_ns": 5369330,
+        "tree_rss_peak_bytes": 65208320,
+        "wall_ns": 338037732
+      },
+      "metrics": {
+        "calls": 1,
+        "candidates": 4,
+        "elapsed_ns": 217178365,
+        "inspections": 0,
+        "process_cpu_ns": 56550712,
+        "provider_ns": 260549,
+        "runtime_ns": 217220366,
+        "schedule_ns": 216264727,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 216226944,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "repeat": 1,
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 0,
+          "decode_ns": 82887520,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 1,
+          "diagnostic_bytes": 19602,
+          "feature_bytes": 0,
+          "feature_hits": 0,
+          "feature_misses": 0,
+          "field_pairs": 0,
+          "frames_walked": 58,
+          "hash_checks": 2,
+          "hash_ns": 528099,
+          "image_encodings": 0,
+          "locator_calls": 1,
+          "model_loads": 0,
+          "model_ns": 0,
+          "pair_calls": 0,
+          "preprocess_ns": 0,
+          "probe_ns": 81096042,
+          "probes": 1,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 0,
+          "vision_ns": 0,
+          "wire_bytes": 704
+        },
+        "extensions": {
+          "delta_call_ns": 216069544,
+          "delta_calls": 1,
+          "delta_reply_bytes": 989
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    }
+  ]
+}

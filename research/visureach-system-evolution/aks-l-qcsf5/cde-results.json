@@ -1,0 +1,1388 @@
+{
+  "arms": {
+    "A": "unchanged rc.5",
+    "B": "same-task subtitle export and CDE grouped independent delivery/proof"
+  },
+  "rc5": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+  "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+  "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+  "scope": "opt-in research lane only, no q5 baseline plugin patch; 1 pair per cell",
+  "measurements": {
+    "dense8": {
+      "source": "94517e6f8ea88ca757712ff0ed4cc4ecf430df35816be6c12aac9a6e6f415839",
+      "ordinals": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "arm_order": "AB",
+      "arms": {
+        "A": {
+          "ms": 5744.531,
+          "cpu": 20017.384,
+          "rss": 60008,
+          "aggregate": 134360,
+          "starts": 38,
+          "extract": 8,
+          "decoders": 8,
+          "decoded": 112,
+          "verify_decoded": 56,
+          "verify_decoders": 4,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "ca3f10e2835bfdf5e0b308e8fa0605fd8a399687daefa6982a70379e5d6153f0",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 8,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [],
+          "batches": []
+        },
+        "B": {
+          "ms": 3461.283,
+          "cpu": 16285.596,
+          "rss": 59496,
+          "aggregate": 126216,
+          "starts": 18,
+          "extract": 1,
+          "decoders": 2,
+          "decoded": 34,
+          "verify_decoded": 17,
+          "verify_decoders": 1,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "ca3f10e2835bfdf5e0b308e8fa0605fd8a399687daefa6982a70379e5d6153f0",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 1,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [
+            {
+              "replay": false,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            }
+          ],
+          "batches": [
+            {
+              "windows": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "dense16": {
+      "source": "94517e6f8ea88ca757712ff0ed4cc4ecf430df35816be6c12aac9a6e6f415839",
+      "ordinals": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "arm_order": "BA",
+      "arms": {
+        "B": {
+          "ms": 5692.605,
+          "cpu": 28576.951,
+          "rss": 60572,
+          "aggregate": 123064,
+          "starts": 26,
+          "extract": 1,
+          "decoders": 2,
+          "decoded": 34,
+          "verify_decoded": 17,
+          "verify_decoders": 1,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 16,
+          "signature": "4eb378e0fe95230a9454a3b9f3f612d9c0d133e44e8b382f2d0216ea27782c41",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                6,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 16,
+            "subprobes": 1,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [
+            {
+              "replay": false,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            }
+          ],
+          "batches": [
+            {
+              "windows": [
+                4
+              ]
+            }
+          ]
+        },
+        "A": {
+          "ms": 9422.919,
+          "cpu": 33570.691,
+          "rss": 59604,
+          "aggregate": 136724,
+          "starts": 62,
+          "extract": 16,
+          "decoders": 8,
+          "decoded": 112,
+          "verify_decoded": 56,
+          "verify_decoders": 4,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 16,
+          "signature": "4eb378e0fe95230a9454a3b9f3f612d9c0d133e44e8b382f2d0216ea27782c41",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                6,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 16,
+            "subprobes": 16,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [],
+          "batches": []
+        }
+      }
+    },
+    "malformed8": {
+      "source": "22bd829687a0b8ddc9466b5ef00c6d9d7199d13b8ef6b0fd7b29ff47c360af3b",
+      "ordinals": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "arm_order": "BA",
+      "arms": {
+        "B": {
+          "ms": 4062.833,
+          "cpu": 17027.029,
+          "rss": 58748,
+          "aggregate": 126000,
+          "starts": 18,
+          "extract": 1,
+          "decoders": 2,
+          "decoded": 34,
+          "verify_decoded": 17,
+          "verify_decoders": 1,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "5e0365f5da11c364fa9156c4e0298cf0f6acf7ad945af252331fdde4a126e871",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                1,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                1,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                1,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 1,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [
+            {
+              "replay": false,
+              "packet": 250,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 250,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 250,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 250,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 250,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 250,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 250,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 250,
+              "cap": 1048576
+            }
+          ],
+          "batches": [
+            {
+              "windows": [
+                4
+              ]
+            }
+          ]
+        },
+        "A": {
+          "ms": 5054.425,
+          "cpu": 19114.841,
+          "rss": 60196,
+          "aggregate": 133548,
+          "starts": 38,
+          "extract": 8,
+          "decoders": 8,
+          "decoded": 112,
+          "verify_decoded": 56,
+          "verify_decoders": 4,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "5e0365f5da11c364fa9156c4e0298cf0f6acf7ad945af252331fdde4a126e871",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                1,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                1,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                1,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 8,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [],
+          "batches": []
+        }
+      }
+    },
+    "sparse8": {
+      "source": "94517e6f8ea88ca757712ff0ed4cc4ecf430df35816be6c12aac9a6e6f415839",
+      "ordinals": [
+        1,
+        19,
+        37,
+        55
+      ],
+      "arm_order": "AB",
+      "arms": {
+        "A": {
+          "ms": 6040.965,
+          "cpu": 21382.22,
+          "rss": 60184,
+          "aggregate": 134092,
+          "starts": 38,
+          "extract": 8,
+          "decoders": 8,
+          "decoded": 291,
+          "verify_decoded": 144,
+          "verify_decoders": 4,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "80d1a317b3d6ff1722b89d807b386216382323b3f4aea237834b235c85fe2a20",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 8,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [],
+          "batches": []
+        },
+        "B": {
+          "ms": 4526.796,
+          "cpu": 18132.201,
+          "rss": 58792,
+          "aggregate": 134044,
+          "starts": 18,
+          "extract": 1,
+          "decoders": 2,
+          "decoded": 120,
+          "verify_decoded": 60,
+          "verify_decoders": 1,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "80d1a317b3d6ff1722b89d807b386216382323b3f4aea237834b235c85fe2a20",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 1,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [
+            {
+              "replay": false,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 781,
+              "cap": 1048576
+            }
+          ],
+          "batches": [
+            {
+              "windows": [
+                4
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "wide120s": {
+      "source": "e2f7a367c77e71892ff833e70d4f35197af596ca15738dd485b21491e2e7f70f",
+      "ordinals": [
+        1,
+        399,
+        799,
+        1195
+      ],
+      "arm_order": "BA",
+      "arms": {
+        "B": {
+          "ms": 5964.857,
+          "cpu": 16963.231,
+          "rss": 68768,
+          "aggregate": 135228,
+          "starts": 21,
+          "extract": 1,
+          "decoders": 5,
+          "decoded": 1349,
+          "verify_decoded": 1200,
+          "verify_decoders": 1,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "7cecffaa7d8a1b846c240a01de83f29fc9f03bcd727492313e431fe1fb9f1e2e",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 1,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [
+            {
+              "replay": false,
+              "packet": 91559,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 91559,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 91559,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 91559,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 91559,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 91559,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 91559,
+              "cap": 1048576
+            },
+            {
+              "replay": true,
+              "packet": 91559,
+              "cap": 1048576
+            }
+          ],
+          "batches": [
+            {
+              "windows": [
+                1,
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "A": {
+          "ms": 8555.657,
+          "cpu": 20993.484,
+          "rss": 65712,
+          "aggregate": 141896,
+          "starts": 38,
+          "extract": 8,
+          "decoders": 8,
+          "decoded": 2578,
+          "verify_decoded": 2429,
+          "verify_decoders": 4,
+          "clock_probes": 1,
+          "images": 4,
+          "refs": 8,
+          "signature": "7cecffaa7d8a1b846c240a01de83f29fc9f03bcd727492313e431fe1fb9f1e2e",
+          "registry": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+          "verified_receipts": {
+            "ledger": [
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                4,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                0,
+                null,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ],
+              [
+                "completed",
+                "subtitle",
+                null,
+                2,
+                2,
+                0
+              ]
+            ],
+            "track_refs": 8,
+            "subprobes": 8,
+            "audioprobes": 0,
+            "failed": 0
+          },
+          "cache_packets": [],
+          "batches": []
+        }
+      }
+    }
+  }
+}

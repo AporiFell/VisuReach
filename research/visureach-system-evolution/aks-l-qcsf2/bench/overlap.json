@@ -1,0 +1,580 @@
+{
+  "source": "f78f39603e6774907f2faafabf26a667f4a6fc31769ec304a8a8f7c62d280508",
+  "time_base": [
+    1,
+    24
+  ],
+  "stream": 0,
+  "span": [
+    0,
+    14315
+  ],
+  "env": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "cap": {
+    "batch": 8,
+    "feature_bytes": 16777216,
+    "rgb_bytes": 0,
+    "text_bytes": 1048576,
+    "clock_bytes": 8388608
+  },
+  "scorer": {
+    "model": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "lock_sha256": "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc",
+    "device": "cpu",
+    "transformers": "4.57.3",
+    "torch": "2.8.0+cpu",
+    "decord": "0.6.0",
+    "pillow": "13.0.0",
+    "dtype": "float32",
+    "batch": 8,
+    "generation": {
+      "model": "v1",
+      "preprocess": "v1",
+      "decoder": "v1",
+      "tokenizer": "v1",
+      "clock": "v1"
+    },
+    "source_binding": "70772d325bb8f2cf6105e9fbb5bb85fdbf7e6633f79ed05e87d94ee0bb87d142",
+    "score": "cosine_uncalibrated",
+    "outside_crop": "unknown",
+    "reuse": "session_only",
+    "locator": "qcsf-2/reuse",
+    "resize_wh": [
+      398,
+      224
+    ],
+    "crop_in_resized_xywh": [
+      87,
+      0,
+      224,
+      224
+    ]
+  },
+  "calls": [
+    {
+      "request_sha256": "61ea3f2121c0f23c23bd7328c336930dfbbee8f3c85300d63f71b893718fcb66",
+      "grid": 16,
+      "support": [
+        [
+          0,
+          0
+        ],
+        [
+          895,
+          895
+        ],
+        [
+          1790,
+          1790
+        ],
+        [
+          2685,
+          2685
+        ],
+        [
+          3579,
+          3579
+        ],
+        [
+          4474,
+          4474
+        ],
+        [
+          5369,
+          5369
+        ],
+        [
+          6263,
+          6263
+        ],
+        [
+          7158,
+          7158
+        ],
+        [
+          8053,
+          8053
+        ],
+        [
+          8947,
+          8947
+        ],
+        [
+          9842,
+          9842
+        ],
+        [
+          10737,
+          10737
+        ],
+        [
+          11631,
+          11631
+        ],
+        [
+          12526,
+          12526
+        ],
+        [
+          13421,
+          13421
+        ]
+      ],
+      "prior_intersection": 0,
+      "unique_so_far": 16,
+      "reply_bytes": 2170,
+      "stats": {
+        "model_loads": 1,
+        "probes": 1,
+        "image_encodings": 16,
+        "decoded_frames": 16,
+        "text_encodings": 2,
+        "image_batches": 2,
+        "read_s": 0.09419274600008976,
+        "preprocess_s": 0.0535591039999872,
+        "vision_s": 0.8998185880000165,
+        "cosine_s": 0.0002843009999651258,
+        "model_s": 4.67984284299996,
+        "text_s": 0.058776000999841926,
+        "probe_s": 2.530094715000132,
+        "hash_s": 0.048131098999874666,
+        "wait_s": 0.00024335599982805434,
+        "feature_hits": 0,
+        "feature_misses": 16,
+        "feature_bypasses": 0,
+        "feature_evictions": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "rgb_bypasses": 16,
+        "rgb_evictions": 0,
+        "text_hits": 0,
+        "text_misses": 2,
+        "text_bypasses": 0,
+        "text_evictions": 0,
+        "clock_hits": 0,
+        "clock_misses": 1,
+        "clock_bypasses": 0,
+        "clock_evictions": 0,
+        "feature_bytes": 32768,
+        "rgb_bytes": 0,
+        "text_bytes": 4096,
+        "clock_bytes": 114584,
+        "wall_s": 8.372428727999932,
+        "cpu_s": 7.352513591
+      }
+    },
+    {
+      "request_sha256": "545ae8527ad38733fbad7319745b16a3dab601dff9a330f3ec421333efd1942e",
+      "grid": 17,
+      "support": [
+        [
+          0,
+          0
+        ],
+        [
+          843,
+          843
+        ],
+        [
+          1685,
+          1685
+        ],
+        [
+          2527,
+          2527
+        ],
+        [
+          3369,
+          3369
+        ],
+        [
+          4211,
+          4211
+        ],
+        [
+          5053,
+          5053
+        ],
+        [
+          5895,
+          5895
+        ],
+        [
+          6737,
+          6737
+        ],
+        [
+          7579,
+          7579
+        ],
+        [
+          8421,
+          8421
+        ],
+        [
+          9263,
+          9263
+        ],
+        [
+          10105,
+          10105
+        ],
+        [
+          10947,
+          10947
+        ],
+        [
+          11789,
+          11789
+        ],
+        [
+          12631,
+          12631
+        ],
+        [
+          13473,
+          13473
+        ]
+      ],
+      "prior_intersection": 1,
+      "unique_so_far": 32,
+      "reply_bytes": 2171,
+      "stats": {
+        "model_loads": 0,
+        "probes": 0,
+        "image_encodings": 16,
+        "decoded_frames": 16,
+        "text_encodings": 2,
+        "image_batches": 3,
+        "read_s": 0.10331250200033537,
+        "preprocess_s": 0.036593174999779876,
+        "vision_s": 0.6407593369999631,
+        "cosine_s": 0.00030080999999881897,
+        "model_s": 0.004127358000005188,
+        "text_s": 0.035922951999964425,
+        "probe_s": 0.0,
+        "hash_s": 0.10716217600020173,
+        "wait_s": 7.798999990882294e-05,
+        "feature_hits": 1,
+        "feature_misses": 16,
+        "feature_bypasses": 0,
+        "feature_evictions": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "rgb_bypasses": 16,
+        "rgb_evictions": 0,
+        "text_hits": 0,
+        "text_misses": 2,
+        "text_bypasses": 0,
+        "text_evictions": 0,
+        "clock_hits": 1,
+        "clock_misses": 0,
+        "clock_bypasses": 0,
+        "clock_evictions": 0,
+        "feature_bytes": 65536,
+        "rgb_bytes": 0,
+        "text_bytes": 8192,
+        "clock_bytes": 114584,
+        "wall_s": 0.9377921179998339,
+        "cpu_s": 1.8752844160000004
+      }
+    },
+    {
+      "request_sha256": "c14495325ff68551b051a82f9de02170bea1db5edcffd705586d9ec4bb816ec1",
+      "grid": 32,
+      "support": [
+        [
+          0,
+          0
+        ],
+        [
+          448,
+          448
+        ],
+        [
+          895,
+          895
+        ],
+        [
+          1343,
+          1343
+        ],
+        [
+          1790,
+          1790
+        ],
+        [
+          2237,
+          2237
+        ],
+        [
+          2685,
+          2685
+        ],
+        [
+          3132,
+          3132
+        ],
+        [
+          3579,
+          3579
+        ],
+        [
+          4027,
+          4027
+        ],
+        [
+          4474,
+          4474
+        ],
+        [
+          4921,
+          4921
+        ],
+        [
+          5369,
+          5369
+        ],
+        [
+          5816,
+          5816
+        ],
+        [
+          6263,
+          6263
+        ],
+        [
+          6711,
+          6711
+        ],
+        [
+          7158,
+          7158
+        ],
+        [
+          7605,
+          7605
+        ],
+        [
+          8053,
+          8053
+        ],
+        [
+          8500,
+          8500
+        ],
+        [
+          8947,
+          8947
+        ],
+        [
+          9395,
+          9395
+        ],
+        [
+          9842,
+          9842
+        ],
+        [
+          10289,
+          10289
+        ],
+        [
+          10737,
+          10737
+        ],
+        [
+          11184,
+          11184
+        ],
+        [
+          11631,
+          11631
+        ],
+        [
+          12079,
+          12079
+        ],
+        [
+          12526,
+          12526
+        ],
+        [
+          12973,
+          12973
+        ],
+        [
+          13421,
+          13421
+        ],
+        [
+          13868,
+          13868
+        ]
+      ],
+      "prior_intersection": 16,
+      "unique_so_far": 48,
+      "reply_bytes": 2181,
+      "stats": {
+        "model_loads": 0,
+        "probes": 0,
+        "image_encodings": 16,
+        "decoded_frames": 16,
+        "text_encodings": 0,
+        "image_batches": 4,
+        "read_s": 0.09852439799988133,
+        "preprocess_s": 0.04310143999964566,
+        "vision_s": 0.6443300330001875,
+        "cosine_s": 0.00022979200002737343,
+        "model_s": 0.00014176899981066526,
+        "text_s": 7.095199998730095e-05,
+        "probe_s": 0.0,
+        "hash_s": 0.09197607900000548,
+        "wait_s": 7.709900000918424e-05,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "feature_bypasses": 0,
+        "feature_evictions": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "rgb_bypasses": 16,
+        "rgb_evictions": 0,
+        "text_hits": 2,
+        "text_misses": 0,
+        "text_bypasses": 0,
+        "text_evictions": 0,
+        "clock_hits": 1,
+        "clock_misses": 0,
+        "clock_bypasses": 0,
+        "clock_evictions": 0,
+        "feature_bytes": 98304,
+        "rgb_bytes": 0,
+        "text_bytes": 8192,
+        "clock_bytes": 114584,
+        "wall_s": 0.886522376999892,
+        "cpu_s": 1.964588118
+      }
+    },
+    {
+      "request_sha256": "d817e52a45034e67922e847563e42286811e953be26a654ee69f70cd9e0082b2",
+      "grid": 16,
+      "support": [
+        [
+          0,
+          0
+        ],
+        [
+          895,
+          895
+        ],
+        [
+          1790,
+          1790
+        ],
+        [
+          2685,
+          2685
+        ],
+        [
+          3579,
+          3579
+        ],
+        [
+          4474,
+          4474
+        ],
+        [
+          5369,
+          5369
+        ],
+        [
+          6263,
+          6263
+        ],
+        [
+          7158,
+          7158
+        ],
+        [
+          8053,
+          8053
+        ],
+        [
+          8947,
+          8947
+        ],
+        [
+          9842,
+          9842
+        ],
+        [
+          10737,
+          10737
+        ],
+        [
+          11631,
+          11631
+        ],
+        [
+          12526,
+          12526
+        ],
+        [
+          13421,
+          13421
+        ]
+      ],
+      "prior_intersection": 16,
+      "unique_so_far": 48,
+      "reply_bytes": 2168,
+      "stats": {
+        "model_loads": 0,
+        "probes": 0,
+        "image_encodings": 0,
+        "decoded_frames": 0,
+        "text_encodings": 0,
+        "image_batches": 0,
+        "read_s": 0.0,
+        "preprocess_s": 0.0,
+        "vision_s": 0.0,
+        "cosine_s": 8.018899984563177e-05,
+        "model_s": 0.00015024899994386942,
+        "text_s": 6.724900003973744e-05,
+        "probe_s": 0.0,
+        "hash_s": 0.08959127799994349,
+        "wait_s": 7.21469998552493e-05,
+        "feature_hits": 16,
+        "feature_misses": 0,
+        "feature_bypasses": 0,
+        "feature_evictions": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 0,
+        "rgb_bypasses": 0,
+        "rgb_evictions": 0,
+        "text_hits": 2,
+        "text_misses": 0,
+        "text_bypasses": 0,
+        "text_evictions": 0,
+        "clock_hits": 1,
+        "clock_misses": 0,
+        "clock_bypasses": 0,
+        "clock_evictions": 0,
+        "feature_bytes": 98304,
+        "rgb_bytes": 0,
+        "text_bytes": 8192,
+        "clock_bytes": 114584,
+        "wall_s": 0.09331190499983677,
+        "cpu_s": 0.09330733300000027
+      }
+    }
+  ]
+}

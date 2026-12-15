@@ -1,0 +1,117 @@
+{
+  "method": "Independent Amdahl ceilings for individual non-overlapping-within-stage times, not additive savings; data are two serial warm-in-task B runs from cold worker. Host monitoring overhead not removed. No authorization, source recheck or verification may be dropped.",
+  "rows": [
+    {
+      "rep": 0,
+      "full_seconds": 12.883254,
+      "hypothetical_zero_work": {
+        "decode_ns": {
+          "seconds": 0.093865,
+          "share_pct": 0.729,
+          "ideal_max_speedup": 1.0073
+        },
+        "hash_ns": {
+          "seconds": 0.005169,
+          "share_pct": 0.04,
+          "ideal_max_speedup": 1.0004
+        },
+        "model_ns": {
+          "seconds": 5.613205,
+          "share_pct": 43.57,
+          "ideal_max_speedup": 1.7721
+        },
+        "preprocess_ns": {
+          "seconds": 0.027728,
+          "share_pct": 0.215,
+          "ideal_max_speedup": 1.0022
+        },
+        "probe_ns": {
+          "seconds": 0.066537,
+          "share_pct": 0.516,
+          "ideal_max_speedup": 1.0052
+        },
+        "selector_ns": {
+          "seconds": 0.113453,
+          "share_pct": 0.881,
+          "ideal_max_speedup": 1.0089
+        },
+        "text_ns": {
+          "seconds": 0.031808,
+          "share_pct": 0.247,
+          "ideal_max_speedup": 1.0025
+        },
+        "vision_ns": {
+          "seconds": 1.1127,
+          "share_pct": 8.637,
+          "ideal_max_speedup": 1.0945
+        },
+        "mcp_open_and_overview_ns": {
+          "seconds": 4.258566,
+          "share_pct": 33.055,
+          "ideal_max_speedup": 1.4938
+        },
+        "verify_ns": {
+          "seconds": 0.356967,
+          "share_pct": 2.771,
+          "ideal_max_speedup": 1.0285
+        }
+      }
+    },
+    {
+      "rep": 1,
+      "full_seconds": 13.874979,
+      "hypothetical_zero_work": {
+        "decode_ns": {
+          "seconds": 0.122687,
+          "share_pct": 0.884,
+          "ideal_max_speedup": 1.0089
+        },
+        "hash_ns": {
+          "seconds": 0.006268,
+          "share_pct": 0.045,
+          "ideal_max_speedup": 1.0005
+        },
+        "model_ns": {
+          "seconds": 6.266836,
+          "share_pct": 45.166,
+          "ideal_max_speedup": 1.8237
+        },
+        "preprocess_ns": {
+          "seconds": 0.028592,
+          "share_pct": 0.206,
+          "ideal_max_speedup": 1.0021
+        },
+        "probe_ns": {
+          "seconds": 0.10365,
+          "share_pct": 0.747,
+          "ideal_max_speedup": 1.0075
+        },
+        "selector_ns": {
+          "seconds": 0.107586,
+          "share_pct": 0.775,
+          "ideal_max_speedup": 1.0078
+        },
+        "text_ns": {
+          "seconds": 0.03105,
+          "share_pct": 0.224,
+          "ideal_max_speedup": 1.0022
+        },
+        "vision_ns": {
+          "seconds": 0.929754,
+          "share_pct": 6.701,
+          "ideal_max_speedup": 1.0718
+        },
+        "mcp_open_and_overview_ns": {
+          "seconds": 4.849554,
+          "share_pct": 34.952,
+          "ideal_max_speedup": 1.5373
+        },
+        "verify_ns": {
+          "seconds": 0.310972,
+          "share_pct": 2.241,
+          "ideal_max_speedup": 1.0229
+        }
+      }
+    }
+  ]
+}

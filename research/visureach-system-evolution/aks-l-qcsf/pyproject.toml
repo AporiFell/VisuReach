@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visureach-aks-l-probe"
+version = "0.1.0.dev1"
+requires-python = ">=3.12"
+description = "Opt-in, proposal-only VisuReach QCSF research sidecar"
+dependencies = []
+
+[project.optional-dependencies]
+clip = ["torch==2.8.0", "transformers==4.57.3", "tokenizers==0.22.2", "numpy==2.3.5", "Pillow==13.0.0", "decord==0.6.0"]
+study = ["scikit-image==0.25.2", "opencv-python-headless==4.13.0.92", "jsonschema==4.26.0"]
+
+[project.scripts]
+aks-l-probe = "aks_cli:main"
+
+[tool.setuptools]
+py-modules = ["aks_cli", "aks_clip", "aks_l"]

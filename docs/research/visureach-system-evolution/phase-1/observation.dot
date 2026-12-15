@@ -1,0 +1,154 @@
+digraph observation {
+  graph [rankdir=TB, bgcolor="#ffffff", pad=0.3, nodesep=0.29, ranksep=0.38,
+    fontname="Noto Sans CJK SC", fontsize=18, fontcolor="#11283f", labelloc=t,
+    label="VisuReach   /   一次离线观察的计算依赖\n实线为数据依赖，虚线表示按请求或缓存状态选用的路径",
+    splines=spline, compound=true, newrank=false];
+  node [shape=box, style="rounded,filled", fontname="Noto Sans CJK SC", fontsize=12,
+    fontcolor="#132f45", fillcolor="#f1f6fc", color="#9db5cf", margin="0.14,0.09"];
+  edge [arrowsize=0.65, color="#52708c", penwidth=1.1, fontname="Noto Sans CJK SC", fontsize=10, fontcolor="#31506c"];
+  subgraph cluster_index {
+    label="01     全局索引   /   默认 5 fps，30 秒分窗";
+    color="#c8d9ea"; style=rounded; margin=16; fontsize=15; labeljust=l;
+    open [label="本地视频与配置\nvideo_open", fillcolor="#dceafd"];
+    key [label="源 SHA 与版本化目录键"];
+    hot [label="已发布 manifest\n目录与导航文件"];
+    clock [label="探测时基与逐帧 PTS\n或复用 source.json"];
+    pool [label="节拍采样、补末帧\n显式上限及降级"];
+    windows [label="按源秒分窗\n检查签名与完成收据"];
+    old [label="已完成窗\n载入提名与分析图"];
+    decode [label="缺窗一次顺序解码\n选帧、缩放、RGB → PNG"];
+    prep [label="读回 BGR、灰度、锐度"];
+    reg [label="有向邻域相位相关\n质量、响应与位移门槛"];
+    affine [label="平移仿射投影\n彩色图和有效掩膜"];
+    median [label="交集内中位背景与残差\n分量、边缘或弃判"];
+    obj [label="局部、邻边与间隙\nD1 / D3 / D5"];
+    adj [label="相邻帧相位、重叠\n灰度残差与分块统计"];
+    pair [label="双向投影、视移、宽变\nD2 / D4 / D5"];
+    anchors [label="窗内首尾与覆盖锚\nD6"];
+    receipt [label="筛选输出维度\n持久化逐窗收据"];
+    union [label="重排与无损合并\n保留根、家族与比较帧"];
+    cat [label="catalog.json\n另写 index.json"];
+    wave [label="I / S、变化与未知段\nwave.json"];
+    retained [label="按配置保存提名分析图"];
+    manifest [label="含池成员的 manifest\n校验源后发布目录"];
+    bind [label="加载 manifest / catalog / wave\n恢复目标、绑定会话", fillcolor="#dceafd"];
+    open -> key;
+    key -> hot [style=dashed, label="命中"];
+    hot -> bind [style=dashed];
+    key -> clock [style=dashed, label="未命中"];
+    clock -> pool -> windows;
+    windows -> old [style=dashed];
+    windows -> decode [style=dashed];
+    decode -> prep;
+    prep -> reg -> affine -> median -> obj;
+    prep -> adj -> pair;
+    windows -> anchors [style=dashed];
+    {rank=same; obj; pair; anchors;}
+    obj -> receipt;
+    pair -> receipt;
+    anchors -> receipt;
+    receipt -> union;
+    old -> union [style=dashed];
+    union -> cat -> wave -> manifest;
+    cat -> retained [style=dashed];
+    retained -> manifest [style=dashed];
+    pool -> manifest;
+    manifest -> bind;
+  }
+  subgraph cluster_observe {
+    label="02     工具选择与测量   /   各支路可单独调用";
+    color="#b3dcd7"; style=rounded; margin=16; fontsize=15; labeljust=l;
+    node [fillcolor="#edf9f7", color="#81bfb7"];
+    choice [label="Agent 选择工具与参数\n当前绑定、源版本、先前收据",fillcolor="#cceee7"];
+    meta [label="采样池、目录、波形\n检索与证据邻接"];
+    analysis [label="目录分析图与提名"];
+    query [label="查询文本、资产签名"];
+    clip [label="区域裁框与视觉向量\n文本相似度或依赖缺失"];
+    trigger [label="P2-17 全片候选\n区间过滤、保存触发 ID"];
+    exact [label="按需建立完整源时钟\n整数 PTS 或区间采样"];
+    native [label="原生 PNG 缓存或精确解码\n单帧、批读、经验证的 seek"];
+    goal [label="目标、理由与图像能力"];
+    deliver [label="附件校验与原图收据\n返回图像块", fillcolor="#cceee7"];
+    crop [label="原图校验、裁切与缩放\n带父 ID 的派生收据"];
+    compare [label="双帧测量、SIFT\n局部仿射留出验证与残差"];
+    appearance [label="原图锚与目录外观比较"];
+    incr [label="已交付目标与上下文\n重新提名、按需附加 ROI"];
+    graph2 [label="冻结或增量区域与参考边\nFigure 2 → Figure 1"];
+    feedback [label="排除端点后回采\nP2-17 比较与弃判"];
+    ocr [label="单帧 OCR"];
+    text [label="字幕或本地 ASR\n时间片段或不可用"];
+    saved [label="按通道保存扩展结果\nresult_ref 与预览", fillcolor="#cceee7"];
+    bind -> choice;
+    choice -> meta [style=dashed];
+    choice -> analysis [style=dashed];
+    choice -> query [style=dashed];
+    choice -> exact [style=dashed];
+    choice -> goal [style=dashed];
+    choice -> text [style=dashed];
+    analysis -> clip;
+    query -> clip;
+    analysis -> trigger;
+    analysis -> graph2 [style=dashed];
+    analysis -> appearance;
+    exact -> native;
+    native -> appearance;
+    native -> compare;
+    native -> ocr;
+    native -> deliver;
+    goal -> deliver;
+    deliver -> crop [style=dashed];
+    native -> incr;
+    deliver -> incr [style=dashed];
+    incr -> graph2 [style=dashed];
+    trigger -> feedback [style=dashed];
+    native -> feedback;
+    trigger -> saved;
+    clip -> saved;
+    meta -> saved [style=dashed];
+    compare -> saved;
+    appearance -> saved;
+    graph2 -> saved;
+    feedback -> saved;
+    ocr -> saved;
+    text -> saved;
+  }
+  subgraph cluster_evidence {
+    label="03     证据、观察版本与独立复核";
+    color="#e5cea3"; style=rounded; margin=16; fontsize=15; labeljust=l;
+    node [fillcolor="#fff6e7", color="#d6ae67"];
+    ext [label="外部计算声明"];
+    prior [label="本源已有账本与争议"];
+    refs [label="按会话和源解析引用\n通道、根、父图、允许范围"];
+    revision [label="观察记录、前版与依赖\n修订前检查最新版本"];
+    chain [label="原图支持的候选视图\n时间状态与空白"];
+    routes [label="历史路线、引用详情\n交付覆盖与缺口"];
+    review [label="复审范围、共同根\n陈旧依赖与争议"];
+    choose [label="选择版本引用或直接给 ID"];
+    verify [label="按真实 PTS 独立重解原图\n或裁图父帧，核对 SHA 和尺寸"];
+    verdict [label="来源完整性与适用范围\n语义仍须独立判断"];
+    next [label="Agent 下一轮可补证、修订或停止\n保留未知和竞争解释", fillcolor="#fce5b8"];
+    ext -> refs [style=dashed];
+    prior -> refs;
+    {rank=same; prior; ext;}
+    saved -> refs [style=dashed, weight=9, minlen=3];
+    deliver -> refs [style=dashed];
+    crop -> refs [style=dashed];
+    refs -> revision [style=dashed];
+    refs -> chain [style=dashed];
+    refs -> routes [style=dashed];
+    refs -> choose [style=dashed];
+    revision -> choose [style=dashed];
+    chain -> review [style=dashed];
+    revision -> review;
+    choose -> verify [style=dashed];
+    sourceproof [label="独立读源、已核对的 PTS 表"];
+    sourceproof -> verify;
+    verify -> verdict;
+    choose -> verdict [style=dashed];
+    verdict -> next [style=dashed];
+    review -> next [style=dashed];
+    routes -> next [style=dashed];
+    preview [label="任意已返回的图像、线索或结果"];
+    preview -> next [style=dashed];
+  }
+}

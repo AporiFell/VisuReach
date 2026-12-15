@@ -1,0 +1,112 @@
+{
+  "case_count": 7,
+  "cases": {
+    "cold_semantic": {
+      "independent_originals": 0,
+      "median_cpu_s": 13.95657,
+      "median_tree_peak_mib": 950.607,
+      "median_wall_s": 11.27681,
+      "operations": [
+        "qcsf",
+        "qcsf",
+        "events"
+      ],
+      "repeats": 2,
+      "source": "short"
+    },
+    "composed": {
+      "independent_originals": 2,
+      "median_cpu_s": 31.76613,
+      "median_tree_peak_mib": 1037.85,
+      "median_wall_s": 26.57223,
+      "operations": [
+        "overview",
+        "navigation",
+        "full",
+        "dacf",
+        "relations",
+        "prediloom",
+        "retrieve",
+        "ew",
+        "amr",
+        "fine",
+        "delta",
+        "qcsf",
+        "events",
+        "aks",
+        "qcsf"
+      ],
+      "repeats": 2,
+      "source": "short"
+    },
+    "single": {
+      "independent_originals": 0,
+      "median_cpu_s": 0.32827,
+      "median_tree_peak_mib": 62.322,
+      "median_wall_s": 0.32598,
+      "operations": [
+        "delta"
+      ],
+      "repeats": 2,
+      "source": "short"
+    },
+    "text_original": {
+      "independent_originals": 2,
+      "median_cpu_s": 10.55264,
+      "median_tree_peak_mib": 214.369,
+      "median_wall_s": 8.38014,
+      "operations": [
+        "overview",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle",
+        "subtitle"
+      ],
+      "repeats": 2,
+      "source": "subtitle"
+    },
+    "tight_parallel": {
+      "independent_originals": 0,
+      "median_cpu_s": 0.97751,
+      "median_tree_peak_mib": 99.025,
+      "median_wall_s": 0.83837,
+      "operations": [
+        "delta",
+        "ew",
+        "delta"
+      ],
+      "repeats": 2,
+      "source": "short"
+    },
+    "warm_semantic": {
+      "independent_originals": 0,
+      "median_cpu_s": 7.7898,
+      "median_tree_peak_mib": 946.193,
+      "median_wall_s": 6.94506,
+      "operations": [
+        "qcsf",
+        "qcsf",
+        "events"
+      ],
+      "repeats": 2,
+      "source": "short"
+    },
+    "wide": {
+      "independent_originals": 0,
+      "median_cpu_s": 2.80611,
+      "median_tree_peak_mib": 65.633,
+      "median_wall_s": 2.46847,
+      "operations": [
+        "delta",
+        "delta"
+      ],
+      "repeats": 2,
+      "source": "hour"
+    }
+  },
+  "requests": 14
+}

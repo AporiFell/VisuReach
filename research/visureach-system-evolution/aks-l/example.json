@@ -1,0 +1,77 @@
+{
+  "version": "aks-l/draft0",
+  "state": "incomplete",
+  "proposal_only": true,
+  "query_digest": "132b763acfecfd8b72979d6a9a6c49304c61b8e295583f9ba00a8de9d1bb3d46",
+  "source": "042dfae00c1306b8fc6f3aced5dab888e48c9855e2290b62ce11620a61526953",
+  "clock": [
+    1,
+    90000
+  ],
+  "scope": "one_bound_task",
+  "budget": {
+    "area_each": 400,
+    "boxes": 6,
+    "roots": 6
+  },
+  "parameters": {
+    "scales": [
+      1,
+      2,
+      4
+    ],
+    "component_order": [
+      "appearance",
+      "timing",
+      "relation",
+      "conflict"
+    ],
+    "calibration": "none",
+    "tie_break": "pts_then_xy_then_slot",
+    "reuse": "task_local_only"
+  },
+  "coverage": {
+    "contact_0": "pending",
+    "contact_1": "pending",
+    "route": "pending",
+    "before": "pending",
+    "after": "pending"
+  },
+  "rivals": {
+    "port_0": "open",
+    "port_1": "open",
+    "external": "open"
+  },
+  "remaining": [
+    "port_0",
+    "port_1",
+    "external"
+  ],
+  "next": "request_observation",
+  "candidates": [
+    {
+      "slot": "route",
+      "pts": 270000,
+      "native_xywh": [
+        0,
+        0,
+        12,
+        12
+      ],
+      "scale": 1,
+      "components": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "parents": [],
+      "hypotheses": [
+        "port_0",
+        "port_1",
+        "external"
+      ],
+      "disposition": "explore"
+    }
+  ]
+}
