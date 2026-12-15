@@ -1,0 +1,46 @@
+{
+    "budget": {
+        "broad": 128,
+        "local": 0,
+        "pairs": 512,
+        "per_query": 3,
+        "radius_pts": 2000
+    },
+    "low_below": 0.2,
+    "queries": [
+        {
+            "hypothesis": "cat_visible",
+            "id": "cat",
+            "object": "animal",
+            "text": "a photograph of a cat"
+        },
+        {
+            "hypothesis": "coffee_visible",
+            "id": "coffee",
+            "object": "drink",
+            "text": "a cup of coffee on a table"
+        },
+        {
+            "hypothesis": "photographer_visible",
+            "id": "camera",
+            "object": "person",
+            "text": "a photographer with a tripod"
+        },
+        {
+            "hypothesis": "tea_visible",
+            "id": "tea",
+            "object": "drink",
+            "text": "a cup of tea on a table"
+        }
+    ],
+    "sha256": "923c74202209ac9d0db93bc554c670f3c0d898d1eb1694ba1754b2d8b9172045",
+    "span": [
+        0,
+        128000
+    ],
+    "stream": 0,
+    "time_base": [
+        1,
+        1000
+    ]
+}
