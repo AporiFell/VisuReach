@@ -1,0 +1,123 @@
+{
+  "status": "UNKNOWN",
+  "budgets": {
+    "limits": {
+      "calls": 12,
+      "candidates": 20,
+      "samples": null,
+      "features": null,
+      "observations": 1,
+      "context_bytes": 262144,
+      "context_images": 0,
+      "parallel": 2
+    },
+    "discovery": {
+      "calls": 9,
+      "candidates": 10,
+      "samples": null,
+      "features": null
+    },
+    "observation": {
+      "attempts": 1
+    },
+    "context": {
+      "bytes": 16261,
+      "images": 0,
+      "views": 11
+    }
+  },
+  "rc5": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+  "subtitle": {
+    "ledger": [
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        2,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        2,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        4,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        2,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        2,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        0,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        2,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        2,
+        0
+      ]
+    ],
+    "track_refs": 8,
+    "subprobes": 1,
+    "audioprobes": 0,
+    "failed": 0,
+    "statistics": {
+      "starts": 16,
+      "clock_probes": 1,
+      "extract": 1,
+      "seeks": 0,
+      "decoders": 0,
+      "python": 10,
+      "ffmpeg": 2,
+      "ffprobe": 3
+    },
+    "worker_cpu_s": 15.424888000000001
+  },
+  "original_host": {
+    "opens": 1,
+    "calls": 5,
+    "originals": 1,
+    "source_checks": 5,
+    "request_bytes": 964,
+    "response_bytes": 16593,
+    "image_bytes": 10009
+  },
+  "limitation": "two version-pinned MCP processes; no cross-host clocks or decoder cache"
+}

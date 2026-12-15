@@ -1,0 +1,1818 @@
+{
+  "source": "923c74202209ac9d0db93bc554c670f3c0d898d1eb1694ba1754b2d8b9172045",
+  "stream": 0,
+  "time_base": [
+    1,
+    1000
+  ],
+  "span": [
+    0,
+    128000
+  ],
+  "focus": [
+    [
+      32000,
+      40001
+    ],
+    [
+      88000,
+      96001
+    ]
+  ],
+  "focus_setup": {
+    "worker_starts": 1,
+    "presented_to_filter": 241,
+    "returned_rgb_bytes": 27648,
+    "cpu_s": 0.462743,
+    "wall_s": 0.425187,
+    "visual_model_encodings": null
+  },
+  "limits": "positive thumbnail-change proxy, not EvidenWeft AMR or semantic inference; model counters absent",
+  "archived_16_17_32": {
+    "intersection_16_17": 1,
+    "strict_unique": 48,
+    "nested_unique": 32,
+    "strict_gap_seconds": [
+      37.291666666666664,
+      35.125,
+      18.666666666666668
+    ],
+    "nested_middle_gap_seconds": [
+      37.291666666666664
+    ]
+  },
+  "methods": {
+    "equal": {
+      "rounds": [
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              31,
+              15500
+            ],
+            [
+              46,
+              23000
+            ],
+            [
+              61,
+              30500
+            ],
+            [
+              76,
+              38000
+            ],
+            [
+              91,
+              45500
+            ],
+            [
+              106,
+              53000
+            ],
+            [
+              121,
+              60500
+            ],
+            [
+              136,
+              68000
+            ],
+            [
+              151,
+              75500
+            ],
+            [
+              166,
+              83000
+            ],
+            [
+              181,
+              90500
+            ],
+            [
+              196,
+              98000
+            ],
+            [
+              211,
+              105500
+            ],
+            [
+              226,
+              113000
+            ],
+            [
+              241,
+              120500
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 4.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              4000
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              24,
+              12000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              40,
+              20000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              56,
+              28000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              72,
+              36000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              88,
+              44000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              104,
+              52000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              120,
+              60000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              136,
+              68000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              152,
+              76000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              168,
+              84000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              184,
+              92000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              200,
+              100000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              216,
+              108000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              232,
+              116000
+            ],
+            [
+              240,
+              120000
+            ],
+            [
+              248,
+              124000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 6
+        }
+      ],
+      "unique_addresses": 46,
+      "trials": {
+        "rep0/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.526792,
+            "wall_s": 0.469433,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 242,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.399207,
+            "wall_s": 0.331448,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 2,
+            "digest": "f8005ea2b4f4347d3382f5342becb11bc809301a97190ef1c3730196c6dc6361"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.414549,
+            "wall_s": 0.373244,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep0/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.424932,
+            "wall_s": 0.371133,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 242,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.43285,
+            "wall_s": 0.395621,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 2,
+            "prior_overlap": 2,
+            "digest": "f8005ea2b4f4347d3382f5342becb11bc809301a97190ef1c3730196c6dc6361"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.394663,
+            "wall_s": 0.349576,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep1/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.37135,
+            "wall_s": 0.319509,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 242,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.42515,
+            "wall_s": 0.370217,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 2,
+            "prior_overlap": 2,
+            "digest": "f8005ea2b4f4347d3382f5342becb11bc809301a97190ef1c3730196c6dc6361"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.430004,
+            "wall_s": 0.367406,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep1/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.413676,
+            "wall_s": 0.365864,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 242,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.458253,
+            "wall_s": 0.398014,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 2,
+            "digest": "f8005ea2b4f4347d3382f5342becb11bc809301a97190ef1c3730196c6dc6361"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.419051,
+            "wall_s": 0.359786,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ]
+      }
+    },
+    "nested": {
+      "rounds": [
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              4000
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 4.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              4000
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              24,
+              12000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              40,
+              20000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              56,
+              28000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              72,
+              36000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              88,
+              44000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              104,
+              52000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              120,
+              60000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              136,
+              68000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              152,
+              76000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              168,
+              84000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              184,
+              92000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              200,
+              100000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              216,
+              108000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              232,
+              116000
+            ],
+            [
+              240,
+              120000
+            ],
+            [
+              248,
+              124000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 6
+        }
+      ],
+      "unique_addresses": 32,
+      "trials": {
+        "rep0/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.361897,
+            "wall_s": 0.329514,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.392151,
+            "wall_s": 0.351087,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.410071,
+            "wall_s": 0.354425,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep0/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.391336,
+            "wall_s": 0.337928,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 9,
+            "returned_rgb_bytes": 1728,
+            "cpu_s": 0.103849,
+            "wall_s": 0.100315,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 16,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.393968,
+            "wall_s": 0.335086,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep1/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.496483,
+            "wall_s": 0.450701,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 9,
+            "returned_rgb_bytes": 1728,
+            "cpu_s": 0.09246,
+            "wall_s": 0.091956,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 16,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.386333,
+            "wall_s": 0.337776,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep1/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.351298,
+            "wall_s": 0.310049,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.46695,
+            "wall_s": 0.428472,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.376968,
+            "wall_s": 0.328194,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ]
+      }
+    },
+    "incremental": {
+      "rounds": [
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              4000
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 4.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              4000
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              24,
+              12000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              40,
+              20000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              56,
+              28000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              72,
+              36000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              88,
+              44000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              104,
+              52000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              120,
+              60000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              136,
+              68000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              152,
+              76000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              168,
+              84000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              184,
+              92000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              200,
+              100000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              216,
+              108000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              232,
+              116000
+            ],
+            [
+              240,
+              120000
+            ],
+            [
+              248,
+              124000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 6
+        }
+      ],
+      "unique_addresses": 32,
+      "trials": {
+        "rep0/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.387152,
+            "wall_s": 0.332973,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.405403,
+            "wall_s": 0.339118,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.399532,
+            "wall_s": 0.343612,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep0/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.377011,
+            "wall_s": 0.327693,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 9,
+            "returned_rgb_bytes": 1728,
+            "cpu_s": 0.097818,
+            "wall_s": 0.097385,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 16,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.39064,
+            "wall_s": 0.350526,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep1/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.367277,
+            "wall_s": 0.324623,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 9,
+            "returned_rgb_bytes": 1728,
+            "cpu_s": 0.113586,
+            "wall_s": 0.108745,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 16,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.516332,
+            "wall_s": 0.454154,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ],
+        "rep1/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.507137,
+            "wall_s": 0.459412,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.497168,
+            "wall_s": 0.445439,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 16,
+            "digest": "c580b218ef0cefbd90d2cf2651df3254c67caf1322573c989aee31235e5b87e1"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 249,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.695967,
+            "wall_s": 0.613114,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "bd5e7338dbc2aefcba19e5ded0004d07e42a152dd8bbdf4ccad2b86ffcabb10c"
+          }
+        ]
+      }
+    },
+    "focused": {
+      "rounds": [
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              72,
+              36000
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        },
+        {
+          "gap_seconds": 8.0,
+          "addresses": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              8000
+            ],
+            [
+              32,
+              16000
+            ],
+            [
+              48,
+              24000
+            ],
+            [
+              64,
+              32000
+            ],
+            [
+              65,
+              32500
+            ],
+            [
+              66,
+              33000
+            ],
+            [
+              67,
+              33500
+            ],
+            [
+              68,
+              34000
+            ],
+            [
+              69,
+              34500
+            ],
+            [
+              70,
+              35000
+            ],
+            [
+              71,
+              35500
+            ],
+            [
+              72,
+              36000
+            ],
+            [
+              73,
+              36500
+            ],
+            [
+              74,
+              37000
+            ],
+            [
+              75,
+              37500
+            ],
+            [
+              76,
+              38000
+            ],
+            [
+              77,
+              38500
+            ],
+            [
+              78,
+              39000
+            ],
+            [
+              79,
+              39500
+            ],
+            [
+              80,
+              40000
+            ],
+            [
+              96,
+              48000
+            ],
+            [
+              112,
+              56000
+            ],
+            [
+              128,
+              64000
+            ],
+            [
+              144,
+              72000
+            ],
+            [
+              160,
+              80000
+            ],
+            [
+              176,
+              88000
+            ],
+            [
+              184,
+              92000
+            ],
+            [
+              192,
+              96000
+            ],
+            [
+              208,
+              104000
+            ],
+            [
+              224,
+              112000
+            ],
+            [
+              240,
+              120000
+            ]
+          ],
+          "short_brackets": 3,
+          "hit": [],
+          "all_hits": 5
+        }
+      ],
+      "unique_addresses": 32,
+      "trials": {
+        "rep0/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.547248,
+            "wall_s": 0.492993,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.503475,
+            "wall_s": 0.430607,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 16,
+            "digest": "847455bdb2545284b53bd0f585e30fe19404abc643098743fe671cbe0c7bd054"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.528223,
+            "wall_s": 0.464905,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "d759d4c1a38b4e4b9bc0afa8288d050c18458aa5669a779d0c90be974d1090b0"
+          }
+        ],
+        "rep0/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.378598,
+            "wall_s": 0.330739,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 73,
+            "returned_rgb_bytes": 1728,
+            "cpu_s": 0.173065,
+            "wall_s": 0.160854,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 16,
+            "prior_overlap": 16,
+            "digest": "847455bdb2545284b53bd0f585e30fe19404abc643098743fe671cbe0c7bd054"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 185,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.32042,
+            "wall_s": 0.275447,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "d759d4c1a38b4e4b9bc0afa8288d050c18458aa5669a779d0c90be974d1090b0"
+          }
+        ],
+        "rep1/keep": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.377514,
+            "wall_s": 0.332586,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 73,
+            "returned_rgb_bytes": 1728,
+            "cpu_s": 0.210441,
+            "wall_s": 0.194014,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 16,
+            "prior_overlap": 16,
+            "digest": "847455bdb2545284b53bd0f585e30fe19404abc643098743fe671cbe0c7bd054"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 185,
+            "returned_rgb_bytes": 25920,
+            "cpu_s": 0.335569,
+            "wall_s": 0.293404,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 17,
+            "prior_overlap": 17,
+            "digest": "d759d4c1a38b4e4b9bc0afa8288d050c18458aa5669a779d0c90be974d1090b0"
+          }
+        ],
+        "rep1/discard": [
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 27648,
+            "cpu_s": 0.390267,
+            "wall_s": 0.33528,
+            "visual_model_encodings": null,
+            "slots": 16,
+            "cache_hits": 0,
+            "prior_overlap": 0,
+            "digest": "27ea7b08e2f4e1a5d2e797d30d1bc16c311838ff53484fbafcfb5395abb711c0"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 29376,
+            "cpu_s": 0.372276,
+            "wall_s": 0.327174,
+            "visual_model_encodings": null,
+            "slots": 17,
+            "cache_hits": 0,
+            "prior_overlap": 16,
+            "digest": "847455bdb2545284b53bd0f585e30fe19404abc643098743fe671cbe0c7bd054"
+          },
+          {
+            "worker_starts": 1,
+            "presented_to_filter": 241,
+            "returned_rgb_bytes": 55296,
+            "cpu_s": 0.365907,
+            "wall_s": 0.32378,
+            "visual_model_encodings": null,
+            "slots": 32,
+            "cache_hits": 0,
+            "prior_overlap": 17,
+            "digest": "d759d4c1a38b4e4b9bc0afa8288d050c18458aa5669a779d0c90be974d1090b0"
+          }
+        ]
+      }
+    }
+  }
+}
