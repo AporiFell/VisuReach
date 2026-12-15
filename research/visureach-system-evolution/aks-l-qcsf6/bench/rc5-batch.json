@@ -1,0 +1,188 @@
+{
+  "cost": {
+    "cpu_ns": 4109761000,
+    "monitor_cpu_ns": 441356335,
+    "observed_processes": {
+      "MainThread": 1,
+      "ffmpeg": 4,
+      "ffprobe": 4,
+      "git": 3,
+      "python": 11,
+      "tar": 1
+    },
+    "packet_bytes": 452,
+    "response_bytes": 2034,
+    "rss_samples": 918,
+    "sample_max_gap_ns": 49189914,
+    "tree_rss_peak_bytes": 167137280,
+    "wall_ns": 4217470680
+  },
+  "host": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+  "metrics": {
+    "audioprobes": 0,
+    "failed": 0,
+    "ledger": [
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        1,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        0,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        1,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        null,
+        0
+      ],
+      [
+        "completed",
+        "subtitle",
+        null,
+        2,
+        null,
+        0
+      ]
+    ],
+    "statistics": {
+      "clock_probes": 1,
+      "decoded": 34,
+      "decoders": 2,
+      "extract": 1,
+      "ffmpeg": 4,
+      "ffprobe": 3,
+      "packet_bytes": 178678,
+      "python": 10,
+      "seeks": 0,
+      "starts": 18,
+      "verify_decoded": 17,
+      "verify_decoders": 1
+    },
+    "subprobes": 1,
+    "track_refs": 8,
+    "transport": [
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": false
+      },
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": true
+      },
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": true
+      },
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": true
+      },
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": true
+      },
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": true
+      },
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": true
+      },
+      {
+        "cap": 1048576,
+        "packet": 223,
+        "replay": true
+      },
+      {
+        "windows": [
+          4
+        ]
+      }
+    ],
+    "worker_cpu_s": 3.671462
+  },
+  "originals": [
+    {
+      "ordinal": 1,
+      "pts": 200,
+      "semantic_support": "requires_independent_review",
+      "sha256_rgb": "4b957102cde06d63bea6cf7c0a358df27b756e1e396877151bea5e5d887ac631",
+      "time_base": "1/1000"
+    },
+    {
+      "ordinal": 3,
+      "pts": 600,
+      "semantic_support": "requires_independent_review",
+      "sha256_rgb": "512d8a8281ecea3bd0a065e6bda8a01d0e3f6cca2b03100752016c39f600e482",
+      "time_base": "1/1000"
+    },
+    {
+      "ordinal": 5,
+      "pts": 1000,
+      "semantic_support": "requires_independent_review",
+      "sha256_rgb": "7a8aec703dd34f9dfc4c0108d7216b67b909f6afe2796af97c6b6c61ecb238ff",
+      "time_base": "1/1000"
+    },
+    {
+      "ordinal": 7,
+      "pts": 1400,
+      "semantic_support": "requires_independent_review",
+      "sha256_rgb": "f5676455cdc553c82649d28b891c87d0515439219c828827ba467baa032ae734",
+      "time_base": "1/1000"
+    }
+  ],
+  "queries": 8,
+  "source": "ead63fe4754f7055fe72eb14f6a5eb819b6f7a9baa22fbaf3f93d8340a61b187",
+  "status": "UNKNOWN"
+}

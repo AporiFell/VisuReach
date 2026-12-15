@@ -1,0 +1,88 @@
+{
+  "aks": {
+    "commit": "b0b8a58fedf1d05d78151e2969cecde60e83721d",
+    "selector_sha256": "594557130aa702fb1c3eafae9df120514d36e9684443b415e0483dce14b4f149"
+  },
+  "architecture": "x86_64",
+  "baseline": "6418af99c405e810a7e84f4d4a66b6938c93892f",
+  "clip": {
+    "files": {
+      "config.json": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "merges.txt": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+      "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "tokenizer.json": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+      "tokenizer_config.json": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    },
+    "repository": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "evidenweft": {
+    "commit": "323df669bb806984e18c25b3a75756504d646491",
+    "tree": "db63c51e7faf027ad71bd6cda794b8e21e48714a"
+  },
+  "execution": {
+    "HF_HUB_OFFLINE": "1",
+    "MKL_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "format": "qcsf6-environment-v1",
+  "prediloom": {
+    "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+    "tree": "28249ef397247cd2c80ea52754634af4008916ab"
+  },
+  "primary_plugin_tree": "3ab0ddd45badd4cc913182ca11a0706f5ea39953",
+  "python": "3.12.16",
+  "python_packages": {
+    "Pillow": "13.0.0",
+    "PyYAML": "6.0.5",
+    "decord": "0.6.0",
+    "filelock": "4.6.1",
+    "fsspec": "2026.9.0",
+    "huggingface-hub": "0.36.0",
+    "jinja2": "3.1.6",
+    "mpmath": "1.4.1",
+    "networkx": "3.7",
+    "numpy": "2.3.5",
+    "opencv-python-headless": "5.1.0.95",
+    "packaging": "26.4",
+    "psutil": "7.2.2",
+    "python-dateutil": "4.0.0",
+    "regex": "2026.12.10",
+    "requests": "2.34.2",
+    "safetensors": "0.8.0",
+    "scikit-image": null,
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.8.0+cpu",
+    "tqdm": "4.70.1",
+    "transformers": "4.57.3",
+    "typing-extensions": "4.16.0"
+  },
+  "python_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+  "rc5": {
+    "commit": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+    "plugin_tree": "3893ff5268ae9f69bd6bd15975630997eb85f1e3"
+  },
+  "system": "Linux",
+  "tools": {
+    "ffmpeg": {
+      "sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+      "version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "ffprobe": {
+      "sha256": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+      "version": "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "node": {
+      "sha256": "564f3d4289b0ce68b048c6ec3555e7b37154ff4419409c7f1319ab211609d9cd",
+      "version": "v24.24.0"
+    }
+  }
+}
