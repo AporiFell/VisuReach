@@ -1,0 +1,20 @@
+{
+  "method": "Linux wait4 for complete test process, including reaped children CPU; ru_maxrss is largest process, not simultaneous tree RSS. Fresh program and app-cache runs; OS page cache not reset. Includes synthetic generation, authorizations, three independent original verifications and subprocess close, not a product workload benchmark.",
+  "samples": [
+    {
+      "wall_s": 3.2724099830011255,
+      "cpu_s": 5.520719,
+      "largest_reaped_process_rss_kib": 99964
+    },
+    {
+      "wall_s": 2.5418704449984943,
+      "cpu_s": 4.4328829999999995,
+      "largest_reaped_process_rss_kib": 99896
+    },
+    {
+      "wall_s": 2.5805855260005046,
+      "cpu_s": 4.42086,
+      "largest_reaped_process_rss_kib": 99804
+    }
+  ]
+}
