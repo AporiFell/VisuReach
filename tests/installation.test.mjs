@@ -34,3 +34,17 @@ test('DSH can read the manifest, localized titles and icon', async () => {
     assert.equal(JSON.parse(await read(new URL(file))).meta.title, 'VisuReach')
   }
 })
+
+test('the GitHub package includes the integrated runtime and matching metadata', async () => {
+  const [outer, inner] = manifests
+  assert.equal(outer.repository.url, 'git+https://github.com/AporiFell/VisuReach.git')
+  assert.equal(inner.repository.url, outer.repository.url)
+  assert.equal(new URL(outer.exports['./ic01'], root).href, new URL(inner.exports['./ic01'], plugin).href)
+  for (const file of inner.files) {
+    assert.ok(outer.files.includes('video_observer_offline060/' + file), file)
+  }
+  assert.equal(typeof (await import('dsh-visureach/ic01')).apply, 'function')
+  const patch = await read(new URL(inner.dsh.bundle.patch, plugin))
+  assert.match(patch, /^\s*ic01: true\s*$/m)
+  assert.match(patch, /^\s*frameLimit: 0\s*$/m)
+})

@@ -42,8 +42,10 @@ class Worker(unittest.TestCase):
         clip = generate(self.root / "input", SHIFT)
         args = dict(source=clip.path, ffmpeg=shutil.which("ffmpeg"), ffprobe=shutil.which("ffprobe"),
                     start=8.125, end=8.5)
-        # Audit version counts a contact at the right edge of a cue.
+        # The 0.6 audit counted edge contact. Since rc.4 the query needs positive overlap.
         result = self.invoke("text", channel="subtitle", **args)
+        self.assertEqual(result["items"], [])
+        result = self.invoke("text", channel="subtitle", **(args | {"start": 8.124}))
         self.assertEqual(result["items"], [
             dict(start_seconds=5.375, end_seconds=8.125, text=SHIFT.caption)])
         self.assertEqual(self.invoke("text", channel="asr", **args)["status"], "dependency_missing")

@@ -1,9 +1,10 @@
 # VisuReach
 
-**[English](README.md)** · [配置与排错](video_observer_offline060/docs/SETUP_zh.md) · [下载与语音识别](video_observer_offline060/docs/MEDIA_zh.md) · [MCP](video_observer_offline060/docs/MCP_zh.md) · [工具索引](video_observer_offline060/docs/TOOLS.md) · [架构与评测](docs/RESEARCH_zh.md)
+**[English](README.md)** · [配置与排错](video_observer_offline060/docs/SETUP_zh.md) · [下载与语音识别](video_observer_offline060/docs/MEDIA_zh.md) · [MCP](video_observer_offline060/docs/MCP_zh.md) · [工具索引](video_observer_offline060/docs/TOOLS.md) · [架构与评测](https://github.com/AporiFell/VisuReach/blob/main/docs/RESEARCH_zh.md)
 
-[npm](https://www.npmjs.com/package/dsh-visureach) · [GitHub Releases](https://github.com/AporiFell/dsh-visureach/releases) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491)· [完整评测报告](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) 
-<img align="right" src="assets/brand/logo.svg" width="88" alt="VisuReach" />
+[npm](https://www.npmjs.com/package/dsh-visureach) · [GitHub Releases](https://github.com/AporiFell/VisuReach/releases) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) · [PrediLoom](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726) · [完整评测报告](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [反馈问题](https://github.com/AporiFell/VisuReach/issues) · [Apache 2.0](LICENSE)
+
+<img align="right" src="video_observer_offline060/icon.svg" width="88" alt="VisuReach" />
 
 **VisuReach 让 AI 在视频中定位事件，回看原始画面，并把判断关联到可复查的时间点。** 它可以作为 DeepSeek Harness（DSH）插件运行，也可以通过模型上下文协议（MCP）接入其他客户端。
 
@@ -11,12 +12,14 @@
 
 ## 版本与安装来源
 
-本仓库默认分支提供 0.6.1 的本地视频插件。
+**[0.7.0-rc.6 更新说明](docs/releases/0.7.0-rc.6.md)** · [QCSF-6 研究入口](research/visureach-system-evolution/aks-l-qcsf6/README.md)
+
+GitHub 仓库已更名为 **VisuReach**。DSH 和 npm 继续使用包名 `dsh-visureach`。需要 rc.6 时请使用 GitHub 预发布包或本仓库源码。QCSF-6 作为独立研究入口提供，当前为部分验收。
 
 | 获取方式 | 版本 | 功能与依赖 |
 | --- | --- | --- |
 | DSH 输入 npm 包名 `dsh-visureach` | 跟随 `latest` 标签 | 0.7 系列候选版，默认使用外部 EvidenWeft 引擎 |
-| DSH 输入 GitHub 仓库地址 | `main` 分支，0.6.1 | 自带分析引擎，读取本地文件，字幕与语音需分别指定 |
+| DSH 输入 GitHub 仓库地址 | `main` 分支，0.7.0-rc.6 | 默认配置外部 EvidenWeft，设 `ic01: false` 可用内置引擎 |
 | GitHub Release 压缩包 | 取决于所选标签 | 固定版本，适合离线分发和回退。0.7.0-rc.4 已支持视频链接和自动转写 |
 
 0.7.0-rc.3 仅支持本地视频。**从 rc.4 起**，插件可以下载视频，并在指定时段没有可用字幕时自动转写音轨。**rc.5** 保留这些功能，更新了图标和文档。`rc` 表示候选版。npm 的 `latest` 是默认安装标签，GitHub 的 `checkpoint` 是研究快照，两者独立编号。
@@ -24,10 +27,8 @@
 ## 在 DSH 中安装
 
 1. 打开 DSH，进入 **插件 → 添加插件**。
-2. 输入包名 `dsh-visureach`（或填入仓库地址 `https://github.com/AporiFell/dsh-visureach`），点击 **安装**。
+2. 输入包名 `dsh-visureach`（或填入仓库地址 `https://github.com/AporiFell/VisuReach`），点击 **安装**。
 3. 安装完成后点击 **立即启用**。
-
-**旧版迁移**：如果列表中仍显示 `@local/dsh-video-observer`，请先保存设置，停用并移除该旧条目，再用仓库地址重新安装。0.6.1 的包名为 `dsh-visureach`。
 
 安装后请在运行 DSH 的电脑上配置依赖，保存后重新加载插件。切换版本时，先停用旧副本，避免同名工具重复注册。
 

@@ -34,6 +34,12 @@ const digest = (buffer) => createHash('sha256').update(buffer).digest('hex')
 
 function preview(value) {
   const summary = { ...value }
+  for (const key of ['candidate_regions','candidate_relationships','local_measurement','local_relation']) {
+    if (value[key]) summary[key] = { count: value[key].length, path: [key] }
+  }
+  if (value.nomination_details) {
+    summary.nomination_details = { count: value.nomination_details.length, path: ['nomination_details'] }
+  }
   for (const [name, field] of Object.entries(value)) {
     if (Array.isArray(field) && field.length > 4) summary[name] = { count: field.length, preview: field.slice(0, 4) }
   }
@@ -47,8 +53,10 @@ function preview(value) {
   if (value.recheck?.observations) summary.recheck = { ...value.recheck, observations: { count: value.recheck.observations.length } }
   if (value.channels) {
     const { sift, local, phase, photometry, hsv_total_variation, edge_xor_fraction_unregistered } = value.channels
+    const firstRegion = local.regions[0]?.bbox
     summary.channels = { sift: { verified: sift.verified, inlier_count: sift.inlier_count, reason: sift.reason },
-      local: { state: local.state, region_count: local.regions.length, first_region: local.regions[0]?.bbox },
+      local: { state: local.state, region_count: local.regions.length,
+        ...(firstRegion === undefined ? {} : { first_region: firstRegion }) },
       phase: { registration_valid: phase.registration_valid, dx: phase.dx, dy: phase.dy, residual_mad: phase.residual_mad },
       photometry: { supported: photometry.supported, reason: photometry.reason }, hsv_total_variation, edge_xor_fraction_unregistered }
   }
@@ -56,6 +64,9 @@ function preview(value) {
     summary.items = value.items.slice(0, 4).map((row) => {
       if (!row || typeof row !== 'object') return row
       const select = { ...row }
+      if (row.channel === 'local_measurement' && row.measurement) {
+        select.measurement = {kind:row.measurement.kind, path_hint:'Read the stored item with evidence_detail.'}
+      }
       if (Array.isArray(row.evidence)) select.evidence = row.evidence.slice(0, 2).map((item) => ({ dimension_id: item.dimension_id,
         role: item.role, region_candidate: item.region_candidate, region_xywh_analysis: item.region_xywh_analysis,
         evidence_root_ids: item.evidence_root_ids.slice(0, 2), status: item.status }))
@@ -77,6 +88,37 @@ function preview(value) {
 export function installExtensions(ctx, config, backend) {
   if (config.integration === false) return
   const proofLocks = new Map()
+
+  async function prepareExtension(name, binding, args, signal) {
+    if (binding.manifest.analysis_status !== 'uncomputed') return binding
+    const { lo, hi } = backend.selection(binding, args.start, args.end)
+    const bounds = backend.ptsRange(binding, lo, hi)
+    switch (name) {
+      case 'evidence_search':
+        return backend.prepare(binding, {
+          dimensions: args.dimension ? [args.dimension] : args.relationship ? ['D3'] : true,
+          bounds: args.nomination_pts != null ? [args.nomination_pts, args.nomination_pts] : bounds,
+        }, signal)
+      case 'change_search':
+        return backend.prepare(binding, { dimensions: args.dimension ? [args.dimension] : ['D2','D3','D4','D5'], bounds }, signal)
+      case 'evidence_graph':
+        return backend.prepare(binding, { dimensions: true }, signal)
+      case 'change_triggers':
+        // The frozen trigger collector uses catalogue-wide prior/following anchors and ordering.
+        return backend.prepare(binding, { dimensions: true, rasters: true,
+          lazyAnalysis: config.isi02LazyTriggerRasters === true }, signal)
+      case 'appearance_search':
+        return backend.prepare(binding, { dimensions: true, bounds, rasters: true }, signal)
+      case 'semantic_search':
+        return config.semanticAssets ? backend.prepare(binding, { dimensions: true, bounds, rasters: true }, signal) : binding
+      case 'relation_figure2':
+        if (args.incremental || args.context_pts?.length || args.regions_native?.length) return binding
+        return backend.prepare(binding, { dimensions: true, rasters: true, bounds: [args.pts, args.pts],
+          relations: config.stage18Measurement ? ['spatial','R0','R1','R3','R4'] : [] }, signal)
+      default:
+        return binding
+    }
+  }
   function tool(name, description, properties, required, execute, output) {
     ctx.tools.register({ name, description, parameters: { type: 'object', properties, required },
       output: output ?? { schema: { type: 'object', additionalProperties: true }, render: (_, value) => [{type: 'text', text: JSON.stringify(value)}] },
@@ -87,7 +129,12 @@ export function installExtensions(ctx, config, backend) {
         const receipt = { at, event: 'extension_call', tool: name, video_sha256: binding.manifest.video_sha256, task_id: binding.taskId }
         try {
           await backend.assertSource(binding)
-          const value = await execute(binding, args ?? {}, exec)
+          const prepared = await prepareExtension(name, binding, args ?? {}, exec.signal)
+          const value = await execute(prepared, args ?? {}, exec)
+          if (prepared.demand && value.computation == null) {
+            value.computation = prepared.demand.coverage
+            value.computation_cache_hit = prepared.demand.cache_hit
+          }
           if (!output && name !== 'evidence_detail' && name !== 'evidence_reference') {
             const kind = name === 'frame_ocr' && value.status === 'completed' ? 'ocr'
               : name === 'video_text_search' && value.status === 'completed' ? value.channel : 'computed'
@@ -150,14 +197,32 @@ export function installExtensions(ctx, config, backend) {
 
   async function research(b, a, exec) {
     if (!b.manifest.analysis_path) return { status: 'dependency_missing', reason: 'Source index has no analysis raster.' }
-    return compute(b, exec, 'research', { catalog: b.manifest.catalog_path, analysis: b.manifest.analysis_path, ...a })
+    return compute(b, exec, 'research', { catalog: b.manifest.catalog_path, analysis: b.manifest.analysis_path,
+      ...(b.demand?.analysisRasters ? { raster_pool: b.demand.analysisRasters } : {}), ...a })
   }
 
   if (config.researchNavigation !== false) {
     tool('relation_figure2', 'Inspect Figure 1 region information and Figure 2 measured image-plane relationships. Catalogue PTS use frozen analysis rasters and nomination evidence. At a reread PTS, use an original receipt and optionally supply comparison PTS or native regions.',
       { pts: integer, incremental: {type: 'boolean'}, context_pts: list(integer), regions_native: list(box) }, ['pts'], async (b, a, exec) => {
         if (!a.incremental && !a.regions_native?.length && !a.context_pts?.length && b.catalog.frames.some((r) => r.pts === a.pts)) {
-          return research(b, { action: 'figure2', pts: a.pts }, exec)
+          const data = await research(b, { action: 'figure2', pts: a.pts }, exec)
+          if (!config.stage18Measurement || !b.relationEvidence) return data
+          const scoped = b.relationEvidence
+          const areas = scoped.domains_by_pts[a.pts] ?? []
+          const pairs = scoped.per_pts[a.pts] ?? []
+          return {...data,
+            figure1:{...data.figure1,scoped_observations:{count:areas.length,result_path:['candidate_regions']}},
+            figure2:{...data.figure2,scoped_relationships:{count:pairs.length,result_path:['candidate_relationships']}},
+            candidate_regions:areas,
+            candidate_relationships:pairs,
+            candidate_coordinate_scope:scoped.coordinate_scope,
+            candidate_boundary:'Scoped proposals and validated fit support. Query originals to assess correspondence or semantic value.'}
+        }
+        if (b.demand?.receipt.relations && !a.incremental && !a.regions_native?.length && !a.context_pts?.length) {
+          return {status: 'no_catalogue_nomination', pts: a.pts, time_base: b.manifest.time_base,
+            candidate_regions: b.relationEvidence.domains_by_pts[a.pts] ?? [],
+            candidate_relationships: b.relationEvidence.per_pts[a.pts] ?? [],
+            next_tool: 'delivery_request', automatic_attachments: 0}
         }
         const seen = backend.evidence(await b.ledger.read(), b.manifest.video_sha256)
         const original = seen.find((r) => r.pts === a.pts)
@@ -194,6 +259,7 @@ export function installExtensions(ctx, config, backend) {
         const stored = await loadResult(b, a.trigger_result_ref)
         const trigger = stored.data.candidates?.find((v) => v.id === a.trigger_id)
         if (!trigger) throw new Error('Choose a trigger_id from the saved trigger query.')
+        b = await prepareExtension('change_triggers', b, a, exec.signal)
         const all = await backend.timeline(b, exec.signal)
         const excluded = new Set([trigger.observation_a.pts, trigger.observation_c.pts])
         let next = lo
@@ -210,7 +276,8 @@ export function installExtensions(ctx, config, backend) {
           frames.push({ path, source_frame: f.index, seconds: f.seconds, pts: f.pts, time_base: b.manifest.time_base })
         }
         const result = await research(b, { action: 'feedback', trigger, frames }, exec)
-        return { ...result, next_cursor: window.next_cursor, eligible_sampled_frames: window.total, requested_range: [lo, hi], requested_fps: a.fps }
+        return { ...result, next_cursor: window.next_cursor, eligible_sampled_frames: window.total, requested_range: [lo, hi], requested_fps: a.fps,
+          ...(b.demand ? { computation: b.demand.coverage, computation_cache_hit: b.demand.cache_hit } : {}) }
       })
     tool('appearance_search', 'Compare one exact source anchor across the catalogue. Searches the whole requested source range by direct spatial correspondence, with no identity closure.',
       { pts: integer, ...range }, ['pts'], async (b, a, exec) => {
@@ -223,9 +290,47 @@ export function installExtensions(ctx, config, backend) {
   }
 
   if (config.evidenceSearch !== false) tool('evidence_search',
-    'Search nominated evidence by root, dimension, region, image-space relationship or role. A metadata match is not a verified object/action. Use delivery_request to see originals.',
+    'Search nominated evidence by root, dimension, region, image-space relationship or role. A metadata match is not a verified object/action. Use delivery_request to see originals.'
+    + (config.nominationDetails === true ? ' Set nomination_pts to inspect stored reasons at an exact address. Follow result_ref for complete records.' : ''),
     { ...range, dimension: text, root: text, region: text, relationship: text, role: text,
+      ...(config.nominationDetails === true ? { nomination_pts: {...integer, description:
+        'Exact integer source PTS from the catalogue, distinct from seconds. Supports dimension, root and role filters and paging.'} } : {}),
       xywh_analysis: { ...box, description: 'Region of interest in analysis image pixels, as x,y,width,height.' } }, [], (b, a) => {
+      if (config.nominationDetails === true && a.nomination_pts != null) {
+        if (!Number.isSafeInteger(a.nomination_pts)) throw new Error('Use integer source PTS from catalog_search, not source seconds.')
+        if (['start','end','region','relationship','xywh_analysis'].some(key => a[key] != null)) {
+          throw new Error('Exact nomination lookup accepts dimension, root, role, cursor and page_size. Use range search for other filters.')
+        }
+        const sampled = b.manifest.pool.find(row => row.pts === a.nomination_pts)
+        const target = b.catalog.frames.find(row => row.pts === a.nomination_pts)
+        if (!target) {
+          return {status: !b.demand && b.manifest.analysis_status === 'uncomputed'
+            ? b.manifest.disabled_dimensions.includes(a.dimension) ? 'disabled' : 'uncomputed_or_outside_source'
+            : sampled ? 'sampled_without_nomination' : 'outside_sampled_pool', pts:a.nomination_pts,
+            metadata_only:true, next_tool:'source_resample',
+            scope:'No stored nomination at this address. Check original source time or request a legal original directly.'}
+        }
+        const addresses = new Map(b.manifest.pool.map(row => [row.frame_id,row]))
+        const nominations = target.nominations.filter(n => (!a.dimension || n.dimension_id === a.dimension)
+          && (!a.root || n.evidence_root_ids.includes(a.root)) && (!a.role || n.role === a.role))
+        const selection = page(nominations, a)
+        const comparison_ids = [...new Set(selection.items.flatMap(n => n.comparison_frame_ids))]
+        const references = comparison_ids.map(frame_id => {
+          const row = addresses.get(frame_id)
+          if (!row) return {frame_id, status:'address_not_in_sample_index'}
+          const {pts, source_frame, seconds, in_catalog} = row
+          return {frame_id, pts, source_frame, seconds, time_base:target.time_base, in_catalog}
+        })
+        return {status:nominations.length ? 'completed' : 'no_matching_reasons', metadata_only:true,
+          source_frame:brief(target), coordinates:b.catalog.coordinate_contract,
+          cursor:selection.cursor, total:selection.total, next_cursor:selection.next_cursor,
+          reasons:selection.items.slice(0, 4).map(n => ({dimension:n.dimension_id,role:n.role,
+            evidence_root_ids:n.evidence_root_ids,comparison_count:n.comparison_frame_ids.length,
+            measurement_kind:n.measurement?.kind ?? null})),
+          page_distinct_root_ids:[...new Set(selection.items.flatMap(n => n.evidence_root_ids))],
+          nomination_details:selection.items, actual_source_pts:references,
+          scope:'Stored reasons and comparison addresses in this result page. Shared roots are dependent; verify content on original images.'}
+      }
       const items = span(b, a).map((row) => ({ ...brief(row), evidence: row.observations.map((o, i) => {
         const raw = row.nominations[i]
         const relationship_measurement = o.dimension_id === 'D3' && raw?.context_edge_xy
@@ -325,13 +430,19 @@ export function installExtensions(ctx, config, backend) {
     })
 
   if (config.textTrack !== false) tool('video_text_search',
-    'Find embedded subtitle text or optional local ASR in the video time range. Source type is labelled separately from visual evidence.',
-    { ...range, channel: { type: 'string', enum: ['subtitle', 'asr'] }, query: text }, ['channel'], async (b, a, exec) => {
+    'Listen to dialogue in a time range. Auto tries embedded subtitles then local Whisper ASR. Set channel=asr to hear speech directly. Source type is labelled separately from visual evidence.',
+    { ...range, channel: { type: 'string', enum: ['auto', 'subtitle', 'asr'] }, query: text }, [], async (b, a, exec) => {
       const time = backend.selection(b, a.start, a.end)
-      const result = await compute(b, exec, 'text', { source: b.manifest.video_path, channel: a.channel,
+      const result = await compute(b, exec, 'text', { source: b.manifest.video_path, channel: a.channel ?? 'auto', language: config.whisperLanguage || 'auto',
         ffmpeg: backend.ffmpeg, ffprobe: backend.ffprobe, model: config.whisperModel, start: time.lo, end: time.hi })
       const items = result.items?.filter((r) => !a.query || r.text.toLowerCase().includes(a.query.toLowerCase()))
-      return { ...result, ...(items ? page(items, a) : {}), unfiltered_items: result.items, source_sha256: b.manifest.video_sha256, metadata_only: true }
+      return {
+        ...result,
+        ...(items ? page(items, a) : {}),
+        ...(result.items !== undefined ? { unfiltered_items: result.items } : {}),
+        source_sha256: b.manifest.video_sha256,
+        metadata_only: true,
+      }
     })
 
   if (config.observationRecords !== false) tool('observation_record',
@@ -355,8 +466,14 @@ export function installExtensions(ctx, config, backend) {
         const citations = [...new Set(a.evidence_ids ?? [])]
         const refs = await checkRefs(b, records, citations)
         const claim_scope = a.claim_scope ?? 'visual'
-        if (a.kind === 'direct' && (!refs.length || refs.some((r) => !r.allowed_scopes.includes(claim_scope)))) {
-          throw new Error(`Cited evidence type cannot directly support scope ${claim_scope}. Inspect evidence_reference or label an inference.`)
+        const bad = refs.filter((r) => !r.allowed_scopes.includes(claim_scope))
+        if (a.kind === 'direct' && (!refs.length || bad.length)) {
+          const detail = bad.map((r) => `${r.id}(${r.type}; allows=[${r.allowed_scopes.join(',')}])`).join(', ')
+          throw new Error(
+            `Cited evidence type cannot directly support scope ${claim_scope}` +
+            (detail ? `: ${detail}. Use "visual_region" for derived crops or parent original ev-* for "visual", and vo-* result_ref (or kind="inference") for "measurement".` : '.') +
+            ` Inspect evidence_reference or label an inference.`,
+          )
         }
         const entry = { event: 'observation_revision', observation_id: a.action === 'revise' ? old.observation_id : randomUUID(),
           revision_id: randomUUID(), supersedes_revision: a.action === 'revise' ? old.revision_id : null,
@@ -438,7 +555,12 @@ export function installExtensions(ctx, config, backend) {
       if (!Array.isArray(a.native_xywh) || a.native_xywh.length !== 4 || !a.native_xywh.every(Number.isSafeInteger)) throw new Error('Use integer native crop coordinates.')
       const scale = a.scale ?? 1
     if (!Number.isFinite(scale) || scale < 1 || !a.reason?.trim()) throw new Error('Provide a reason and a finite scale of at least 1.')
-    const [, , w, h] = a.native_xywh
+    const [nx, ny, w, h] = a.native_xywh
+    const maxW = b.manifest.probe?.width ?? b.manifest.width
+    const maxH = b.manifest.probe?.height ?? b.manifest.height
+    if (nx < 0 || ny < 0 || w < 1 || h < 1 || (maxW && nx + w > maxW) || (maxH && ny + h > maxH)) {
+      throw new Error(`Crop [${nx}, ${ny}, ${w}, ${h}] is outside the native image (${maxW}x${maxH}); coordinates are never silently clamped.`)
+    }
     if (w * scale > 4096 || h * scale > 4096 || w * h * scale * scale > 12_000_000) {
       throw new Error('Derived output exceeds the attachment envelope. Use a smaller crop or lower scale; original access is unchanged.')
     }
@@ -463,6 +585,172 @@ export function installExtensions(ctx, config, backend) {
       }
     }, { schema: { type: 'object', properties: {description: text, images: backend.imageArraySchema}, required: ['description', 'images'] },
       render: (_, value) => [{ type: 'text', text: value.description }, ...value.images.map(backend.imageBlock)] })
+
+  if (config.derivedImages !== false) tool('evidence_view_pack',
+    'Pack 1..24 localized ROIs across one or more previously delivered originals into native 1:1 (default scale=1) or explicitly scaled (scale>1) composite PNG panels with chronological headers and full parent citation traceability. Separate single-frame evidence_crop remains available. PNG pixel losslessness reflects raster encoding only, never model visual comprehension equivalence.',
+    {
+      views: {
+        type: 'array',
+        minItems: 1,
+        maxItems: 24,
+        items: {
+          type: 'object',
+          properties: {
+            evidence_id: text,
+            pts: integer,
+            native_xywh: box,
+            label: text,
+          },
+          required: ['native_xywh'],
+        },
+        description: 'List of localized ROIs on previously delivered originals (supply evidence_id or delivered pts + native_xywh).',
+      },
+      scale: { ...number, description: 'Scale factor >= 1. Default 1 preserves exact 1:1 native pixel fidelity; set > 1 (e.g. 2 or 3) for explicit magnified composite.' },
+      sort_by: { type: 'string', enum: ['chronological', 'input_order'], description: 'Default chronological sorts views by true source PTS.' },
+      max_panel_width: { ...integer, description: 'Optional max composite panel width in pixels (default 1920, max 4096).' },
+      max_panel_height: { ...integer, description: 'Optional max composite panel height in pixels (default 1080, max 4096).' },
+      reason: text,
+    },
+    ['views', 'reason'],
+    async (b, a, exec) => {
+      await backend.assertImageRoute(exec)
+      const scale = a.scale ?? 1
+      if (!Number.isFinite(scale) || scale < 1 || !String(a.reason ?? '').trim()) {
+        throw new Error('Provide a reason and a finite scale of at least 1.')
+      }
+      if (!Array.isArray(a.views) || a.views.length === 0 || a.views.length > 24) {
+        throw new Error('Provide between 1 and 24 views in evidence_view_pack.')
+      }
+      const delivered = backend.evidence(await b.ledger.read(), b.manifest.video_sha256)
+      const byEvId = new Map(delivered.map((r) => [r.evidence_id, r]))
+      const byPts = new Map(delivered.map((r) => [r.pts, r]))
+      const maxW = b.manifest.probe?.width ?? b.manifest.width
+      const maxH = b.manifest.probe?.height ?? b.manifest.height
+
+      const resolvedItems = []
+      const pathByPts = new Map()
+      for (const [idx, v] of a.views.entries()) {
+        const parent = v.evidence_id ? byEvId.get(v.evidence_id) : (Number.isSafeInteger(v.pts) ? byPts.get(v.pts) : null)
+        if (!parent) {
+          throw new Error(`View[${idx}] references an undelivered original; deliver the frame first via delivery_request or source_resample.`)
+        }
+        if (!Array.isArray(v.native_xywh) || v.native_xywh.length !== 4 || !v.native_xywh.every(Number.isSafeInteger)) {
+          throw new Error(`View[${idx}] must pass 4 integer native_xywh coordinates.`)
+        }
+        const [nx, ny, w, h] = v.native_xywh
+        if (nx < 0 || ny < 0 || w < 1 || h < 1 || (maxW && nx + w > maxW) || (maxH && ny + h > maxH)) {
+          throw new Error(`Crop [${nx}, ${ny}, ${w}, ${h}] on view[${idx}] is outside the native image (${maxW}x${maxH}); coordinates are never silently clamped.`)
+        }
+        const frame = await exact(b, exec, parent.pts)
+        let path = pathByPts.get(frame.pts)
+        if (!path) {
+          path = await backend.native(b, frame, exec.signal)
+          if (digest(await readFile(path)) !== parent.png_sha256) throw new Error('Original does not match the parent image hash.')
+          pathByPts.set(frame.pts, path)
+        }
+        resolvedItems.push({
+          input_index: idx,
+          path,
+          parent_evidence_id: parent.evidence_id,
+          parent_png_sha256: parent.png_sha256,
+          pts: frame.pts,
+          seconds: frame.seconds,
+          source_frame: frame.source_frame,
+          time_base: frame.time_base,
+          native_xywh: v.native_xywh,
+          ...(v.label ? { label: String(v.label).slice(0, 48) } : {}),
+        })
+      }
+      if ((a.sort_by ?? 'chronological') === 'chronological') {
+        resolvedItems.sort((x, y) => (x.pts - y.pts) || (x.input_index - y.input_index))
+      }
+
+      const temp = await mkdtemp(join(tmpdir(), 'observer_pack_'))
+      try {
+        const packOut = join(temp, 'panels')
+        const status = await compute(b, exec, 'crop_pack', {
+          items: resolvedItems,
+          scale,
+          max_panel_width: a.max_panel_width ?? 1920,
+          max_panel_height: a.max_panel_height ?? 1080,
+          out_dir: packOut,
+        })
+        if (status.status !== 'completed') throw new Error(status.reason ?? 'evidence_view_pack did not complete.')
+
+        const packId = 'pack-' + randomUUID()
+        const images = []
+        const panelRecords = []
+        const allTiles = []
+        let totalPixels = 0
+        let totalBytes = 0
+        let worstDiff = 0
+        let worstMae = 0
+
+        for (const panel of status.panels) {
+          const bytes = await readFile(panel.path)
+          const ref = await backend.attach(bytes, `viewpack_${panel.panel_index}.png`)
+          if (ref.width !== panel.width || ref.height !== panel.height) {
+            throw new Error(`Host changed viewpack_${panel.panel_index}.png dimensions (${ref.width}x${ref.height} != ${panel.width}x${panel.height}).`)
+          }
+          images.push(ref)
+          totalPixels += panel.pixel_count
+          totalBytes += ref.bytes
+          const attSha = ref.attachmentId.slice('sha256:'.length)
+          const tilesWithIds = panel.tiles.map((t) => {
+            worstDiff = Math.max(worstDiff, t.pixel_parity_max_diff ?? 0)
+            worstMae = Math.max(worstMae, t.pixel_parity_mae ?? 0)
+            return {
+              derived_id: 'derived-' + randomUUID(),
+              panel_index: panel.panel_index,
+              attachment_sha256: attSha,
+              ...t,
+            }
+          })
+          allTiles.push(...tilesWithIds)
+          panelRecords.push({
+            panel_index: panel.panel_index,
+            attachment_sha256: attSha,
+            attachment_id: ref.attachmentId,
+            requested_width: panel.width,
+            requested_height: panel.height,
+            host_delivered_width: ref.width,
+            host_delivered_height: ref.height,
+            host_delivered_bytes: ref.bytes,
+            pixel_count: panel.pixel_count,
+            tile_count: tilesWithIds.length,
+          })
+        }
+
+        const payload = {
+          event: 'derived_view_pack',
+          pack_id: packId,
+          video_sha256: b.manifest.video_sha256,
+          scale,
+          mode: scale === 1 ? 'native_1x_composite' : 'explicit_scaled_composite',
+          panel_count: images.length,
+          tile_count: allTiles.length,
+          unique_parent_count: pathByPts.size,
+          total_bytes: totalBytes,
+          total_pixels: totalPixels,
+          pixel_parity_max_diff: worstDiff,
+          pixel_parity_max_mae: worstMae,
+          host_attachment_dimensions_verified: true,
+          panels: panelRecords,
+          tiles: allTiles,
+          reason: a.reason,
+          scope: 'Derived composite views of known parent regions (allowed scope: visual_region); never newly watched originals. PNG pixel parity does not imply model visual comprehension equivalence. Use delivery_request(pts=[...]) for standalone full originals.',
+          at: new Date().toISOString(),
+        }
+        await b.ledger.append(payload)
+        return { description: JSON.stringify(payload), images }
+      } finally {
+        await rm(temp, { recursive: true, force: true })
+      }
+    },
+    {
+      schema: { type: 'object', properties: { description: text, images: backend.imageArraySchema }, required: ['description', 'images'] },
+      render: (_, value) => [{ type: 'text', text: value.description }, ...value.images.map(backend.imageBlock)],
+    })
 
   if (config.observationRecords !== false) tool('observation_dispute',
     'List or append a competing evidence interpretation on an immutable observation revision. It does not rewrite a finding. Use observation_record to revise after checking the alternatives.',

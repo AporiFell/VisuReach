@@ -2,19 +2,13 @@
 
 [插件介绍](../README.md) · [English](SETUP.md) · [媒体功能](MEDIA_zh.md) · [MCP](MCP_zh.md)
 
-[npm](https://www.npmjs.com/package/dsh-visureach) · [0.7.0-rc.4](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.7.0-rc.4) · [FFmpeg](https://ffmpeg.org/download.html) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/archive/323df669bb806984e18c25b3a75756504d646491.zip) · [PrediLoom](https://github.com/AporiFell/PrediLoom/archive/9e212088c930bce2e02d24ef74dbc337ab0a0726.zip) · [Issues](https://github.com/AporiFell/dsh-visureach/issues)
+[npm](https://www.npmjs.com/package/dsh-visureach) · [0.6.0](https://github.com/AporiFell/VisuReach/releases/tag/v0.6.0) · [0.7.0-rc.4](https://github.com/AporiFell/VisuReach/releases/tag/v0.7.0-rc.4) · [FFmpeg](https://ffmpeg.org/download.html) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft/archive/323df669bb806984e18c25b3a75756504d646491.zip) · [PrediLoom](https://github.com/AporiFell/PrediLoom/archive/9e212088c930bce2e02d24ef74dbc337ab0a0726.zip) · [Issues](https://github.com/AporiFell/VisuReach/issues)
 
 ## 安装来源
 
 在 DSH 的 **插件 → 添加插件** 中输入 npm 包名 `dsh-visureach`，安装并启用。包名安装采用 npm 的 `latest` 标签，具体功能以已安装版本号为准。视频链接和自动转写需要 0.7.0-rc.4 或更新的候选版。
 
-输入仓库地址会安装默认分支的 0.6.1 本地视频版。通过 GitHub Release 安装时，解压所选版本的 `.tgz` 文件，选择包含 `cordis.patch.yml` 的 `package` 目录。只启用一个版本。升级前请保留旧配置、缓存和插件目录，以便回退。
-
-## 从旧版仓库安装迁移
-
-如果插件列表中显示 `@local/dsh-video-observer`，请先保存原有配置，停用并移除该旧条目，随后用仓库地址重新安装并启用 **VisuReach**。0.6.1 使用 `dsh-visureach` 作为包名。原来的 0.6.0 压缩包保留旧包名。无需删除视频缓存。
-
-插件优先使用 `pythonPath`，其次读取 `DSH_PYTHON` 环境变量，再查找 DSH 自带的 Python，最后尝试系统的 `python`。如果找不到该命令或 Windows 返回 9009，插件会在 Windows 上尝试 `py`，在其他系统上尝试 `python3`。
+输入 GitHub 地址会安装默认分支。从 rc.6 起，使用上方版本配置 `evidenweftPath`，或设 `ic01: false` 使用内置引擎。解释器按 `pythonPath`、`DSH_PYTHON`、DSH 内置 Windows 环境和 `python` 的顺序查找。系统命令不可用时，Windows 尝试 `py`，其他系统尝试 `python3`。通过 GitHub Release 安装时，解压所选版本的 `.tgz` 文件，选择包含 `cordis.patch.yml` 的 `package` 目录。只启用一个版本。升级前请保留旧配置、缓存和插件目录，以便回退。
 
 ## 必需组件
 

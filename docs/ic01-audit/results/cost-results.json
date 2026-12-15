@@ -1,0 +1,55 @@
+{
+  "source_sha256": "d4fcc572aa3a832c826f278a4356537fa1be5057a1a8b79d7061422bf2c46502",
+  "source_frames": 83,
+  "operations": {
+    "cold_index_with_relations": {
+      "invocations": {},
+      "elapsed_seconds": 14.011,
+      "bridge_json_bytes": 15826
+    },
+    "nomination_intersection": {
+      "invocations": {},
+      "elapsed_seconds": 0.377,
+      "bridge_json_bytes": 2836
+    },
+    "cold_native_weights": {
+      "invocations": {},
+      "elapsed_seconds": 2.347,
+      "bridge_json_bytes": 11573
+    },
+    "warm_native_weights": {
+      "invocations": {},
+      "elapsed_seconds": 0.384,
+      "bridge_json_bytes": 11572
+    },
+    "warm_b": {
+      "invocations": {},
+      "elapsed_seconds": 0.369,
+      "bridge_json_bytes": 5007
+    },
+    "warm_d_roi": {
+      "invocations": {},
+      "elapsed_seconds": 0.349,
+      "bridge_json_bytes": 9747
+    },
+    "sparse_c": {
+      "invocations": {},
+      "elapsed_seconds": 0.679,
+      "bridge_json_bytes": 13147
+    },
+    "scope_enumeration": {
+      "invocations": {},
+      "elapsed_seconds": 0.411,
+      "bridge_json_bytes": 1179
+    },
+    "scope_with_dacf": {
+      "invocations": {},
+      "elapsed_seconds": 0.503,
+      "bridge_json_bytes": 3873
+    }
+  },
+  "notes": [
+    "Counts are process invocations, not decoded GOPs or unique pixels.",
+    "Bridge bytes precede VisuReach paging; agent-facing envelope is measured in host-results.json."
+  ]
+}

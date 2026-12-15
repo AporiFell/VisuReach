@@ -2,7 +2,8 @@ import { createHash, randomUUID } from 'node:crypto'
 import { readFile, realpath } from 'node:fs/promises'
 import { isAbsolute, relative, resolve, sep } from 'node:path'
 import { createInterface } from 'node:readline'
-import { apply } from './index.js'
+import { apply as applyClassic } from './index.js'
+import { apply as applyIc01 } from './ic01_plugin.js'
 import { apply as applyLive } from './live_plugin.js'
 
 const configPath = process.argv[2]
@@ -24,7 +25,8 @@ const runtime = {
   },
 }
 if (live) applyLive(runtime, config)
-else apply(runtime, config)
+else if (config.ic01 === false) applyClassic(runtime, config)
+else applyIc01(runtime, { ...config, disclosureMode: 'static' })
 const exec = { agent: { id: 'mcp-' + randomUUID(), session: { requestHeader: () => ({ config: { provider: 'mcp', model: 'image-client' } }) } } }
 const trustedInputPath = async (path) => {
   const actual = await realpath(resolve(path))
@@ -37,7 +39,7 @@ const trustedInputPath = async (path) => {
 
 async function dispatch(method, params) {
   if (method === 'initialize') return { protocolVersion: params.protocolVersion ?? '2025-11-25',
-    capabilities: { tools: { listChanged: false } }, serverInfo: { name: live?'video-observer-live':'video-observer', version: live ? '0.5.0' : '0.6.1' } }
+    capabilities: { tools: { listChanged: false } }, serverInfo: { name: live?'video-observer-live':'video-observer', version: live ? '0.5.0' : '0.7.0-rc.6' } }
   if (method === 'ping') return {}
   if (method === 'tools/list') return { tools: [...tools.values()].map((tool) => ({ name: tool.name, description: tool.description, inputSchema: tool.parameters })) }
   if (method !== 'tools/call') return null
@@ -45,7 +47,12 @@ async function dispatch(method, params) {
   if (!tool) return { isError: true, content: [{ type: 'text', text: 'Unknown observation tool.' }] }
   try {
     const args = { ...params.arguments }
-    if (tool.name === 'video_open') args.path = await trustedInputPath(args.path)
+    if (tool.name === 'video_open') {
+      if (/^https?:\/\//i.test(String(args.path).trim())) {
+        if (config.allowDownloads !== true || !config.downloadDir) throw new Error('MCP downloads require allowDownloads and an authorized downloadDir.')
+        await trustedInputPath(config.downloadDir)
+      } else args.path = await trustedInputPath(args.path)
+    }
     const value = await tool.execute(args, exec)
     const blocks = tool.output?.render?.(args, value) ?? [{ type: 'text', text: JSON.stringify(value) }]
     return { content: blocks.map((block) => {

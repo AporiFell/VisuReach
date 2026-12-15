@@ -1,17 +1,23 @@
 {
   "name": "dsh-visureach",
-  "version": "0.6.1",
-  "private": true,
+  "version": "0.7.0-rc.6",
   "type": "module",
-  "description": "Video observation tools: keyframe catalogue, change hints, native-resolution frame delivery and source-video resampling for an image-capable Agent.",
+  "description": "Video analysis for DeepSeek Harness and MCP with timestamped original frames, URL downloads, subtitle search and local speech transcription.",
   "exports": {
     ".": "./video_observer_offline060/index.js",
+    "./ic01": "./video_observer_offline060/ic01_plugin.js",
     "./locale/*.json": "./video_observer_offline060/locale/*.json",
     "./icon": "./video_observer_offline060/icon.svg",
     "./package.json": "./package.json"
   },
   "files": [
     "video_observer_offline060/index.js",
+    "video_observer_offline060/download.js",
+    "video_observer_offline060/demand.js",
+    "video_observer_offline060/ic01_plugin.js",
+    "video_observer_offline060/ic01_tools.js",
+    "video_observer_offline060/amr_journal.js",
+    "video_observer_offline060/amr_runtime.js",
     "video_observer_offline060/integration.js",
     "video_observer_offline060/journal.js",
     "video_observer_offline060/proof.js",
@@ -19,6 +25,8 @@
     "video_observer_offline060/observation_tools.js",
     "video_observer_offline060/navigation_links.js",
     "video_observer_offline060/guide.js",
+    "video_observer_offline060/capability_catalog.js",
+    "video_observer_offline060/capability_catalog.json",
     "video_observer_offline060/live_plugin.js",
     "video_observer_offline060/viewer.js",
     "video_observer_offline060/mcp_stdio.js",
@@ -39,6 +47,12 @@
       "patch": "./video_observer_offline060/cordis.patch.yml"
     }
   },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AporiFell/VisuReach.git"
+  },
   "icon": "./video_observer_offline060/icon.svg",
-  "main": "./video_observer_offline060/index.js"
+  "main": "./video_observer_offline060/index.js",
+  "private": true
 }

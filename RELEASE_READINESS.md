@@ -1,10 +1,14 @@
-# Integrated release readiness
+# VisuReach release readiness
 
-**Public stable:** [v0.6.0](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.6.0). **Benchmarked integrated candidate:** CP04, VisuReach 0.7.0-rc.3. This document is not a release or a claim that newer engineering branches are stable.
+See [0.7.0-rc.6](docs/releases/0.7.0-rc.6.md) for the current candidate, installation checks and limitations.
+
+## Historical CP04 checklist
+
+**Public stable:** [v0.6.0](https://github.com/AporiFell/VisuReach/releases/tag/v0.6.0). **Benchmarked integrated candidate:** CP04, VisuReach 0.7.0-rc.3. This document is not a release or a claim that newer engineering branches are stable.
 
 | Component | Version | Frozen source | Acceptance package |
 | --- | --- | --- | --- |
-| VisuReach | 0.7.0-rc.3 | [6466eebe](https://github.com/AporiFell/dsh-visureach/tree/6466eebe6b618598b6e1a8c33a34f2d33ed62dbe) | Withheld; historical absolute paths |
+| VisuReach | 0.7.0-rc.3 | [6466eebe](https://github.com/AporiFell/VisuReach/tree/6466eebe6b618598b6e1a8c33a34f2d33ed62dbe) | Withheld; historical absolute paths |
 | EvidenWeft | 0.7.0rc3 | [323df669](https://github.com/AporiFell/EvidenWeft/tree/323df669bb806984e18c25b3a75756504d646491) | Withheld; historical absolute paths |
 | PrediLoom | 0.4.0rc1 | [9e212088](https://github.com/AporiFell/PrediLoom/tree/9e212088c930bce2e02d24ef74dbc337ab0a0726) | Passed public checks per archive |
 

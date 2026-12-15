@@ -3,8 +3,21 @@
       name: dsh-visureach
       config:
         pythonPath: ""
+        allowDownloads: true
+        ytDlpPath: ""
+        cookiesFile: ""
+        downloadDir: ""
+        subtitleLanguages: ""
+        whisperModel: ""
+        whisperLanguage: "auto"
         cacheDir: ""
         ffmpegPath: ""
+        evidenweftPath: ""
+        prediloomPath: ""
+        ic01: true
+        fullSourceIndex: true
+        disclosureMode: "dynamic"
+        fallbackToStatic: true
         sampleFps: 5
         frameLimit: 0
         purposeGate: true

@@ -5,7 +5,7 @@ from p1.io import dump
 from if07_research.run import sources,sha
 ROOT=Path(__file__).resolve().parents[1]
 HERE=Path(__file__).resolve().parent
-MEDIA=Path('C:/Users/Administrator/Desktop/视觉插件/素材')
+MEDIA=Path('./素材')
 CARD=MEDIA.parent/'video-keyframes-lightweight-checkpoint-IF09-next-IF10.md'
 
 

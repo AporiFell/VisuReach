@@ -14,7 +14,7 @@ PROTO = read(HERE / "protocol.json")
 LEGACY = ROOT / "v08_first_run_20261117"
 SOURCES = {
     "overhead": {"file": "traffic.mp4", "acquisition_group": "Supervisely sample project", "ref": "https://github.com/supervisely-ecosystem/oriented-bbox-video-sample-annotated", "use": "only original video member, no annotation accessed"},
-    "turn": {"file": "单场景-摄像机旋转360°.mp4", "directory": "C:/Users/Administrator/Desktop/视觉插件/素材", "acquisition_group": "user's local originals"},
+    "turn": {"file": "单场景-摄像机旋转360°.mp4", "directory": "./素材", "acquisition_group": "user's local originals"},
     "edited": {"file": "controlled-cut-and-hold.mp4", "acquisition_group": "controlled derivative, not independent footage", "use": "8s original overhead plus 8s user turn, followed by 6s held last image; 480x270 20fps; editorial timeline is evaluator/fixture metadata only"},
 }
 GOALS = (

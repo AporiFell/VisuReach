@@ -6,7 +6,7 @@
 
 [Token usage](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/TOKEN_USAGE.md) · [Reproducibility](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/REPRODUCIBILITY.md) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft) · [PrediLoom](https://github.com/AporiFell/PrediLoom) · [EvidenWeft-Archive](https://github.com/AporiFell/EvidenWeft-Archive) · [Archive index](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/INDEX.md)
 
-[Issues](https://github.com/AporiFell/dsh-visureach/issues) · [VisuReach](https://github.com/AporiFell/dsh-visureach)
+[Issues](https://github.com/AporiFell/VisuReach/issues) · [VisuReach](https://github.com/AporiFell/VisuReach)
 
 These measurements apply to the CP04 research build under the reported test conditions.
 
@@ -63,7 +63,7 @@ The CP04 research system integrates the three software repositories at pinned ve
 
 ## Project status and development
 
-- Stable installable source: [video_observer_offline060/](../video_observer_offline060/).
+- Release candidate source: [video_observer_offline060/](../video_observer_offline060/).
 - Integrated research: refer to the version locks in the BM02 report; research snapshots are not release endorsements.
 - Current priorities: engineering reliability, efficient evidence acquisition and clear, reproducible cross-model evaluation.
 - Historical experiments and failures: Archive index.

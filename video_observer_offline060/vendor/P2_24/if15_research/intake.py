@@ -11,7 +11,7 @@ from v05.engine import load_source
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
-MEDIA=Path("C:/Users/Administrator/Desktop/视觉插件/素材")
+MEDIA=Path("./素材")
 RULES=read(HERE/"protocol.json")
 PRIOR=ROOT/"if14_research_20261120"
 

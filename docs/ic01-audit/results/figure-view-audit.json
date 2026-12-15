@@ -1,0 +1,24 @@
+{
+  "cr05_all_exact": {
+    "time": 117,
+    "dimension": 117,
+    "temporal_ranges": 117,
+    "spatial": 112,
+    "common_root": 109,
+    "endpoints": 113,
+    "combined": 117
+  },
+  "cr05_default_kept_chronological": true,
+  "pts_1000": {
+    "I": 2,
+    "scoped_observations": 16,
+    "f2_pairs": 0,
+    "f2_scoped": 210
+  },
+  "pts_3800": {
+    "I": 1,
+    "scoped_observations": 6,
+    "f2_pairs": 1,
+    "f2_scoped": 15
+  }
+}

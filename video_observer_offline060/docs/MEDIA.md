@@ -4,7 +4,7 @@
 
 ## Video downloads
 
-Starting with 0.7.0-rc.4, `video_open` accepts a single HTTP or HTTPS video URL. The local yt-dlp installation downloads the file before analysis. Versions 0.6.x and 0.7.0-rc.3 accept local paths only.
+Starting with 0.7.0-rc.4, `video_open` accepts a single HTTP or HTTPS video URL. The local yt-dlp installation downloads the file before analysis. Versions 0.6.0 and 0.7.0-rc.3 accept local paths only.
 
 Install yt-dlp in the environment selected by `pythonPath` or point `ytDlpPath` to a standalone executable. Files stay in the cache’s `downloads` directory unless `downloadDir` overrides it. Reopening the returned `downloaded_path` reuses the local file.
 
@@ -24,7 +24,7 @@ Sites may restrict regions, resolution, subtitles and downloads. For HTTP 567, c
 | `subtitle` | Read decodable text from the first subtitle track |
 | `asr` | Transcribe the first audio track directly when captions are incomplete |
 
-Versions 0.6.x and rc.3 require an explicit choice between speech and subtitles. Automatic mode does not fill individual gaps in partial captions. Set `subtitleLanguages` to request selected site subtitles during download. Burned-in captions require visual inspection or OCR.
+Versions 0.6.0 and rc.3 require an explicit choice between speech and subtitles. Automatic mode does not fill individual gaps in partial captions. Set `subtitleLanguages` to request selected site subtitles during download. Burned-in captions require visual inspection or OCR.
 
 ## Local speech recognition
 
