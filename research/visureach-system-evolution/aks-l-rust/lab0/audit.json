@@ -1,0 +1,63 @@
+{
+  "balanced_reuses": 96,
+  "balanced_sha256": "455da42229b7f5a426a06b335063469123b12c94f221789a2b46d16cc2f2d68f",
+  "balanced_visible_diagnostics": 288,
+  "baseline": "442c487c8178a5205f34b6ff37f4bb95171828e0",
+  "boundary_inputs": 112,
+  "cross_source_rejections": 224,
+  "distinct_compressed_lengths": 102,
+  "distinct_query_hashes": 16,
+  "exact_recodings": 112,
+  "families": 16,
+  "fractional_boundary_pts": 5376,
+  "frozen_invalid_clock_and_extra_field_admitted": 112,
+  "frozen_invalid_coverage_admitted": 112,
+  "gate": "PASS: synthetic fixed-query localization only",
+  "independent_blind_claim": "BLOCKED",
+  "invalid_record_rejections": 7616,
+  "latent_worlds": 144,
+  "mirror_index_sha256": "5609e20f599195ebe341c1719ca50506a4279eacbe4e1e0335a2e8f05a5ef064",
+  "mirrored_inputs": 112,
+  "no_locator_executed": true,
+  "original_fractional_ms_pts": 0,
+  "original_timebase_drift_counts": {
+    "(1000, 1)": 4,
+    "(1000, 3)": 4,
+    "(90000, 2)": 4,
+    "(90000, 4)": 4
+  },
+  "pair_index_sha256": "26aaf7a508f909e8a347c8000834a3ab8133c6230d364f22f3a0cb88661f02fd",
+  "pins": {
+    "bench.py": "f4aa775fee5c3b8107c29cd8273fa2aefbb8ea694e8c9fa7e8f277efd385adda",
+    "contract.py": "596f89a5eee3b51aa6833652c1fbd62baf7bed318714acde6a189500e7a602cd",
+    "manifest.json": "802ff73a2a2b09c5c9fec508ab85bf3bd3be9a9f8c006f5125276e7d2e88dbba"
+  },
+  "primary_inputs": 112,
+  "scan_limit": 4730880,
+  "scan_limit_rejections": 5,
+  "score_rival_subset_checks": 3136,
+  "score_subset_checks": 14336,
+  "splits": {
+    "dev/ambiguous": 8,
+    "dev/answerable": 48,
+    "reserve/ambiguous": 8,
+    "reserve/answerable": 48
+  },
+  "target_size_strata": {
+    "dev/target0/size10": 1,
+    "dev/target0/size14": 2,
+    "dev/target0/size6": 2,
+    "dev/target1/size10": 1,
+    "dev/target1/size14": 1,
+    "dev/target1/size6": 1,
+    "reserve/target0/size10": 3,
+    "reserve/target0/size14": 3,
+    "reserve/target0/size6": 2
+  },
+  "visible_route_counts_and_ambiguity": {
+    "external": 16,
+    "port_0": 48,
+    "port_0,port_1,external": 16,
+    "port_1": 32
+  }
+}
