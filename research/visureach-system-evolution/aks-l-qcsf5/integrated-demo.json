@@ -1,0 +1,246 @@
+{
+  "adapters": {
+    "aks_calls": 1,
+    "amr_calls": 1,
+    "clock_frames": 12,
+    "clock_hits": 5,
+    "decode_ns": 76317843,
+    "decoded_frames": 8,
+    "decoder_starts": 1,
+    "delta_calls": 1,
+    "diagnostic_bytes": 6557,
+    "events_calls": 1,
+    "ew_calls": 1,
+    "feature_bytes": 16384,
+    "feature_hits": 16,
+    "feature_misses": 8,
+    "field_pairs": 48,
+    "frames_walked": 12,
+    "hash_checks": 14,
+    "hash_ns": 2930916,
+    "image_batches": 1,
+    "image_encodings": 8,
+    "locator_calls": 7,
+    "model_loads": 1,
+    "model_ns": 5916222726,
+    "pair_calls": 7,
+    "prediloom_calls": 1,
+    "preprocess_ns": 15922935,
+    "probe_ns": 66201985,
+    "probes": 1,
+    "qcsf_calls": 1,
+    "read_bytes": 296737,
+    "rgb_bytes": 294912,
+    "rgb_hits": 16,
+    "rgb_misses": 8,
+    "selector_input_bytes": 358,
+    "selector_ns": 89758570,
+    "selector_starts": 1,
+    "text_bytes": 4096,
+    "text_encodings": 2,
+    "text_hits": 4,
+    "text_misses": 2,
+    "text_ns": 21121288,
+    "vision_ns": 531560069,
+    "wire_bytes": 23744
+  },
+  "address_count": 10,
+  "budgets": {
+    "context": {
+      "bytes": 28986,
+      "images": 1,
+      "views": 11
+    },
+    "discovery": {
+      "calls": 8,
+      "candidates": 32,
+      "features": 48,
+      "samples": 52
+    },
+    "limits": {
+      "calls": 16,
+      "candidates": 128,
+      "context_bytes": 1048576,
+      "context_images": 2,
+      "features": 256,
+      "observations": 4,
+      "parallel": 2,
+      "samples": 256
+    },
+    "observation": {
+      "attempts": 1
+    }
+  },
+  "calls": [
+    {
+      "algorithm": "overview",
+      "nominations": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          800
+        ],
+        [
+          7,
+          1400
+        ],
+        [
+          11,
+          2200
+        ]
+      ],
+      "plan": null,
+      "status": "OBSERVED"
+    },
+    {
+      "algorithm": "prediloom",
+      "nominations": [],
+      "plan": [
+        "ew",
+        "amr"
+      ],
+      "status": "UNKNOWN"
+    },
+    {
+      "algorithm": "aks",
+      "nominations": [
+        [
+          5,
+          1000
+        ],
+        [
+          6,
+          1200
+        ]
+      ],
+      "plan": null,
+      "status": "UNKNOWN"
+    },
+    {
+      "algorithm": "amr",
+      "nominations": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          600
+        ],
+        [
+          6,
+          1200
+        ],
+        [
+          9,
+          1800
+        ]
+      ],
+      "plan": null,
+      "status": "UNKNOWN"
+    },
+    {
+      "algorithm": "delta",
+      "nominations": [
+        [
+          8,
+          1600
+        ],
+        [
+          11,
+          2200
+        ],
+        [
+          5,
+          1000
+        ],
+        [
+          2,
+          400
+        ]
+      ],
+      "plan": null,
+      "status": "UNKNOWN"
+    },
+    {
+      "algorithm": "events",
+      "nominations": [
+        [
+          6,
+          1200
+        ],
+        [
+          11,
+          2200
+        ],
+        [
+          9,
+          1800
+        ],
+        [
+          3,
+          600
+        ]
+      ],
+      "plan": null,
+      "status": "UNKNOWN"
+    },
+    {
+      "algorithm": "ew",
+      "nominations": [
+        [
+          5,
+          1000
+        ],
+        [
+          8,
+          1600
+        ],
+        [
+          2,
+          400
+        ],
+        [
+          11,
+          2200
+        ]
+      ],
+      "plan": null,
+      "status": "UNKNOWN"
+    },
+    {
+      "algorithm": "qcsf",
+      "nominations": [
+        [
+          6,
+          1200
+        ],
+        [
+          5,
+          1000
+        ]
+      ],
+      "plan": null,
+      "status": "UNKNOWN"
+    }
+  ],
+  "host_ns": 8931355301,
+  "live": {
+    "calls": 5,
+    "image_bytes": 8472,
+    "opens": 1,
+    "originals": 1,
+    "request_bytes": 936,
+    "response_bytes": 14836,
+    "source_checks": 6
+  },
+  "mode": "prescribed_smoke",
+  "observed_rgb": [
+    "c418332f67093d0c038c9c8fb72144ab6022ac5eeed32d19085ae73fc3341976"
+  ],
+  "source": "817ea69ca83a1c29fb3a069f987f8d250cec048d432020da44b927e389ea9ce7",
+  "status": "UNKNOWN"
+}

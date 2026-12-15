@@ -1,17 +1,23 @@
 {
   "name": "dsh-visureach",
-  "version": "0.6.1",
-  "private": true,
+  "version": "0.7.0-rc.6",
   "type": "module",
-  "description": "Video observation tools: keyframe catalogue, change hints, native-resolution frame delivery and source-video resampling for an image-capable Agent.",
+  "description": "Video analysis for DeepSeek Harness and MCP with timestamped original frames, URL downloads, subtitle search and local speech transcription.",
   "exports": {
     ".": "./index.js",
+    "./ic01": "./ic01_plugin.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg",
     "./package.json": "./package.json"
   },
   "files": [
     "index.js",
+    "download.js",
+    "demand.js",
+    "ic01_plugin.js",
+    "ic01_tools.js",
+    "amr_journal.js",
+    "amr_runtime.js",
     "integration.js",
     "journal.js",
     "proof.js",
@@ -19,6 +25,8 @@
     "observation_tools.js",
     "navigation_links.js",
     "guide.js",
+    "capability_catalog.js",
+    "capability_catalog.json",
     "live_plugin.js",
     "viewer.js",
     "mcp_stdio.js",
@@ -35,6 +43,12 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AporiFell/VisuReach.git",
+    "directory": "video_observer_offline060"
   },
   "icon": "./icon.svg",
   "main": "./index.js"

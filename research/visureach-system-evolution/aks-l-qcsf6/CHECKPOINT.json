@@ -1,0 +1,61 @@
+{
+  "baseline": "6418af99c405e810a7e84f4d4a66b6938c93892f",
+  "blocking_gaps": [
+    "native_semantic_search_dependency_missing_ONNX_assets",
+    "native_time_demand_api_mismatch_with_stock_0_6_nominator"
+  ],
+  "entry": {
+    "normal": "checkpoint.py:Checkpoint.run",
+    "optional_kernel": "checkpoint.py:kernel",
+    "trusted_original_tools": "checkpoint.py:Checkpoint.native",
+    "trusted_rc5": "checkpoint.py:Checkpoint.batch"
+  },
+  "files_sha256": {
+    "CAPABILITIES.md": "630cad35b50b7698e0ec1d64d909a33149f32a17cc0b7a499fd05acd37e58efd",
+    "DEPENDENCIES.md": "4a53683f4dff20375b3114485dc3200301693bd2ca31f5863701d150909489f2",
+    "INTERFACE.md": "a83aca144031f1d690bdd8bc5bf531d420588749d950b5d3da8f7adea6350e21",
+    "PERFORMANCE.md": "c91641159e42c889c0cb3a608272f736c28827b8a83066be66cceb4c9913112e",
+    "README.md": "1c0684f600459cd239bc6b067e653a8e5037e38b61d524c7343f87b2c5dfa23a",
+    "REGRESSION.md": "65b14cb00ccdfe6c0dd115c917419023cabf56136a275febbea841d9e1baf1b8",
+    "URO.md": "007a4022525c42d896626d4f5773f85345f5c34835e020b6768df9ce687f42f9",
+    "bench/baseline.json": "c6e169ada89dfef8b1a36be00561b678ebe195d29c73d22ae28d65a1a9cfc291",
+    "bench/batch_profile.py": "d61157fbb7a31c1f670cb0d805e7f9c6e17804f60772fae2c6246d68c19e1e93",
+    "bench/cases.py": "29383d0e1c97ac53ffc4e1534fa64de3ce633e52c609eb734c8e90d037cb7052",
+    "bench/rc5-batch.json": "c0a87f3f8131c49d78b32fd6e72fe656f456443a17f78d5ee0d7e0a0ea40a822",
+    "bench/recount.py": "67754a4cadcea90e299c006b5ff20d9dd02ed0ceac5c1f9ff42fa38fe5504e76",
+    "bench/run_profile.py": "cf5ff458e77bfc5999e71b03782376bea9f786cf0809bd75daf323d67362ab47",
+    "bench/summary.json": "6e96ffa25baaab8aba283e941e3d1189579ff369a38b68031508c54daa3ac7ab",
+    "bench/worker.py": "56ed14b2d3bafef0205afba0585e3bfa9055206d5f171183f666d4a58c973d29",
+    "checkpoint.py": "28837c6b94830769b3a1039c1094d6a8d756938cadbd63c70bb5c3c8147ffab4",
+    "environment.lock.json": "7ddb103b7eff1fc94d26d31b929896978f5333a4faafc632cfa8101a91dde1d9",
+    "environment.py": "4d4a4c92a86b0e8867cb937112f4c49d4393b55b6275961f52075741db31d4a3",
+    "measurements.py": "3ed215746d6bae75f0723348f1fca9cffaa7ff81d88e62a8525beea04984c430",
+    "native_batch.py": "63099f4a4a7fe5005abb5edc4b73f8d1200fd13b5d85a929fdac5aa4135f08a6",
+    "native_tools.py": "e78a90373e31d37d7b1876219fd5a68eb359fd8bdcadf7a4a8f20cdc9b8667b3",
+    "rust-extension.json": "f4c09efe6b6937bc358c7618ca2969dca665b0bdd24b7a0993928081c63b4cda",
+    "rust_extension_control.py": "23fd7f96bf19caa16e7b3d93a3827c0f54233a518e3f5cc891290d3a8a0cb1f2",
+    "test_checkpoint.py": "12f40c89035942c48063130c32ee9354a43de682189a0878b1e17944b3e3c1e7",
+    "verify_checkpoint.py": "c82490d53ba5752a37078bcccb52eebb7860e47ffdab5fd82ec29af86c2002f8"
+  },
+  "formal_tag": {
+    "create": false,
+    "name": "research/qcsf-6-checkpoint",
+    "reason": "completeness gate failed"
+  },
+  "format": "qcsf6-checkpoint-v1",
+  "lock": "environment.lock.json",
+  "research_branch": "research/visureach-aks-l-qcsf6",
+  "retain_as_research_baseline": true,
+  "runtime_abi": "qcsf-6/1",
+  "runtime_receipts": {
+    "functional_tests_passed": 14,
+    "independent_batch_originals": 4,
+    "prior_tests_passed": 68,
+    "profile_cells": 7,
+    "profile_requests": 14,
+    "rust_invalid_rejected": 19,
+    "rust_valid": 32
+  },
+  "scope": "No main/products/release, paid service, downloads of videos, ASR, BM02/BM03, natural-hour validation, or Agent cognition claims.",
+  "status": "PARTIAL"
+}

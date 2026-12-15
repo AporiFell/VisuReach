@@ -1,0 +1,732 @@
+{
+  "engines": [
+    "323df669bb806984e18c25b3a75756504d646491",
+    "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+  ],
+  "fields": [
+    "round",
+    "mode",
+    "arm",
+    "cache",
+    "delivery_ms",
+    "verified_ms",
+    "total_ms",
+    "cpu_ms",
+    "maxrss_kib",
+    "launches",
+    "index_bytes",
+    "cache_bytes",
+    "video_open_ms",
+    "video_text_search_ms",
+    "catalog_search_ms",
+    "d2_1_ms",
+    "d2_2_ms",
+    "d2_3_ms",
+    "frame_ocr_ms",
+    "evidence_crop_ms"
+  ],
+  "packages": {
+    "audit": {
+      "commit": "88d7bfed8f00f789d9249eb2f57b89075ee62c41",
+      "filename": "local-dsh-video-observer-0.6.0.tgz",
+      "installed_files": 212,
+      "installed_sha256": {
+        "index.js": "df22917091bbe9deed0aec08ca09e6b4a2cd87047f157d23f9a53f0c915ee65b",
+        "mcp_stdio.js": "7032856bb4d5d29dda13db89241d5a5c9b88b9d3d9664aa6651f73fd5e402673",
+        "python/evidence.py": "59b679838995da4b2e06ab2c10adef16bc58f64610eae257bc56076aaea77416"
+      },
+      "manifest_sha256": "b3874588a44e924cecfd3c0650245c464b55e4b64067e4cd92d2b26e23665678",
+      "name": "@local/dsh-video-observer",
+      "tgz_bytes": 424382,
+      "tgz_sha256": "79304613ab6b1dd1c7c0065fd49dcb7e34fc5d1da35e9e9e7ef7d207cdf7b85f",
+      "tree": "e96d93da65894ae874970df38c42c74f0abcd8a1",
+      "version": "0.6.0"
+    },
+    "candidate": {
+      "commit": "459ac68276af6b6b4d2435c730c163340dcd6bb9",
+      "filename": "local-dsh-video-observer-0.6.0.tgz",
+      "installed_files": 212,
+      "installed_sha256": {
+        "index.js": "df22917091bbe9deed0aec08ca09e6b4a2cd87047f157d23f9a53f0c915ee65b",
+        "mcp_stdio.js": "7032856bb4d5d29dda13db89241d5a5c9b88b9d3d9664aa6651f73fd5e402673",
+        "python/evidence.py": "8967365d5e8f2bac789a2f5aafe21628bbad78e4408f301c88f5765ec239b326"
+      },
+      "manifest_sha256": "40650e2b8f9f2f515bc5498fe870a3af61844903082dec236c51bf720ec45a60",
+      "name": "@local/dsh-video-observer",
+      "tgz_bytes": 424441,
+      "tgz_sha256": "30a5f45aa456215ae6fcab6b396b39b1a29d9c8449dc49f21556e15df411fbed",
+      "tree": "3ab0ddd45badd4cc913182ca11a0706f5ea39953",
+      "version": "0.6.0"
+    }
+  },
+  "processes": {
+    "direct/audit/empty": {
+      "ffmpeg": 3,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 1
+    },
+    "direct/audit/restart": {
+      "ffmpeg": 1,
+      "ffprobe": 1,
+      "node": 1
+    },
+    "direct/candidate/empty": {
+      "ffmpeg": 3,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 1
+    },
+    "direct/candidate/restart": {
+      "ffmpeg": 1,
+      "ffprobe": 1,
+      "node": 1
+    },
+    "full/audit/empty": {
+      "ffmpeg": 18,
+      "ffprobe": 4,
+      "node": 1,
+      "python": 4,
+      "tesseract": 1
+    },
+    "full/audit/restart": {
+      "ffmpeg": 9,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 3,
+      "tesseract": 1
+    },
+    "full/candidate/empty": {
+      "ffmpeg": 18,
+      "ffprobe": 4,
+      "node": 1,
+      "python": 4,
+      "tesseract": 1
+    },
+    "full/candidate/restart": {
+      "ffmpeg": 9,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 3,
+      "tesseract": 1
+    },
+    "full/capability/empty": {
+      "ffmpeg": 19,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 6,
+      "tesseract": 1
+    },
+    "full/capability/restart": {
+      "ffmpeg": 10,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 4,
+      "tesseract": 1
+    },
+    "full/domain/empty": {
+      "ffmpeg": 19,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 7,
+      "tesseract": 1
+    },
+    "full/domain/restart": {
+      "ffmpeg": 10,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 4,
+      "tesseract": 1
+    },
+    "full/eager/empty": {
+      "ffmpeg": 20,
+      "ffprobe": 7,
+      "node": 1,
+      "python": 5,
+      "tesseract": 1
+    },
+    "full/eager/restart": {
+      "ffmpeg": 10,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 4,
+      "tesseract": 1
+    },
+    "stop/audit/empty": {
+      "ffmpeg": 4,
+      "ffprobe": 4,
+      "node": 1,
+      "python": 2
+    },
+    "stop/audit/restart": {
+      "ffmpeg": 2,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 1
+    },
+    "stop/candidate/empty": {
+      "ffmpeg": 4,
+      "ffprobe": 4,
+      "node": 1,
+      "python": 2
+    },
+    "stop/candidate/restart": {
+      "ffmpeg": 2,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 1
+    },
+    "stop/capability/empty": {
+      "ffmpeg": 4,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 3
+    },
+    "stop/capability/restart": {
+      "ffmpeg": 3,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 2
+    },
+    "stop/domain/empty": {
+      "ffmpeg": 4,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 3
+    },
+    "stop/domain/restart": {
+      "ffmpeg": 3,
+      "ffprobe": 2,
+      "node": 1,
+      "python": 2
+    },
+    "stop/eager/empty": {
+      "ffmpeg": 6,
+      "ffprobe": 7,
+      "node": 1,
+      "python": 3
+    },
+    "stop/eager/restart": {
+      "ffmpeg": 3,
+      "ffprobe": 3,
+      "node": 1,
+      "python": 2
+    }
+  },
+  "rc5": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+  "registry": {
+    "classic": [
+      "0.6.0",
+      32,
+      "580fd5d45ee316ad6386727928e33b7d3cfc270cd490188335b259eb0ddd8fc0"
+    ],
+    "rc5": [
+      "0.7.0-rc.5",
+      42,
+      "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792"
+    ]
+  },
+  "requests": {
+    "direct": [
+      [
+        "video_open",
+        {
+          "path": "fixture"
+        }
+      ],
+      [
+        "observation_goal",
+        {
+          "goal": "Check green marker presence and distinguish earliest visible time"
+        }
+      ],
+      [
+        "delivery_request",
+        {
+          "pts": [
+            5750
+          ],
+          "reason": "Inspect the top left status marker"
+        }
+      ],
+      [
+        "claim_verify",
+        {
+          "evidence_ids": 1
+        }
+      ]
+    ],
+    "full": [
+      [
+        "video_open",
+        {
+          "path": "fixture"
+        }
+      ],
+      [
+        "observation_goal",
+        {
+          "goal": "Check green marker presence and distinguish earliest visible time"
+        }
+      ],
+      [
+        "video_text_search",
+        {
+          "channel": "subtitle",
+          "end": 6.75,
+          "query": "saved",
+          "start": 5
+        }
+      ],
+      [
+        "delivery_request",
+        {
+          "pts": [
+            5750
+          ],
+          "reason": "Inspect the top left status marker"
+        }
+      ],
+      [
+        "claim_verify",
+        {
+          "evidence_ids": 1
+        }
+      ],
+      [
+        "catalog_search",
+        {
+          "dimension": "D2",
+          "end": 5.75,
+          "mode": "earliest",
+          "page_size": 30,
+          "start": 5
+        }
+      ],
+      [
+        "catalog_search",
+        {
+          "dimension": "D2",
+          "end": 5.75,
+          "mode": "earliest",
+          "page_size": 30,
+          "start": 5
+        }
+      ],
+      [
+        "catalog_search",
+        {
+          "dimension": "D2",
+          "end": 6.75,
+          "mode": "earliest",
+          "page_size": 30,
+          "start": 5
+        }
+      ],
+      [
+        "frame_ocr",
+        {
+          "language": "eng",
+          "pts": 5750
+        }
+      ],
+      [
+        "evidence_crop",
+        {
+          "evidence_id": "parent",
+          "native_xywh": [
+            16,
+            16,
+            48,
+            48
+          ],
+          "reason": "Check the same green marker at native resolution",
+          "scale": 1
+        }
+      ],
+      [
+        "evidence_reference",
+        {
+          "ids": 3
+        }
+      ],
+      [
+        "delivery_request",
+        {
+          "pts": [
+            5000,
+            5250,
+            5500,
+            6000,
+            6250,
+            6500,
+            6750
+          ],
+          "reason": "Inspect the top left status marker"
+        }
+      ],
+      [
+        "claim_verify",
+        {
+          "evidence_ids": 7
+        }
+      ]
+    ],
+    "stop": [
+      [
+        "video_open",
+        {
+          "path": "fixture"
+        }
+      ],
+      [
+        "observation_goal",
+        {
+          "goal": "Check green marker presence and distinguish earliest visible time"
+        }
+      ],
+      [
+        "video_text_search",
+        {
+          "channel": "subtitle",
+          "end": 6.75,
+          "query": "saved",
+          "start": 5
+        }
+      ],
+      [
+        "delivery_request",
+        {
+          "pts": [
+            5750
+          ],
+          "reason": "Inspect the top left status marker"
+        }
+      ],
+      [
+        "claim_verify",
+        {
+          "evidence_ids": 1
+        }
+      ]
+    ]
+  },
+  "source_sha256": "51cbfc679fef0e6257b65f92f3a118d5fc2864d1964f41d272a67fd497f7e4c2",
+  "state": {
+    "direct": {
+      "initial": {
+        "earliest_seen": 5750,
+        "exists": "present",
+        "first": "unknown",
+        "gaps": [
+          [
+            5000,
+            5500
+          ],
+          [
+            6000,
+            6750
+          ]
+        ],
+        "persistence": "unknown",
+        "unreadable": []
+      },
+      "pixels": {
+        "5750": {
+          "attachment": "e7b7cd592be1e62c5cd14ceec7b58e1e6ae7c7afffb7cacf0a8db8d67c3aa122",
+          "marker": "stored",
+          "native": "4703a0ce430870f92d4c06246b71af69dd328d497480c989964f1637e4a51318",
+          "rgb": "f5310e0737c0b50581b8b188ee832d7e883340caa0daebc1b606dd96ab60ee17"
+        }
+      }
+    },
+    "full": {
+      "D2": [
+        [],
+        [
+          6000,
+          6250,
+          6500,
+          6750
+        ]
+      ],
+      "after": {
+        "earliest_seen": 5250,
+        "exists": "present",
+        "first": "first",
+        "gaps": [],
+        "persistence": "unknown",
+        "unreadable": []
+      },
+      "caption": [
+        {
+          "end_seconds": 6,
+          "start_seconds": 5.5,
+          "text": "I saved the document"
+        }
+      ],
+      "derived": {
+        "crop": "87849eb1a521ff1f95adea574e6c8274a9e960ef9e069e0ed7e0e593013ec2d3",
+        "ocr": [
+          {
+            "engine_confidence": 96.255333,
+            "native_xywh": [
+              140,
+              128,
+              362,
+              62
+            ],
+            "text": "STORED"
+          }
+        ]
+      },
+      "initial": {
+        "earliest_seen": 5750,
+        "exists": "present",
+        "first": "unknown",
+        "gaps": [
+          [
+            5000,
+            5500
+          ],
+          [
+            6000,
+            6750
+          ]
+        ],
+        "persistence": "unknown",
+        "unreadable": []
+      },
+      "pixels": {
+        "5000": {
+          "attachment": "bb2601fc7b8f8d243fa2373a127c4be9ca3917a24cff170dab9162617f54abb5",
+          "marker": "draft",
+          "native": "e8c50afd3ff72c1bd670e8a2fb2127f5de8baaa49f5e4ed510b58a8c43a76dc7",
+          "rgb": "33ff71f291c7b2342059c9a805fa1ed538b8f26a741400e0f0bd8a8d5ab359d9"
+        },
+        "5250": {
+          "attachment": "bc06ebd581072678af1b28de9969499d48cfdb2555ae12147492e0dddbb61882",
+          "marker": "stored",
+          "native": "eb276d9787463127c4ac5fc66f4c00ecc43ffc280e350cc3d72a9167f15c258d",
+          "rgb": "bc024f8e51f2e3580cb5622264ce0746f228ab925ed3a3c776bb1fb4e6af6414"
+        },
+        "5500": {
+          "attachment": "92bb0ef6e230edae3c01f28b206db50ba9fd2f3d421fc104ec3d6c77429edfa1",
+          "marker": "draft",
+          "native": "4dde171ecbdf28ed1deab1859d943ac35ce19b80da5a78b97363dff91953d434",
+          "rgb": "f7741f9cabd94b9a98408a31d43c4adecd851bc4f2482d724f65e2a08159cc35"
+        },
+        "5750": {
+          "attachment": "e7b7cd592be1e62c5cd14ceec7b58e1e6ae7c7afffb7cacf0a8db8d67c3aa122",
+          "marker": "stored",
+          "native": "4703a0ce430870f92d4c06246b71af69dd328d497480c989964f1637e4a51318",
+          "rgb": "f5310e0737c0b50581b8b188ee832d7e883340caa0daebc1b606dd96ab60ee17"
+        },
+        "6000": {
+          "attachment": "5f94cd5487c18c814056ffac3a9854b855f05876d2649d5de7a75d75c899ab31",
+          "marker": "draft",
+          "native": "9d1b9e8d9f63fb7c6846d44f0d80b457109bb79aa1d78e081c845323275b5590",
+          "rgb": "0b2546bd461f5b32881e4b6a76dc871abcc9c2c0f7ced90140f0ab70350857a0"
+        },
+        "6250": {
+          "attachment": "cf4f6f45c20a42ac0321f92f79f6280a8dcda38dfcfaba901adfa9f22047bc14",
+          "marker": "draft",
+          "native": "595bdfb8440db4d58b5fd5919854768d24ecff44a705e2582fec4264900bd44b",
+          "rgb": "d9545b4ce9aae325f26e50fc92390015cd67a1bc98605103cf265f92968b1ed6"
+        },
+        "6500": {
+          "attachment": "969c7fc35f50411fd1da7590fca195d479232df4e152abe19a9f5424ac167cdc",
+          "marker": "draft",
+          "native": "0bca7cd5012e07f3df8b09170dcae1fe36df5bf50da76057020249a176adf6f5",
+          "rgb": "e8b91e6f6cfbd7c8f7c6bb58e84d0279fb16cb33aa6c81723209be37611dc6e7"
+        },
+        "6750": {
+          "attachment": "80e83af698a86736854cb6a4b486b9dcf6b27dbb7356a595336f51d9c531b7bd",
+          "marker": "draft",
+          "native": "cce0637504ed5a4008f95b826ded02d65df4dc5d4e651b65a92d2c064dd0839d",
+          "rgb": "3d3ee6628dd325e1738e21f1e75e647f372636483b76df27591702dd7d38dbea"
+        }
+      }
+    },
+    "stop": {
+      "caption": [
+        {
+          "end_seconds": 6,
+          "start_seconds": 5.5,
+          "text": "I saved the document"
+        }
+      ],
+      "initial": {
+        "earliest_seen": 5750,
+        "exists": "present",
+        "first": "unknown",
+        "gaps": [
+          [
+            5000,
+            5500
+          ],
+          [
+            6000,
+            6750
+          ]
+        ],
+        "persistence": "unknown",
+        "unreadable": []
+      },
+      "pixels": {
+        "5750": {
+          "attachment": "e7b7cd592be1e62c5cd14ceec7b58e1e6ae7c7afffb7cacf0a8db8d67c3aa122",
+          "marker": "stored",
+          "native": "4703a0ce430870f92d4c06246b71af69dd328d497480c989964f1637e4a51318",
+          "rgb": "f5310e0737c0b50581b8b188ee832d7e883340caa0daebc1b606dd96ab60ee17"
+        }
+      }
+    }
+  },
+  "samples": [
+    [1, "direct", "audit", "empty", 1371.29, 1568.63, 1568.71, 2333.59, 69172, 8, 167772, 186484, 1020.51, null, null, null, null, null, null, null],
+    [1, "direct", "audit", "restart", 245.0, 371.61, 371.67, 354.33, 44848, 3, 167772, 200351, 56.46, null, null, null, null, null, null, null],
+    [1, "direct", "candidate", "empty", 1388.12, 1517.17, 1517.22, 2428.66, 69188, 8, 167772, 186488, 1083.25, null, null, null, null, null, null, null],
+    [1, "direct", "candidate", "restart", 250.04, 407.8, 407.85, 423.34, 44848, 3, 167772, 200359, 27.74, null, null, null, null, null, null, null],
+    [1, "stop", "audit", "empty", 1879.26, 2001.32, 2001.38, 3543.1, 69080, 11, 167772, 188268, 1013.81, 548.97, null, null, null, null, null, null],
+    [1, "stop", "audit", "restart", 788.38, 927.67, 927.75, 1634.31, 44848, 6, 167772, 204337, 55.91, 527.53, null, null, null, null, null, null],
+    [1, "stop", "candidate", "empty", 1587.44, 1746.77, 1746.83, 2568.71, 69060, 11, 167772, 188272, 1007.35, 261.54, null, null, null, null, null, null],
+    [1, "stop", "candidate", "restart", 517.86, 664.41, 664.47, 656.86, 44848, 6, 167772, 204345, 22.95, 302.2, null, null, null, null, null, null],
+    [1, "stop", "eager", "empty", 4602.55, 4779.63, 4779.69, 7406.68, 75488, 17, 270457, 303097, 3593.89, 606.07, null, null, null, null, null, null],
+    [1, "stop", "eager", "restart", 1344.14, 1469.9, 1469.97, 2911.21, 44848, 9, 270457, 318979, 531.08, 538.2, null, null, null, null, null, null],
+    [1, "stop", "capability", "empty", 1804.05, 1939.79, 1939.86, 4323.75, 45068, 11, 10635, 43309, 1000.45, 564.69, null, null, null, null, null, null],
+    [1, "stop", "capability", "restart", 1124.2, 1328.43, 1328.5, 2830.38, 44848, 8, 10635, 59242, 466.17, 541.27, null, null, null, null, null, null],
+    [1, "stop", "domain", "empty", 2191.96, 2343.86, 2344.09, 4884.93, 45072, 11, 10635, 43309, 1299.74, 661.88, null, null, null, null, null, null],
+    [1, "stop", "domain", "restart", 1402.28, 1616.28, 1616.34, 3095.98, 44848, 8, 10635, 59242, 605.47, 684.1, null, null, null, null, null, null],
+    [1, "full", "audit", "empty", 1953.21, 2264.31, 5700.79, 8571.54, 69128, 28, 204896, 244600, 1075.88, 485.7, 7.19, 3.21, 2.22, 1.76, 668.14, 794.1],
+    [1, "full", "audit", "restart", 1037.36, 1177.66, 3933.33, 6477.26, 44876, 16, 204896, 287901, 85.01, 734.66, 6.51, 4.31, 1.02, 1.18, 530.77, 833.39],
+    [1, "full", "candidate", "empty", 2019.36, 2149.99, 4301.07, 5284.62, 69176, 28, 204896, 244602, 1393.97, 286.06, 10.36, 4.22, 4.48, 1.65, 253.22, 193.13],
+    [1, "full", "candidate", "restart", 533.38, 687.81, 2275.86, 2314.75, 44848, 16, 204896, 287906, 56.74, 257.33, 5.7, 2.93, 1.47, 1.31, 197.82, 203.03],
+    [1, "full", "eager", "empty", 3235.01, 3368.43, 5952.52, 9909.11, 76132, 34, 307581, 359851, 2313.86, 587.79, 5.86, 1.59, 2.17, 2.1, 527.83, 426.6],
+    [1, "full", "eager", "restart", 1559.56, 1684.34, 3541.45, 6510.15, 46488, 19, 307581, 403596, 537.59, 706.48, 5.48, 3.2, 1.04, 1.25, 507.97, 358.1],
+    [1, "full", "capability", "empty", 1998.68, 2147.6, 5545.77, 10535.71, 54060, 30, 1316291, 1369071, 1055.1, 681.23, 754.41, 745.55, 5.42, 3.44, 536.09, 442.35],
+    [1, "full", "capability", "restart", 1174.21, 1307.42, 3039.81, 5979.64, 46748, 18, 1316291, 1413581, 481.58, 591.01, 14.99, 4.36, 2.98, 7.65, 513.94, 402.4],
+    [1, "full", "domain", "empty", 1685.36, 1812.69, 5702.03, 11391.62, 54080, 31, 1320060, 1372840, 937.3, 501.31, 1281.63, 705.86, 9.81, 565.96, 525.36, 404.53],
+    [1, "full", "domain", "restart", 1194.13, 1306.81, 3013.88, 6088.76, 47200, 18, 1320060, 1417350, 502.8, 503.51, 15.23, 4.34, 3.09, 7.79, 493.09, 387.79],
+    [2, "direct", "candidate", "empty", 1351.81, 1479.39, 1479.57, 2291.77, 69180, 8, 167772, 186488, 1023.96, null, null, null, null, null, null, null],
+    [2, "direct", "candidate", "restart", 262.79, 402.01, 402.11, 419.39, 44848, 3, 167772, 200359, 21.54, null, null, null, null, null, null, null],
+    [2, "direct", "audit", "empty", 1406.97, 1531.56, 1531.62, 2454.17, 69252, 8, 167772, 186484, 1075.42, null, null, null, null, null, null, null],
+    [2, "direct", "audit", "restart", 290.81, 474.73, 474.79, 462.99, 44848, 3, 167772, 200351, 77.38, null, null, null, null, null, null, null],
+    [2, "stop", "candidate", "empty", 2534.74, 2829.09, 2829.16, 3635.83, 69052, 11, 167772, 188272, 1222.31, 640.9, null, null, null, null, null, null],
+    [2, "stop", "candidate", "restart", 613.66, 774.79, 774.87, 788.63, 44848, 6, 167772, 204345, 31.35, 343.86, null, null, null, null, null, null],
+    [2, "stop", "audit", "empty", 3432.65, 3617.74, 3617.84, 5347.12, 69044, 11, 167772, 188270, 1733.61, 1105.5, null, null, null, null, null, null],
+    [2, "stop", "audit", "restart", 1088.02, 1260.91, 1260.97, 2219.75, 44848, 6, 167772, 204340, 91.9, 636.04, null, null, null, null, null, null],
+    [2, "stop", "capability", "empty", 1789.21, 1914.6, 1914.67, 4127.95, 45080, 11, 10635, 43309, 1063.96, 500.12, null, null, null, null, null, null],
+    [2, "stop", "capability", "restart", 1242.0, 1377.25, 1377.32, 2883.94, 44848, 8, 10635, 59242, 490.73, 639.54, null, null, null, null, null, null],
+    [2, "stop", "domain", "empty", 1905.81, 2035.06, 2035.15, 4425.5, 45068, 11, 10635, 43309, 1075.18, 550.03, null, null, null, null, null, null],
+    [2, "stop", "domain", "restart", 1262.87, 1397.09, 1397.23, 3012.45, 44848, 8, 10635, 59242, 605.37, 557.28, null, null, null, null, null, null],
+    [2, "stop", "eager", "empty", 3147.38, 3265.78, 3265.87, 5787.66, 75088, 17, 270457, 303097, 2276.62, 555.41, null, null, null, null, null, null],
+    [2, "stop", "eager", "restart", 1179.79, 1322.27, 1322.34, 2728.47, 44848, 9, 270457, 318979, 461.12, 507.06, null, null, null, null, null, null],
+    [2, "full", "candidate", "empty", 1644.21, 1765.53, 3739.53, 4732.75, 69180, 28, 204896, 244602, 1075.55, 266.24, 5.86, 1.35, 1.59, 2.92, 198.81, 168.66],
+    [2, "full", "candidate", "restart", 454.67, 607.76, 1891.79, 1983.95, 44848, 16, 204896, 287902, 21.84, 249.79, 3.9, 1.72, 1.06, 1.12, 207.77, 180.16],
+    [2, "full", "audit", "empty", 1880.62, 2012.77, 4799.52, 8032.84, 68940, 28, 204896, 244598, 1021.79, 537.21, 4.04, 1.35, 1.39, 1.3, 556.23, 442.05],
+    [2, "full", "audit", "restart", 800.43, 944.51, 2724.98, 4898.53, 44876, 16, 204896, 287894, 59.51, 545.07, 8.91, 4.52, 1.34, 3.04, 459.38, 379.58],
+    [2, "full", "capability", "empty", 1862.21, 1995.28, 5195.79, 10079.17, 54032, 30, 1316291, 1369071, 1049.2, 591.67, 658.48, 648.0, 7.91, 2.58, 569.05, 400.72],
+    [2, "full", "capability", "restart", 1211.71, 1355.58, 3412.79, 6302.69, 46808, 18, 1316291, 1413581, 494.68, 609.79, 16.3, 3.9, 6.61, 5.8, 604.7, 402.6],
+    [2, "full", "domain", "empty", 1958.25, 2094.69, 6095.83, 11934.04, 54144, 31, 1320060, 1372840, 1166.9, 558.61, 1266.2, 728.35, 8.02, 529.83, 490.59, 422.1],
+    [2, "full", "domain", "restart", 1371.48, 1496.41, 3306.2, 6275.28, 46928, 18, 1320060, 1417350, 504.03, 700.64, 24.04, 3.53, 9.85, 10.66, 492.57, 399.3],
+    [2, "full", "eager", "empty", 3575.9, 3782.47, 6344.33, 10131.34, 75092, 34, 307581, 359851, 2558.62, 570.35, 10.7, 6.79, 2.25, 1.65, 471.13, 394.07],
+    [2, "full", "eager", "restart", 1203.35, 1322.54, 3026.24, 5938.29, 46468, 19, 307581, 403596, 438.95, 560.86, 6.01, 2.5, 1.37, 2.14, 489.11, 390.92],
+    [3, "direct", "audit", "empty", 1308.57, 1434.94, 1434.99, 2173.91, 69080, 8, 167772, 186484, 1002.66, null, null, null, null, null, null, null],
+    [3, "direct", "audit", "restart", 244.08, 365.5, 365.55, 380.65, 44848, 3, 167772, 200351, 22.25, null, null, null, null, null, null, null],
+    [3, "direct", "candidate", "empty", 1267.08, 1391.1, 1391.15, 2260.41, 69200, 8, 167772, 186488, 970.34, null, null, null, null, null, null, null],
+    [3, "direct", "candidate", "restart", 249.03, 386.1, 386.16, 368.12, 44848, 3, 167772, 200359, 61.13, null, null, null, null, null, null, null],
+    [3, "stop", "audit", "empty", 1813.69, 1942.07, 1942.14, 3574.91, 69148, 11, 167772, 188268, 1009.59, 504.36, null, null, null, null, null, null],
+    [3, "stop", "audit", "restart", 762.94, 910.81, 910.88, 1660.44, 44848, 6, 167772, 204337, 19.16, 511.01, null, null, null, null, null, null],
+    [3, "stop", "candidate", "empty", 1560.94, 1688.65, 1688.71, 2524.13, 68696, 11, 167772, 188272, 965.14, 274.44, null, null, null, null, null, null],
+    [3, "stop", "candidate", "restart", 522.93, 671.25, 671.3, 681.54, 44848, 6, 167772, 204345, 22.29, 295.25, null, null, null, null, null, null],
+    [3, "stop", "domain", "empty", 1901.04, 2148.71, 2148.78, 4482.99, 45064, 11, 10635, 43309, 1054.69, 577.06, null, null, null, null, null, null],
+    [3, "stop", "domain", "restart", 1271.11, 1393.82, 1393.87, 2850.89, 44848, 8, 10635, 59242, 514.79, 589.88, null, null, null, null, null, null],
+    [3, "stop", "eager", "empty", 3053.75, 3186.91, 3186.98, 5553.13, 75088, 17, 270457, 303097, 2189.04, 522.91, null, null, null, null, null, null],
+    [3, "stop", "eager", "restart", 1264.88, 1387.93, 1387.98, 2839.75, 44848, 9, 270457, 318979, 457.69, 580.24, null, null, null, null, null, null],
+    [3, "stop", "capability", "empty", 1885.0, 2014.64, 2014.74, 4445.97, 45064, 11, 10635, 43309, 999.81, 550.39, null, null, null, null, null, null],
+    [3, "stop", "capability", "restart", 1054.84, 1179.16, 1179.23, 2648.04, 44848, 8, 10635, 59242, 437.7, 512.29, null, null, null, null, null, null],
+    [3, "full", "audit", "empty", 1873.72, 2120.09, 4886.7, 8097.56, 69168, 28, 204896, 244600, 976.16, 581.12, 4.93, 1.35, 2.15, 1.43, 519.86, 368.02],
+    [3, "full", "audit", "restart", 769.59, 903.63, 2738.71, 4909.68, 44968, 16, 204896, 287897, 25.4, 538.04, 4.77, 2.07, 1.29, 1.4, 461.89, 418.29],
+    [3, "full", "candidate", "empty", 1576.37, 1698.56, 4232.17, 5143.39, 69168, 28, 204896, 244604, 1000.87, 278.88, 3.42, 1.34, 1.06, 1.02, 213.3, 170.91],
+    [3, "full", "candidate", "restart", 669.69, 949.75, 2380.41, 2385.25, 44876, 16, 204896, 287905, 74.29, 334.93, 11.22, 1.63, 6.68, 2.91, 263.55, 224.79],
+    [3, "full", "domain", "empty", 1910.01, 2035.18, 5724.28, 11218.18, 54060, 31, 1320060, 1372840, 1076.77, 546.3, 1277.16, 681.69, 6.21, 589.26, 448.45, 407.44],
+    [3, "full", "domain", "restart", 1326.43, 1592.54, 3530.53, 6692.02, 47064, 18, 1320060, 1417350, 530.73, 657.81, 30.85, 9.82, 10.45, 10.57, 508.79, 414.82],
+    [3, "full", "eager", "empty", 3554.21, 3714.72, 8383.5, 12990.83, 75212, 34, 307581, 359853, 2463.66, 674.32, 12.21, 5.97, 3.4, 2.83, 906.14, 775.31],
+    [3, "full", "eager", "restart", 2015.2, 2176.2, 3887.0, 7181.8, 45948, 19, 307581, 403599, 809.18, 835.26, 3.69, 1.78, 0.91, 1.01, 488.0, 384.65],
+    [3, "full", "capability", "empty", 1851.86, 1991.36, 5521.38, 10401.42, 54696, 30, 1316291, 1369071, 991.92, 584.08, 843.4, 827.83, 6.75, 8.82, 547.5, 466.68],
+    [3, "full", "capability", "restart", 1142.4, 1271.01, 3000.72, 6032.35, 46028, 18, 1316291, 1413581, 510.85, 499.54, 19.62, 4.65, 6.89, 8.09, 486.7, 423.08],
+    [4, "direct", "candidate", "empty", 1314.19, 1450.47, 1450.54, 2224.15, 69204, 8, 167772, 186488, 960.14, null, null, null, null, null, null, null],
+    [4, "direct", "candidate", "restart", 205.98, 331.45, 331.67, 348.04, 44848, 3, 167772, 200359, 20.67, null, null, null, null, null, null, null],
+    [4, "direct", "audit", "empty", 1316.82, 1462.08, 1462.13, 2275.89, 69280, 8, 167772, 186484, 990.42, null, null, null, null, null, null, null],
+    [4, "direct", "audit", "restart", 246.31, 373.34, 373.39, 384.99, 44848, 3, 167772, 200351, 21.94, null, null, null, null, null, null, null],
+    [4, "stop", "candidate", "empty", 1683.35, 1825.29, 1825.35, 2680.26, 69156, 11, 167772, 188272, 1007.93, 304.27, null, null, null, null, null, null],
+    [4, "stop", "candidate", "restart", 574.17, 733.3, 733.58, 740.0, 44848, 6, 167772, 204345, 41.9, 306.3, null, null, null, null, null, null],
+    [4, "stop", "audit", "empty", 1944.09, 2102.0, 2102.06, 3578.2, 68556, 11, 167772, 188268, 1075.35, 524.2, null, null, null, null, null, null],
+    [4, "stop", "audit", "restart", 740.96, 879.42, 879.49, 1639.26, 44848, 6, 167772, 204337, 22.74, 494.78, null, null, null, null, null, null],
+    [4, "stop", "eager", "empty", 3316.16, 3435.26, 3435.34, 5870.77, 76136, 17, 270457, 303097, 2377.26, 588.23, null, null, null, null, null, null],
+    [4, "stop", "eager", "restart", 1207.4, 1342.05, 1342.11, 2765.63, 44848, 9, 270457, 318979, 436.1, 559.49, null, null, null, null, null, null],
+    [4, "stop", "capability", "empty", 1804.7, 1969.24, 1969.3, 4344.92, 45072, 11, 10635, 43309, 1004.29, 542.89, null, null, null, null, null, null],
+    [4, "stop", "capability", "restart", 1117.35, 1239.66, 1239.72, 2680.13, 44848, 8, 10635, 59242, 470.53, 537.84, null, null, null, null, null, null],
+    [4, "stop", "domain", "empty", 1908.15, 2033.05, 2033.38, 4299.43, 45068, 11, 10635, 43309, 1045.57, 558.58, null, null, null, null, null, null],
+    [4, "stop", "domain", "restart", 1321.21, 1446.11, 1446.17, 3022.66, 44848, 8, 10635, 59242, 550.21, 602.37, null, null, null, null, null, null],
+    [4, "full", "candidate", "empty", 1543.47, 1675.22, 3741.58, 4712.9, 69196, 28, 204896, 244602, 984.7, 248.01, 8.79, 2.29, 2.67, 3.83, 205.68, 196.25],
+    [4, "full", "candidate", "restart", 550.89, 672.13, 1907.68, 1967.65, 45256, 16, 204896, 287902, 25.18, 267.2, 6.0, 1.83, 1.81, 2.36, 201.64, 194.65],
+    [4, "full", "audit", "empty", 1824.82, 1971.78, 4464.89, 7760.42, 69036, 28, 204896, 244598, 972.06, 540.68, 3.37, 1.2, 1.09, 1.08, 535.44, 354.25],
+    [4, "full", "audit", "restart", 762.21, 879.6, 2493.5, 4608.77, 45004, 16, 204896, 287894, 57.89, 490.06, 6.72, 4.0, 1.16, 1.56, 447.06, 337.1],
+    [4, "full", "eager", "empty", 3142.92, 3287.39, 6499.57, 10595.17, 75000, 34, 307581, 359853, 2165.14, 625.56, 5.96, 2.87, 1.54, 1.54, 612.67, 514.35],
+    [4, "full", "eager", "restart", 1246.2, 1357.64, 3024.23, 5942.27, 46280, 19, 307581, 403599, 483.4, 532.39, 4.64, 1.69, 1.1, 1.84, 481.43, 391.12],
+    [4, "full", "capability", "empty", 1762.64, 1884.6, 4989.18, 9659.06, 54076, 30, 1316291, 1369071, 987.39, 549.1, 653.15, 644.47, 5.18, 3.5, 484.88, 387.35],
+    [4, "full", "capability", "restart", 1253.75, 1392.52, 3266.12, 6519.35, 47304, 18, 1316291, 1413581, 542.45, 577.91, 25.18, 7.27, 7.47, 10.44, 458.42, 497.81],
+    [4, "full", "domain", "empty", 1881.32, 2076.76, 6345.8, 12055.02, 54028, 31, 1320061, 1372843, 1087.0, 560.84, 1383.08, 879.55, 7.15, 496.37, 456.61, 396.88],
+    [4, "full", "domain", "restart", 1664.74, 1848.91, 4165.83, 7330.93, 47464, 18, 1320061, 1417356, 863.54, 586.79, 21.01, 4.61, 7.8, 8.6, 546.01, 461.97],
+    [5, "direct", "audit", "empty", 1345.59, 1599.14, 1599.2, 2589.45, 69172, 8, 167772, 186484, 1033.84, null, null, null, null, null, null, null],
+    [5, "direct", "audit", "restart", 266.09, 513.61, 513.66, 519.46, 44848, 3, 167772, 200351, 25.26, null, null, null, null, null, null, null],
+    [5, "direct", "candidate", "empty", 1347.04, 1463.12, 1463.26, 2395.93, 69200, 8, 167772, 186488, 1061.3, null, null, null, null, null, null, null],
+    [5, "direct", "candidate", "restart", 283.77, 450.34, 450.4, 473.56, 44848, 3, 167772, 200359, 23.45, null, null, null, null, null, null, null],
+    [5, "stop", "audit", "empty", 2810.25, 2996.81, 2996.88, 4835.92, 69220, 11, 167772, 188270, 1385.94, 1055.13, null, null, null, null, null, null],
+    [5, "stop", "audit", "restart", 974.41, 1121.95, 1122.07, 1841.63, 44848, 6, 167772, 204340, 40.48, 603.01, null, null, null, null, null, null],
+    [5, "stop", "candidate", "empty", 2376.4, 2593.21, 2593.31, 3677.54, 68944, 11, 167772, 188272, 1489.18, 476.99, null, null, null, null, null, null],
+    [5, "stop", "candidate", "restart", 709.27, 983.8, 983.85, 937.42, 44848, 6, 167772, 204345, 62.44, 365.72, null, null, null, null, null, null],
+    [5, "stop", "capability", "empty", 1908.38, 2133.9, 2133.95, 4339.06, 45068, 11, 10635, 43309, 1030.83, 489.03, null, null, null, null, null, null],
+    [5, "stop", "capability", "restart", 1879.67, 2123.55, 2123.6, 3999.61, 44848, 8, 10635, 59242, 853.17, 843.13, null, null, null, null, null, null],
+    [5, "stop", "domain", "empty", 2300.02, 2451.91, 2452.01, 4643.2, 45068, 11, 10635, 43309, 1137.05, 703.61, null, null, null, null, null, null],
+    [5, "stop", "domain", "restart", 1206.42, 1380.8, 1380.85, 2796.59, 44848, 8, 10635, 59242, 474.96, 517.79, null, null, null, null, null, null],
+    [5, "stop", "eager", "empty", 4070.42, 4199.61, 4199.67, 6681.31, 74984, 17, 270457, 303097, 2979.45, 722.99, null, null, null, null, null, null],
+    [5, "stop", "eager", "restart", 1269.07, 1378.34, 1378.39, 2812.72, 44848, 9, 270457, 318979, 511.62, 545.88, null, null, null, null, null, null],
+    [5, "full", "audit", "empty", 1787.4, 1915.0, 4327.72, 7301.68, 69036, 28, 204896, 244598, 975.1, 536.35, 4.88, 2.19, 1.51, 1.18, 457.68, 350.64],
+    [5, "full", "audit", "restart", 763.12, 880.24, 2621.29, 4849.32, 44848, 16, 204896, 287896, 30.67, 541.54, 7.36, 3.76, 1.54, 2.06, 446.73, 377.4],
+    [5, "full", "candidate", "empty", 1888.57, 2005.3, 4181.92, 5271.59, 69208, 28, 204896, 244602, 1098.47, 383.51, 3.87, 1.27, 1.42, 1.18, 203.11, 178.1],
+    [5, "full", "candidate", "restart", 515.66, 634.48, 1842.99, 1926.41, 44848, 16, 204896, 287902, 16.59, 301.08, 4.09, 1.91, 0.88, 1.31, 212.07, 206.74],
+    [5, "full", "capability", "empty", 1840.57, 1953.21, 5277.13, 9887.89, 54008, 30, 1316291, 1369071, 1016.93, 520.31, 796.43, 788.52, 3.1, 4.81, 496.09, 389.9],
+    [5, "full", "capability", "restart", 1171.91, 1300.61, 3040.29, 6033.32, 47172, 18, 1316291, 1413581, 462.09, 594.15, 18.13, 4.4, 5.09, 8.64, 476.09, 377.31],
+    [5, "full", "domain", "empty", 1719.13, 1849.85, 5501.16, 11062.95, 54008, 31, 1320060, 1372840, 1016.47, 485.34, 1141.99, 654.98, 6.88, 480.13, 483.96, 383.05],
+    [5, "full", "domain", "restart", 1125.6, 1249.69, 3004.02, 5897.33, 46676, 18, 1320060, 1417350, 480.07, 504.43, 23.72, 4.77, 6.54, 12.41, 507.56, 388.06],
+    [5, "full", "eager", "empty", 3290.88, 3440.88, 6028.35, 10089.6, 75092, 34, 307581, 359851, 2342.5, 550.94, 6.18, 2.46, 1.17, 2.55, 519.69, 390.53],
+    [5, "full", "eager", "restart", 1283.1, 1410.22, 3291.6, 6163.12, 46612, 19, 307581, 403596, 499.35, 525.36, 9.7, 7.05, 1.27, 1.38, 456.15, 410.48],
+    [6, "direct", "candidate", "empty", 1247.73, 1385.81, 1385.86, 2225.69, 69236, 8, 167772, 186488, 922.67, null, null, null, null, null, null, null],
+    [6, "direct", "candidate", "restart", 255.73, 372.66, 372.71, 377.45, 44848, 3, 167772, 200359, 30.06, null, null, null, null, null, null, null],
+    [6, "direct", "audit", "empty", 1224.93, 1350.39, 1350.44, 2133.62, 69028, 8, 167772, 186484, 894.47, null, null, null, null, null, null, null],
+    [6, "direct", "audit", "restart", 215.74, 344.07, 344.12, 358.86, 44848, 3, 167772, 200351, 18.26, null, null, null, null, null, null, null],
+    [6, "stop", "candidate", "empty", 1517.76, 1643.69, 1643.75, 2443.46, 69176, 11, 167772, 188272, 971.5, 248.74, null, null, null, null, null, null],
+    [6, "stop", "candidate", "restart", 438.97, 565.32, 565.37, 577.23, 44848, 6, 167772, 204345, 19.22, 243.38, null, null, null, null, null, null],
+    [6, "stop", "audit", "empty", 1819.53, 1974.38, 1974.44, 3544.94, 69224, 11, 167772, 188268, 977.35, 567.97, null, null, null, null, null, null],
+    [6, "stop", "audit", "restart", 771.45, 906.87, 906.93, 1715.18, 44848, 6, 167772, 204337, 24.05, 556.43, null, null, null, null, null, null],
+    [6, "stop", "domain", "empty", 1775.91, 1887.92, 1887.98, 4133.15, 45072, 11, 10635, 43309, 1069.46, 481.94, null, null, null, null, null, null],
+    [6, "stop", "domain", "restart", 1133.18, 1241.91, 1241.96, 2643.82, 44848, 8, 10635, 59242, 540.23, 495.79, null, null, null, null, null, null],
+    [6, "stop", "eager", "empty", 2954.61, 3075.53, 3075.58, 5468.88, 76136, 17, 270457, 303097, 2123.39, 528.42, null, null, null, null, null, null],
+    [6, "stop", "eager", "restart", 1166.13, 1275.85, 1275.9, 2727.85, 44848, 9, 270457, 318979, 466.86, 489.39, null, null, null, null, null, null],
+    [6, "stop", "capability", "empty", 1683.87, 1806.26, 1806.32, 4159.48, 45068, 11, 10635, 43309, 958.55, 509.24, null, null, null, null, null, null],
+    [6, "stop", "capability", "restart", 1278.23, 1417.19, 1417.25, 2975.48, 44848, 8, 10635, 59242, 447.73, 727.33, null, null, null, null, null, null],
+    [6, "full", "candidate", "empty", 1660.61, 1782.9, 3973.96, 4938.46, 69056, 28, 204896, 244602, 1097.59, 261.29, 6.14, 1.33, 1.34, 3.47, 239.82, 205.39],
+    [6, "full", "candidate", "restart", 470.75, 584.67, 1852.53, 1929.13, 44848, 16, 204896, 287904, 24.6, 251.58, 4.13, 1.36, 0.85, 1.91, 202.84, 217.9],
+    [6, "full", "audit", "empty", 1777.4, 1896.4, 4669.69, 7688.36, 69016, 28, 204896, 244598, 954.43, 526.85, 4.18, 1.34, 1.66, 1.18, 483.74, 346.88],
+    [6, "full", "audit", "restart", 937.44, 1063.33, 2946.53, 5570.74, 44860, 16, 204896, 287894, 55.08, 680.31, 3.41, 1.52, 0.91, 0.98, 587.56, 375.25],
+    [6, "full", "domain", "empty", 1788.22, 1904.96, 5970.24, 11547.76, 54012, 31, 1320060, 1372840, 1038.89, 536.22, 1286.74, 695.17, 3.41, 588.15, 636.02, 476.45],
+    [6, "full", "domain", "restart", 1162.56, 1285.02, 2929.85, 5871.16, 47260, 18, 1320060, 1417350, 487.66, 539.0, 18.81, 5.5, 5.24, 8.07, 439.42, 367.03],
+    [6, "full", "eager", "empty", 2897.92, 3016.57, 5647.38, 9639.82, 75092, 34, 307581, 359851, 2108.45, 488.2, 4.28, 1.56, 1.26, 1.46, 504.47, 370.77],
+    [6, "full", "eager", "restart", 1350.74, 1484.37, 3263.14, 6297.12, 45616, 19, 307581, 403596, 532.66, 583.27, 3.95, 1.71, 0.93, 1.32, 531.63, 426.72],
+    [6, "full", "capability", "empty", 1746.47, 1870.44, 5058.38, 9899.3, 54008, 30, 1316291, 1369071, 983.18, 531.28, 672.12, 663.18, 6.9, 2.04, 452.09, 507.56],
+    [6, "full", "capability", "restart", 1181.85, 1302.91, 3258.3, 6500.41, 46764, 18, 1316291, 1413581, 499.14, 561.8, 13.3, 6.36, 2.82, 4.12, 659.99, 406.72]
+  ]
+}

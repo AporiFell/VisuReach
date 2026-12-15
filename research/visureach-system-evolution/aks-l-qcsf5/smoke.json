@@ -1,0 +1,68 @@
+{
+  "budgets": {
+    "context": {
+      "bytes": 14244,
+      "images": 1,
+      "views": 5
+    },
+    "discovery": {
+      "calls": 2,
+      "candidates": 10,
+      "features": null,
+      "samples": null
+    },
+    "limits": {
+      "calls": 3,
+      "candidates": 18,
+      "context_bytes": 262144,
+      "context_images": 1,
+      "features": null,
+      "observations": 2,
+      "parallel": 2,
+      "samples": null
+    },
+    "observation": {
+      "attempts": 1
+    }
+  },
+  "counts": {
+    "calls": 6,
+    "image_bytes": 8472,
+    "opens": 1,
+    "originals": 1,
+    "request_bytes": 1075,
+    "response_bytes": 16177,
+    "source_checks": 8
+  },
+  "mode": "prescribed_smoke",
+  "repeated_address": {
+    "nominations": [
+      {
+        "algorithm": "overview",
+        "call_id": "c1",
+        "eligible": true,
+        "id": "0",
+        "query": "full"
+      },
+      {
+        "algorithm": "overview",
+        "call_id": "c2",
+        "eligible": true,
+        "id": "0",
+        "query": "full"
+      }
+    ],
+    "ordinal": 0,
+    "pts": 0,
+    "verified": [
+      {
+        "call_id": "c1",
+        "id": "0"
+      }
+    ]
+  },
+  "semantic_support": "requires_independent_review",
+  "source": "817ea69ca83a1c29fb3a069f987f8d250cec048d432020da44b927e389ea9ce7",
+  "status": "OBSERVED",
+  "verified_rgb": "c418332f67093d0c038c9c8fb72144ab6022ac5eeed32d19085ae73fc3341976"
+}

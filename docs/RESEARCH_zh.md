@@ -6,7 +6,7 @@
 
 [用量明细](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/TOKEN_USAGE.md) · [复现范围](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/REPRODUCIBILITY.md#中文) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft) · [PrediLoom](https://github.com/AporiFell/PrediLoom) · [EvidenWeft-Archive](https://github.com/AporiFell/EvidenWeft-Archive) · [归档索引](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/INDEX.md)
 
-[Issues](https://github.com/AporiFell/dsh-visureach/issues) · [测试流程](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/WORKFLOW.md) · [Release](https://github.com/AporiFell/dsh-visureach/releases) · [VisuReach](https://github.com/AporiFell/dsh-visureach)
+[Issues](https://github.com/AporiFell/VisuReach/issues) · [测试流程](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/WORKFLOW.md) · [Release](https://github.com/AporiFell/VisuReach/releases) · [VisuReach](https://github.com/AporiFell/VisuReach)
 
 下方评测使用 CP04 研究版本。成绩仅适用于报告中的测试条件。
 
@@ -83,7 +83,7 @@ Node.js 负责工具接口、会话和证据收据，Python 与 FFmpeg 负责索
 
 ## 项目状态与开发
 
-- 稳定版源码：[video_observer_offline060/](../video_observer_offline060/)。
+- 候选版源码：[video_observer_offline060/](../video_observer_offline060/)。
 - 集成研究：参见 BM02 版本锁 与 [集成发布状态](../RELEASE_READINESS.md)，研究快照不等同于正式发布。
 - 当前重点：工程可靠性、高效证据获取及可复现的跨模型评测。
 - 历史实验与失败：归档索引。

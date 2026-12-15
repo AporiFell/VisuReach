@@ -1,0 +1,58 @@
+{
+  "type": "constructed_judgments_only",
+  "candidate_support": 12,
+  "simple": [
+    5,
+    8,
+    1
+  ],
+  "scoped": [
+    1,
+    8,
+    10
+  ],
+  "global_A": [
+    1,
+    8,
+    10
+  ],
+  "global_B": [
+    8,
+    10,
+    5
+  ],
+  "a_raw": [
+    5,
+    1,
+    10
+  ],
+  "b_raw": [
+    8,
+    5,
+    4
+  ],
+  "address_5": {
+    "appearance": "local_exclusion",
+    "motion": "nominated"
+  },
+  "address_6": {
+    "appearance": "local_exclusion",
+    "motion": "no_nomination",
+    "conjunction": "nominated"
+  },
+  "new_dimension": [
+    1,
+    8,
+    6
+  ],
+  "still_available": {
+    "appearance": "no_nomination",
+    "motion": "no_nomination",
+    "conjunction": "no_nomination"
+  },
+  "before_unchanged": [
+    1,
+    8,
+    10
+  ]
+}

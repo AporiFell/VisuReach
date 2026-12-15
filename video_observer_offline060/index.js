@@ -11,6 +11,7 @@
  * model receives the real PNG rather than a text placeholder. The plugin imports
  * no Harness package: it only uses services available on the context.
  */
+import { downloadVideo } from './download.js'
 import { spawn } from 'node:child_process'
 import { createHash, randomUUID } from 'node:crypto'
 import { appendFile, mkdir, mkdtemp, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises'
@@ -18,7 +19,11 @@ import { createReadStream, existsSync } from 'node:fs'
 import { homedir } from 'node:os'
 import { delimiter, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { ptsRange, resolveDemand } from './demand.js'
 import { installExtensions } from './integration.js'
+import { ic01ScopeId, installIc01Tools, runBridge } from './ic01_tools.js'
+import { createAmrRuntime } from './amr_runtime.js'
+import { apply as applyIc01 } from './ic01_plugin.js'
 import { journal } from './journal.js'
 import { processLocksAvailable, withProcessLock } from './process_lock.js'
 import { OVERVIEW, registerGuided } from './guide.js'
@@ -186,6 +191,7 @@ function listEvidence(records, videoSha) {
         source_frame: frame.source_frame,
         time_base: frame.time_base,
         png_sha256: frame.png_sha256,
+        attachment_sha256: frame.attachment_sha256,
         via: record.event,
         task_id: record.task_id,
         at: record.at,
@@ -196,6 +202,90 @@ function listEvidence(records, videoSha) {
     }
   }
   return [...seen.values()].sort((a, b) => a.seconds - b.seconds)
+}
+
+function nearestPtsMatches(timeline, targetPts) {
+  let left = null
+  let right = null
+  for (const entry of timeline) {
+    if (entry.pts <= targetPts) left = entry
+    if (entry.pts >= targetPts && right === null) {
+      right = entry
+      break
+    }
+  }
+  const dLeft = left ? Math.abs(targetPts - left.pts) : Infinity
+  const dRight = right ? Math.abs(right.pts - targetPts) : Infinity
+  const minDist = Math.min(dLeft, dRight)
+  const equidistantTie = Boolean(left && right && left.pts !== right.pts && dLeft === dRight)
+  const fmt = (entry) => ({
+    pts: entry.pts,
+    seconds: entry.seconds,
+    source_frame: entry.index,
+    delta_ticks: entry.pts - targetPts,
+  })
+  const candidates = []
+  if (left && dLeft === minDist) candidates.push(fmt(left))
+  if (right && dRight === minDist && right.pts !== left?.pts) candidates.push(fmt(right))
+  const bilateral = [left, right && right.pts !== left?.pts ? right : null].filter(Boolean).map(fmt)
+  return { minDist, equidistantTie, left: left ? fmt(left) : null, right: right ? fmt(right) : null, candidates, bilateral }
+}
+
+async function readComputedScope(binding) {
+  const allDims = ['D1', 'D2', 'D3', 'D4', 'D5', 'D6']
+  const allRels = [...(binding.manifest.enabled_relations ?? [])]
+  let root = dirname(binding.manifest.catalog_path)
+  if (!existsSync(join(root, 'requests')) && existsSync(join(dirname(dirname(root)), 'requests'))) {
+    root = dirname(dirname(root))
+  }
+  const reqRoot = join(root, 'requests')
+  const compDims = new Set()
+  const fullFrameDims = new Set()
+  const compRels = new Set()
+  const roiScopes = []
+  let reqCount = 0
+  if (existsSync(reqRoot)) {
+    const entries = await readdir(reqRoot, { withFileTypes: true }).catch(() => [])
+    for (const ent of entries) {
+      if (!ent.isDirectory()) continue
+      const compFile = join(reqRoot, ent.name, 'complete.json')
+      if (!existsSync(compFile)) continue
+      try {
+        const pkt = JSON.parse(await readFile(compFile, 'utf8'))
+        reqCount += 1
+        const catCov = pkt?.catalogue?.coverage
+        if (catCov) {
+          for (const d of catCov.capabilities ?? []) compDims.add(d)
+          if (catCov.ranking_scope === 'roi_local' && catCov.roi_native_xywh) {
+            roiScopes.push({
+              dimensions: catCov.capabilities ?? [],
+              roi_native_xywh: catCov.roi_native_xywh,
+              actual_computed_region_native_xywh: catCov.actual_computed_region_native_xywh ?? null,
+              ranking_scope: catCov.ranking_scope,
+            })
+            for (const d of catCov.capabilities ?? []) {
+              if (['D4', 'D5', 'D6'].includes(d)) fullFrameDims.add(d)
+            }
+          } else {
+            for (const d of catCov.capabilities ?? []) fullFrameDims.add(d)
+          }
+        }
+        for (const r of pkt?.relations?.coverage?.capabilities ?? []) compRels.add(r)
+      } catch {
+        // Ignore unreadable incomplete receipts
+      }
+    }
+  }
+  return {
+    analysis_status: binding.manifest.analysis_status ?? 'unknown',
+    request_receipt_count: reqCount,
+    computed_dimensions: [...compDims].sort(),
+    full_frame_computed_dimensions: [...fullFrameDims].sort(),
+    roi_scoped_computations: roiScopes,
+    uncomputed_dimensions: allDims.filter((d) => !compDims.has(d)),
+    computed_relations: [...compRels].sort(),
+    uncomputed_relations: allRels.filter((r) => !compRels.has(r)),
+  }
 }
 
 function cacheRoot(config) {
@@ -214,9 +304,9 @@ function resolvePython(config) {
   return existsSync(bundled) ? bundled : undefined
 }
 
-async function runPython(config, argv, signal) {
+async function runPython(config, argv, signal, cwd = HERE) {
   const configured = resolvePython(config)
-  const invoke = command => run(command, argv, signal, HERE, config.ffmpegPath)
+  const invoke = command => run(command, argv, signal, cwd, config.ffmpegPath)
   if (configured) return invoke(configured)
   try {
     return await invoke('python')
@@ -235,8 +325,10 @@ async function runPython(config, argv, signal) {
 
 function run(command, argv, signal, cwd, ffmpegPath = '') {
   return new Promise((resolvePromise, reject) => {
+    if (signal?.aborted) return reject(new Error('cancelled'))
     const child = spawn(command, argv, {
       cwd,
+      stdio: ['ignore', 'pipe', 'pipe'],
       env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1',
         ...(ffmpegPath ? { PATH: `${dirname(ffmpegPath)}${delimiter}${process.env.PATH ?? ''}` } : {}) },
       windowsHide: true,
@@ -249,6 +341,8 @@ function run(command, argv, signal, cwd, ffmpegPath = '') {
     child.stderr?.setEncoding('utf8')
     child.stdout?.on('data', (chunk) => { stdout += chunk })
     child.stderr?.on('data', (chunk) => { stderr += chunk })
+    child.stdout?.on('error', () => {})
+    child.stderr?.on('error', () => {})
     child.on('error', (error) => {
       signal?.removeEventListener('abort', onAbort)
       reject(error)
@@ -348,13 +442,42 @@ function catalogIndex(catalog) {
   return byFrame
 }
 
-async function indexVideo(config, videoPath, signal) {
+async function indexVideo(config, videoPath, signal, analysisMode) {
   const absolute = resolve(videoPath)
   const info = await stat(absolute).catch(() => undefined)
   if (info === undefined || !info.isFile()) throw new Error(`not a regular file: ${absolute}`)
 
   const digest = await sha256File(absolute)
   if (digest === EXCLUDED_SHA256) throw new Error('This withdrawn source is unavailable.')
+  if (config.studyBundle) {
+    const { directory, bindingSha, recipes } = config.studyBundle
+    const binding = await readFile(join(directory, 'binding.json'))
+    const bytesHash = value => createHash('sha256').update(value).digest('hex')
+    if (bytesHash(binding) !== bindingSha) throw new Error('Research bundle binding changed.')
+    const proof = JSON.parse(binding)
+    if (proof.version !== 1 || proof.source_sha256 !== digest) throw new Error('Research bundle belongs to another source.')
+    if (!recipes?.includes(proof.research_binding_sha256)) throw new Error('Research algorithm revision does not match this profile.')
+    const load = async name => {
+      const bytes = await readFile(join(directory, name))
+      if (proof.files[name] !== bytesHash(bytes)) throw new Error('Research bundle file changed: ' + name)
+      return JSON.parse(bytes)
+    }
+    const [manifest, catalog, wave, evidence] = await Promise.all(
+      ['manifest.json','catalog.json','wave.json','routes.json'].map(load))
+    if (manifest.video_sha256 !== digest || catalog.source.sha256 !== digest || evidence.source_sha256 !== digest
+        || evidence.time_base !== manifest.time_base || manifest.sampled_frame_count !== manifest.source_frame_count
+        || manifest.pool.length !== manifest.source_frame_count) {
+      throw new Error('Research bundle source clock and evidence disagree.')
+    }
+    const counts = {}
+    for (const row of catalog.frames) for (const item of row.nominations) {
+      counts[item.dimension_id] = (counts[item.dimension_id] ?? 0) + 1
+    }
+    return { manifest: {...manifest, video_path:absolute, catalog_path:join(directory,'catalog.json'),
+      wave_path:join(directory,'wave.json'), analysis_path:join(directory,'checkpoints'),
+      native_cache_dir:join(cacheRoot(config),'research-native',digest), nomination_counts:counts,
+    }, catalog, wave, evidence, reused:true }
+  }
   const root = cacheRoot(config)
   // The cache key covers the sampling parameters, not just the bytes: a
   // degraded index must never be silently served as if it were a full scan.
@@ -363,13 +486,33 @@ async function indexVideo(config, videoPath, signal) {
   const analysis = config.integration !== false && (config.researchNavigation !== false || (config.semanticSearch !== false && Boolean(config.semanticAssets)))
   const off = [...new Set(config.disabledDimensions ?? [])].sort()
   if (off.some((x) => !/^D[1-6]$/.test(x))) throw new Error('disabledDimensions must be drawn from D1 through D6')
-  const folder = join(root, CACHE_VERSION, `${digest}-fps${fps}${limit > 0 ? `-cap${limit}` : ''}${analysis ? '-analysis' : ''}${off.length ? '-off' + off.join('') : ''}`)
+  const isIc01Full = config.ic01 === true && config.fullSourceIndex !== false
+  const demand = isIc01Full && analysisMode !== 'full' && config.demandDriven !== false
+  const computeRelations = config.computeRelations !== false
+  const enabledRelations = computeRelations ? [...new Set(config.enabledRelations ?? ['R0', 'R1', 'R3', 'R4', 'E', 'spatial'])].sort() : []
+  const identity = isIc01Full ? await runBridge(
+    (argv, s) => runPython(config, argv, s),
+    config, 'runtime_identity', {decoder: config.ffmpegPath || 'PATH'}, signal,
+  ) : null
+  const runtimeKey = identity ? createHash('sha256').update(JSON.stringify([identity.runtime_key, fps, analysis, off, enabledRelations,
+    config.experimentCondition === 'A' ? 'time' : 'evidence'])).digest('hex') : null
+  // Keep full source and runtime identities while avoiding Windows MAX_PATH
+  // failures in nested native, request and feature-cache staging directories.
+  // The complete identities are also checked against the manifest on load.
+  const compactKey = isIc01Full
+    ? createHash('sha256').update(JSON.stringify(['source-runtime-v2', digest, runtimeKey, demand])).digest('hex') : null
+  const folder = isIc01Full
+    ? join(root, CACHE_VERSION, `v2-${demand ? "source" : "ic01"}-${compactKey}`)
+    : join(root, CACHE_VERSION, `${digest}-fps${fps}${limit > 0 ? `-cap${limit}` : ''}${analysis ? '-analysis' : ''}${off.length ? '-off' + off.join('') : ''}`)
   const manifestPath = join(folder, 'manifest.json')
   const load = async () => {
     const manifest = await readJson(manifestPath)
     if (manifest.video_sha256 !== digest) throw new Error('Index contains a different source hash.')
+    if (identity && manifest.runtime_key !== runtimeKey) throw new Error('Index algorithm or configuration binding changed.')
+    const routesFile = join(folder, 'routes.json')
+    const evidence = existsSync(routesFile) ? await readJson(routesFile) : undefined
     return { manifest: { ...manifest, video_path: absolute }, catalog: await readJson(manifest.catalog_path),
-      wave: await readJson(manifest.wave_path) }
+      wave: await readJson(manifest.wave_path), ...(evidence ? { evidence } : {}) }
   }
   if (existsSync(manifestPath)) return { ...(await load()), reused: true }
   const current = indexing.get(folder)
@@ -380,11 +523,37 @@ async function indexVideo(config, videoPath, signal) {
     const stage = `${folder}-checkpoint`
     await mkdir(stage, { recursive: true })
     try {
-      const argv = ['-B', '-X', 'utf8', INDEXER, '--video', absolute, '--out', stage, '--fps', String(fps)]
-      if (limit > 0) argv.push('--limit', String(limit))
-      if (analysis) argv.push('--keep-analysis')
-      if (off.length) argv.push('--disable-dimensions', ...off)
-      await runPython(config, argv, signal)
+      if (demand) {
+        await runBridge(
+          (argv, s) => runPython(config, argv, s),
+          config, 'bind_source', { video: absolute, out: stage, expected_sha: digest,
+            runtime_key: runtimeKey, disabled_dimensions: off, enabled_relations: enabledRelations }, signal,
+        )
+      } else if (isIc01Full) {
+        await runBridge(
+          (argv, s) => runPython(config, argv, s),
+          config,
+          'index_full',
+          {
+            video: absolute,
+            out: stage,
+            disabled_dimensions: off,
+            fps_mode: 'all_real_pts',
+            sample_fps: fps,
+            keep_analysis: analysis,
+            compute_relations: computeRelations,
+            enabled_relations: enabledRelations,
+            runtime_key: runtimeKey,
+          },
+          signal,
+        )
+      } else {
+        const argv = ['-B', '-X', 'utf8', INDEXER, '--video', absolute, '--out', stage, '--fps', String(fps)]
+        if (limit > 0) argv.push('--limit', String(limit))
+        if (analysis) argv.push('--keep-analysis')
+        if (off.length) argv.push('--disable-dimensions', ...off)
+        await runPython(config, argv, signal)
+      }
       const manifest = await readJson(join(stage, 'manifest.json'))
       if (manifest.video_sha256 !== digest || await sha256File(absolute) !== digest) throw new Error('Video changed while importing.')
       for (const field of ['catalog_path', 'wave_path', 'index_path', 'analysis_path']) {
@@ -507,6 +676,10 @@ function ffprobeFor(config) {
 /** Every source frame time, so a requested second maps to one exact frame. */
 async function sourceTimeline(binding, config, signal) {
   if (binding.timeline !== undefined) return binding.timeline
+  if (binding.manifest.analysis_status === 'uncomputed') {
+    binding.timeline = binding.manifest.pool.map(row => ({index: row.source_frame, pts: row.pts, seconds: row.seconds}))
+    return binding.timeline
+  }
   // ffprobe sits beside ffmpeg; derive it from the configured ffmpeg path so the
   // plugin exposes one binary setting rather than two.
   const ffprobe = ffprobeFor(config)
@@ -552,7 +725,7 @@ async function decodeFrame(binding, config, sourceFrame, target, signal) {
     '-i', binding.manifest.video_path,
     '-map', '0:v:0', '-vf', filter,
     '-fps_mode', 'passthrough', '-frames:v', '1', '-y', target,
-  ], signal, dirname(target))
+  ], signal, HERE)
   if (!existsSync(target)) {
     throw new Error(`source frame ${sourceFrame} could not be decoded from the original video`)
   }
@@ -569,7 +742,7 @@ async function verifiedSeek(binding, config, indices, output, signal) {
   try {
     const {stderr} = await run(config.ffmpegPath || 'ffmpeg', ['-hide_banner','-loglevel','info','-xerror','-ss',String(begins),'-copyts',
       '-noautorotate','-i',binding.manifest.video_path,'-map','0:v:0','-vf',`select=${select},showinfo,format=rgb24`,
-      '-fps_mode','passthrough','-start_number','0','-frames:v',String(pts.length),'-y',output],signal,dirname(output))
+      '-fps_mode','passthrough','-start_number','0','-frames:v',String(pts.length),'-y',output],signal,HERE)
     const received = [...stderr.matchAll(/\bpts:\s*(-?\d+)\s+pts_time:/g)].map((m)=>Number(m[1]))
     const base = /config in time_base: ([\d/]+)/.exec(stderr)?.[1]
     if (base !== binding.manifest.time_base || received.length !== pts.length || received.some((p,i)=>p!==pts[i])) return false
@@ -583,7 +756,7 @@ async function verifiedSeek(binding, config, indices, output, signal) {
 
 /** Export one exact source frame at native resolution and cache the PNG. */
 async function nativeFrame(binding, config, row, signal) {
-  const folder = join(dirname(binding.manifest.catalog_path), 'native')
+  const folder = binding.manifest.native_cache_dir ?? join(dirname(binding.manifest.catalog_path), 'native')
   const target = join(folder, `frame_${row.source_frame}.png`)
   if (existsSync(target)) return target
   await mkdir(folder, { recursive: true })
@@ -601,10 +774,11 @@ async function nativeFrame(binding, config, row, signal) {
   return target
 }
 
-async function nativeBatch(binding, config, rows, signal) {
-  const folder = join(dirname(binding.manifest.catalog_path), 'native')
+async function nativeBatch(binding, config, rows, signal, onlyCold = false) {
+  const folder = binding.manifest.native_cache_dir ?? join(dirname(binding.manifest.catalog_path), 'native')
   const targets = rows.map(({ source_frame }) => join(folder, `frame_${source_frame}.png`))
   const missing = [...new Set(rows.filter((_, i) => !existsSync(targets[i])).map((r) => r.source_frame))].sort((a, b) => a - b)
+  if (onlyCold && missing.length !== targets.length) return null
   if (!missing.length) return targets
   if (missing.length === 1 || config.batchSourceDecode === false) {
     return Promise.all(rows.map((row) => nativeFrame(binding, config, row, signal)))
@@ -619,7 +793,7 @@ async function nativeBatch(binding, config, rows, signal) {
       for (const file of await readdir(stage)) await rm(join(stage,file),{force:true})
       await run(config.ffmpegPath || 'ffmpeg', ['-v', 'error', '-xerror', '-noautorotate', '-i', binding.manifest.video_path,
         '-map', '0:v:0', '-vf', `select=${filter},format=rgb24`, '-fps_mode', 'passthrough', '-start_number', '0',
-        '-frames:v', String(missing.length), join(stage, '%d.png')], signal, stage)
+        '-frames:v', String(missing.length), join(stage, '%d.png')], signal, HERE)
     }
     await assertSource(binding)
     const images = await readdir(stage)
@@ -679,16 +853,31 @@ const imageArraySchema = {
 }
 
 export function apply(ctx, config = {}) {
-  const register = registerGuided(ctx, config.guide !== false)
+  if (config.ic01 === true && !config._ic01Registration) return applyIc01(ctx, config)
+  const baseRegister = registerGuided(ctx, config.guide !== false, OVERVIEW, config)
+  const toolRegistry = new Map()
+  const amr = config.ic01 === true && config.experimentCondition !== 'A' && config.amrEnabled !== false
+    ? createAmrRuntime(config, { cacheRoot: () => cacheRoot(config), bindingFor, assertSource, toolRegistry })
+    : null
+  const register = (tool) => {
+    const finalTool = amr ? amr.wrapTool(tool) : tool
+    toolRegistry.set(finalTool.name, finalTool)
+    return baseRegister(finalTool)
+  }
   ctx.effect(() => {
     const folder = join(cacheRoot(config), 'runtime-loads')
-    const marker = { version: '0.6.1', entry: fileURLToPath(import.meta.url), pid: process.pid, processLocksAvailable,
+    const marker = { version: '0.7.0-rc.6', entry: fileURLToPath(import.meta.url), pid: process.pid, processLocksAvailable,
       executable: process.execPath, electron: process.versions.electron ?? null, at: new Date().toISOString() }
     mkdir(folder, { recursive: true }).then(() => writeFile(join(folder, `${randomUUID()}.json`), JSON.stringify(marker), { flag: 'wx' })).catch(() => undefined)
     return () => {}
   })
+  const bridge = (operation, payload, signal) => runBridge(
+    (argv, s) => runPython(config, argv, s), config, operation, payload, signal,
+  )
+  const prepare = (binding, plan, signal) => resolveDemand(binding, { ...plan, verify: assertSource },
+    { config, signal, bridge, catalogIndex })
   installExtensions({tools:{register}}, config, {
-    bindingFor, selection, assertSource, evidence: listEvidence,
+    bindingFor, selection, assertSource, evidence: listEvidence, prepare, ptsRange,
     imageArraySchema, imageBlock, attach: (bytes, name) => attachPng(ctx, bytes, name),
     assertImageRoute: (exec) => assertImageCapableRoute(ctx, exec),
     ffprobe: ffprobeFor(config), ffmpeg: config.ffmpegPath || 'ffmpeg',
@@ -701,6 +890,34 @@ export function apply(ctx, config = {}) {
       return JSON.parse(stdout)
     },
   })
+
+  if (config.ic01 === true) {
+    installIc01Tools(
+      (toolName, description, properties, required, handler) =>
+        register({
+          name: toolName,
+          description,
+          parameters: { type: 'object', properties, ...(required.length ? { required } : {}) },
+          output: {
+            schema: { type: 'object', additionalProperties: true },
+            render: (_a, v) => [{ type: 'text', text: JSON.stringify(v) }],
+          },
+          execute: (args, exec) => handler(exec, args),
+        }),
+      config,
+      {
+        bindingFor,
+        assertSource,
+        prepare,
+        selection,
+        ptsRange,
+        evidence: listEvidence,
+        readComputedScope,
+        amr,
+        runPython: (argv, signal) => runPython(config, argv, signal),
+      },
+    )
+  }
 
   // Archive on every plugin load. Cheap (content-hash deduplicated) and it means
   // an experiment's evidence survives an accidental delete of the live folder.
@@ -716,16 +933,17 @@ export function apply(ctx, config = {}) {
   register({
     name: 'video_open',
     description:
-      'Index a local video into a reusable keyframe catalogue and bind it to this session. '
-      + 'Re-opening the same file reuses the cached index. Later frame arguments must use the '
-      + 'frame_id or pts values that this session catalogue tools returned.',
+      'Open a local video or download an authorized HTTP(S) video URL with yt-dlp. Use video_text_search after opening for subtitles or speech. Original frame access and time navigation are available immediately. '
+      + 'Visual measurements run when requested. Use analysis=full only for explicit full analysis.',
     parameters: {
       type: 'object',
       properties: {
         path: {
           type: 'string',
-          description: 'Absolute path to a local video file that ffmpeg can decode.',
+          description: 'Local video file or authorized HTTP(S) video URL. Set use_cookies only with explicit permission.',
         },
+        use_cookies: { type: 'boolean', description: 'Use the operator-configured cookie file for this download only.' },
+        analysis: { type: 'string', enum: ['source', 'full'], description: 'Default source binding, or explicit full analysis.' },
       },
       required: ['path'],
     },
@@ -734,6 +952,7 @@ export function apply(ctx, config = {}) {
         type: 'object',
         properties: {
           video_sha256: { type: 'string' },
+          downloaded_path: { type: 'string' },
           duration_seconds: { type: 'number' },
           source_frames: { type: 'integer' },
           sampled_frames: { type: 'integer' },
@@ -744,17 +963,21 @@ export function apply(ctx, config = {}) {
           reused_index: { type: 'boolean' },
           sampling: { type: 'string' },
           nominations_by_dimension: { type: 'string' },
+          visual_computation: { type: 'string' },
         },
         required: ['video_sha256', 'duration_seconds', 'width', 'height', 'catalog_frames'],
       },
       render: (_args, value) => [{
         type: 'text',
-        text: `Video bound: ${value.duration_seconds}s, ${value.width}x${value.height}, `
-          + `${value.source_frames} source frames, ${value.catalog_frames} catalogued keyframes `
+        text: (value.downloaded_path ? 'Downloaded: ' + value.downloaded_path + '\n' : '') + `Video bound: ${value.duration_seconds}s, ${value.width}x${value.height}, `
+          + (value.visual_computation === 'uncomputed'
+            ? `${value.source_frames} exact source frames available. Visual measurements are uncomputed. `
+            : `${value.source_frames} source frames, ${value.catalog_frames} catalogued keyframes. `)
+          + `Clock pool has `
           + `from ${value.sampled_frames} sampled at ${value.sampling}. `
-          + `Nominations ${value.nominations_by_dimension}. `
+          + (value.nominations_by_dimension ? `Nominations ${value.nominations_by_dimension}. ` : '')
           + `Times are source PTS seconds (time_base ${value.time_base}). `
-          + `${value.reused_index ? 'Reused the cached index.' : 'Built a new index.'}`
+          + `${value.reused_index ? 'Reused the cached binding.' : 'Created a new binding.'}`
           + (config.guide === false ? '' : `\n${OVERVIEW}`),
       }],
     },
@@ -762,7 +985,10 @@ export function apply(ctx, config = {}) {
       if (typeof args?.path !== 'string' || args.path.trim().length === 0) {
         throw new Error('path must be a non-empty string')
       }
-      const { manifest, catalog, wave, reused } = await indexVideo(config, args.path, exec.signal)
+      const downloaded = /^https?:\/\//i.test(args.path.trim())
+        ? await downloadVideo(config, args, cacheRoot(config), (argv, signal, cwd) => runPython(config, argv, signal, cwd), run, exec.signal)
+        : null
+      const { manifest, catalog, wave, evidence, reused } = await indexVideo(config, downloaded ?? args.path, exec.signal, args.analysis)
       const agentId = exec.agent?.id
       const root = cacheRoot(config)
       const legacy = ledger(root, agentId)
@@ -789,6 +1015,8 @@ export function apply(ctx, config = {}) {
       activeBindings.set(exec.agent.session, {
         manifest,
         catalog,
+        ic01ScopeId: config.ic01 ? ic01ScopeId(exec) : null,
+        relationEvidence: evidence,
         wave,
         catalogByFrame: catalogIndex(catalog),
         ledger: sessionLedger,
@@ -800,6 +1028,7 @@ export function apply(ctx, config = {}) {
         .join(' ')
       return {
         video_sha256: manifest.video_sha256,
+        ...(downloaded ? { downloaded_path: downloaded } : {}),
         duration_seconds: seconds(manifest.end - manifest.start),
         source_frames: manifest.source_frame_count,
         sampled_frames: manifest.sampled_frame_count,
@@ -808,11 +1037,12 @@ export function apply(ctx, config = {}) {
         height: manifest.probe.height,
         time_base: manifest.time_base,
         reused_index: reused,
-        sampling: `${manifest.sampling.fps} fps`
+        sampling: manifest.sampling.kind === 'all_real_pts' ? 'all real source PTS' : `${manifest.sampling.fps} fps`
           + (manifest.sampling.downgrade === null || manifest.sampling.downgrade === undefined
             ? ', full density'
             : `, DOWNGRADED: ${manifest.sampling.downgrade}`),
-        nominations_by_dimension: counts.length === 0 ? 'none' : counts,
+        visual_computation: manifest.analysis_status ?? 'computed',
+        ...(config.experimentCondition === 'A' || manifest.analysis_status === 'uncomputed' ? {} : {nominations_by_dimension: counts.length === 0 ? 'none' : counts}),
       }
     },
   })
@@ -869,15 +1099,19 @@ export function apply(ctx, config = {}) {
       }],
     },
     async execute(args, exec) {
-      const binding = bindingFor(exec)
+      let binding = bindingFor(exec)
       const { lo, hi, clamped } = selection(binding, args?.start, args?.end)
-      const dimension = args?.dimension
+      const timeOnly = config.experimentCondition === 'A'
+      const dimension = timeOnly ? undefined : args?.dimension
       const mode = args?.mode ?? 'overview'
+      const lazy = binding.manifest.analysis_status === 'uncomputed'
+      const bounds = lazy ? ptsRange(binding, lo, hi) : undefined
+      if (lazy && dimension) binding = await prepare(binding, { dimensions: [dimension], bounds }, exec.signal)
       const pageSize = Math.max(1, Math.min(30, args?.page_size ?? 12))
       const offset = Math.max(0, args?.cursor ?? 0)
 
       const inRange = binding.manifest.pool.filter(
-        (row) => row.seconds >= lo && row.seconds <= hi,
+        (row) => row.seconds >= lo && row.seconds <= hi && (lazy && !dimension || !config.stage18CatalogueOnly || row.in_catalog),
       )
       const rows = dimension === undefined
         ? inRange
@@ -906,8 +1140,8 @@ export function apply(ctx, config = {}) {
         const where = `${item.seconds}s pts=${item.pts} source_frame=${item.source_frame}`
         const what = item.in_catalog
           ? `[${item.dimensions.join(',')}] ${item.roles.slice(0, 3).join(' ')}`
-          : 'sampled, not nominated'
-        return `${item.frame_id} | ${where} | ${what}`
+          : lazy ? 'visual nomination uncomputed' : 'sampled, not nominated'
+        return timeOnly ? `${item.frame_id} | ${where}` : `${item.frame_id} | ${where} | ${what}`
       })
       const version = await metadataVersion(binding)
       return {
@@ -917,7 +1151,12 @@ export function apply(ctx, config = {}) {
         ...(nextCursor === undefined ? {} : { next_cursor: nextCursor }),
         frames: lines.length === 0 ? '(no frames in this range)' : lines.join('\n'),
         source_version: version,
-        note: `${JSON.stringify(version)} Metadata only. Nomination dimensions and roles are local image measurements, `
+        ...(binding.demand ? { computation_cache_hit: binding.demand.cache_hit } : {}),
+        ...(lazy ? { visual_computation: binding.demand?.coverage ?? (bounds === null ? 'no_source_pts'
+          : dimension && binding.manifest.disabled_dimensions.includes(dimension) ? 'disabled' : 'uncomputed') } : {}),
+        note: `${JSON.stringify(version)}${lazy ? ' Visual coverage: '
+          + JSON.stringify(binding.demand?.coverage ?? (bounds === null ? 'no_source_pts' : dimension && binding.manifest.disabled_dimensions.includes(dimension)
+            ? 'disabled' : 'uncomputed')) + '.' : ''} Metadata only. Nomination dimensions and roles are local image measurements, `
           + 'not object identities, events or causes.',
       }
     },
@@ -974,7 +1213,7 @@ export function apply(ctx, config = {}) {
       }],
     },
     async execute(args, exec) {
-      const binding = bindingFor(exec)
+      const binding = await prepare(bindingFor(exec), { dimensions: true, wave: true }, exec.signal)
       const { lo, hi } = selection(binding, args?.start, args?.end)
       const signal = args?.signal ?? 'all'
       const pageSize = Math.max(1, Math.min(30, args?.page_size ?? 12))
@@ -1177,17 +1416,27 @@ export function apply(ctx, config = {}) {
             goal: { type: 'string' },
             scanned: { type: 'integer' },
             nominated: { type: 'integer' },
+            visual_computation: { type: 'string' },
             watched: { type: 'integer' },
             watched_detail: { type: 'string' },
+            delivered_pts: { type: 'object', additionalProperties: true },
+            computed_scope: { type: 'object', additionalProperties: true },
+            roi_coverage: { type: 'array', items: { type: 'object', additionalProperties: true } },
+            sampling_gaps: { type: 'array', items: { type: 'object', additionalProperties: true } },
+            evidence_supported_summary: { type: 'object', additionalProperties: true },
             note: { type: 'string' },
           },
-          required: ['range', 'scanned', 'nominated', 'watched', 'watched_detail', 'note'],
+          required: ['range', 'watched', 'watched_detail', 'note'],
         },
         render: (_args, value) => [{
           type: 'text',
-          text: `${value.range}: background scanned ${value.scanned}, catalogue nominated `
-            + `${value.nominated}, this agent watched ${value.watched}.\n`
+          text: `${value.range}: visual scan ${value.scanned ?? 'uncomputed'}, catalogue nominations `
+            + `${value.nominated ?? 'uncomputed'}, this agent watched ${value.watched} `
+            + `(unique_pts=${value.delivered_pts?.unique_count ?? value.watched}, `
+            + `gaps=${value.sampling_gaps?.length ?? 0}, rois=${value.roi_coverage?.length ?? 0}).\n`
             + `${value.goal === undefined ? '' : `Current purpose: ${value.goal}\n`}`
+            + `Computed scope: dims=[${(value.computed_scope?.computed_dimensions ?? []).join(',') || 'none'}], `
+            + `uncomputed=[${(value.computed_scope?.uncomputed_dimensions ?? []).join(',') || 'none'}].\n`
             + `${value.watched_detail}\n${value.note}`,
         }],
       },
@@ -1214,7 +1463,12 @@ export function apply(ctx, config = {}) {
         // so they are counted separately instead of being silently trusted.
         const currentVideo = binding.manifest.video_sha256
         const watched = []
+        const roiCoverage = []
         let unattributable = 0
+        const seenPtsFirst = new Map()
+        const seenShaPts = new Map()
+        let recheckDeliveries = 0
+        let identicalPixelDiffPtsCount = 0
         for (const record of records) {
           const attributable = record.video_sha256 !== undefined
           if (attributable && record.video_sha256 !== currentVideo) continue
@@ -1223,10 +1477,43 @@ export function apply(ctx, config = {}) {
             unattributable += 1
             continue
           }
+          if (record.event === 'derived_image') {
+            roiCoverage.push({
+              derived_id: record.derived_id,
+              parent_evidence_id: record.parent_evidence_id,
+              pts: record.pts,
+              seconds: record.seconds,
+              native_xywh: record.native_xywh,
+              scale: record.scale ?? 1,
+            })
+            continue
+          }
+          if (record.event === 'derived_view_pack' && Array.isArray(record.tiles)) {
+            for (const tile of record.tiles) {
+              roiCoverage.push({
+                derived_id: tile.derived_id,
+                pack_id: record.pack_id,
+                parent_evidence_id: tile.parent_evidence_id,
+                pts: tile.pts,
+                seconds: tile.seconds,
+                native_xywh: tile.native_xywh,
+                scale: tile.scale ?? record.scale ?? 1,
+              })
+            }
+            continue
+          }
           if (record.event === 'delivery_request' && Array.isArray(record.frames)) {
             const ratio = record.requested > 0 ? (record.images_delivered ?? 0) / record.requested : 0
             for (const frame of record.frames) {
               if (ratio >= 1 && Number(frame.seconds) >= lo && Number(frame.seconds) <= hi) {
+                if (seenPtsFirst.has(frame.pts)) recheckDeliveries += 1
+                else seenPtsFirst.set(frame.pts, frame.evidence_id)
+                if (frame.png_sha256) {
+                  const sSet = seenShaPts.get(frame.png_sha256) ?? new Set()
+                  if (sSet.size > 0 && !sSet.has(frame.pts)) identicalPixelDiffPtsCount += 1
+                  sSet.add(frame.pts)
+                  seenShaPts.set(frame.png_sha256, sSet)
+                }
                 watched.push({
                   seconds: Number(frame.seconds),
                   pts: frame.pts,
@@ -1241,6 +1528,14 @@ export function apply(ctx, config = {}) {
           if (record.event === 'source_resample' && Array.isArray(record.frames)) {
             for (const frame of record.frames) {
               if (Number(frame.seconds) >= lo && Number(frame.seconds) <= hi) {
+                if (seenPtsFirst.has(frame.pts)) recheckDeliveries += 1
+                else seenPtsFirst.set(frame.pts, frame.evidence_id)
+                if (frame.png_sha256) {
+                  const sSet = seenShaPts.get(frame.png_sha256) ?? new Set()
+                  if (sSet.size > 0 && !sSet.has(frame.pts)) identicalPixelDiffPtsCount += 1
+                  sSet.add(frame.pts)
+                  seenShaPts.set(frame.png_sha256, sSet)
+                }
                 watched.push({
                   seconds: Number(frame.seconds),
                   pts: frame.pts,
@@ -1255,10 +1550,34 @@ export function apply(ctx, config = {}) {
         }
         watched.sort((a, b) => a.seconds - b.seconds)
 
+        const uniquePtsList = [...new Set(watched.map((w) => w.pts))].sort((a, b) => a - b)
+        const uniqueSecSorted = [...new Map(watched.map((w) => [w.pts, w])).values()].sort((a, b) => a.pts - b.pts)
+        const samplingGaps = []
+        if (uniqueSecSorted.length === 0) {
+          if (hi > lo) samplingGaps.push({ start_s: lo, end_s: hi, gap_s: Number((hi - lo).toFixed(3)), kind: 'entire_range_unobserved' })
+        } else {
+          if (uniqueSecSorted[0].seconds - lo > interval + 1e-6) {
+            samplingGaps.push({ start_s: lo, end_s: uniqueSecSorted[0].seconds, end_pts: uniqueSecSorted[0].pts, gap_s: Number((uniqueSecSorted[0].seconds - lo).toFixed(3)), kind: 'leading_gap' })
+          }
+          for (let i = 1; i < uniqueSecSorted.length; i++) {
+            const prev = uniqueSecSorted[i - 1]
+            const cur = uniqueSecSorted[i]
+            const dt = cur.seconds - prev.seconds
+            if (dt > interval + 1e-6) {
+              samplingGaps.push({ start_s: prev.seconds, end_s: cur.seconds, start_pts: prev.pts, end_pts: cur.pts, gap_s: Number(dt.toFixed(3)), kind: 'inter_sample_gap' })
+            }
+          }
+          const tail = uniqueSecSorted[uniqueSecSorted.length - 1]
+          if (hi - tail.seconds > interval + 1e-6) {
+            samplingGaps.push({ start_s: tail.seconds, end_s: hi, start_pts: tail.pts, gap_s: Number((hi - tail.seconds).toFixed(3)), kind: 'trailing_gap' })
+          }
+        }
+
         const scanned = binding.manifest.pool
           .filter((row) => row.seconds >= lo && row.seconds <= hi).length
         const nominated = binding.manifest.pool
           .filter((row) => row.in_catalog && row.seconds >= lo && row.seconds <= hi).length
+        const computedScope = await readComputedScope(binding)
 
         let detail
         if (zoom === 'frames') {
@@ -1309,20 +1628,39 @@ export function apply(ctx, config = {}) {
           range: [lo, hi],
           zoom,
           watched: watched.length,
+          unique_pts_count: uniquePtsList.length,
           images_delivered: 0,
         })
 
         return {
           range: `${seconds(lo)}-${seconds(hi)}s`,
           ...(binding.goal == null ? {} : { goal: binding.goal }),
-          scanned,
-          nominated,
+          ...(binding.manifest.analysis_status === 'uncomputed' ? {visual_computation: 'uncomputed'} : {scanned, nominated}),
           watched: watched.length,
           watched_detail: detail,
-          note: 'Counts cover this range only. Background scanning reaches every sampled frame; '
-            + 'a catalogue nomination adds an observation but not an image. Watched means an image '
-            + 'was actually delivered for this video in this session. Unwatched frames are '
-            + 'unobserved, not empty.'
+          delivered_pts: {
+            unique_count: uniquePtsList.length,
+            total_deliveries: watched.length,
+            recheck_deliveries: recheckDeliveries,
+            identical_pixel_different_pts_count: identicalPixelDiffPtsCount,
+            pts: zoom === 'frames' ? uniquePtsList : uniquePtsList.slice(0, 32),
+            ...(zoom !== 'frames' && uniquePtsList.length > 32 ? { truncated_pts_total: uniquePtsList.length } : {}),
+          },
+          computed_scope: computedScope,
+          roi_coverage: roiCoverage.slice(-24),
+          sampling_gaps: samplingGaps.slice(0, 24),
+          evidence_supported_summary: {
+            unique_pts_delivered_in_range: uniquePtsList.length,
+            pool_frames_in_range: scanned,
+            sampled_ratio: scanned > 0 ? Number((uniquePtsList.length / scanned).toFixed(4)) : 0,
+            observation_basis: 'discrete_source_pts_only',
+            sparse_envelope_warning: 'Sparse delivered PTS establish observations ONLY at those exact source frames. Intervals listed under sampling_gaps remain UNOBSERVED; never infer continuous state from min/max time span.',
+          },
+          note: (binding.manifest.analysis_status === 'uncomputed'
+            ? 'Counts cover delivered originals in this range. Scoped visual coverage is reported by each calculation. '
+            : 'Counts cover this range only. Background scanning reaches every sampled frame. ')
+            + 'No cumulative image limit is enforced and stopping remains solely the agent decision. '
+            + 'Unwatched frames are unobserved, not empty.'
             + (unattributable === 0
               ? ''
               : ` ${unattributable} older delivery record(s) lack a video hash and were not `
@@ -1463,6 +1801,15 @@ export function apply(ctx, config = {}) {
           items: { type: 'integer' },
           description: 'Integer source PTS values from catalog_search. At most 8 per call.',
         },
+        snap_mode: {
+          type: 'string',
+          enum: ['strict', 'nearest_before', 'nearest_after', 'nearest'],
+          description: 'Default strict rejects non-source PTS with nearest/bilateral candidates. Explicit nearest_before/nearest_after/nearest snaps to true source frame while preserving requested_pts and delivered_pts.',
+        },
+        reuse_existing: {
+          type: 'boolean',
+          description: 'Optional. When true and an exact PTS was already delivered in this session, reuse its evidence_id without re-attaching PNG. Defaults to false (direct targeted requests always deliver for active recheck).',
+        },
         reason: {
           type: 'string',
           description:
@@ -1511,35 +1858,98 @@ export function apply(ctx, config = {}) {
       const byPts = new Map(binding.manifest.pool.map((row) => [row.pts, row]))
       const timeline = await sourceTimeline(binding, config, exec.signal)
       const byTimelinePts = new Map(timeline.map((entry) => [entry.pts, entry]))
+      const snapMode = args?.snap_mode ?? 'strict'
+      const reuseExisting = args?.reuse_existing === true
+
+      const priorRecords = await binding.ledger.read()
+      const priorEv = listEvidence(priorRecords, binding.manifest.video_sha256)
+      const priorByPts = new Map(priorEv.map((e) => [e.pts, e]))
+      const priorBySha = new Map()
+      for (const e of priorEv) {
+        if (e.png_sha256 && !priorBySha.has(e.png_sha256)) priorBySha.set(e.png_sha256, e)
+      }
+
       const wanted = []
       const offIndex = []
+      const alignmentNotes = []
+      const reusedReferences = []
+      const seenResolvedPts = new Set()
+
       for (const id of ids) {
         const row = byId.get(id)
         if (row === undefined) throw new Error(`unknown frame_id: ${id}`)
-        wanted.push(row)
-      }
-      for (const pts of ptsList) {
-        const sampled = byPts.get(pts)
-        if (sampled !== undefined) {
-          wanted.push(sampled)
+        if (seenResolvedPts.has(row.pts)) throw new Error('each frame may appear once per call')
+        seenResolvedPts.add(row.pts)
+        if (reuseExisting && priorByPts.has(row.pts)) {
+          reusedReferences.push({ ...priorByPts.get(row.pts), requested_pts: row.pts, reused: true })
           continue
         }
-        // Any real source PTS is readable even when the coarse index never
-        // sampled it, so a flat wave or an unnominated frame cannot block a read.
-        const entry = byTimelinePts.get(pts)
-        if (entry === undefined) {
-          throw new Error(
-            `pts ${pts} is not a source frame of this video; pass an integer PTS from `
-            + 'catalog_search or source_resample',
-          )
+        wanted.push({ ...row, requested_pts: row.pts })
+      }
+
+      for (const pts of ptsList) {
+        let resolvedPts = pts
+        let snapMeta = null
+        let entry = byTimelinePts.get(pts)
+        const sampled = byPts.get(pts)
+        if (sampled === undefined && entry === undefined) {
+          const near = nearestPtsMatches(timeline, pts)
+          if (snapMode === 'strict') {
+            const sideHint = JSON.stringify({
+              requested_pts: pts,
+              equidistant_tie: near.equidistantTie,
+              min_distance_ticks: near.minDist,
+              nearest_candidates: near.candidates,
+              bilateral_candidates: near.bilateral,
+              available_snap_modes: ['nearest_before', 'nearest_after', 'nearest'],
+            })
+            throw new Error(
+              `pts ${pts} is not a source frame of this video. ${near.equidistantTie ? 'Equidistant bilateral tie; ' : ''}nearest source candidate(s): ${sideHint}. `
+              + 'Pass an exact candidate PTS or specify explicit snap_mode.',
+            )
+          }
+          const picked = snapMode === 'nearest_before'
+            ? (near.left ?? near.right)
+            : snapMode === 'nearest_after'
+              ? (near.right ?? near.left)
+              : near.candidates[0]
+          if (!picked) throw new Error(`No source frames exist to align pts ${pts}.`)
+          resolvedPts = picked.pts
+          snapMeta = {
+            requested_pts: pts,
+            delivered_pts: picked.pts,
+            delivered_seconds: picked.seconds,
+            snap_mode: snapMode,
+            snap_delta_ticks: picked.delta_ticks,
+            equidistant_tie: near.equidistantTie,
+            bilateral_candidates: near.bilateral,
+          }
+          alignmentNotes.push(snapMeta)
+          entry = byTimelinePts.get(resolvedPts)
         }
-        offIndex.push(entry)
-      }
-      if (new Set(wanted.map((row) => row.frame_id)).size !== wanted.length) {
-        throw new Error('each frame may appear once per call')
-      }
-      if (new Set(offIndex.map((entry) => entry.pts)).size !== offIndex.length) {
-        throw new Error('each pts may appear once per call')
+        if (seenResolvedPts.has(resolvedPts)) {
+          if (snapMeta) {
+            alignmentNotes[alignmentNotes.length - 1].deduplicated_same_resolved_frame = true
+            continue
+          }
+          throw new Error('each pts may appear once per call')
+        }
+        seenResolvedPts.add(resolvedPts)
+        if (reuseExisting && priorByPts.has(resolvedPts)) {
+          reusedReferences.push({
+            ...priorByPts.get(resolvedPts),
+            requested_pts: pts,
+            ...(snapMeta ? { alignment: snapMeta } : {}),
+            reused: true,
+          })
+          continue
+        }
+        const finalSampled = byPts.get(resolvedPts)
+        if (finalSampled !== undefined) {
+          wanted.push({ ...finalSampled, requested_pts: pts, snap_meta: snapMeta })
+        } else {
+          offIndex.push({ ...entry, requested_pts: pts, snap_meta: snapMeta })
+        }
       }
 
       const catalogRows = new Map(binding.catalog.frames.map((row) => [row.frame_id, row]))
@@ -1547,43 +1957,21 @@ export function apply(ctx, config = {}) {
       const images = []
       const lines = []
       const delivered = []
-      for (const row of wanted) {
-        const catalogRow = catalogRows.get(row.frame_id)
-        if (catalogRow === undefined) {
-          // Sampled but never nominated: the original frame still exists, so
-          // read it rather than refusing. Say plainly that it is off-index.
-          const file = await nativeFrame(binding, config, row, exec.signal)
-          const buffer = await readFile(file)
-          const ref = await attachPng(ctx, buffer, `frame_${row.source_frame}.png`)
-          const { width, height } = binding.manifest.probe
-          if (ref.width !== width || ref.height !== height) {
-            throw new Error(
-              `frame ${row.frame_id} was normalized to ${ref.width}x${ref.height} instead of the `
-              + `source ${width}x${height}; native delivery failed`,
-            )
-          }
-          images.push(ref)
-          delivered.push({
-            evidence_id: evidenceId(sessionId, binding, {
-              pts: row.pts,
-              png_sha256: createHash('sha256').update(buffer).digest('hex'),
-            }),
-            frame_id: row.frame_id,
-            seconds: row.seconds,
-            pts: row.pts,
-            source_frame: row.source_frame,
-            in_catalog: false,
-            png_sha256: createHash('sha256').update(buffer).digest('hex'),
-          })
-          lines.push(
-            `${images.length}. ${seconds(row.seconds)}s pts=${row.pts} `
-            + `source_frame=${row.source_frame} ${ref.width}x${ref.height} `
-            + `evidence_id=${delivered[delivered.length - 1].evidence_id} `
-            + '(off-index: sampled but never nominated)',
-          )
-          continue
+      let decodedBatch = null
+      if (wanted.length > 1 && ptsList.length === 0 && binding.manifest.duration_seconds <= 30
+          && config.batchSourceDecode !== false) {
+        // A cold, exact-ID delivery can decode once while preserving the requested order.
+        // Keep the existing per-frame path for mixed cache state and for decode failures.
+        try {
+          decodedBatch = await nativeBatch(binding, config, wanted, exec.signal, true)
+        } catch {
+          exec.signal?.throwIfAborted()
+          await assertSource(binding)
         }
-        const file = await nativeFrame(binding, config, row, exec.signal)
+      }
+      for (const [i, row] of wanted.entries()) {
+        const catalogRow = catalogRows.get(row.frame_id)
+        const file = decodedBatch?.[i] ?? await nativeFrame(binding, config, row, exec.signal)
         const buffer = await readFile(file)
         const ref = await attachPng(ctx, buffer, `frame_${row.source_frame}.png`)
         const { width, height } = binding.manifest.probe
@@ -1595,27 +1983,39 @@ export function apply(ctx, config = {}) {
         }
         images.push(ref)
         const frameHash = createHash('sha256').update(buffer).digest('hex')
-        delivered.push({
-          evidence_id: evidenceId(sessionId, binding, { pts: row.pts, png_sha256: frameHash }),
+        const priorSamePts = priorByPts.get(row.pts)
+        const priorSamePx = !priorSamePts ? priorBySha.get(frameHash) : null
+        const evId = evidenceId(sessionId, binding, { pts: row.pts, png_sha256: frameHash })
+        const recItem = {
+          evidence_id: evId,
           frame_id: row.frame_id,
           seconds: row.seconds,
           pts: row.pts,
+          requested_pts: row.requested_pts ?? row.pts,
           source_frame: row.source_frame,
-          in_catalog: true,
+          in_catalog: catalogRow !== undefined,
+          ...(catalogRow === undefined && binding.manifest.analysis_status === 'uncomputed' ? { nomination_status: 'uncomputed' } : {}),
+          ...(row.snap_meta ? { snap_alignment: row.snap_meta } : {}),
+          ...(priorSamePts ? { redelivered_active_recheck: true, recheck_of: priorSamePts.evidence_id } : {}),
+          ...(priorSamePx ? { identical_pixels_different_pts: true, matching_pixel_evidence_id: priorSamePx.evidence_id, matching_pixel_pts: priorSamePx.pts } : {}),
           png_sha256: frameHash,
-        })
-        // Provenance the evidence contract requires: source file hash, source
-        // frame index, exact PTS and time base, and the delivered PNG hash.
+        }
+        delivered.push(recItem)
+        if (!priorBySha.has(frameHash)) priorBySha.set(frameHash, recItem)
+        const tags = []
+        if (catalogRow === undefined) tags.push('off-index: sampled but never nominated')
+        if (row.snap_meta) tags.push(`snapped from requested_pts=${row.snap_meta.requested_pts} (delta=${row.snap_meta.snap_delta_ticks >= 0 ? '+' : ''}${row.snap_meta.snap_delta_ticks} ticks${row.snap_meta.equidistant_tie ? ', equidistant_tie' : ''})`)
+        if (priorSamePts) tags.push(`active_recheck of ${priorSamePts.evidence_id}`)
+        if (priorSamePx) tags.push(`identical pixels to ${priorSamePx.evidence_id} at pts=${priorSamePx.pts}`)
         lines.push(
           `${images.length}. ${seconds(row.seconds)}s pts=${row.pts} `
           + `time_base=${binding.manifest.time_base} source_frame=${row.source_frame} `
           + `${ref.width}x${ref.height} png_sha256=${frameHash.slice(0, 16)} `
-          + `evidence_id=${delivered[delivered.length - 1].evidence_id}`,
+          + `evidence_id=${evId}`
+          + (tags.length ? ` (${tags.join('; ')})` : ''),
         )
       }
 
-      // Off-index reads are appended after the catalogued ones and recorded the
-      // same way, so coverage counts them as genuinely watched frames.
       for (const entry of offIndex) {
         const pseudo = {
           source_frame: entry.index,
@@ -1633,22 +2033,40 @@ export function apply(ctx, config = {}) {
           )
         }
         images.push(ref)
-        delivered.push({
-          evidence_id: evidenceId(sessionId, binding, {
-            pts: entry.pts,
-            png_sha256: createHash('sha256').update(buffer).digest('hex'),
-          }),
+        const frameHash = createHash('sha256').update(buffer).digest('hex')
+        const priorSamePts = priorByPts.get(entry.pts)
+        const priorSamePx = !priorSamePts ? priorBySha.get(frameHash) : null
+        const evId = evidenceId(sessionId, binding, { pts: entry.pts, png_sha256: frameHash })
+        const recItem = {
+          evidence_id: evId,
           seconds: entry.seconds,
           pts: entry.pts,
+          requested_pts: entry.requested_pts ?? entry.pts,
           source_frame: entry.index,
           in_catalog: false,
-          png_sha256: createHash('sha256').update(buffer).digest('hex'),
-        })
+          ...(entry.snap_meta ? { snap_alignment: entry.snap_meta } : {}),
+          ...(priorSamePts ? { redelivered_active_recheck: true, recheck_of: priorSamePts.evidence_id } : {}),
+          ...(priorSamePx ? { identical_pixels_different_pts: true, matching_pixel_evidence_id: priorSamePx.evidence_id, matching_pixel_pts: priorSamePx.pts } : {}),
+          png_sha256: frameHash,
+        }
+        delivered.push(recItem)
+        if (!priorBySha.has(frameHash)) priorBySha.set(frameHash, recItem)
+        const tags = ['direct source PTS, outside the coarse index']
+        if (entry.snap_meta) tags.push(`snapped from requested_pts=${entry.snap_meta.requested_pts} (delta=${entry.snap_meta.snap_delta_ticks >= 0 ? '+' : ''}${entry.snap_meta.snap_delta_ticks} ticks${entry.snap_meta.equidistant_tie ? ', equidistant_tie' : ''})`)
+        if (priorSamePts) tags.push(`active_recheck of ${priorSamePts.evidence_id}`)
+        if (priorSamePx) tags.push(`identical pixels to ${priorSamePx.evidence_id} at pts=${priorSamePx.pts}`)
         lines.push(
           `${images.length}. ${seconds(entry.seconds)}s pts=${entry.pts} `
           + `source_frame=${entry.index} ${ref.width}x${ref.height} `
-          + `evidence_id=${delivered[delivered.length - 1].evidence_id} `
-          + '(direct source PTS, outside the coarse index)',
+          + `evidence_id=${evId} `
+          + `(${tags.join('; ')})`,
+        )
+      }
+
+      for (const refItem of reusedReferences) {
+        lines.push(
+          `[REUSED] ${seconds(refItem.seconds)}s pts=${refItem.pts} source_frame=${refItem.source_frame} `
+          + `reuse evidence_id=${refItem.evidence_id} (already delivered; omit reuse_existing to force PNG re-delivery)`,
         )
       }
 
@@ -1658,10 +2076,13 @@ export function apply(ctx, config = {}) {
         frame.presentation = 'native_rgb_png'
       }
       await assertSource(binding)
-      const envelope = `Delivered ${images.length} original frame(s) at native `
+      const envelope = `Delivered ${images.length} original frame(s)`
+        + `${reusedReferences.length ? ` (reused ${reusedReferences.length} prior reference(s))` : ''} at native `
         + `${binding.manifest.probe.width}x${binding.manifest.probe.height} `
         + `from source ${binding.manifest.video_sha256.slice(0, 16)}.\n`
-        + `${lines.join('\n')}\nObservable need: ${reason}\n`
+        + `${lines.join('\n')}\n`
+        + `${alignmentNotes.length ? `Alignments: ${JSON.stringify(alignmentNotes)}\n` : ''}`
+        + `Observable need: ${reason}\n`
         + 'These are discrete samples; a gap between two frames is unobserved, not a transition.'
       await binding.ledger.append({
         at: new Date().toISOString(),
@@ -1670,11 +2091,14 @@ export function apply(ctx, config = {}) {
         task_id: binding.taskId,
         reason,
         goal: binding.goal,
+        snap_mode: snapMode,
+        alignment_notes: alignmentNotes,
+        reused_references: reusedReferences,
         requested: wanted.length + offIndex.length,
         delivered: images.length,
         frames: delivered,
         images_delivered: images.length,
-        state: 'delivered',
+        state: images.length || reusedReferences.length ? 'delivered' : 'empty',
       })
       return {
         delivered: images.length,
@@ -1709,6 +2133,7 @@ export function apply(ctx, config = {}) {
           cursor: { type: 'integer', description: 'Use the returned next_cursor for the same range and sampling inputs.' },
           page_size: { type: 'integer', description: 'Transport page width of 1–8 originals. No cumulative limit.' },
         } : {}),
+        allow_duplicates: { type: 'boolean', description: 'When true, re-attach native PNGs even for source PTS already delivered in this session (use if earlier attachments left context or for active recheck). Default false reuses existing ev-* references on exact same-PTS overlaps.' },
         reason: { type: 'string', description: 'What this resample is meant to establish.' },
       },
       required: ['start', 'end', 'reason'],
@@ -1774,43 +2199,94 @@ export function apply(ctx, config = {}) {
       }
       const nextCursor = cursor + chosen.length < total && chosen.length ? cursor + chosen.length : null
 
+      const allowDuplicates = args?.allow_duplicates === true || args?.force_redeliver === true || config?.dedupBatchSampling === false
+      const priorRecords = await binding.ledger.read()
+      const priorEv = listEvidence(priorRecords, binding.manifest.video_sha256)
+      const priorByPts = new Map(priorEv.map((e) => [e.pts, e]))
+      const priorBySha = new Map()
+      for (const e of priorEv) {
+        if (e.png_sha256 && !priorBySha.has(e.png_sha256)) priorBySha.set(e.png_sha256, e)
+      }
+
       const images = []
       const lines = []
       const delivered = []
+      const reused = []
+      const pageSeenPts = new Set()
+      const toDecode = []
+      for (const item of chosen) {
+        if (!allowDuplicates && pageSeenPts.has(item.frame.pts)) {
+          reused.push({ pts: item.frame.pts, seconds: item.frame.seconds, requested_seconds: item.requested, reason: 'duplicate_pts_within_page' })
+          lines.push(`[SKIP_INTRA_PAGE_DUP] ${seconds(item.frame.seconds)}s pts=${item.frame.pts} (already in this page; requested ${seconds(item.requested)}s)`)
+          continue
+        }
+        pageSeenPts.add(item.frame.pts)
+        const existing = priorByPts.get(item.frame.pts)
+        if (existing && !allowDuplicates) {
+          reused.push({
+            evidence_id: existing.evidence_id,
+            pts: item.frame.pts,
+            seconds: item.frame.seconds,
+            source_frame: item.frame.index,
+            requested_seconds: item.requested,
+            reason: 'already_delivered_same_pts',
+          })
+          lines.push(
+            `[REUSED] ${seconds(item.frame.seconds)}s pts=${item.frame.pts} source_frame=${item.frame.index} `
+            + `reuse evidence_id=${existing.evidence_id} (already delivered; pass allow_duplicates=true to force PNG re-delivery) `
+            + `(requested ${seconds(item.requested)}s)`,
+          )
+          continue
+        }
+        toDecode.push({ ...item, existing })
+      }
+
       const nominated = new Set(binding.manifest.pool.filter((r) => r.in_catalog).map((r) => r.pts))
-      const targets = await nativeBatch(binding, config, chosen.map(({ frame }) => ({ source_frame: frame.index })), exec.signal)
-      for (const [i, { frame, requested }] of chosen.entries()) {
+      const targets = toDecode.length
+        ? await nativeBatch(binding, config, toDecode.map(({ frame }) => ({ source_frame: frame.index })), exec.signal)
+        : []
+      for (const [i, { frame, requested, existing }] of toDecode.entries()) {
         const target = targets[i]
         const buffer = await readFile(target)
         const ref = await attachPng(ctx, buffer, `resample_${frame.seconds.toFixed(3)}.png`)
         images.push(ref)
         const frameHash = createHash('sha256').update(buffer).digest('hex')
-        delivered.push({
-          evidence_id: evidenceId(sessionId, binding, { pts: frame.pts, png_sha256: frameHash }),
+        const priorSamePx = !existing ? priorBySha.get(frameHash) : null
+        const evId = evidenceId(sessionId, binding, { pts: frame.pts, png_sha256: frameHash })
+        const recItem = {
+          evidence_id: evId,
           requested_seconds: requested,
           source_frame: frame.index,
           pts: frame.pts,
           seconds: frame.seconds,
           time_base: binding.manifest.time_base,
           in_catalog: nominated.has(frame.pts),
+          ...(binding.manifest.analysis_status === 'uncomputed' ? { nomination_status: 'uncomputed' } : {}),
+          ...(existing ? { redelivered_explicit: true, redelivery_of: existing.evidence_id } : {}),
+          ...(priorSamePx ? { identical_pixels_different_pts: true, matching_pixel_evidence_id: priorSamePx.evidence_id, matching_pixel_pts: priorSamePx.pts } : {}),
           png_sha256: frameHash,
           attachment_sha256: ref.attachmentId.slice('sha256:'.length),
           presentation: 'native_rgb_png',
-        })
+        }
+        delivered.push(recItem)
+        if (!priorBySha.has(frameHash)) priorBySha.set(frameHash, recItem)
+        const tags = [`requested ${seconds(requested)}s`]
+        if (existing) tags.push(`redelivered_explicit allow_duplicates=true of ${existing.evidence_id}`)
+        if (priorSamePx) tags.push(`identical pixels to ${priorSamePx.evidence_id} at different pts=${priorSamePx.pts}`)
         lines.push(
           `${images.length}. ${seconds(frame.seconds)}s pts=${frame.pts} `
           + `source_frame=${frame.index} ${ref.width}x${ref.height} `
-          + `evidence_id=${delivered[delivered.length - 1].evidence_id} `
-          + `(requested ${seconds(requested)}s)`,
+          + `evidence_id=${evId} `
+          + `(${tags.join('; ')})`,
         )
       }
 
       const envelope = `Resampled ${seconds(lo)}-${seconds(hi)}s of the original video: `
-        + `${images.length} frame(s) at ${binding.manifest.probe.width}x`
+        + `${images.length} newly attached frame(s)`
+        + `${reused.length ? `, ${reused.length} reused prior reference(s)` : ''} at ${binding.manifest.probe.width}x`
         + `${binding.manifest.probe.height}.\n${lines.join('\n')}\nPurpose: ${reason}\n`
         + `Result page ${cursor} of ${total}; next_cursor=${nextCursor ?? 'none'}. `
-        + 'Each line gives the exact source frame delivered and the second that was requested; '
-        + 'the interval between returned frames was not observed.'
+        + 'Each line gives exact delivered source frame, reused references if any, and gaps between returned frames remain unobserved.'
       await assertSource(binding)
       await binding.ledger.append({
         at: new Date().toISOString(),
@@ -1820,9 +2296,11 @@ export function apply(ctx, config = {}) {
         reason,
         goal: binding.goal,
         range: [lo, hi],
-        resample: { requested_fps: requestedRate ?? null, requested_count: args.count ?? null, cursor, page_size: pageSize, total, next_cursor: nextCursor },
+        resample: { requested_fps: requestedRate ?? null, requested_count: args.count ?? null, cursor, page_size: pageSize, total, next_cursor: nextCursor, allow_duplicates: allowDuplicates },
+        reused_references: reused,
         frames: delivered,
         delivered: images.length,
+        reused: reused.length,
         images_delivered: images.length,
         state: 'delivered',
       })

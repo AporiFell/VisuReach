@@ -1,0 +1,210 @@
+{
+  "package": "0.7.0-rc.1",
+  "source_sha256": "d4fcc572aa3a832c826f278a4356537fa1be5057a1a8b79d7061422bf2c46502",
+  "time_base": "1/1000",
+  "installed_entry": "index.js",
+  "conditions": {
+    "A": 7,
+    "B": 38,
+    "C": 40
+  },
+  "sdk": {
+    "actual_toolruntime": true,
+    "dynamic_default": 10,
+    "session_isolation": true,
+    "full_dsh_application": false
+  },
+  "source_delivery": {
+    "off_catalogue_pts": 107,
+    "native_png": "sha256:2e91cbf5f3a7cfbd159a8518f36cb3456abae9ea8ee48b896def8429c8352c55",
+    "across_profiles": true,
+    "across_sdk_and_mcp": true
+  },
+  "weights": {
+    "catalogue_D2": {
+      "n": 26,
+      "pass": 20,
+      "fail": 4,
+      "unknown": 2,
+      "weight": 0.7692307692307693,
+      "interval": [
+        0.7692307692307693,
+        0.8461538461538461
+      ],
+      "scope": {
+        "source_sha256": "d4fcc572aa3a832c826f278a4356537fa1be5057a1a8b79d7061422bf2c46502",
+        "time_base": "1/1000",
+        "pts_bounds": [
+          0,
+          8207
+        ],
+        "native_xywh": null,
+        "coordinate_space": "320-wide analysis raster",
+        "original_context_ids": [
+          "035729854991329b1baa252ca0cff768cfc56e5984f02a81d2c72df32a1ff747"
+        ]
+      },
+      "source": "original_context_predicate"
+    },
+    "D6_D2": {
+      "n": 8,
+      "pass": 2,
+      "fail": 4,
+      "unknown": 2,
+      "weight": 0.25,
+      "interval": [
+        0.25,
+        0.5
+      ],
+      "scope": {
+        "source_sha256": "d4fcc572aa3a832c826f278a4356537fa1be5057a1a8b79d7061422bf2c46502",
+        "time_base": "1/1000",
+        "pts_bounds": [
+          0,
+          8207
+        ],
+        "native_xywh": null,
+        "coordinate_space": "320-wide analysis raster",
+        "original_context_ids": [
+          "035729854991329b1baa252ca0cff768cfc56e5984f02a81d2c72df32a1ff747"
+        ]
+      },
+      "source": "original_context_predicate"
+    },
+    "D2_D2": {
+      "n": 20,
+      "pass": 20,
+      "fail": 0,
+      "unknown": 0,
+      "weight": 1,
+      "interval": [
+        1,
+        1
+      ],
+      "scope": {
+        "source_sha256": "d4fcc572aa3a832c826f278a4356537fa1be5057a1a8b79d7061422bf2c46502",
+        "time_base": "1/1000",
+        "pts_bounds": [
+          0,
+          8207
+        ],
+        "native_xywh": null,
+        "coordinate_space": "320-wide analysis raster",
+        "original_context_ids": [
+          "035729854991329b1baa252ca0cff768cfc56e5984f02a81d2c72df32a1ff747"
+        ]
+      },
+      "source": "original_context_predicate"
+    },
+    "cold": false,
+    "warm": true,
+    "progressive_bytes": 13360,
+    "full_bytes": 15894
+  },
+  "rounds": [
+    {
+      "mode": "A",
+      "carrier": 20,
+      "n": 20,
+      "pass": 20,
+      "fail": 0,
+      "unknown": 0
+    },
+    {
+      "mode": "B",
+      "carrier": 20,
+      "n": 20,
+      "pass": 20,
+      "fail": 0,
+      "unknown": 0
+    },
+    {
+      "mode": "C",
+      "carrier": 20,
+      "n": 20,
+      "pass": 14,
+      "fail": 6,
+      "unknown": 0
+    },
+    {
+      "mode": "D",
+      "carrier": 14,
+      "n": 79,
+      "pass": 19,
+      "fail": 43,
+      "unknown": 17
+    }
+  ],
+  "cr05_orders": {
+    "time": {
+      "count": 26,
+      "first": [
+        0,
+        8207
+      ]
+    },
+    "dimension": {
+      "count": 26,
+      "first": [
+        2314,
+        0
+      ]
+    },
+    "temporal_ranges": {
+      "count": 26,
+      "first": [
+        0,
+        2314
+      ]
+    },
+    "spatial": {
+      "count": 20,
+      "first": [
+        2314,
+        2807
+      ]
+    },
+    "common_root": {
+      "count": 20,
+      "first": [
+        2314,
+        2400
+      ]
+    },
+    "endpoints": {
+      "count": 20,
+      "first": [
+        2700,
+        2400
+      ]
+    },
+    "combined": {
+      "count": 26,
+      "first": [
+        0,
+        2314
+      ]
+    }
+  },
+  "cr07_reference_sample": {
+    "centers": [
+      2614,
+      5400
+    ],
+    "sequence": [
+      2614,
+      1200,
+      5400,
+      7007
+    ],
+    "automatic_attachments": 0
+  },
+  "amr": {
+    "node": "source",
+    "children": 2,
+    "calculations": 3,
+    "images": 0
+  },
+  "cross_source_cross_session_and_cross_version_rejected": true,
+  "zero_automatic_attachments": true
+}

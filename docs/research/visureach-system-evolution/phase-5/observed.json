@@ -1,0 +1,838 @@
+{
+  "checks": {
+    "audit.boundaries": {
+      "edge_hits": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "no_audio": "unavailable",
+      "with_audio": "dependency_missing"
+    },
+    "audit.cancel": {
+      "action": "cancel",
+      "checkpoints_after_abort": 1,
+      "checkpoints_after_retry": 0,
+      "initial": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "published_after_abort": 0,
+      "retry_reuse": [
+        false,
+        true
+      ]
+    },
+    "audit.compact": {
+      "first_track_cues": 2,
+      "hits": 0,
+      "returned_channel": "subtitle"
+    },
+    "audit.damage": {
+      "checkpoint_dirs_after_error": 1,
+      "checkpoint_dirs_after_retry": 1,
+      "incomplete": "error",
+      "restored_reuse": [
+        false,
+        true
+      ]
+    },
+    "audit.deadline": {
+      "action": "deadline",
+      "checkpoints_after_abort": 1,
+      "checkpoints_after_retry": 0,
+      "initial": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "published_after_abort": 0,
+      "retry_reuse": [
+        false,
+        true
+      ]
+    },
+    "audit.evidence": {
+      "attachment_sha256": "ae950ecb70c6082040123e0d8007a200882d797d4623c6146a0009a58ea42236",
+      "claim": [
+        "verified",
+        "mixed_evidence_scope"
+      ],
+      "crop_attachment_sha256": "002e660e974638e3ff77be1bd1c42b450684426778f7686581a944c905ff19e9",
+      "png_sha256": "0e473d6cc3c06bf3118214d4a14876fa190cf2e9c62f1bbba9e6ff46a825b644",
+      "pts": 7000,
+      "semantic_support": "requires_independent_review",
+      "text_box": [
+        175,
+        129,
+        299,
+        60
+      ]
+    },
+    "audit.inventory": {
+      "tools": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "tools_list_sha256": "580fd5d45ee316ad6386727928e33b7d3cfc270cd490188335b259eb0ddd8fc0",
+      "version": "0.6.0"
+    },
+    "audit.live": {
+      "committed": [
+        6250,
+        8750
+      ],
+      "gap": 5500,
+      "recovered_pts": 7000,
+      "tools": [
+        "live_catalog",
+        "live_read",
+        "live_status",
+        "live_wave",
+        "observer_guide"
+      ],
+      "tools_list_sha256": "1ffa70399917d1f5b6fe0f3020d78e28671441cbb45842b4f61b1f14dd607a09",
+      "version": "0.5.0"
+    },
+    "audit.no_ocr": {
+      "retried_eng": false,
+      "status": "dependency_missing"
+    },
+    "audit.ocr_retry": {
+      "retried_eng": true,
+      "status": "failed"
+    },
+    "audit.order": [
+      {
+        "first": "eng",
+        "hits": [
+          1,
+          0
+        ],
+        "reused": false
+      },
+      {
+        "first": "eng",
+        "hits": [
+          1,
+          0
+        ],
+        "reused": true
+      },
+      {
+        "first": "zho",
+        "hits": [
+          0,
+          1
+        ],
+        "reused": false
+      },
+      {
+        "first": "zho",
+        "hits": [
+          0,
+          1
+        ],
+        "reused": true
+      }
+    ],
+    "main.boundaries": {
+      "edge_hits": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "no_audio": "unavailable",
+      "with_audio": "dependency_missing"
+    },
+    "main.cancel": {
+      "action": "cancel",
+      "checkpoints_after_abort": 1,
+      "checkpoints_after_retry": 0,
+      "initial": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "published_after_abort": 0,
+      "retry_reuse": [
+        false,
+        true
+      ]
+    },
+    "main.compact": {
+      "first_track_cues": 2,
+      "hits": 0,
+      "returned_channel": "subtitle"
+    },
+    "main.damage": {
+      "checkpoint_dirs_after_error": 1,
+      "checkpoint_dirs_after_retry": 1,
+      "incomplete": "error",
+      "restored_reuse": [
+        false,
+        true
+      ]
+    },
+    "main.deadline": {
+      "action": "deadline",
+      "checkpoints_after_abort": 1,
+      "checkpoints_after_retry": 0,
+      "initial": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "published_after_abort": 0,
+      "retry_reuse": [
+        false,
+        true
+      ]
+    },
+    "main.evidence": {
+      "attachment_sha256": "ae950ecb70c6082040123e0d8007a200882d797d4623c6146a0009a58ea42236",
+      "claim": [
+        "verified",
+        "mixed_evidence_scope"
+      ],
+      "crop_attachment_sha256": "002e660e974638e3ff77be1bd1c42b450684426778f7686581a944c905ff19e9",
+      "png_sha256": "0e473d6cc3c06bf3118214d4a14876fa190cf2e9c62f1bbba9e6ff46a825b644",
+      "pts": 7000,
+      "semantic_support": "requires_independent_review",
+      "text_box": [
+        175,
+        129,
+        299,
+        60
+      ]
+    },
+    "main.inventory": {
+      "tools": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "tools_list_sha256": "580fd5d45ee316ad6386727928e33b7d3cfc270cd490188335b259eb0ddd8fc0",
+      "version": "0.6.1"
+    },
+    "main.no_ocr": {
+      "retried_eng": false,
+      "status": "dependency_missing"
+    },
+    "main.ocr_retry": {
+      "retried_eng": true,
+      "status": "failed"
+    },
+    "main.order": [
+      {
+        "first": "eng",
+        "hits": [
+          1,
+          0
+        ],
+        "reused": false
+      },
+      {
+        "first": "eng",
+        "hits": [
+          1,
+          0
+        ],
+        "reused": true
+      },
+      {
+        "first": "zho",
+        "hits": [
+          0,
+          1
+        ],
+        "reused": false
+      },
+      {
+        "first": "zho",
+        "hits": [
+          0,
+          1
+        ],
+        "reused": true
+      }
+    ],
+    "rc5.boundaries": {
+      "edge_hits": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "no_audio": "unavailable",
+      "with_audio": "dependency_missing"
+    },
+    "rc5.cancel": {
+      "action": "cancel",
+      "checkpoints_after_abort": 1,
+      "checkpoints_after_retry": 0,
+      "initial": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observation_query",
+        "observer_guide",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open",
+        "video_text_search"
+      ],
+      "published_after_abort": 0,
+      "retry_reuse": [
+        false,
+        true
+      ]
+    },
+    "rc5.classic": {
+      "tools": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_view_pack",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "tools_list_sha256": "6de9f16179b54effcd9295280d9fa84eb6637f61bf6ca0b29babbe141f9958b7",
+      "version": "0.6.0"
+    },
+    "rc5.compact": {
+      "first_track_cues": 2,
+      "hits": 0,
+      "returned_channel": "subtitle"
+    },
+    "rc5.damage": {
+      "checkpoint_dirs_after_error": 1,
+      "checkpoint_dirs_after_retry": 1,
+      "incomplete": "error",
+      "restored_reuse": [
+        false,
+        true
+      ]
+    },
+    "rc5.deadline": {
+      "action": "deadline",
+      "checkpoints_after_abort": 0,
+      "checkpoints_after_retry": 0,
+      "initial": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observation_query",
+        "observer_guide",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open",
+        "video_text_search"
+      ],
+      "published_after_abort": 0,
+      "retry_reuse": [
+        false,
+        true
+      ]
+    },
+    "rc5.evidence": {
+      "attachment_sha256": "ae950ecb70c6082040123e0d8007a200882d797d4623c6146a0009a58ea42236",
+      "claim": [
+        "verified",
+        "mixed_evidence_scope"
+      ],
+      "crop_attachment_sha256": "002e660e974638e3ff77be1bd1c42b450684426778f7686581a944c905ff19e9",
+      "png_sha256": "0e473d6cc3c06bf3118214d4a14876fa190cf2e9c62f1bbba9e6ff46a825b644",
+      "pts": 7000,
+      "semantic_support": "requires_independent_review",
+      "text_box": [
+        175,
+        129,
+        299,
+        60
+      ]
+    },
+    "rc5.inventory": {
+      "tools": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_view_pack",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_query",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "tools_list_sha256": "6d2256dcef365fb8b9a96bf94072373433a1ebab8ebd08b153777b5872b59792",
+      "version": "0.7.0-rc.5"
+    },
+    "rc5.live": {
+      "committed": [
+        6250,
+        8750
+      ],
+      "gap": 5500,
+      "recovered_pts": 7000,
+      "tools": [
+        "live_catalog",
+        "live_read",
+        "live_status",
+        "live_wave",
+        "observer_guide"
+      ],
+      "tools_list_sha256": "e8c405061124c8d917dab388a8425b39cfafb432a879d7f4597706e4448fe55e",
+      "version": "0.5.0"
+    },
+    "rc5.no_ocr": {
+      "retried_eng": false,
+      "status": "dependency_missing"
+    },
+    "rc5.ocr_retry": {
+      "retried_eng": true,
+      "status": "failed"
+    },
+    "rc5.official": {
+      "dynamic_initial_tools": 12,
+      "explicit_image_attachments": 4,
+      "mcp_tools": 42,
+      "metadata_auto_attachments": 0,
+      "static_fallback_tools": 42,
+      "time_base": "1/1000",
+      "video_sha256": "c967b68a765c0cf8965c7854767bac7e7ec2742ffe4d1016898dd5b4155e8e85"
+    },
+    "rc5.order": [
+      {
+        "first": "eng",
+        "hits": [
+          1,
+          0
+        ],
+        "reused": false
+      },
+      {
+        "first": "eng",
+        "hits": [
+          1,
+          0
+        ],
+        "reused": true
+      },
+      {
+        "first": "zho",
+        "hits": [
+          0,
+          1
+        ],
+        "reused": false
+      },
+      {
+        "first": "zho",
+        "hits": [
+          0,
+          1
+        ],
+        "reused": true
+      }
+    ],
+    "rc5.simulation": {
+      "simulated_filter_status": "failed",
+      "simulated_srt": [
+        {
+          "clipped_end": "65/8",
+          "guard": "1/1000",
+          "local_srt_ms": [
+            800,
+            3000
+          ],
+          "mapped_unclipped": [
+            "257/40",
+            "69/8"
+          ],
+          "pcm_samples": [
+            0,
+            40000
+          ]
+        },
+        {
+          "clipped_end": "65/8",
+          "guard": "1/1000",
+          "local_srt_ms": [
+            550,
+            3000
+          ],
+          "mapped_unclipped": [
+            "257/40",
+            "71/8"
+          ],
+          "pcm_samples": [
+            4000,
+            40000
+          ]
+        }
+      ],
+      "whisper_inference": false
+    },
+    "tag.inventory": {
+      "tools": [
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "tools_list_sha256": "580fd5d45ee316ad6386727928e33b7d3cfc270cd490188335b259eb0ddd8fc0",
+      "version": "0.6.0"
+    },
+    "tag.smoke": {
+      "hits": 1
+    }
+  },
+  "failed": {},
+  "media_sha256": {
+    "av": "164184e3b2880d361720b64caef89d90ea78e13059dd54008cb865c7a13e3e6e",
+    "eng": "38d02bae180372883e566146467326a92c760c22ad9a03b6d512897ccaf31939",
+    "seed": "9fb3bacd1ca5c5ff93a1f12bec06390707762ab730defeadc5b25c8ae22115a3",
+    "video": "e593a72406ad42204f140b8b50d6cc9d7b0cf0d663692984daa4735a5767f137",
+    "zho": "1a35c85408da6cf7bddfb67a1e6c9115809ae02822f9cae928f4d8a997aa8fa7"
+  },
+  "sources": {
+    "audit": {
+      "installed_artifact": null,
+      "package": "@local/dsh-video-observer",
+      "source_commit": "88d7bfed8f00f789d9249eb2f57b89075ee62c41",
+      "source_file_sha256": {
+        "index.js": "df22917091bbe9deed0aec08ca09e6b4a2cd87047f157d23f9a53f0c915ee65b",
+        "mcp_stdio.js": "7032856bb4d5d29dda13db89241d5a5c9b88b9d3d9664aa6651f73fd5e402673",
+        "package.json": "527f2fbb2144637cf6c45448286f495650c7b260a023e0acdccd6a117610c6ee"
+      },
+      "tree": "e96d93da65894ae874970df38c42c74f0abcd8a1",
+      "version": "0.6.0"
+    },
+    "main": {
+      "installed_artifact": null,
+      "package": "dsh-visureach",
+      "source_commit": "b961c696e121abcf7bd72f7f55fea20b4922d655",
+      "source_file_sha256": {
+        "index.js": "14c5e16b066b45352228cbc299121294db8d8bc05f1761502e4afb7375c051ad",
+        "mcp_stdio.js": "2b05b3c834d7bbb4d4d91baba21b9dd82b1c947dcc250d9e9caa1c518f68041e",
+        "package.json": "e28063a773ae8b8b2cfe17cc4afc38ff77af944d5edee1d9f74f89b3fb44a421"
+      },
+      "tree": "32c2032fc00ea2bedd71e205717af52933dfaae8",
+      "version": "0.6.1"
+    },
+    "rc5": {
+      "engines": {
+        "EvidenWeft": {
+          "evidenweft_runtime": "13d7322e78955167b9862449929d0f3bd7998474",
+          "p1": "58c545b0e767e1126b059313c58158bdead29599",
+          "source_commit": "323df669bb806984e18c25b3a75756504d646491"
+        },
+        "PrediLoom": {
+          "prediloom": "8c88cc5daee60cd29d8e8059bb5486d84f180023",
+          "source_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+        }
+      },
+      "installed_artifact": null,
+      "package": "dsh-visureach",
+      "source_commit": "9b3a8d97fe67678a9011972bb0f298f8e5470bbf",
+      "source_file_sha256": {
+        "download.js": "4d054df35b18a410105a3bdd896134acaf5cda032a5ae5803c382363aebc3cf5",
+        "ic01_plugin.js": "2b229b357d4227c89de453fb3764ed0fd8c748eb2f7285bad944b28a27875604",
+        "index.js": "2ef2c9c5e8ae2de5b0461e7732d10fb168b95c820fadc614c411f1e906ed2f92",
+        "mcp_stdio.js": "8cbb4f760932d8b5c0d38c51540cf693581165f51d4962b0dc50c8871f94294f",
+        "package.json": "ad971ed65cd79d554d2fe0b88d85095f86cabfe6ec5004b453bbd01a508028ce",
+        "verify_ic01.mjs": "733c77ea1c640b60770348104b4b2e39ceaf0e4bada6aab4cc50dfd9cf18b83e",
+        "verify_media.mjs": "a232c9fca24a342a1eb11ab398d6bdf67de63ee13def090509a1b7dd85035f2c"
+      },
+      "tree": "3893ff5268ae9f69bd6bd15975630997eb85f1e3",
+      "version": "0.7.0-rc.5"
+    },
+    "tag": {
+      "installed_artifact": null,
+      "package": "@local/dsh-video-observer",
+      "source_commit": "2f17ed1264834245d5c634ecf30baaf47f4996d4",
+      "source_file_sha256": {
+        "index.js": "df22917091bbe9deed0aec08ca09e6b4a2cd87047f157d23f9a53f0c915ee65b",
+        "mcp_stdio.js": "7032856bb4d5d29dda13db89241d5a5c9b88b9d3d9664aa6651f73fd5e402673",
+        "package.json": "527f2fbb2144637cf6c45448286f495650c7b260a023e0acdccd6a117610c6ee"
+      },
+      "tree": "042988e533dbb4a3c4afd947ab16d9fc857bc922",
+      "version": "0.6.0"
+    }
+  }
+}

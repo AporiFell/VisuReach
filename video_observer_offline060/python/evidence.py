@@ -11,28 +11,31 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-import cv2
-import numpy as np
-from PIL import Image
-
 HERE = Path(__file__).resolve().parent
 VENDOR = HERE.parent / "vendor" / "P2_24"
 sys.path.insert(0, str(VENDOR))
-from if16_research.nominate import regions
-from if16_research.common import RULES
-from p1.core import Parameters, pair_metrics, quality
-from p1.photometric import brightness_metrics
-from p14_scene_prototypes.features import histogram, sift_pair
-
-FEATURES = json.loads((VENDOR / "p14_scene_prototypes/protocol.json").read_text(encoding="utf-8"))
 
 
 def file_hash(path):
     with Path(path).open("rb") as handle:
-        return sha256(handle.read()).hexdigest()
+        digest = sha256()
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            digest.update(chunk)
+        return digest.hexdigest()
 
 
 def inspect_pair(args):
+    # Each operation runs in a fresh process. Keep the measurement stack off the text and crop paths.
+    import cv2
+    import numpy as np
+    from PIL import Image
+    from if16_research.nominate import regions
+    from if16_research.common import RULES
+    from p1.core import Parameters, pair_metrics, quality
+    from p1.photometric import brightness_metrics
+    from p14_scene_prototypes.features import histogram, sift_pair
+
+    features = json.loads((VENDOR / "p14_scene_prototypes/protocol.json").read_text(encoding="utf-8"))
     raw = [Image.open(p).convert("RGB") for p in args["paths"]]
     native = raw[0].size
     width, height = 320, max(8, round(320 * native[1] / native[0]))
@@ -41,13 +44,13 @@ def inspect_pair(args):
     params = Parameters()
     motion = pair_metrics(first, second, params)
     light = brightness_metrics(first, second, motion, params)
-    detector = cv2.SIFT_create(nfeatures=FEATURES["sift"]["nfeatures"])
+    detector = cv2.SIFT_create(nfeatures=features["sift"]["nfeatures"])
     try:
         sift = sift_pair(detector.detectAndCompute(first, None), detector.detectAndCompute(second, None),
-                         first.shape, second.shape, FEATURES["sift"], args["root"])
+                         first.shape, second.shape, features["sift"], args["root"])
     except cv2.error as exc:
         sift = {"verified": False, "reason": str(exc), "inlier_pairs": []}
-    hue = [histogram(c, FEATURES["histogram"]) for c in colors]
+    hue = [histogram(c, features["histogram"]) for c in colors]
     edge = [cv2.Canny(gray, 48, 124) > 0 for gray in (first, second)]
     local = {"state": "unassessable", "reason": "no supported 2D alignment", "regions": []}
     if motion["registration_valid"]:
@@ -81,6 +84,9 @@ def inspect_pair(args):
 
 
 def semantic(args):
+    import numpy as np
+    from PIL import Image
+
     assets = Path(args["assets"])
     for dependency in args.get("python_paths", []):
         sys.path.append(dependency)
@@ -138,7 +144,26 @@ def ocr(args):
     if sys.platform == "win32":
         raw = command(["powershell.exe", "-NoProfile", "-ExecutionPolicy", "RemoteSigned", "-File",
                        str(HERE / "ocr_windows.ps1"), args["path"], args.get("language") or ""])
-        return {"status": "completed", "channel": "OCR", "engine": "Windows.Media.Ocr", "items": json.loads(raw)}
+        parsed = json.loads(raw)
+        if isinstance(parsed, dict):
+            if parsed.get("status") == "failed":
+                return {
+                    "status": "failed",
+                    "channel": "OCR",
+                    "engine": "Windows.Media.Ocr",
+                    "reason": parsed.get("reason", "Windows OCR failed."),
+                    "requested_language": parsed.get("requested_language"),
+                    "installed_languages": parsed.get("installed_languages", []),
+                }
+            return {
+                "status": "completed",
+                "channel": "OCR",
+                "engine": "Windows.Media.Ocr",
+                "resolved_language": parsed.get("resolved_language"),
+                "installed_languages": parsed.get("installed_languages", []),
+                "items": parsed.get("items", []),
+            }
+        return {"status": "completed", "channel": "OCR", "engine": "Windows.Media.Ocr", "items": parsed}
     return {"status": "dependency_missing", "channel": "OCR", "reason": "Configure a Tesseract executable and installed language data."}
 
 
@@ -146,6 +171,15 @@ def get_text_track(args):
     ffmpeg = args["ffmpeg"]
     ffprobe = args["ffprobe"]
     kind = args["channel"]
+    if kind == "auto":
+        subtitles = get_text_track(dict(args, channel="subtitle"))
+        if subtitles.get("items"):
+            return subtitles
+        speech = get_text_track(dict(args, channel="asr"))
+        speech["subtitle_status"] = subtitles["status"]
+        return speech
+    if kind not in ("subtitle", "asr"):
+        raise ValueError("Expected auto, subtitle or asr")
     selector = "s:0" if kind == "subtitle" else "a:0"
     source_info = json.loads(command([ffprobe, "-v", "error", "-select_streams", selector, "-show_entries",
                                       "stream=index,start_time,time_base,codec_name:format=start_time", "-of", "json", args["source"]]))
@@ -156,7 +190,10 @@ def get_text_track(args):
     with text_workdir() as scratch:
         target = scratch / "text.srt"
         if kind == "subtitle":
-            command([ffmpeg, "-v", "error", "-i", args["source"], "-map", "0:s:0", "-c:s", "srt", str(target)])
+            try:
+                command([ffmpeg, "-v", "error", "-i", args["source"], "-map", "0:s:0", "-c:s", "srt", str(target)])
+            except subprocess.CalledProcessError:
+                return {"status": "unsupported", "channel": kind, "reason": "Cannot decode this subtitle as text. Try ASR."}
         else:
             if not args.get("model") or not Path(args["model"]).is_file():
                 return {"status": "dependency_missing", "channel": kind, "reason": "Configure a local whisper.cpp model (GGML)."}
@@ -165,8 +202,21 @@ def get_text_track(args):
                 (scratch / "model.bin").hardlink_to(Path(args["model"]).resolve())
             except OSError:
                 shutil.copyfile(args["model"], scratch / "model.bin")
-            command([ffmpeg, "-v", "error", "-i", args["source"], "-map", "0:a:0", "-af",
-                     "whisper=model=model.bin:destination=text.srt:format=srt:queue=30:use_gpu=false", "-f", "null", "-"], cwd=scratch)
+            language = args.get("language") or "auto"
+            if not re.fullmatch(r"auto|[a-z]{2,3}", language):
+                raise ValueError("Use auto or a Whisper language code.")
+            start = max(offset, args["start"], float(stream.get("start_time", offset)))
+            duration = args["end"] - start
+            if duration <= 0:
+                return {"status": "unavailable", "channel": kind, "reason": "No audio in this range."}
+            try:
+                command([ffmpeg, "-v", "error", "-ss", str(start - offset), "-i", args["source"],
+                         "-map", "0:a:0", "-af", f"atrim=duration={duration},asetpts=PTS-STARTPTS,"
+                         f"whisper=model=model.bin:language={language}:destination=text.srt:format=srt:queue=15:use_gpu=false",
+                         "-f", "null", "-"], cwd=scratch)
+            except subprocess.CalledProcessError:
+                return {"status": "failed", "channel": kind, "reason": "Check FFmpeg whisper filter, language and GGML model."}
+            offset = start
         srt = target.read_text(encoding="utf-8-sig") if target.exists() else ""
     def second(stamp):
         hours, minutes, tail = stamp.replace(",", ".").split(":")
@@ -176,7 +226,9 @@ def get_text_track(args):
     time = r"(\d+:\d+:\d+[,.]\d+)"
     for cue in re.finditer(rf"(?m)^{time} --> {time}[^\n]*\n(.*?)(?=\n\n|\Z)", srt, re.S):
         lo, hi = second(cue.group(1)), second(cue.group(2))
-        if lo <= args["end"] and hi >= args["start"]:
+        if kind == "asr":
+            hi = min(hi, args["end"])
+        if lo < args["end"] and hi > args["start"] and hi > lo:
             blocks.append({"start_seconds": lo, "end_seconds": hi, "text": cue.group(3).strip()})
     return {"status": "completed", "channel": kind, "stream": stream, "items": blocks, "source_time_offset": offset,
             "model_sha256": file_hash(args["model"]) if kind == "asr" else None,
@@ -184,6 +236,8 @@ def get_text_track(args):
 
 
 def crop(args):
+    from PIL import Image
+
     with Image.open(args["path"]) as source:
         x, y, width, height = args["native_xywh"]
         if x < 0 or y < 0 or width < 1 or height < 1 or x + width > source.width or y + height > source.height:
@@ -195,9 +249,129 @@ def crop(args):
     return {"status": "completed", "width": output.width, "height": output.height}
 
 
+def crop_pack(args):
+    import numpy as np
+    from PIL import Image, ImageDraw
+
+    items = args.get("items") or []
+    if not items:
+        raise ValueError("Provide at least one ROI view item.")
+    scale = float(args.get("scale", 1))
+    if not np.isfinite(scale) or scale < 1:
+        raise ValueError("Scale must be a finite number >= 1.")
+    pad = int(args.get("pad", 8))
+    header_h = int(args.get("header_height", 22))
+    max_w = min(4096, max(256, int(args.get("max_panel_width", 1920))))
+    max_h = min(4096, max(256, int(args.get("max_panel_height", 1080))))
+    out_dir = Path(args["out_dir"])
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    prepared = []
+    for item in items:
+        x, y, w, h = item["native_xywh"]
+        with Image.open(item["path"]) as source:
+            if x < 0 or y < 0 or w < 1 or h < 1 or x + w > source.width or y + h > source.height:
+                raise ValueError(
+                    f"Crop [{x}, {y}, {w}, {h}] is outside the native image ({source.width}x{source.height}); "
+                    "coordinates are never silently clamped."
+                )
+            tile_img = source.convert("RGB").crop((x, y, x + w, y + h))
+        if scale != 1:
+            tw = max(1, round(w * scale))
+            th = max(1, round(h * scale))
+            tile_img = tile_img.resize((tw, th), Image.Resampling.LANCZOS)
+        else:
+            tw, th = w, h
+        if tw + 2 * pad > 4096 or th + header_h + 2 * pad > 4096 or (tw * th) > 12_000_000:
+            raise ValueError(f"Tile {tw}x{th} exceeds attachment envelope bounds.")
+        prepared.append({**item, "tile_img": tile_img, "tw": tw, "th": th})
+
+    panels = []
+    cur = []
+    cur_x = pad
+    cur_y = pad + header_h
+    row_h = 0
+
+    def flush():
+        nonlocal cur, cur_x, cur_y, row_h
+        if not cur:
+            return
+        pw = max(c["px"] + c["tw"] + pad for c in cur)
+        ph = max(c["py"] + c["th"] + pad for c in cur)
+        if pw > 4096 or ph > 4096 or (pw * ph) > 12_000_000:
+            raise ValueError(f"Packed panel {pw}x{ph} exceeds attachment envelope bounds.")
+        canvas = Image.new("RGB", (pw, ph), (22, 24, 28))
+        draw = ImageDraw.Draw(canvas)
+        for c in cur:
+            hx, hy, hw, hh = c["px"], c["py"] - header_h, c["tw"], header_h
+            draw.rectangle([hx, hy, hx + hw - 1, hy + hh - 1], fill=(38, 44, 54))
+            lbl = f"pts={c['pts']} {c['seconds']:.2f}s {c['native_xywh']}"
+            if c.get("label"):
+                lbl = f"{c['label']} | {lbl}"
+            max_chars = max(8, hw // 6)
+            draw.text((hx + 3, hy + 4), lbl[:max_chars], fill=(235, 240, 245))
+            canvas.paste(c["tile_img"], (c["px"], c["py"]))
+        panel_idx = len(panels)
+        panel_path = out_dir / f"pack_{panel_idx}.png"
+        canvas.save(panel_path, format="PNG")
+        reloaded = Image.open(panel_path).convert("RGB")
+        panel_tiles = []
+        for c in cur:
+            crop_back = reloaded.crop((c["px"], c["py"], c["px"] + c["tw"], c["py"] + c["th"]))
+            src_arr = np.asarray(c["tile_img"], dtype=np.int16)
+            dst_arr = np.asarray(crop_back, dtype=np.int16)
+            diff = np.abs(src_arr - dst_arr)
+            panel_tiles.append({
+                "input_index": c["input_index"],
+                "parent_evidence_id": c["parent_evidence_id"],
+                "pts": c["pts"],
+                "seconds": c["seconds"],
+                "source_frame": c["source_frame"],
+                "time_base": c["time_base"],
+                "native_xywh": c["native_xywh"],
+                "panel_xywh": [c["px"], c["py"], c["tw"], c["th"]],
+                "header_xywh": [c["px"], c["py"] - header_h, c["tw"], header_h],
+                "scale": scale,
+                "label": c.get("label"),
+                "pixel_parity_max_diff": int(diff.max()),
+                "pixel_parity_mae": float(diff.mean()),
+            })
+        panels.append({
+            "panel_index": panel_idx,
+            "path": str(panel_path),
+            "width": pw,
+            "height": ph,
+            "pixel_count": pw * ph,
+            "bytes": panel_path.stat().st_size,
+            "tiles": panel_tiles,
+        })
+        cur = []
+        cur_x = pad
+        cur_y = pad + header_h
+        row_h = 0
+
+    for c in prepared:
+        eff_max_w = max(max_w, c["tw"] + 2 * pad)
+        eff_max_h = max(max_h, c["th"] + header_h + 2 * pad)
+        if cur and (cur_x + c["tw"] + pad > eff_max_w):
+            cur_x = pad
+            cur_y += row_h + pad + header_h
+            row_h = 0
+        if cur:
+            next_pw = max(max(x["px"] + x["tw"] + pad for x in cur), cur_x + c["tw"] + pad)
+            next_ph = max(max(x["py"] + x["th"] + pad for x in cur), cur_y + c["th"] + pad)
+            if next_ph > eff_max_h or (next_pw * next_ph) > 12_000_000:
+                flush()
+        cur.append({**c, "px": cur_x, "py": cur_y})
+        cur_x += c["tw"] + pad
+        row_h = max(row_h, c["th"])
+    flush()
+    return {"status": "completed", "scale": scale, "panels": panels}
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("operation", choices=("pair", "semantic", "ocr", "text", "crop", "research", "local_observation"))
+    parser.add_argument("operation", choices=("pair", "semantic", "ocr", "text", "crop", "crop_pack", "research", "local_observation"))
     parser.add_argument("request", type=Path)
     args = parser.parse_args()
     request = json.loads(args.request.read_text(encoding="utf-8"))
@@ -208,9 +382,11 @@ def main():
         from local_observation import inspect
         fn = inspect
     else:
-        fn = {"pair": inspect_pair, "semantic": semantic, "ocr": ocr, "text": get_text_track, "crop": crop}[args.operation]
+        fn = {"pair": inspect_pair, "semantic": semantic, "ocr": ocr, "text": get_text_track, "crop": crop, "crop_pack": crop_pack}[args.operation]
     try:
         result = fn(request)
+    except ValueError as exc:
+        result = {"status": "failed", "reason": str(exc)}
     except (ImportError, FileNotFoundError) as exc:
         result = {"status": "dependency_missing", "reason": str(exc)}
     except subprocess.CalledProcessError as exc:

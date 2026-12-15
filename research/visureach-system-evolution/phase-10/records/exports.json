@@ -1,0 +1,27 @@
+{
+  "text": {
+    "bytes": 621,
+    "sha256": "723b9c66703751a71c7561f7ac1c0921924632e6c6d01edf056e3ab7007a178a",
+    "cues": 16
+  },
+  "large": {
+    "bytes": 83271,
+    "sha256": "817b4ce57b59f993831fd9f2c7eb087dd354703550eee3ee6a684f2753aeeeea",
+    "cues": 2048
+  },
+  "over": {
+    "bytes": 1314119,
+    "sha256": "012551fd1e5cd7198ebc00f5c36a497c5907e5c75d6216c51d0e70d2bd1d42ce",
+    "cues": 2048
+  },
+  "bad": {
+    "bytes": 142,
+    "sha256": "5ca324302d797070a6a9670aa20a015edf90f45708dc1aa1e4bbf3295dc64d43",
+    "cues": 3
+  },
+  "swap": {
+    "bytes": 647,
+    "sha256": "a05b43a22961133a22e79b171f1b34b39866e6792065a34d0b2f712a9a72726f",
+    "cues": 16
+  }
+}

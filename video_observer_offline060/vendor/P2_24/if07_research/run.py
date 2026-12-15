@@ -206,7 +206,7 @@ def main():
     historical=historic(out)
     prediction_code={name:sha(HERE/name) for name in ('run.py','ledger.py','inference.py','p2.py','protocol.json','__init__.py')}
     locks={'historical_files':historical,'historical_sources':old,'media_snapshot':listed,'pred_code':prediction_code,
-       'external_task_card_sha256':sha(Path('C:/Users/Administrator/Desktop/视觉插件/video-keyframes-lightweight-master-IF07-next.md')),
+       'external_task_card_sha256':sha(Path('./video-keyframes-lightweight-master-IF07-next.md')),
        'review_file_hashes_only':{str(PREV/f):sha(PREV/f) for f in ('labels_B_sealed.json','labels_P2_sealed.json')}}
     dump(out/'lock.json',locks);shutil.copyfile(HERE/'protocol.json',out/'protocol_locked.json')
     d={'status':'running','completed':{k:[] for k in STAGES},'failures':[],'prediction_opened_labels':False}

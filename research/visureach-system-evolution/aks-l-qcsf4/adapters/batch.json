@@ -1,0 +1,354 @@
+{
+  "pin": "b0b8a58fedf1d05d78151e2969cecde60e83721d",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "threads": 1,
+  "summary": {
+    "separate": {
+      "calls": 4.0,
+      "cli_s": 0.418005,
+      "selector_input_bytes": 11967.0,
+      "worker_hwm_kib": 24956.0,
+      "child_hwm_kib": 20480.0,
+      "wall_s": 0.509821,
+      "cpu_s": 0.50919
+    },
+    "batch": {
+      "calls": 1.0,
+      "cli_s": 0.09597,
+      "selector_input_bytes": 11961.0,
+      "worker_hwm_kib": 24956.0,
+      "child_hwm_kib": 20480.0,
+      "wall_s": 0.18082949999999998,
+      "cpu_s": 0.180255
+    },
+    "batch_faster": 12,
+    "median_paired_saving_s": 0.31768
+  },
+  "pairs": [
+    {
+      "case": "apollo124",
+      "repeat": 0,
+      "order": [
+        "separate",
+        "batch"
+      ],
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.51439,
+        "selector_input_bytes": 12042,
+        "worker_hwm_kib": 24828,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.657653,
+        "cpu_s": 0.655404
+      },
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.0828,
+        "selector_input_bytes": 12036,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.179413,
+        "cpu_s": 0.178811
+      },
+      "output_sha256": "556f6b900ec61098edc697832c611eb5591b174e3f05eb1b9324cb3f0c723857"
+    },
+    {
+      "case": "bunny298",
+      "repeat": 0,
+      "order": [
+        "batch",
+        "separate"
+      ],
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.08175,
+        "selector_input_bytes": 29653,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.182246,
+        "cpu_s": 0.181699
+      },
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.51726,
+        "selector_input_bytes": 29659,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.585378,
+        "cpu_s": 0.581902
+      },
+      "output_sha256": "b96fde5f000e20cfa0380cc826f049b97978cd2e50093ac6c6b873133a5bd0b1"
+    },
+    {
+      "case": "controlled128",
+      "repeat": 0,
+      "order": [
+        "separate",
+        "batch"
+      ],
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.41559,
+        "selector_input_bytes": 11892,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.519327,
+        "cpu_s": 0.519179
+      },
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.12789,
+        "selector_input_bytes": 11886,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.202397,
+        "cpu_s": 0.196055
+      },
+      "output_sha256": "2bca0f7908f02cf2d2d23ce0c0df08c8c7a64bd0c0892ea539c988dc3d40940c"
+    },
+    {
+      "case": "controlled256",
+      "repeat": 0,
+      "order": [
+        "batch",
+        "separate"
+      ],
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.09676,
+        "selector_input_bytes": 23774,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.195769,
+        "cpu_s": 0.195275
+      },
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.4726,
+        "selector_input_bytes": 23780,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.547297,
+        "cpu_s": 0.546615
+      },
+      "output_sha256": "fbe3d056d7a4b04a5551ce521d3ef5b227d9484318fde9b39126d0e57d669053"
+    },
+    {
+      "case": "controlled96+32",
+      "repeat": 0,
+      "order": [
+        "separate",
+        "batch"
+      ],
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.37594,
+        "selector_input_bytes": 11867,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.444751,
+        "cpu_s": 0.442109
+      },
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.09783,
+        "selector_input_bytes": 11861,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.178822,
+        "cpu_s": 0.17827
+      },
+      "output_sha256": "37aa9ed8f22c0a3f30986b3e68092d0c66394461c34d4599121fe1809e50e16f"
+    },
+    {
+      "case": "greenland_nasa",
+      "repeat": 0,
+      "order": [
+        "batch",
+        "separate"
+      ],
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.08429,
+        "selector_input_bytes": 11527,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.154455,
+        "cpu_s": 0.153979
+      },
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.39368,
+        "selector_input_bytes": 11533,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.472886,
+        "cpu_s": 0.467022
+      },
+      "output_sha256": "7aa6650b8b2eb8cf2512d7208a27dfc102b1b683b35fdf75185828b65d906205"
+    },
+    {
+      "case": "apollo124",
+      "repeat": 1,
+      "order": [
+        "batch",
+        "separate"
+      ],
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.10545,
+        "selector_input_bytes": 12036,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20340,
+        "wall_s": 0.207159,
+        "cpu_s": 0.202785
+      },
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.4684,
+        "selector_input_bytes": 12042,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.548533,
+        "cpu_s": 0.547124
+      },
+      "output_sha256": "556f6b900ec61098edc697832c611eb5591b174e3f05eb1b9324cb3f0c723857"
+    },
+    {
+      "case": "bunny298",
+      "repeat": 1,
+      "order": [
+        "separate",
+        "batch"
+      ],
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.42042,
+        "selector_input_bytes": 29659,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.500315,
+        "cpu_s": 0.499201
+      },
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.09966,
+        "selector_input_bytes": 29653,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.175572,
+        "cpu_s": 0.175179
+      },
+      "output_sha256": "b96fde5f000e20cfa0380cc826f049b97978cd2e50093ac6c6b873133a5bd0b1"
+    },
+    {
+      "case": "controlled128",
+      "repeat": 1,
+      "order": [
+        "batch",
+        "separate"
+      ],
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.09231,
+        "selector_input_bytes": 11886,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.186699,
+        "cpu_s": 0.186271
+      },
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.36542,
+        "selector_input_bytes": 11892,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.441848,
+        "cpu_s": 0.441512
+      },
+      "output_sha256": "2bca0f7908f02cf2d2d23ce0c0df08c8c7a64bd0c0892ea539c988dc3d40940c"
+    },
+    {
+      "case": "controlled256",
+      "repeat": 1,
+      "order": [
+        "separate",
+        "batch"
+      ],
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.49687,
+        "selector_input_bytes": 23780,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.601875,
+        "cpu_s": 0.60097
+      },
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.18348,
+        "selector_input_bytes": 23774,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.347794,
+        "cpu_s": 0.346889
+      },
+      "output_sha256": "fbe3d056d7a4b04a5551ce521d3ef5b227d9484318fde9b39126d0e57d669053"
+    },
+    {
+      "case": "controlled96+32",
+      "repeat": 1,
+      "order": [
+        "batch",
+        "separate"
+      ],
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.09518,
+        "selector_input_bytes": 11861,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.176718,
+        "cpu_s": 0.1764
+      },
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.38782,
+        "selector_input_bytes": 11867,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.467415,
+        "cpu_s": 0.467225
+      },
+      "output_sha256": "37aa9ed8f22c0a3f30986b3e68092d0c66394461c34d4599121fe1809e50e16f"
+    },
+    {
+      "case": "greenland_nasa",
+      "repeat": 1,
+      "order": [
+        "separate",
+        "batch"
+      ],
+      "separate": {
+        "calls": 4,
+        "cli_s": 0.33802,
+        "selector_input_bytes": 11533,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.414145,
+        "cpu_s": 0.413622
+      },
+      "batch": {
+        "calls": 1,
+        "cli_s": 0.08697,
+        "selector_input_bytes": 11527,
+        "worker_hwm_kib": 24956,
+        "child_hwm_kib": 20480,
+        "wall_s": 0.158163,
+        "cpu_s": 0.157841
+      },
+      "output_sha256": "7aa6650b8b2eb8cf2512d7208a27dfc102b1b683b35fdf75185828b65d906205"
+    }
+  ]
+}
