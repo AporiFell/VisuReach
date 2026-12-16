@@ -1,0 +1,191 @@
+{
+  "exact": true,
+  "rows": [
+    {
+      "arm": "off",
+      "measured": {
+        "wall": 91.69438908300003,
+        "user": 73.872652,
+        "sys": 2.221151,
+        "child_user": 15.125393,
+        "child_sys": 0.34387999999999996,
+        "rchar": 383055024,
+        "wchar": 340637304,
+        "syscr": 41212,
+        "syscw": 17583,
+        "read_bytes": 0,
+        "write_bytes": 143552512,
+        "cancelled_write_bytes": 262144
+      },
+      "frames": 1156,
+      "windows": 2,
+      "checks": {
+        "manifest.json": "fa48bb7e916170522228d95925fb8a7feccd998d9992f8c9cf87b132503581fb",
+        "receipt.json": "f31d5f6a4af45d674b5bb5d37012e4b4a02033e3896bcc06c22c9498f5f4110f",
+        "index.json": "770401f4f4eec780b680d0b2c8b230714271b735720a645ee7e18faa05c6daf5",
+        "wave.json": "676cdca5e77f34c7d88b011b8d1c2b86c92523ac08f18e975cbb01c2cc61d8d9",
+        "catalog.json": "5452a5364cb9603a8205e11ccf51d3598f69444b3f2546b51eb62a491d513176",
+        "window-1.json": "1a355f409c015812410ea9243c247e9e792d20bdc5a4725af9a7ac4282514b50",
+        "window-0.json": "cec686e09903c30c194241cdfdab59e2062caf1fc25459873fb7a557c97b8be9",
+        "png": "8a2ff32b71118677de04986ed7c812bb2a00eb4e700d8296a33e71c1184917ea"
+      },
+      "checkpoint_count": 713,
+      "checkpoint_png_bytes": 65364725,
+      "final_allocated_disk_bytes": 92798976,
+      "high_rss_kib": 922400,
+      "d1": {},
+      "load_at_end": [
+        6.69189453125,
+        3.26904296875,
+        1.3056640625
+      ],
+      "affinity": [
+        4
+      ]
+    },
+    {
+      "arm": "joint",
+      "measured": {
+        "wall": 80.32973288400012,
+        "user": 62.810696,
+        "sys": 2.254918,
+        "child_user": 14.8194,
+        "child_sys": 0.398735,
+        "rchar": 253010100,
+        "wchar": 291433458,
+        "syscr": 9899,
+        "syscw": 15376,
+        "read_bytes": 0,
+        "write_bytes": 96276480,
+        "cancelled_write_bytes": 0
+      },
+      "frames": 1156,
+      "windows": 2,
+      "checks": {
+        "manifest.json": "fa48bb7e916170522228d95925fb8a7feccd998d9992f8c9cf87b132503581fb",
+        "receipt.json": "f31d5f6a4af45d674b5bb5d37012e4b4a02033e3896bcc06c22c9498f5f4110f",
+        "index.json": "770401f4f4eec780b680d0b2c8b230714271b735720a645ee7e18faa05c6daf5",
+        "wave.json": "676cdca5e77f34c7d88b011b8d1c2b86c92523ac08f18e975cbb01c2cc61d8d9",
+        "catalog.json": "5452a5364cb9603a8205e11ccf51d3598f69444b3f2546b51eb62a491d513176",
+        "window-1.json": "1a355f409c015812410ea9243c247e9e792d20bdc5a4725af9a7ac4282514b50",
+        "window-0.json": "cec686e09903c30c194241cdfdab59e2062caf1fc25459873fb7a557c97b8be9",
+        "png": "8a2ff32b71118677de04986ed7c812bb2a00eb4e700d8296a33e71c1184917ea"
+      },
+      "checkpoint_count": 713,
+      "checkpoint_png_bytes": 65364725,
+      "final_allocated_disk_bytes": 92798976,
+      "high_rss_kib": 1077804,
+      "d1": {
+        "window_rgb_bytes_peak": 155520000,
+        "png_roundtrip_reads_elided": 1156,
+        "median_private_workspace_calls": 1138,
+        "median_private_workspace_peak": 5529600,
+        "checkpoint_pngs_written": 713,
+        "checkpoint_png_writes_elided": 443,
+        "wall": 80.27489550300015,
+        "self_cpu": 65.01085677900001
+      },
+      "load_at_end": [
+        6.48974609375,
+        4.0390625,
+        1.7421875
+      ],
+      "affinity": [
+        4
+      ]
+    },
+    {
+      "arm": "joint",
+      "measured": {
+        "wall": 82.80198784699996,
+        "user": 64.040747,
+        "sys": 3.1528009999999997,
+        "child_user": 15.298097,
+        "child_sys": 0.271656,
+        "rchar": 253010134,
+        "wchar": 291433458,
+        "syscr": 9579,
+        "syscw": 15376,
+        "read_bytes": 0,
+        "write_bytes": 94810112,
+        "cancelled_write_bytes": 0
+      },
+      "frames": 1156,
+      "windows": 2,
+      "checks": {
+        "manifest.json": "fa48bb7e916170522228d95925fb8a7feccd998d9992f8c9cf87b132503581fb",
+        "receipt.json": "f31d5f6a4af45d674b5bb5d37012e4b4a02033e3896bcc06c22c9498f5f4110f",
+        "index.json": "770401f4f4eec780b680d0b2c8b230714271b735720a645ee7e18faa05c6daf5",
+        "wave.json": "676cdca5e77f34c7d88b011b8d1c2b86c92523ac08f18e975cbb01c2cc61d8d9",
+        "catalog.json": "5452a5364cb9603a8205e11ccf51d3598f69444b3f2546b51eb62a491d513176",
+        "window-1.json": "1a355f409c015812410ea9243c247e9e792d20bdc5a4725af9a7ac4282514b50",
+        "window-0.json": "cec686e09903c30c194241cdfdab59e2062caf1fc25459873fb7a557c97b8be9",
+        "png": "8a2ff32b71118677de04986ed7c812bb2a00eb4e700d8296a33e71c1184917ea"
+      },
+      "checkpoint_count": 713,
+      "checkpoint_png_bytes": 65364725,
+      "final_allocated_disk_bytes": 92798976,
+      "high_rss_kib": 1077736,
+      "d1": {
+        "window_rgb_bytes_peak": 155520000,
+        "png_roundtrip_reads_elided": 1156,
+        "median_private_workspace_calls": 1138,
+        "median_private_workspace_peak": 5529600,
+        "checkpoint_pngs_written": 713,
+        "checkpoint_png_writes_elided": 443,
+        "wall": 82.74252343199987,
+        "self_cpu": 67.13426572799999
+      },
+      "load_at_end": [
+        6.39208984375,
+        4.626953125,
+        2.154296875
+      ],
+      "affinity": [
+        4
+      ]
+    },
+    {
+      "arm": "off",
+      "measured": {
+        "wall": 91.63188413999978,
+        "user": 72.324299,
+        "sys": 3.794104,
+        "child_user": 15.216513,
+        "child_sys": 0.291751,
+        "rchar": 383055277,
+        "wchar": 340637305,
+        "syscr": 41212,
+        "syscw": 17583,
+        "read_bytes": 32768,
+        "write_bytes": 143319040,
+        "cancelled_write_bytes": 499712
+      },
+      "frames": 1156,
+      "windows": 2,
+      "checks": {
+        "manifest.json": "fa48bb7e916170522228d95925fb8a7feccd998d9992f8c9cf87b132503581fb",
+        "receipt.json": "f31d5f6a4af45d674b5bb5d37012e4b4a02033e3896bcc06c22c9498f5f4110f",
+        "index.json": "770401f4f4eec780b680d0b2c8b230714271b735720a645ee7e18faa05c6daf5",
+        "wave.json": "676cdca5e77f34c7d88b011b8d1c2b86c92523ac08f18e975cbb01c2cc61d8d9",
+        "catalog.json": "5452a5364cb9603a8205e11ccf51d3598f69444b3f2546b51eb62a491d513176",
+        "window-1.json": "1a355f409c015812410ea9243c247e9e792d20bdc5a4725af9a7ac4282514b50",
+        "window-0.json": "cec686e09903c30c194241cdfdab59e2062caf1fc25459873fb7a557c97b8be9",
+        "png": "8a2ff32b71118677de04986ed7c812bb2a00eb4e700d8296a33e71c1184917ea"
+      },
+      "checkpoint_count": 713,
+      "checkpoint_png_bytes": 65364725,
+      "final_allocated_disk_bytes": 92798976,
+      "high_rss_kib": 922604,
+      "d1": {},
+      "load_at_end": [
+        6.2802734375,
+        5.0927734375,
+        2.55419921875
+      ],
+      "affinity": [
+        4
+      ]
+    }
+  ]
+}

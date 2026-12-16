@@ -1,0 +1,295 @@
+{
+  "verification": {
+    "mode": "stream",
+    "cap": 2097152,
+    "normalized": "df84ea289f1718dde7df7361ab09f27450da6cf44922bb6453a48379245c0842",
+    "page_rows_verified": {
+      "E": 52,
+      "R0": 101,
+      "R1": 404,
+      "R3": 403,
+      "R4": 399,
+      "spatial": 328
+    },
+    "original_hash_verified": true,
+    "source": "2396db6d48ebaa888006f9cb4dd5e1bc5b93da082e47493bd1131fca71c76571",
+    "page_reads": 163,
+    "cache_peak_encoded": 103924,
+    "db": 2831618,
+    "e_reads": [
+      935077,
+      962108
+    ],
+    "witnesses_retired": [
+      403,
+      399
+    ],
+    "route_hash": "763f5556ae45fb851f92f81ec76248d7c1846c120ff3be4d6e0342d788caa8ee",
+    "measurements_hash": "e45213aaf4d26dfd3ac4b173f3936eb07d274e4bd6a70bbcc7508630436d350f",
+    "operations": {
+      "put": 3848,
+      "stop": 6,
+      "keys": 4,
+      "start": 213,
+      "next": 3900,
+      "end": 213,
+      "contains": 52,
+      "add": 52,
+      "route": 2994
+    }
+  },
+  "scope": "Generated 51-frame storage-only trace; not a video performance result",
+  "processor": [
+    3
+  ],
+  "load": [
+    5.82177734375,
+    2.1328125,
+    0.794921875
+  ],
+  "code_sha256": "6aba672ca57eb5aa2265172a7419b0043c4e2cc8c2265451a568fd1696e13f32",
+  "variants": {
+    "U5": null,
+    "B": {},
+    "B-cold": {
+      "hot": 0
+    },
+    "B-direct": {
+      "pages": 0
+    },
+    "B-64k": {
+      "block": 65536,
+      "pages": 16
+    }
+  },
+  "results": [
+    {
+      "arm": "U5",
+      "wall_ms": 158.951,
+      "cpu_ms": 77.273,
+      "io": {
+        "rchar": 5714218,
+        "wchar": 9306112,
+        "syscr": 1408,
+        "syscw": 2272,
+        "read_bytes": 0,
+        "write_bytes": 9248768,
+        "cancelled_write_bytes": 9248768
+      },
+      "state": {
+        "db_bytes": 9248768
+      }
+    },
+    {
+      "arm": "B",
+      "wall_ms": 90.5,
+      "cpu_ms": 44.584,
+      "io": {
+        "rchar": 3525313,
+        "wchar": 2831618,
+        "syscr": 10,
+        "syscw": 5,
+        "read_bytes": 0,
+        "write_bytes": 2834432,
+        "cancelled_write_bytes": 2834432
+      },
+      "state": {
+        "db_bytes": 2831618,
+        "proposal_alias_bytes": 2093129,
+        "hot_peak_payload": 1897185,
+        "meta_peak_payload": 230230,
+        "cold_requested": 5043944,
+        "log_pread_bytes": 3525185,
+        "read_cache_peak_blocks": 3,
+        "block_reads": 4,
+        "direct_reads": 4
+      }
+    },
+    {
+      "arm": "B-cold",
+      "wall_ms": 89.055,
+      "cpu_ms": 46.574,
+      "io": {
+        "rchar": 5583479,
+        "wchar": 4728803,
+        "syscr": 14,
+        "syscw": 7,
+        "read_bytes": 0,
+        "write_bytes": 4730880,
+        "cancelled_write_bytes": 4730880
+      },
+      "state": {
+        "db_bytes": 4728803,
+        "proposal_alias_bytes": 2093129,
+        "meta_peak_payload": 230230,
+        "cold_requested": 6941129,
+        "log_pread_bytes": 5583351,
+        "read_cache_peak_blocks": 5,
+        "block_reads": 6,
+        "direct_reads": 6
+      }
+    },
+    {
+      "arm": "B-direct",
+      "wall_ms": 102.99,
+      "cpu_ms": 50.388,
+      "io": {
+        "rchar": 5044072,
+        "wchar": 2831618,
+        "syscr": 3100,
+        "syscw": 5,
+        "read_bytes": 0,
+        "write_bytes": 2834432,
+        "cancelled_write_bytes": 2834432
+      },
+      "state": {
+        "db_bytes": 2831618,
+        "proposal_alias_bytes": 2093129,
+        "hot_peak_payload": 1897185,
+        "meta_peak_payload": 230230,
+        "cold_requested": 5043944,
+        "log_pread_bytes": 5043944,
+        "direct_reads": 3098
+      }
+    },
+    {
+      "arm": "B-64k",
+      "wall_ms": 116.261,
+      "cpu_ms": 57.514,
+      "io": {
+        "rchar": 3155825,
+        "wchar": 2831618,
+        "syscr": 125,
+        "syscw": 5,
+        "read_bytes": 0,
+        "write_bytes": 2834432,
+        "cancelled_write_bytes": 2834432
+      },
+      "state": {
+        "db_bytes": 2831618,
+        "proposal_alias_bytes": 2093129,
+        "hot_peak_payload": 1897185,
+        "meta_peak_payload": 230230,
+        "cold_requested": 5043944,
+        "log_pread_bytes": 3155697,
+        "read_cache_peak_blocks": 16,
+        "block_reads": 47,
+        "direct_reads": 76
+      }
+    },
+    {
+      "arm": "B-64k",
+      "wall_ms": 91.162,
+      "cpu_ms": 45.136,
+      "io": {
+        "rchar": 3155825,
+        "wchar": 2831618,
+        "syscr": 125,
+        "syscw": 5,
+        "read_bytes": 0,
+        "write_bytes": 2834432,
+        "cancelled_write_bytes": 2834432
+      },
+      "state": {
+        "db_bytes": 2831618,
+        "proposal_alias_bytes": 2093129,
+        "hot_peak_payload": 1897185,
+        "meta_peak_payload": 230230,
+        "cold_requested": 5043944,
+        "log_pread_bytes": 3155697,
+        "read_cache_peak_blocks": 16,
+        "block_reads": 47,
+        "direct_reads": 76
+      }
+    },
+    {
+      "arm": "B-direct",
+      "wall_ms": 88.892,
+      "cpu_ms": 44.964,
+      "io": {
+        "rchar": 5044072,
+        "wchar": 2831618,
+        "syscr": 3100,
+        "syscw": 5,
+        "read_bytes": 0,
+        "write_bytes": 2834432,
+        "cancelled_write_bytes": 2834432
+      },
+      "state": {
+        "db_bytes": 2831618,
+        "proposal_alias_bytes": 2093129,
+        "hot_peak_payload": 1897185,
+        "meta_peak_payload": 230230,
+        "cold_requested": 5043944,
+        "log_pread_bytes": 5043944,
+        "direct_reads": 3098
+      }
+    },
+    {
+      "arm": "B-cold",
+      "wall_ms": 88.34,
+      "cpu_ms": 44.32,
+      "io": {
+        "rchar": 5583479,
+        "wchar": 4728803,
+        "syscr": 14,
+        "syscw": 7,
+        "read_bytes": 0,
+        "write_bytes": 4730880,
+        "cancelled_write_bytes": 4730880
+      },
+      "state": {
+        "db_bytes": 4728803,
+        "proposal_alias_bytes": 2093129,
+        "meta_peak_payload": 230230,
+        "cold_requested": 6941129,
+        "log_pread_bytes": 5583351,
+        "read_cache_peak_blocks": 5,
+        "block_reads": 6,
+        "direct_reads": 6
+      }
+    },
+    {
+      "arm": "B",
+      "wall_ms": 86.748,
+      "cpu_ms": 42.504,
+      "io": {
+        "rchar": 3525313,
+        "wchar": 2831618,
+        "syscr": 10,
+        "syscw": 5,
+        "read_bytes": 0,
+        "write_bytes": 2834432,
+        "cancelled_write_bytes": 2834432
+      },
+      "state": {
+        "db_bytes": 2831618,
+        "proposal_alias_bytes": 2093129,
+        "hot_peak_payload": 1897185,
+        "meta_peak_payload": 230230,
+        "cold_requested": 5043944,
+        "log_pread_bytes": 3525185,
+        "read_cache_peak_blocks": 3,
+        "block_reads": 4,
+        "direct_reads": 4
+      }
+    },
+    {
+      "arm": "U5",
+      "wall_ms": 155.275,
+      "cpu_ms": 77.642,
+      "io": {
+        "rchar": 5714176,
+        "wchar": 9306112,
+        "syscr": 1407,
+        "syscw": 2272,
+        "read_bytes": 0,
+        "write_bytes": 9248768,
+        "cancelled_write_bytes": 9248768
+      },
+      "state": {
+        "db_bytes": 9248768
+      }
+    }
+  ]
+}

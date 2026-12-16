@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="470" viewBox="0 0 850 470" role="img" font-family="system-ui, sans-serif">
+<title>Total resource profile: seven independent axes</title><rect width="850" height="470" fill="#f5f8fa"/>
+<text x="44.0" y="39.0" font-size="23" fill="#183244" text-anchor="start" font-weight="700">Total resource profile: seven independent axes</text>
+<text x="44.0" y="65.0" font-size="12" fill="#4b6473" text-anchor="start">Median ratio to U5 (1.0). No scores, no weighting. Storage attribution is platform-dependent.</text>
+<path d="M 213.0 106.0 L 213.0 416.0" stroke="#d0dce2" fill="none"/>
+<text x="213.0" y="439.0" font-size="11" fill="#183244" text-anchor="middle">0.00</text>
+<path d="M 324.0 106.0 L 324.0 416.0" stroke="#d0dce2" fill="none"/>
+<text x="324.0" y="439.0" font-size="11" fill="#183244" text-anchor="middle">0.30</text>
+<path d="M 435.0 106.0 L 435.0 416.0" stroke="#d0dce2" fill="none"/>
+<text x="435.0" y="439.0" font-size="11" fill="#183244" text-anchor="middle">0.61</text>
+<path d="M 546.0 106.0 L 546.0 416.0" stroke="#d0dce2" fill="none"/>
+<text x="546.0" y="439.0" font-size="11" fill="#183244" text-anchor="middle">0.91</text>
+<path d="M 657.0 106.0 L 657.0 416.0" stroke="#d0dce2" fill="none"/>
+<text x="657.0" y="439.0" font-size="11" fill="#183244" text-anchor="middle">1.22</text>
+<path d="M 768.0 106.0 L 768.0 416.0" stroke="#d0dce2" fill="none"/>
+<text x="768.0" y="439.0" font-size="11" fill="#183244" text-anchor="middle">1.52</text>
+<path d="M 577.4 99.0 L 577.4 416.0" stroke="#516e7c" fill="none"/>
+<text x="44.0" y="125.0" font-size="14" fill="#183244" text-anchor="start" font-weight="700">Wall</text>
+<path d="M 213.0 133.0 L 768.0 133.0" stroke="#d0dce2" fill="none"/>
+<rect x="213" y="114.0" width="483.7" height="5" fill="#2266b2"/>
+<rect x="213" y="122.0" width="485.7" height="5" fill="#ad5d00"/>
+<rect x="213" y="130.0" width="513.5" height="5" fill="#008372"/>
+<rect x="213" y="138.0" width="364.4" height="5" fill="#535e6b"/>
+<text x="44.0" y="168.0" font-size="14" fill="#183244" text-anchor="start" font-weight="700">CPU</text>
+<path d="M 213.0 176.0 L 768.0 176.0" stroke="#d0dce2" fill="none"/>
+<rect x="213" y="157.0" width="479.5" height="5" fill="#2266b2"/>
+<rect x="213" y="165.0" width="471.9" height="5" fill="#ad5d00"/>
+<rect x="213" y="173.0" width="513.9" height="5" fill="#008372"/>
+<rect x="213" y="181.0" width="364.4" height="5" fill="#535e6b"/>
+<text x="44.0" y="211.0" font-size="14" fill="#183244" text-anchor="start" font-weight="700">PSS</text>
+<path d="M 213.0 219.0 L 768.0 219.0" stroke="#d0dce2" fill="none"/>
+<rect x="213" y="200.0" width="423.7" height="5" fill="#2266b2"/>
+<rect x="213" y="208.0" width="413.5" height="5" fill="#ad5d00"/>
+<rect x="213" y="216.0" width="411.6" height="5" fill="#008372"/>
+<rect x="213" y="224.0" width="364.4" height="5" fill="#535e6b"/>
+<text x="44.0" y="254.0" font-size="14" fill="#183244" text-anchor="start" font-weight="700">RSS</text>
+<path d="M 213.0 262.0 L 768.0 262.0" stroke="#d0dce2" fill="none"/>
+<rect x="213" y="243.0" width="421.0" height="5" fill="#2266b2"/>
+<rect x="213" y="251.0" width="417.1" height="5" fill="#ad5d00"/>
+<rect x="213" y="259.0" width="411.4" height="5" fill="#008372"/>
+<rect x="213" y="267.0" width="364.4" height="5" fill="#535e6b"/>
+<text x="44.0" y="297.0" font-size="14" fill="#183244" text-anchor="start" font-weight="700">Reads</text>
+<path d="M 213.0 305.0 L 768.0 305.0" stroke="#d0dce2" fill="none"/>
+<rect x="213" y="286.0" width="31.1" height="5" fill="#2266b2"/>
+<rect x="213" y="294.0" width="277.4" height="5" fill="#ad5d00"/>
+<rect x="213" y="302.0" width="324.0" height="5" fill="#008372"/>
+<rect x="213" y="310.0" width="364.4" height="5" fill="#535e6b"/>
+<text x="44.0" y="340.0" font-size="14" fill="#183244" text-anchor="start" font-weight="700">Writes</text>
+<path d="M 213.0 348.0 L 768.0 348.0" stroke="#d0dce2" fill="none"/>
+<rect x="213" y="329.0" width="163.5" height="5" fill="#2266b2"/>
+<rect x="213" y="337.0" width="276.9" height="5" fill="#ad5d00"/>
+<rect x="213" y="345.0" width="248.5" height="5" fill="#008372"/>
+<rect x="213" y="353.0" width="364.4" height="5" fill="#535e6b"/>
+<text x="44.0" y="383.0" font-size="14" fill="#183244" text-anchor="start" font-weight="700">Temp peak</text>
+<path d="M 213.0 391.0 L 768.0 391.0" stroke="#d0dce2" fill="none"/>
+<rect x="213" y="372.0" width="201.0" height="5" fill="#2266b2"/>
+<rect x="213" y="380.0" width="236.2" height="5" fill="#ad5d00"/>
+<rect x="213" y="388.0" width="234.7" height="5" fill="#008372"/>
+<rect x="213" y="396.0" width="364.4" height="5" fill="#535e6b"/>
+<circle cx="470.0" cy="83.0" r="5" fill="#2266b2" opacity="1.0"/>
+<text x="480.0" y="87.0" font-size="13" fill="#2266b2" text-anchor="start" font-weight="700">A</text>
+<circle cx="537.0" cy="83.0" r="5" fill="#ad5d00" opacity="1.0"/>
+<text x="547.0" y="87.0" font-size="13" fill="#ad5d00" text-anchor="start" font-weight="700">B</text>
+<circle cx="604.0" cy="83.0" r="5" fill="#008372" opacity="1.0"/>
+<text x="614.0" y="87.0" font-size="13" fill="#008372" text-anchor="start" font-weight="700">C</text>
+<circle cx="671.0" cy="83.0" r="5" fill="#535e6b" opacity="1.0"/>
+<text x="681.0" y="87.0" font-size="13" fill="#535e6b" text-anchor="start" font-weight="700">U5</text>
+</svg>

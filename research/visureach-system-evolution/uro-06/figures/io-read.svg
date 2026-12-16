@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="470" viewBox="0 0 850 470" role="img" font-family="system-ui, sans-serif">
+<title>Wall time vs process storage reads (MiB)</title><rect width="850" height="470" fill="#f5f8fa"/>
+<text x="44.0" y="39.0" font-size="23" fill="#183244" text-anchor="start" font-weight="700">Wall time vs process storage reads (MiB)</text>
+<text x="44.0" y="65.0" font-size="12" fill="#4b6473" text-anchor="start">Video-MME #298 • exact-output arms • colored dots: medians • faint dots: individual runs</text>
+<path d="M 104.0 96.0 L 104.0 396.0" stroke="#d0dce2" fill="none"/>
+<text x="104.0" y="417.0" font-size="12" fill="#183244" text-anchor="middle">238</text>
+<path d="M 104.0 396.0 L 788.0 396.0" stroke="#d0dce2" fill="none"/>
+<text x="94.0" y="400.0" font-size="12" fill="#183244" text-anchor="end">0</text>
+<path d="M 240.8 96.0 L 240.8 396.0" stroke="#d0dce2" fill="none"/>
+<text x="240.8" y="417.0" font-size="12" fill="#183244" text-anchor="middle">301</text>
+<path d="M 104.0 336.0 L 788.0 336.0" stroke="#d0dce2" fill="none"/>
+<text x="94.0" y="340.0" font-size="12" fill="#183244" text-anchor="end">223</text>
+<path d="M 377.6 96.0 L 377.6 396.0" stroke="#d0dce2" fill="none"/>
+<text x="377.6" y="417.0" font-size="12" fill="#183244" text-anchor="middle">364</text>
+<path d="M 104.0 276.0 L 788.0 276.0" stroke="#d0dce2" fill="none"/>
+<text x="94.0" y="280.0" font-size="12" fill="#183244" text-anchor="end">446</text>
+<path d="M 514.4 96.0 L 514.4 396.0" stroke="#d0dce2" fill="none"/>
+<text x="514.4" y="417.0" font-size="12" fill="#183244" text-anchor="middle">427</text>
+<path d="M 104.0 216.0 L 788.0 216.0" stroke="#d0dce2" fill="none"/>
+<text x="94.0" y="220.0" font-size="12" fill="#183244" text-anchor="end">669</text>
+<path d="M 651.2 96.0 L 651.2 396.0" stroke="#d0dce2" fill="none"/>
+<text x="651.2" y="417.0" font-size="12" fill="#183244" text-anchor="middle">489</text>
+<path d="M 104.0 156.0 L 788.0 156.0" stroke="#d0dce2" fill="none"/>
+<text x="94.0" y="160.0" font-size="12" fill="#183244" text-anchor="end">893</text>
+<path d="M 788.0 96.0 L 788.0 396.0" stroke="#d0dce2" fill="none"/>
+<text x="788.0" y="417.0" font-size="12" fill="#183244" text-anchor="middle">552</text>
+<path d="M 104.0 96.0 L 788.0 96.0" stroke="#d0dce2" fill="none"/>
+<text x="94.0" y="100.0" font-size="12" fill="#183244" text-anchor="end">1116</text>
+<path d="M 104.0 96.0 L 104.0 396.0" stroke="#53717f" fill="none"/>
+<path d="M 104.0 396.0 L 788.0 396.0" stroke="#53717f" fill="none"/>
+<circle cx="608.8" cy="388.4" r="4" fill="#2266b2" opacity="0.35"/>
+<circle cx="587.8" cy="312.2" r="4" fill="#ad5d00" opacity="0.35"/>
+<circle cx="289.9" cy="298.2" r="4" fill="#008372" opacity="0.35"/>
+<circle cx="703.2" cy="316.2" r="4" fill="#535e6b" opacity="0.35"/>
+<circle cx="205.3" cy="287.5" r="4" fill="#2266b2" opacity="0.35"/>
+<circle cx="684.3" cy="294.4" r="4" fill="#ad5d00" opacity="0.35"/>
+<circle cx="687.7" cy="284.6" r="4" fill="#008372" opacity="0.35"/>
+<circle cx="240.1" cy="139.3" r="4" fill="#535e6b" opacity="0.35"/>
+<circle cx="583.6" cy="386.6" r="4" fill="#2266b2" opacity="0.35"/>
+<circle cx="218.7" cy="325.5" r="4" fill="#ad5d00" opacity="0.35"/>
+<circle cx="645.2" cy="329.0" r="4" fill="#008372" opacity="0.35"/>
+<circle cx="337.5" cy="286.0" r="4" fill="#535e6b" opacity="0.35"/>
+<circle cx="172.9" cy="394.3" r="4" fill="#2266b2" opacity="0.35"/>
+<circle cx="583.6" cy="386.6" r="7" fill="#2266b2" opacity="1.0"/>
+<text x="592.6" y="376.6" font-size="14" fill="#2266b2" text-anchor="start" font-weight="700">A</text>
+<circle cx="587.8" cy="312.2" r="7" fill="#ad5d00" opacity="1.0"/>
+<text x="595.8" y="330.2" font-size="14" fill="#ad5d00" text-anchor="start" font-weight="700">B</text>
+<circle cx="645.2" cy="298.2" r="7" fill="#008372" opacity="1.0"/>
+<text x="652.2" y="286.2" font-size="14" fill="#008372" text-anchor="start" font-weight="700">C</text>
+<circle cx="337.5" cy="286.0" r="7" fill="#535e6b" opacity="1.0"/>
+<text x="329.5" y="273.0" font-size="14" fill="#535e6b" text-anchor="start" font-weight="700">U5</text>
+<text x="446.0" y="447.0" font-size="13" fill="#183244" text-anchor="middle">Complete request wall time (s; lower is better)</text>
+</svg>
