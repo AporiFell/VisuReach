@@ -1,0 +1,76 @@
+{
+  "status": "structural lower bound only",
+  "implementation": "EvidenWeft 323df669 full-source relations; BGR24 rasters dict and uint8 gray dict both live",
+  "excludes": [
+    "native allocator",
+    "Python overhead",
+    "clock",
+    "descriptor/trajectory cache",
+    "tables",
+    "output buffers",
+    "per-process runtime",
+    "OS cache"
+  ],
+  "rows": [
+    {
+      "id": "068",
+      "duration_s": 90.957533,
+      "source_frames": 2726,
+      "width": 640,
+      "height": 360,
+      "analysis_dimensions": [
+        320,
+        180
+      ],
+      "bgr_payload": 471052800,
+      "gray_payload": 157017600,
+      "payload_bytes": 628070400,
+      "payload_gib": 0.5849361419677734
+    },
+    {
+      "id": "381",
+      "duration_s": 338.338,
+      "source_frames": 8112,
+      "width": 640,
+      "height": 360,
+      "analysis_dimensions": [
+        320,
+        180
+      ],
+      "bgr_payload": 1401753600,
+      "gray_payload": 467251200,
+      "payload_bytes": 1869004800,
+      "payload_gib": 1.7406463623046875
+    },
+    {
+      "id": "644",
+      "duration_s": 3047.4,
+      "source_frames": 76185,
+      "width": 640,
+      "height": 360,
+      "analysis_dimensions": [
+        320,
+        180
+      ],
+      "bgr_payload": 13164768000,
+      "gray_payload": 4388256000,
+      "payload_bytes": 17553024000,
+      "payload_gib": 16.347527503967285
+    },
+    {
+      "id": "one_hour_25fps_counterfactual",
+      "duration_s": 3600,
+      "source_frames": 90000,
+      "width": 640,
+      "height": 360,
+      "analysis_dimensions": [
+        320,
+        180
+      ],
+      "bgr_payload": 15552000000,
+      "gray_payload": 5184000000,
+      "payload_bytes": 20736000000,
+      "payload_gib": 19.311904907226562
+    }
+  ]
+}

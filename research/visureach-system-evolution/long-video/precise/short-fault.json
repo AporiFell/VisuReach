@@ -1,0 +1,431 @@
+{
+  "mode": "fault",
+  "stream": {
+    "index": 0,
+    "width": 640,
+    "height": 360,
+    "time_base": "1/30000",
+    "codec_name": "h264",
+    "duration": "90.957533",
+    "nb_frames": "2726"
+  },
+  "ids": [
+    1363
+  ],
+  "sha256": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+  "external_oracle": true,
+  "paired_status": "complete",
+  "repeats": 2,
+  "process_time_limit_s": 70,
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "python": "3.12.16",
+  "cache_control": "read exact source before each arm; host cache not dropped",
+  "rows": [
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1320528253,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "seek_accepted",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 42.709333,
+          "packets": 107,
+          "decoded": 92,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1388,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 0.223441004,
+      "verification_wall_s": 0.503649942,
+      "open_wall_s": 0.179173902,
+      "slot_ns": [
+        223386291
+      ],
+      "io": {
+        "rchar": 77810633,
+        "wchar": 4044895,
+        "syscr": 5789,
+        "syscw": 4377,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": null,
+      "wall_s": 2.4429100029992696,
+      "cpu_s": 2.959721,
+      "one_core_cpu_percent": 121.15554794757968,
+      "affinity_core_count": 5,
+      "sampled_tree_peak_rss_bytes": 161751040,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 21,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 1,
+      "process_tree_samples": 192,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 2209,
+      "host_busy_ticks": 1044,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 0,
+      "arm_position": 0
+    },
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1528127844,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "decode",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 46.478767,
+          "packets": 1446,
+          "decoded": 1446,
+          "errors": 0,
+          "encoded": 0
+        },
+        {
+          "seconds": null,
+          "packets": 1388,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1388,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 1.358502182,
+      "verification_wall_s": 0.511058694,
+      "open_wall_s": 0.173861662,
+      "slot_ns": [
+        1358475632
+      ],
+      "io": {
+        "rchar": 82676782,
+        "wchar": 4050549,
+        "syscr": 5847,
+        "syscw": 4487,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": 1363,
+      "wall_s": 3.7574332149997645,
+      "cpu_s": 5.431402,
+      "one_core_cpu_percent": 144.5508593025077,
+      "affinity_core_count": 5,
+      "sampled_tree_peak_rss_bytes": 161656832,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 21,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 0,
+      "process_tree_samples": 286,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 3434,
+      "host_busy_ticks": 1749,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 0,
+      "arm_position": 1
+    },
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1417319954,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "decode",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 46.478767,
+          "packets": 1446,
+          "decoded": 1446,
+          "errors": 0,
+          "encoded": 0
+        },
+        {
+          "seconds": null,
+          "packets": 1388,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1388,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 1.32960225,
+      "verification_wall_s": 0.483644599,
+      "open_wall_s": 0.167758314,
+      "slot_ns": [
+        1329568749
+      ],
+      "io": {
+        "rchar": 82678055,
+        "wchar": 4051845,
+        "syscr": 6269,
+        "syscw": 4680,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": 1363,
+      "wall_s": 3.6294652159995167,
+      "cpu_s": 5.4264149999999995,
+      "one_core_cpu_percent": 149.51004285918253,
+      "affinity_core_count": 5,
+      "sampled_tree_peak_rss_bytes": 162856960,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 22,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 0,
+      "process_tree_samples": 278,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 3316,
+      "host_busy_ticks": 1750,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 1,
+      "arm_position": 1
+    },
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1446824962,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "seek_accepted",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 42.709333,
+          "packets": 108,
+          "decoded": 93,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1388,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 0.220451139,
+      "verification_wall_s": 0.505216552,
+      "open_wall_s": 0.144621181,
+      "slot_ns": [
+        220424509
+      ],
+      "io": {
+        "rchar": 77810165,
+        "wchar": 4044407,
+        "syscr": 5778,
+        "syscw": 4309,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": null,
+      "wall_s": 2.5281769530010934,
+      "cpu_s": 3.0201899999999977,
+      "one_core_cpu_percent": 119.46117918743212,
+      "affinity_core_count": 5,
+      "sampled_tree_peak_rss_bytes": 161726464,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 21,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 0,
+      "process_tree_samples": 199,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 2312,
+      "host_busy_ticks": 1106,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 1,
+      "arm_position": 0
+    }
+  ]
+}

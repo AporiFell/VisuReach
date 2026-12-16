@@ -1,0 +1,63 @@
+{
+  "media_bytes": 4672238,
+  "file_system": "overlayfs",
+  "caveat": "Per-file DONTNEED is advisory; filesystem/host lower caches and OS load are not reset.",
+  "rows": [
+    {
+      "advice": "warm",
+      "wall_ns": 3123254,
+      "sha256": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "io": {
+        "rchar": 4672352,
+        "wchar": 0,
+        "syscr": 22,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      }
+    },
+    {
+      "advice": "advised-cold",
+      "wall_ns": 11446067,
+      "sha256": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "io": {
+        "rchar": 4672352,
+        "wchar": 0,
+        "syscr": 22,
+        "syscw": 0,
+        "read_bytes": 4673536,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      }
+    },
+    {
+      "advice": "advised-cold",
+      "wall_ns": 4050510,
+      "sha256": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "io": {
+        "rchar": 4672355,
+        "wchar": 0,
+        "syscr": 22,
+        "syscw": 0,
+        "read_bytes": 4673536,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      }
+    },
+    {
+      "advice": "warm",
+      "wall_ns": 5559212,
+      "sha256": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "io": {
+        "rchar": 4672355,
+        "wchar": 0,
+        "syscr": 22,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      }
+    }
+  ]
+}

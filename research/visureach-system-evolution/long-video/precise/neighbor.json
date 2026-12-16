@@ -1,0 +1,428 @@
+{
+  "rows": [
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1461728145,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "compare:{\"pts\":[1364363],\"received\":[1364363],\"base\":\"1/30000\"}",
+        "seek_accepted",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 42.709333,
+          "packets": 103,
+          "decoded": 91,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1387,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 0.338179182,
+      "verification_wall_s": 0.562979754,
+      "open_wall_s": 0.2731659,
+      "slot_ns": [
+        338133824
+      ],
+      "io": {
+        "rchar": 77865454,
+        "wchar": 4133334,
+        "syscr": 5814,
+        "syscw": 4647,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": null,
+      "neighbor_fault": false,
+      "received_before_fallback": 1364363,
+      "wall_s": 2.9207054619982955,
+      "cpu_s": 3.46578,
+      "one_core_cpu_percent": 118.66242745438544,
+      "affinity_core_count": 4,
+      "sampled_tree_peak_rss_bytes": 158863360,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 19,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 0,
+      "process_tree_samples": 226,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 2670,
+      "host_busy_ticks": 835,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 0
+    },
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1371888006,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "compare:{\"pts\":[1364363],\"received\":[1365364],\"base\":\"1/30000\"}",
+        "decode",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 42.709333,
+          "packets": 108,
+          "decoded": 94,
+          "errors": 0,
+          "encoded": 1
+        },
+        {
+          "seconds": null,
+          "packets": 1383,
+          "decoded": 1369,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1387,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 0.688858473,
+      "verification_wall_s": 0.603561184,
+      "open_wall_s": 0.152833435,
+      "slot_ns": [
+        688816870
+      ],
+      "io": {
+        "rchar": 80055889,
+        "wchar": 4444053,
+        "syscr": 6027,
+        "syscw": 4552,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": null,
+      "neighbor_fault": true,
+      "received_before_fallback": 1365364,
+      "wall_s": 3.047669453000708,
+      "cpu_s": 3.9489449999999997,
+      "one_core_cpu_percent": 129.5726147765764,
+      "affinity_core_count": 4,
+      "sampled_tree_peak_rss_bytes": 159150080,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 20,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 0,
+      "process_tree_samples": 236,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 2803,
+      "host_busy_ticks": 955,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 0
+    },
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1292763816,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "compare:{\"pts\":[1364363],\"received\":[1365364],\"base\":\"1/30000\"}",
+        "decode",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 42.709333,
+          "packets": 108,
+          "decoded": 94,
+          "errors": 0,
+          "encoded": 1
+        },
+        {
+          "seconds": null,
+          "packets": 1385,
+          "decoded": 1371,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1386,
+          "decoded": 1372,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 0.743278225,
+      "verification_wall_s": 0.547945282,
+      "open_wall_s": 0.151109608,
+      "slot_ns": [
+        743252335
+      ],
+      "io": {
+        "rchar": 80056260,
+        "wchar": 4444382,
+        "syscr": 6089,
+        "syscw": 4548,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": null,
+      "neighbor_fault": true,
+      "received_before_fallback": 1365364,
+      "wall_s": 2.9713794510007574,
+      "cpu_s": 3.8023669999999994,
+      "one_core_cpu_percent": 127.9663894397387,
+      "affinity_core_count": 4,
+      "sampled_tree_peak_rss_bytes": 158646272,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 19,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 2,
+      "process_tree_samples": 231,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 2675,
+      "host_busy_ticks": 887,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 1
+    },
+    {
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "arm": "key",
+      "proof": "stock",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1259777889,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 145170,
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "index": [],
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a"
+        }
+      ],
+      "proof_diagnostics": [],
+      "events": [
+        "imported_clock",
+        "seek_attempt",
+        "decode",
+        "compare:{\"pts\":[1364363],\"received\":[1364363],\"base\":\"1/30000\"}",
+        "seek_accepted",
+        "decode"
+      ],
+      "delivery": [
+        {
+          "seconds": 42.709333,
+          "packets": 107,
+          "decoded": 93,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "verification": [
+        {
+          "seconds": null,
+          "packets": 1387,
+          "decoded": 1373,
+          "errors": 0,
+          "encoded": 1
+        }
+      ],
+      "delivery_wall_s": 0.21532784,
+      "verification_wall_s": 0.463692453,
+      "open_wall_s": 0.137081993,
+      "slot_ns": [
+        215303925
+      ],
+      "io": {
+        "rchar": 77896090,
+        "wchar": 4131135,
+        "syscr": 5830,
+        "syscw": 4405,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "output_sha": "d90da4fc61d6033da8af2be76693513a47d778863d71b5c21d077a78bd247444",
+      "exact_pts_checks": 1,
+      "independent_passes": 1,
+      "planned": 1,
+      "originals_delivered": 1,
+      "fault": null,
+      "neighbor_fault": false,
+      "received_before_fallback": 1364363,
+      "wall_s": 2.261332236999806,
+      "cpu_s": 2.746155,
+      "one_core_cpu_percent": 121.43969625814147,
+      "affinity_core_count": 4,
+      "sampled_tree_peak_rss_bytes": 159363072,
+      "max_sampled_ffmpeg_or_ffprobe_process_threads": 22,
+      "max_sampled_concurrent_ffmpeg_processes": 1,
+      "disk_sleep_samples": 1,
+      "process_tree_samples": 178,
+      "host_iowait_ticks": 0,
+      "host_total_ticks": 2047,
+      "host_busy_ticks": 632,
+      "task_iowait_s": null,
+      "ru_inblock_delta": 0,
+      "prewarm_input_bytes": 4672238,
+      "repeat": 1
+    }
+  ],
+  "ids": [
+    1363
+  ],
+  "stream": {
+    "index": 0,
+    "width": 640,
+    "height": 360,
+    "time_base": "1/30000"
+  },
+  "external_oracle": true
+}
