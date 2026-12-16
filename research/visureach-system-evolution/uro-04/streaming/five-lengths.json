@@ -1,0 +1,272 @@
+[
+  {
+    "mode": "stream",
+    "wall_s": 5.710896627999318,
+    "cpu_s": 9.560462000000005,
+    "tree_peak_rss_bytes": 142147584,
+    "peak_ffmpeg_ffprobe_workers": 2,
+    "raster_count": 7500,
+    "edges": 7499,
+    "analysis_size": [
+      320,
+      180
+    ],
+    "frame_sha256": "5ef6ece16416dd423a860612f9077eddbf70f831ac334e1a81cd3e1a6313e79d",
+    "edge_sha256": "a8dd396127de8345a989be9225dbab31be4c53cad152149f10bcd09dac616a74",
+    "max_window_frames": 2,
+    "owned_payload_bound_bytes": 806400,
+    "retained_pixel_cache_bytes": 0,
+    "retained_pixel_spool_bytes": 0,
+    "receipt_spool_bytes": 4827201,
+    "cue_thresholds": {
+      "global_raw_mad": 0.065,
+      "max_tile_mad": 0.05
+    },
+    "telemetry": {
+      "started": 2,
+      "time_base": "1/12800",
+      "packets": 7500,
+      "decoded": 7500,
+      "errors": 0
+    },
+    "source_sha256": "1e03b4d6832d46f72ac8b08e5a095ba4fc74aeeeec3ff7b1b614800a1c7088cb",
+    "stream": {
+      "index": 0,
+      "width": 160,
+      "height": 90,
+      "time_base": "1/12800",
+      "duration": "300.000000",
+      "nb_frames": "7500"
+    },
+    "task_wall_s": 5.480181242999606,
+    "process_io": {
+      "rchar": 1334969637,
+      "wchar": 1303326337,
+      "syscr": 41015,
+      "syscw": 122025,
+      "read_bytes": 0,
+      "write_bytes": 4833280,
+      "cancelled_write_bytes": 0
+    },
+    "state": "ok",
+    "input_kind": "generated_continuous_25fps",
+    "cohort": 5,
+    "order": 0
+  },
+  {
+    "mode": "stream",
+    "wall_s": 14.65204281700062,
+    "cpu_s": 25.086720999999997,
+    "tree_peak_rss_bytes": 143872000,
+    "peak_ffmpeg_ffprobe_workers": 2,
+    "raster_count": 22500,
+    "edges": 22499,
+    "analysis_size": [
+      320,
+      180
+    ],
+    "frame_sha256": "44a18f53fa21ddc07ff474ae3f4a6127bf9acf12b8a6dc8516ef4a8c282b8cba",
+    "edge_sha256": "7b83d0b8f5da8967b69a89030ec16182392505d7c5b00fdca0c0200a08df497c",
+    "max_window_frames": 2,
+    "owned_payload_bound_bytes": 806400,
+    "retained_pixel_cache_bytes": 0,
+    "retained_pixel_spool_bytes": 0,
+    "receipt_spool_bytes": 14555765,
+    "cue_thresholds": {
+      "global_raw_mad": 0.065,
+      "max_tile_mad": 0.05
+    },
+    "telemetry": {
+      "started": 2,
+      "time_base": "1/12800",
+      "packets": 22500,
+      "decoded": 22500,
+      "errors": 0
+    },
+    "source_sha256": "82657a07d973dffae24e2dd5ac2e41872ad138320bfe8a9dc299b6bae138de5d",
+    "stream": {
+      "index": 0,
+      "width": 160,
+      "height": 90,
+      "time_base": "1/12800",
+      "duration": "900.000000",
+      "nb_frames": "22500"
+    },
+    "task_wall_s": 14.470489121000355,
+    "process_io": {
+      "rchar": 3991166069,
+      "wchar": 3910068348,
+      "syscr": 119819,
+      "syscw": 364578,
+      "read_bytes": 0,
+      "write_bytes": 14557184,
+      "cancelled_write_bytes": 0
+    },
+    "state": "ok",
+    "input_kind": "generated_continuous_25fps",
+    "cohort": 15,
+    "order": 0
+  },
+  {
+    "mode": "stream",
+    "wall_s": 27.599852590999944,
+    "cpu_s": 47.007166,
+    "tree_peak_rss_bytes": 143949824,
+    "peak_ffmpeg_ffprobe_workers": 2,
+    "raster_count": 45000,
+    "edges": 44999,
+    "analysis_size": [
+      320,
+      180
+    ],
+    "frame_sha256": "11cb673f7ad8e2dc746237e9dab949ac5da32b4fb03c5558ecc36ceceb02627d",
+    "edge_sha256": "3dfa835f9e9f35ab37d625dae410f1abefac597ff3bfba6f8f54d4ff18582606",
+    "max_window_frames": 2,
+    "owned_payload_bound_bytes": 806400,
+    "retained_pixel_cache_bytes": 0,
+    "retained_pixel_spool_bytes": 0,
+    "receipt_spool_bytes": 29232986,
+    "cue_thresholds": {
+      "global_raw_mad": 0.065,
+      "max_tile_mad": 0.05
+    },
+    "telemetry": {
+      "started": 2,
+      "time_base": "1/12800",
+      "packets": 45000,
+      "decoded": 45000,
+      "errors": 0
+    },
+    "source_sha256": "3d49fd1b1320d6cc949aa80727b6a5de41368537c04741ef76353b9ea28ab8b3",
+    "stream": {
+      "index": 0,
+      "width": 160,
+      "height": 90,
+      "time_base": "1/12800",
+      "duration": "1800.000000",
+      "nb_frames": "45000"
+    },
+    "task_wall_s": 27.326353417000064,
+    "process_io": {
+      "rchar": 7975652587,
+      "wchar": 7820325570,
+      "syscr": 239097,
+      "syscw": 728440,
+      "read_bytes": 0,
+      "write_bytes": 29241344,
+      "cancelled_write_bytes": 0
+    },
+    "state": "ok",
+    "input_kind": "generated_continuous_25fps",
+    "cohort": 30,
+    "order": 0
+  },
+  {
+    "mode": "stream",
+    "wall_s": 48.093385759999364,
+    "cpu_s": 82.379746,
+    "tree_peak_rss_bytes": 150986752,
+    "peak_ffmpeg_ffprobe_workers": 2,
+    "raster_count": 75000,
+    "edges": 74999,
+    "analysis_size": [
+      320,
+      180
+    ],
+    "frame_sha256": "383c5970658444fdc56743f3233de436221bd6e3bdfd63f38bed11ec8fb04155",
+    "edge_sha256": "8181f9833ce2904799589b3ebff01cfc413a2c9b053a24f69964c202fd049054",
+    "max_window_frames": 2,
+    "owned_payload_bound_bytes": 806400,
+    "retained_pixel_cache_bytes": 0,
+    "retained_pixel_spool_bytes": 0,
+    "receipt_spool_bytes": 48801198,
+    "cue_thresholds": {
+      "global_raw_mad": 0.065,
+      "max_tile_mad": 0.05
+    },
+    "telemetry": {
+      "started": 2,
+      "time_base": "1/12800",
+      "packets": 75000,
+      "decoded": 75000,
+      "errors": 0
+    },
+    "source_sha256": "591d224e07cbf67174730af6f0d9e35f51a09a5a62b5772fc263f86ad0ea47d4",
+    "stream": {
+      "index": 0,
+      "width": 160,
+      "height": 90,
+      "time_base": "1/12800",
+      "duration": "3000.000000",
+      "nb_frames": "75000"
+    },
+    "task_wall_s": 47.811538493000626,
+    "process_io": {
+      "rchar": 13288231357,
+      "wchar": 13034003786,
+      "syscr": 394034,
+      "syscw": 1213595,
+      "read_bytes": 0,
+      "write_bytes": 48840704,
+      "cancelled_write_bytes": 0
+    },
+    "state": "ok",
+    "input_kind": "generated_continuous_25fps",
+    "cohort": 50,
+    "order": 0
+  },
+  {
+    "mode": "stream",
+    "wall_s": 65.76552510300098,
+    "cpu_s": 107.98573700000003,
+    "tree_peak_rss_bytes": 151437312,
+    "peak_ffmpeg_ffprobe_workers": 2,
+    "raster_count": 90000,
+    "edges": 89999,
+    "analysis_size": [
+      320,
+      180
+    ],
+    "frame_sha256": "9f3abd8296430ff661e8a8b3b1a2aeb152987a81a4c669b9670a4a3b8e14ffce",
+    "edge_sha256": "330f0c87399c83414c770b6645e8d396222a89bf2284e2f01b5f83eb077751f3",
+    "max_window_frames": 2,
+    "owned_payload_bound_bytes": 806400,
+    "retained_pixel_cache_bytes": 0,
+    "retained_pixel_spool_bytes": 0,
+    "receipt_spool_bytes": 58588422,
+    "cue_thresholds": {
+      "global_raw_mad": 0.065,
+      "max_tile_mad": 0.05
+    },
+    "telemetry": {
+      "started": 2,
+      "time_base": "1/12800",
+      "packets": 90000,
+      "decoded": 90000,
+      "errors": 0
+    },
+    "source_sha256": "3beb8b488e987e65393bca79d11b2e867bf858e4684a456297e12e9c43603354",
+    "stream": {
+      "index": 0,
+      "width": 160,
+      "height": 90,
+      "time_base": "1/12800",
+      "duration": "3600.000000",
+      "nb_frames": "90000"
+    },
+    "task_wall_s": 65.47174000300038,
+    "process_io": {
+      "rchar": 15944547735,
+      "wchar": 15640846010,
+      "syscr": 465359,
+      "syscw": 1456171,
+      "read_bytes": 507904,
+      "write_bytes": 58617856,
+      "cancelled_write_bytes": 0
+    },
+    "state": "ok",
+    "input_kind": "generated_continuous_25fps",
+    "cohort": 60,
+    "order": 0
+  }
+]

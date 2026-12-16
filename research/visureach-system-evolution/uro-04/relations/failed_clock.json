@@ -1,0 +1,21 @@
+{
+  "video": "4ZK-m01XSQ8",
+  "status": "FAILED",
+  "mode": "window-native-hash",
+  "diagnostic_only": true,
+  "collection": "manual transcription of observed stage file and failing assertion; no final row survived old monitor failure",
+  "rss_stop_mib": 3400,
+  "wall_stop_s": 600,
+  "launch_wall": null,
+  "tree_peak_rss": null,
+  "cpu_with_monitor": null,
+  "final_proof_receipt": null,
+  "failing_check": "mcp['index_starts']==0 and mcp['starts'].count('imported_clock')==1",
+  "observed_partial_stages": [
+    {"label":"grid","cpu":3.9136059999999997,"wall":3.9154077530001814},
+    {"label":"full","cpu":86.461108,"wall":74.62692147499911},
+    {"label":"dacf","cpu":8.725209000000007,"wall":6.942570745000921},
+    {"label":"relations","cpu":258.686954,"wall":256.974070106}
+  ],
+  "observed_relation_receipt_sha256": "61a5420e3cf986dc545efc2d63ae60bb00cfea9aad8d03e0138671672970dd8c"
+}

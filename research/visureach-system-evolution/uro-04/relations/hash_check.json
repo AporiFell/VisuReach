@@ -1,0 +1,20 @@
+{
+  "checked": {
+    "c4/measurements.json.gz": {
+      "length": 412229,
+      "raw": "e45213aaf4d26dfd3ac4b173f3936eb07d274e4bd6a70bbcc7508630436d350f",
+      "sorted_keys": "0e7a5adc1d7e2f95410025a094dfcbffcb2f31f721c21a6e29bbd59316c5627a",
+      "writer_order": "e713e38d32220ae0cd6450bc8eb2a092e4f641e3a51fe642193df80357e2ac9e"
+    },
+    "c4/routes.json": {
+      "length": 4809907,
+      "raw": "763f5556ae45fb851f92f81ec76248d7c1846c120ff3be4d6e0342d788caa8ee",
+      "sorted_keys": "5e830219f138a795c6f2403c84d01ec86282fb7acee0f0bb357ced0f9159b2c3",
+      "writer_order": "763f5556ae45fb851f92f81ec76248d7c1846c120ff3be4d6e0342d788caa8ee"
+    }
+  },
+  "native_hash_mode": "df84ea289f1718dde7df7361ab09f27450da6cf44922bb6453a48379245c0842",
+  "normalized": "cb25fc2f7052c50bb2dc6bd56606e8c4b9b2d4ef27912a767c8007c13eda2f86",
+  "source_sha": "2396db6d48ebaa888006f9cb4dd5e1bc5b93da082e47493bd1131fca71c76571",
+  "total_checks_matched": 16
+}

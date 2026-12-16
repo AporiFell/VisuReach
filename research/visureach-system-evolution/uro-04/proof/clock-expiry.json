@@ -1,0 +1,223 @@
+{
+  "generated_mechanism_control": true,
+  "external_oracle": true,
+  "rows": [
+    {
+      "expired_injected": false,
+      "default_ttl_ns": 300000000000,
+      "source_sha256": "db6197e1fb923831a7d1aa5199ec579a22fd56e3ddb83cf8777bd261c7a321e6",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 100103434,
+        "raw_bytes": 6420,
+        "frames": 30,
+        "keys": 1,
+        "raw_sha": "f613a0b35f4d0b737e2be8183fd79a3cd79bf55169327b6dd709c1b22eb9408d"
+      },
+      "cache": {
+        "peak_metadata_charge": 2538,
+        "publish": 1,
+        "peak_retained": 6420,
+        "hits": 1,
+        "hit_bytes": 6420,
+        "releases": 1
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 6,
+        "originals": 0,
+        "source_checks": 2,
+        "request_bytes": 1190,
+        "response_bytes": 35217,
+        "image_bytes": 0,
+        "index_starts": 0,
+        "promotions": 0,
+        "clock_opens": 1,
+        "initial_open_ns": 144821858,
+        "promotion_ns": 0,
+        "starts": [
+          "imported_clock",
+          "decode",
+          "decode",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 27,
+            "decoded": 11,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 30,
+            "decoded": 25,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 30,
+            "decoded": 30,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 30,
+            "decoded": 30,
+            "errors": 0,
+            "encoded": 3
+          }
+        ]
+      },
+      "images": [
+        {
+          "source_frame": 1,
+          "pts": 100,
+          "time_base": "1/1000",
+          "rgb": "192ac76ac7e614345e414d7f6872ea7c8ec565bc4acc1da8d3766bc0a4944f61",
+          "attachment_sha256": "4c53842298f1ca87a712472a0c81d459de79e85e9d6cb77ff75f7ed0d078a28d",
+          "native_sha256": "18c1e56cdb8f35c0880a7854a21bb8366bff161db09a73427d2388a11b60d3f9"
+        },
+        {
+          "source_frame": 15,
+          "pts": 1500,
+          "time_base": "1/1000",
+          "rgb": "34cbfc1f6f991f20ad594ac62141b69c1a58535c37c1fd51a28ee4fd8dbecc60",
+          "attachment_sha256": "f315b83a6dcd598d0d90026b734d5bb3a9bb20e2935b70cbec83b32e8410872f",
+          "native_sha256": "555e505a262a4d1578224eeb160f2708626852522ec1fc30df482066fe9ab045"
+        },
+        {
+          "source_frame": 28,
+          "pts": 2800,
+          "time_base": "1/1000",
+          "rgb": "d8fa0964d8cee2689f6fdfe22e818533daa159db20d1542c8627fccad5a9dbd7",
+          "attachment_sha256": "55dacfc07e65d8ad5f32228ac74612900e788c18055946601c2eafb6b19182f5",
+          "native_sha256": "5fa76e6c8b4e9832bce0a32b9b28ad9d39b793bc8fa870e20ecbae111eb1596d"
+        }
+      ],
+      "independent": [
+        {
+          "seconds": null,
+          "packets": 30,
+          "decoded": 30,
+          "errors": 0,
+          "encoded": 3
+        }
+      ],
+      "proof_count": 3
+    },
+    {
+      "expired_injected": true,
+      "default_ttl_ns": 300000000000,
+      "source_sha256": "db6197e1fb923831a7d1aa5199ec579a22fd56e3ddb83cf8777bd261c7a321e6",
+      "clock": {
+        "probes": 1,
+        "probe_ns": 81930179,
+        "raw_bytes": 6420,
+        "frames": 30,
+        "keys": 1,
+        "raw_sha": "f613a0b35f4d0b737e2be8183fd79a3cd79bf55169327b6dd709c1b22eb9408d"
+      },
+      "cache": {
+        "peak_metadata_charge": 2538,
+        "publish": 1,
+        "peak_retained": 6420,
+        "expired": 1,
+        "misses": 1
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 6,
+        "originals": 0,
+        "source_checks": 2,
+        "request_bytes": 1190,
+        "response_bytes": 35217,
+        "image_bytes": 0,
+        "index_starts": 0,
+        "promotions": 0,
+        "clock_opens": 1,
+        "initial_open_ns": 228046938,
+        "promotion_ns": 0,
+        "starts": [
+          "clock",
+          "decode",
+          "decode",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 27,
+            "decoded": 11,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 30,
+            "decoded": 25,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 30,
+            "decoded": 30,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 30,
+            "decoded": 30,
+            "errors": 0,
+            "encoded": 3
+          }
+        ]
+      },
+      "images": [
+        {
+          "source_frame": 1,
+          "pts": 100,
+          "time_base": "1/1000",
+          "rgb": "192ac76ac7e614345e414d7f6872ea7c8ec565bc4acc1da8d3766bc0a4944f61",
+          "attachment_sha256": "4c53842298f1ca87a712472a0c81d459de79e85e9d6cb77ff75f7ed0d078a28d",
+          "native_sha256": "18c1e56cdb8f35c0880a7854a21bb8366bff161db09a73427d2388a11b60d3f9"
+        },
+        {
+          "source_frame": 15,
+          "pts": 1500,
+          "time_base": "1/1000",
+          "rgb": "34cbfc1f6f991f20ad594ac62141b69c1a58535c37c1fd51a28ee4fd8dbecc60",
+          "attachment_sha256": "f315b83a6dcd598d0d90026b734d5bb3a9bb20e2935b70cbec83b32e8410872f",
+          "native_sha256": "555e505a262a4d1578224eeb160f2708626852522ec1fc30df482066fe9ab045"
+        },
+        {
+          "source_frame": 28,
+          "pts": 2800,
+          "time_base": "1/1000",
+          "rgb": "d8fa0964d8cee2689f6fdfe22e818533daa159db20d1542c8627fccad5a9dbd7",
+          "attachment_sha256": "55dacfc07e65d8ad5f32228ac74612900e788c18055946601c2eafb6b19182f5",
+          "native_sha256": "5fa76e6c8b4e9832bce0a32b9b28ad9d39b793bc8fa870e20ecbae111eb1596d"
+        }
+      ],
+      "independent": [
+        {
+          "seconds": null,
+          "packets": 30,
+          "decoded": 30,
+          "errors": 0,
+          "encoded": 3
+        }
+      ],
+      "proof_count": 3
+    }
+  ]
+}
