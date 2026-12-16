@@ -1,0 +1,286 @@
+{
+ "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+ "vision": "1d775d055f1e86f80983ace4a6cbde45f9898f2328abe7c3952702f9ada029f2",
+ "anchor": "a red geometric object",
+ "near": "a blue moving shape",
+ "far": "a green rectangle moving across the bottom of the image",
+ "rows": [
+  {
+   "repeat": 0,
+   "label": "alone",
+   "shape": [
+    1,
+    6
+   ],
+   "position": 0,
+   "digest": "cf203130d170da18ccf8340b21cfbce06daa43c29cd7234193b20b4e430bff2a",
+   "delta": 0.0,
+   "vector_changes": 0,
+   "scores": [
+    0.22379793226718903,
+    0.2366325408220291,
+    0.22637273371219635
+   ],
+   "score_changes": 0,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 0,
+   "label": "equal",
+   "shape": [
+    2,
+    6
+   ],
+   "position": 0,
+   "digest": "ea5582a933d88961be958d7ddd6969d4c85ac8822b1fff1d5c8849ccd65f6b4e",
+   "delta": 1.1920928955078125e-07,
+   "vector_changes": 492,
+   "scores": [
+    0.22379794716835022,
+    0.2366325706243515,
+    0.22637276351451874
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 0,
+   "label": "equal-rev",
+   "shape": [
+    2,
+    6
+   ],
+   "position": 1,
+   "digest": "ea5582a933d88961be958d7ddd6969d4c85ac8822b1fff1d5c8849ccd65f6b4e",
+   "delta": 1.1920928955078125e-07,
+   "vector_changes": 492,
+   "scores": [
+    0.22379794716835022,
+    0.2366325706243515,
+    0.22637276351451874
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 0,
+   "label": "long",
+   "shape": [
+    2,
+    13
+   ],
+   "position": 0,
+   "digest": "d6b10d2b6aa9a0a80bc5e34d698b5cb63d73ddd5c37d158d1839c21db12604aa",
+   "delta": 2.384185791015625e-07,
+   "vector_changes": 499,
+   "scores": [
+    0.2237979769706726,
+    0.2366326004266739,
+    0.22637271881103516
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 0,
+   "label": "long-rev",
+   "shape": [
+    2,
+    13
+   ],
+   "position": 1,
+   "digest": "d6b10d2b6aa9a0a80bc5e34d698b5cb63d73ddd5c37d158d1839c21db12604aa",
+   "delta": 2.384185791015625e-07,
+   "vector_changes": 499,
+   "scores": [
+    0.2237979769706726,
+    0.2366326004266739,
+    0.22637271881103516
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 0,
+   "label": "equal-force-pad",
+   "shape": [
+    2,
+    13
+   ],
+   "position": 0,
+   "digest": "d6b10d2b6aa9a0a80bc5e34d698b5cb63d73ddd5c37d158d1839c21db12604aa",
+   "delta": 2.384185791015625e-07,
+   "vector_changes": 499,
+   "scores": [
+    0.2237979769706726,
+    0.2366326004266739,
+    0.22637271881103516
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 1,
+   "label": "equal-force-pad",
+   "shape": [
+    2,
+    13
+   ],
+   "position": 0,
+   "digest": "d6b10d2b6aa9a0a80bc5e34d698b5cb63d73ddd5c37d158d1839c21db12604aa",
+   "delta": 2.384185791015625e-07,
+   "vector_changes": 499,
+   "scores": [
+    0.2237979769706726,
+    0.2366326004266739,
+    0.22637271881103516
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 1,
+   "label": "long-rev",
+   "shape": [
+    2,
+    13
+   ],
+   "position": 1,
+   "digest": "d6b10d2b6aa9a0a80bc5e34d698b5cb63d73ddd5c37d158d1839c21db12604aa",
+   "delta": 2.384185791015625e-07,
+   "vector_changes": 499,
+   "scores": [
+    0.2237979769706726,
+    0.2366326004266739,
+    0.22637271881103516
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 1,
+   "label": "long",
+   "shape": [
+    2,
+    13
+   ],
+   "position": 0,
+   "digest": "d6b10d2b6aa9a0a80bc5e34d698b5cb63d73ddd5c37d158d1839c21db12604aa",
+   "delta": 2.384185791015625e-07,
+   "vector_changes": 499,
+   "scores": [
+    0.2237979769706726,
+    0.2366326004266739,
+    0.22637271881103516
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 1,
+   "label": "equal-rev",
+   "shape": [
+    2,
+    6
+   ],
+   "position": 1,
+   "digest": "ea5582a933d88961be958d7ddd6969d4c85ac8822b1fff1d5c8849ccd65f6b4e",
+   "delta": 1.1920928955078125e-07,
+   "vector_changes": 492,
+   "scores": [
+    0.22379794716835022,
+    0.2366325706243515,
+    0.22637276351451874
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 1,
+   "label": "equal",
+   "shape": [
+    2,
+    6
+   ],
+   "position": 0,
+   "digest": "ea5582a933d88961be958d7ddd6969d4c85ac8822b1fff1d5c8849ccd65f6b4e",
+   "delta": 1.1920928955078125e-07,
+   "vector_changes": 492,
+   "scores": [
+    0.22379794716835022,
+    0.2366325706243515,
+    0.22637276351451874
+   ],
+   "score_changes": 3,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "repeat": 1,
+   "label": "alone",
+   "shape": [
+    1,
+    6
+   ],
+   "position": 0,
+   "digest": "cf203130d170da18ccf8340b21cfbce06daa43c29cd7234193b20b4e430bff2a",
+   "delta": 0.0,
+   "vector_changes": 0,
+   "scores": [
+    0.22379793226718903,
+    0.2366325408220291,
+    0.22637273371219635
+   ],
+   "score_changes": 0,
+   "order": [
+    1,
+    2,
+    0
+   ]
+  }
+ ],
+ "drift_refused": true
+}

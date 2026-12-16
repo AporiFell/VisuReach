@@ -1,0 +1,3490 @@
+{
+ "rows": [
+  {
+   "arm": "restart",
+   "cost": {
+    "cpu_ns": 32898080000,
+    "peak_bytes": 1947729920,
+    "wall_ns": 26124821710
+   },
+   "repeat": 0,
+   "workers": [
+    {
+     "cost": {
+      "cpu_ns": 16970406000,
+      "monitor_cpu_ns": 1195951817,
+      "observed_processes": {
+       "MainThread": 1,
+       "ffmpeg": 4,
+       "ffprobe": 5,
+       "git": 1,
+       "python": 3
+      },
+      "packet_bytes": 466,
+      "response_bytes": 3275,
+      "rss_samples": 2907,
+      "sample_max_gap_ns": 44790288,
+      "tree_rss_peak_bytes": 1947729920,
+      "wall_ns": 13498898227
+     },
+     "rss_after": 460201984,
+     "rss_before": 461234176,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 78770862,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 19596,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 1893734,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 35383682,
+        "probe_ns": 91137309,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597707,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 47639839,
+        "vision_ns": 1470000353,
+        "wire_bytes": 9598
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 15429686000,
+       "idle_rss": 461234176,
+       "init_ns": 1212277,
+       "lifecycle": {
+        "construct_ns": 238520541,
+        "first_image_forward_ns": 794986596,
+        "first_text_call_ns": 47476814,
+        "imports_ns": 4688017673,
+        "inclusive_bind_ns": 5715791920,
+        "loads": 1,
+        "processor_clone_ns": 182242345,
+        "processor_ns": 196046388,
+        "verify_assets_ns": 407763381
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 7322,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 13309,
+        "source_checks": 6
+       },
+       "output_sha256": "2055d466e854eae6e06b4732a19c7b3ca38e9f69bd0764016f396200bce41dba",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+        "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+        "stream": 0,
+        "task_id": "uro-0",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 0,
+       "wall_ns": 11949780407
+      }
+     ],
+     "unload_ns": 193468653
+    },
+    {
+     "cost": {
+      "cpu_ns": 15927674000,
+      "monitor_cpu_ns": 1197274633,
+      "observed_processes": {
+       "MainThread": 1,
+       "ffmpeg": 4,
+       "ffprobe": 5,
+       "git": 1,
+       "python": 2
+      },
+      "packet_bytes": 466,
+      "response_bytes": 3274,
+      "rss_samples": 2733,
+      "sample_max_gap_ns": 78726286,
+      "tree_rss_peak_bytes": 1177788416,
+      "wall_ns": 12625923483
+     },
+     "rss_after": 457261056,
+     "rss_before": 458293248,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 96086318,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 18041,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 2649402,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 34651861,
+        "probe_ns": 79773965,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597623,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 39864864,
+        "vision_ns": 1250784835,
+        "wire_bytes": 9573
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 13943222000,
+       "idle_rss": 458293248,
+       "init_ns": 1546418,
+       "lifecycle": {
+        "construct_ns": 270986851,
+        "first_image_forward_ns": 592170433,
+        "first_text_call_ns": 39700166,
+        "imports_ns": 3996325723,
+        "inclusive_bind_ns": 5051386434,
+        "loads": 1,
+        "processor_clone_ns": 105816416,
+        "processor_ns": 203336714,
+        "verify_assets_ns": 472404719
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 2177,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 6449,
+        "source_checks": 6
+       },
+       "output_sha256": "d07df96a239db02d73043889caba8c2a1d8c3adfb7b8f00eb5bdafc87485e923",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "982962e0fbe57d59275cdd38bd5b80f0737243b2f9ab7f7f9b45dc0cd1406b12",
+        "source": "02e9cc7bbeb4dce51f7b470ab5b556377a57b765120c61e461015fc87f191616",
+        "stream": 0,
+        "task_id": "uro-1",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 1,
+       "wall_ns": 10597284560
+      }
+     ],
+     "unload_ns": 206254918
+    }
+   ]
+  },
+  {
+   "arm": "process",
+   "cost": {
+    "cpu_ns": 25564588000,
+    "peak_bytes": 1189818368,
+    "wall_ns": 22186401159
+   },
+   "repeat": 0,
+   "workers": [
+    {
+     "cost": {
+      "cpu_ns": 25564588000,
+      "monitor_cpu_ns": 2037938459,
+      "observed_processes": {
+       "MainThread": 2,
+       "ffmpeg": 8,
+       "ffprobe": 10,
+       "git": 2,
+       "python": 3
+      },
+      "packet_bytes": 825,
+      "response_bytes": 6458,
+      "rss_samples": 4486,
+      "sample_max_gap_ns": 97936275,
+      "tree_rss_peak_bytes": 1189818368,
+      "wall_ns": 22186401159
+     },
+     "rss_after": 466214912,
+     "rss_before": 466214912,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 82710261,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 19596,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 3077976,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 32467733,
+        "probe_ns": 83499818,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597707,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 45124606,
+        "vision_ns": 1199396126,
+        "wire_bytes": 9598
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 13866537000,
+       "idle_rss": 460480512,
+       "init_ns": 1733641,
+       "lifecycle": {
+        "construct_ns": 341447401,
+        "first_image_forward_ns": 636035936,
+        "first_text_call_ns": 44949183,
+        "imports_ns": 4378777357,
+        "inclusive_bind_ns": 5525026114,
+        "loads": 1,
+        "processor_clone_ns": 125822593,
+        "processor_ns": 195030556,
+        "verify_assets_ns": 480748751
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 7322,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 13309,
+        "source_checks": 6
+       },
+       "output_sha256": "2055d466e854eae6e06b4732a19c7b3ca38e9f69bd0764016f396200bce41dba",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+        "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+        "stream": 0,
+        "task_id": "uro-0",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 0,
+       "wall_ns": 11488888244
+      },
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 104913556,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 18041,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 1923397,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 35381902,
+        "probe_ns": 105351422,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597623,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 43961801,
+        "vision_ns": 1730320197,
+        "wire_bytes": 9573
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 9427975000,
+       "idle_rss": 466214912,
+       "init_ns": 618952,
+       "lifecycle": {
+        "construct_ns": 223314832,
+        "first_image_forward_ns": 1011828386,
+        "first_text_call_ns": 43856352,
+        "imports_ns": 96705,
+        "inclusive_bind_ns": 967734561,
+        "loads": 1,
+        "processor_clone_ns": 139484453,
+        "processor_ns": 198548788,
+        "verify_assets_ns": 402855661
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 2177,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 6449,
+        "source_checks": 6
+       },
+       "output_sha256": "d07df96a239db02d73043889caba8c2a1d8c3adfb7b8f00eb5bdafc87485e923",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "982962e0fbe57d59275cdd38bd5b80f0737243b2f9ab7f7f9b45dc0cd1406b12",
+        "source": "02e9cc7bbeb4dce51f7b470ab5b556377a57b765120c61e461015fc87f191616",
+        "stream": 0,
+        "task_id": "uro-1",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 1,
+       "wall_ns": 8266218603
+      }
+     ],
+     "unload_ns": 242632304
+    }
+   ]
+  },
+  {
+   "arm": "bounded",
+   "cost": {
+    "cpu_ns": 28360035000,
+    "peak_bytes": 1179140096,
+    "wall_ns": 23994740363
+   },
+   "repeat": 0,
+   "workers": [
+    {
+     "cost": {
+      "cpu_ns": 28360035000,
+      "monitor_cpu_ns": 2519254577,
+      "observed_processes": {
+       "MainThread": 2,
+       "ffmpeg": 8,
+       "ffprobe": 10,
+       "git": 2,
+       "python": 3
+      },
+      "packet_bytes": 825,
+      "response_bytes": 6392,
+      "rss_samples": 4695,
+      "sample_max_gap_ns": 38764944,
+      "tree_rss_peak_bytes": 1179140096,
+      "wall_ns": 23994740363
+     },
+     "rss_after": 460529664,
+     "rss_before": 972169216,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 101983605,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 19596,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 2811646,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 44509322,
+        "probe_ns": 106399921,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597707,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 62536992,
+        "vision_ns": 1788436611,
+        "wire_bytes": 9598
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 16400808000,
+       "idle_rss": 972140544,
+       "init_ns": 1270934,
+       "lifecycle": {
+        "construct_ns": 373549815,
+        "first_image_forward_ns": 846860063,
+        "first_text_call_ns": 62382739,
+        "imports_ns": 5325334892,
+        "inclusive_bind_ns": 6650712557,
+        "loads": 1,
+        "processor_clone_ns": 165603112,
+        "processor_ns": 302193651,
+        "verify_assets_ns": 481033602
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 7322,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 13309,
+        "source_checks": 6
+       },
+       "output_sha256": "2055d466e854eae6e06b4732a19c7b3ca38e9f69bd0764016f396200bce41dba",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+        "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+        "stream": 0,
+        "task_id": "uro-0",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 0,
+       "wall_ns": 14049688169
+      },
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 136438345,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 18041,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 2489590,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 37484210,
+        "probe_ns": 105525718,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597623,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 64813403,
+        "vision_ns": 1680357486,
+        "wire_bytes": 9573
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 9573149000,
+       "idle_rss": 972169216,
+       "init_ns": 849210,
+       "lifecycle": {
+        "first_image_forward_ns": 835228643,
+        "first_text_call_ns": 64687033,
+        "inclusive_bind_ns": 704790452,
+        "processor_clone_ns": 183340358,
+        "resident_hits": 1,
+        "verify_assets_ns": 515542838
+       },
+       "loads": 0,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 2177,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 6449,
+        "source_checks": 6
+       },
+       "output_sha256": "d07df96a239db02d73043889caba8c2a1d8c3adfb7b8f00eb5bdafc87485e923",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "982962e0fbe57d59275cdd38bd5b80f0737243b2f9ab7f7f9b45dc0cd1406b12",
+        "source": "02e9cc7bbeb4dce51f7b470ab5b556377a57b765120c61e461015fc87f191616",
+        "stream": 0,
+        "task_id": "uro-1",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 1,
+       "wall_ns": 7306633747
+      }
+     ],
+     "unload_ns": 260832418
+    }
+   ]
+  },
+  {
+   "arm": "bounded",
+   "cost": {
+    "cpu_ns": 29495147000,
+    "peak_bytes": 1181040640,
+    "wall_ns": 30899091238
+   },
+   "repeat": 1,
+   "workers": [
+    {
+     "cost": {
+      "cpu_ns": 29495147000,
+      "monitor_cpu_ns": 2885422827,
+      "observed_processes": {
+       "MainThread": 2,
+       "ffmpeg": 8,
+       "ffprobe": 10,
+       "git": 2,
+       "python": 3
+      },
+      "packet_bytes": 825,
+      "response_bytes": 6399,
+      "rss_samples": 5738,
+      "sample_max_gap_ns": 162722446,
+      "tree_rss_peak_bytes": 1181040640,
+      "wall_ns": 30899091238
+     },
+     "rss_after": 461672448,
+     "rss_before": 974307328,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 238185374,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 19596,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 18171257,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 98093420,
+        "probe_ns": 119301186,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597707,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 185397401,
+        "vision_ns": 3498058362,
+        "wire_bytes": 9598
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 17235559000,
+       "idle_rss": 973185024,
+       "init_ns": 1827242,
+       "lifecycle": {
+        "construct_ns": 297335987,
+        "first_image_forward_ns": 1662891820,
+        "first_text_call_ns": 185238071,
+        "imports_ns": 6059881890,
+        "inclusive_bind_ns": 7416342222,
+        "loads": 1,
+        "processor_clone_ns": 247416506,
+        "processor_ns": 287535127,
+        "verify_assets_ns": 520534232
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 7322,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 13309,
+        "source_checks": 6
+       },
+       "output_sha256": "2055d466e854eae6e06b4732a19c7b3ca38e9f69bd0764016f396200bce41dba",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+        "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+        "stream": 0,
+        "task_id": "uro-0",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 0,
+       "wall_ns": 19261825570
+      },
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 135342595,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 18041,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 2497122,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 34007959,
+        "probe_ns": 144404125,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597623,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 210973893,
+        "vision_ns": 2172617769,
+        "wire_bytes": 9573
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 9895124000,
+       "idle_rss": 974307328,
+       "init_ns": 905994,
+       "lifecycle": {
+        "first_image_forward_ns": 1056010520,
+        "first_text_call_ns": 210855945,
+        "inclusive_bind_ns": 674550631,
+        "processor_clone_ns": 212617740,
+        "resident_hits": 1,
+        "verify_assets_ns": 457784752
+       },
+       "loads": 0,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 2177,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 6449,
+        "source_checks": 6
+       },
+       "output_sha256": "d07df96a239db02d73043889caba8c2a1d8c3adfb7b8f00eb5bdafc87485e923",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "982962e0fbe57d59275cdd38bd5b80f0737243b2f9ab7f7f9b45dc0cd1406b12",
+        "source": "02e9cc7bbeb4dce51f7b470ab5b556377a57b765120c61e461015fc87f191616",
+        "stream": 0,
+        "task_id": "uro-1",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 1,
+       "wall_ns": 8744586196
+      }
+     ],
+     "unload_ns": 551268916
+    }
+   ]
+  },
+  {
+   "arm": "process",
+   "cost": {
+    "cpu_ns": 30385620000,
+    "peak_bytes": 1184849920,
+    "wall_ns": 30774795600
+   },
+   "repeat": 1,
+   "workers": [
+    {
+     "cost": {
+      "cpu_ns": 30385620000,
+      "monitor_cpu_ns": 3054797784,
+      "observed_processes": {
+       "MainThread": 2,
+       "ffmpeg": 8,
+       "ffprobe": 10,
+       "git": 3,
+       "python": 3
+      },
+      "packet_bytes": 825,
+      "response_bytes": 6470,
+      "rss_samples": 5617,
+      "sample_max_gap_ns": 521124217,
+      "tree_rss_peak_bytes": 1184849920,
+      "wall_ns": 30774795600
+     },
+     "rss_after": 462852096,
+     "rss_before": 462852096,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 187310543,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 19596,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 4145312,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 56808804,
+        "probe_ns": 187618160,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597707,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 112676442,
+        "vision_ns": 2337800881,
+        "wire_bytes": 9598
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 15963204000,
+       "idle_rss": 462823424,
+       "init_ns": 1114749,
+       "lifecycle": {
+        "construct_ns": 461309704,
+        "first_image_forward_ns": 1344682223,
+        "first_text_call_ns": 112444924,
+        "imports_ns": 5469295777,
+        "inclusive_bind_ns": 6927487320,
+        "loads": 1,
+        "processor_clone_ns": 179440868,
+        "processor_ns": 328955472,
+        "verify_assets_ns": 484524145
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 7322,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 13309,
+        "source_checks": 6
+       },
+       "output_sha256": "2055d466e854eae6e06b4732a19c7b3ca38e9f69bd0764016f396200bce41dba",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+        "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+        "stream": 0,
+        "task_id": "uro-0",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 0,
+       "wall_ns": 16926546564
+      },
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 126797442,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 18041,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 2661787,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 47672472,
+        "probe_ns": 119714534,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597623,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 159714961,
+        "vision_ns": 2954598181,
+        "wire_bytes": 9573
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 11867610000,
+       "idle_rss": 462852096,
+       "init_ns": 1812801,
+       "lifecycle": {
+        "construct_ns": 330919190,
+        "first_image_forward_ns": 1958846488,
+        "first_text_call_ns": 159527238,
+        "imports_ns": 155894,
+        "inclusive_bind_ns": 1565541297,
+        "loads": 1,
+        "processor_clone_ns": 212042869,
+        "processor_ns": 354063183,
+        "verify_assets_ns": 661543554
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 2177,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 6449,
+        "source_checks": 6
+       },
+       "output_sha256": "d07df96a239db02d73043889caba8c2a1d8c3adfb7b8f00eb5bdafc87485e923",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "982962e0fbe57d59275cdd38bd5b80f0737243b2f9ab7f7f9b45dc0cd1406b12",
+        "source": "02e9cc7bbeb4dce51f7b470ab5b556377a57b765120c61e461015fc87f191616",
+        "stream": 0,
+        "task_id": "uro-1",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 1,
+       "wall_ns": 10838636091
+      }
+     ],
+     "unload_ns": 301855296
+    }
+   ]
+  },
+  {
+   "arm": "restart",
+   "cost": {
+    "cpu_ns": 39472243000,
+    "peak_bytes": 1944535040,
+    "wall_ns": 41661942577
+   },
+   "repeat": 1,
+   "workers": [
+    {
+     "cost": {
+      "cpu_ns": 20331702000,
+      "monitor_cpu_ns": 2305238084,
+      "observed_processes": {
+       "MainThread": 1,
+       "ffmpeg": 4,
+       "ffprobe": 5,
+       "git": 1,
+       "python": 3
+      },
+      "packet_bytes": 466,
+      "response_bytes": 3280,
+      "rss_samples": 4021,
+      "sample_max_gap_ns": 86374067,
+      "tree_rss_peak_bytes": 1944535040,
+      "wall_ns": 21497653200
+     },
+     "rss_after": 458510336,
+     "rss_before": 459558912,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 144640319,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 19596,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 2503760,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 49431780,
+        "probe_ns": 127629838,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597707,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 142974170,
+        "vision_ns": 2828374124,
+        "wire_bytes": 9598
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 18176256000,
+       "idle_rss": 459558912,
+       "init_ns": 1229972,
+       "lifecycle": {
+        "construct_ns": 394694279,
+        "first_image_forward_ns": 1670936268,
+        "first_text_call_ns": 142806017,
+        "imports_ns": 6736876394,
+        "inclusive_bind_ns": 8269354532,
+        "loads": 1,
+        "processor_clone_ns": 195603134,
+        "processor_ns": 378412502,
+        "verify_assets_ns": 560163654
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 7322,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 13309,
+        "source_checks": 6
+       },
+       "output_sha256": "2055d466e854eae6e06b4732a19c7b3ca38e9f69bd0764016f396200bce41dba",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+        "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+        "stream": 0,
+        "task_id": "uro-0",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 0,
+       "wall_ns": 19061644706
+      }
+     ],
+     "unload_ns": 252508589
+    },
+    {
+     "cost": {
+      "cpu_ns": 19140541000,
+      "monitor_cpu_ns": 2161236024,
+      "observed_processes": {
+       "MainThread": 1,
+       "ffmpeg": 4,
+       "ffprobe": 5,
+       "git": 1,
+       "python": 2
+      },
+      "packet_bytes": 466,
+      "response_bytes": 3277,
+      "rss_samples": 3707,
+      "sample_max_gap_ns": 65423011,
+      "tree_rss_peak_bytes": 1178927104,
+      "wall_ns": 20164289377
+     },
+     "rss_after": 458493952,
+     "rss_before": 459542528,
+     "tasks": [
+      {
+       "adapter": {
+        "clock_frames": 60,
+        "clock_hits": 3,
+        "decode_ns": 134384812,
+        "decoded_frames": 16,
+        "decoder_starts": 1,
+        "diagnostic_bytes": 18041,
+        "events_calls": 1,
+        "feature_bytes": 0,
+        "feature_hits": 16,
+        "feature_misses": 16,
+        "field_pairs": 64,
+        "frames_walked": 58,
+        "hash_checks": 6,
+        "hash_ns": 2365434,
+        "image_batches": 2,
+        "image_encodings": 16,
+        "locator_calls": 2,
+        "model_loads": 0,
+        "model_ns": 0,
+        "pair_calls": 0,
+        "preprocess_ns": 63974404,
+        "probe_ns": 108077196,
+        "probes": 1,
+        "qcsf_calls": 1,
+        "read_bytes": 597623,
+        "rgb_bytes": 0,
+        "rgb_hits": 0,
+        "rgb_misses": 16,
+        "selector_starts": 0,
+        "text_bytes": 0,
+        "text_encodings": 2,
+        "text_hits": 2,
+        "text_misses": 2,
+        "text_ns": 76137607,
+        "vision_ns": 2407467901,
+        "wire_bytes": 9573
+       },
+       "batches": [
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "qcsf",
+         "hit": false,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "text",
+         "ordered": [
+          "a colored shape",
+          "a rectangle on a screen"
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          0,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          27
+         ]
+        },
+        {
+         "consumer": "events",
+         "hit": true,
+         "kind": "vision",
+         "ordered": [
+          30,
+          34,
+          38,
+          42,
+          45,
+          49,
+          53,
+          57
+         ]
+        }
+       ],
+       "cpu_ns": 17002697000,
+       "idle_rss": 459542528,
+       "init_ns": 1454731,
+       "lifecycle": {
+        "construct_ns": 339535113,
+        "first_image_forward_ns": 1234791773,
+        "first_text_call_ns": 75867540,
+        "imports_ns": 6657377745,
+        "inclusive_bind_ns": 8078936273,
+        "loads": 1,
+        "processor_clone_ns": 149432112,
+        "processor_ns": 401175369,
+        "verify_assets_ns": 527509893
+       },
+       "loads": 1,
+       "mcp": {
+        "calls": 5,
+        "image_bytes": 2177,
+        "opens": 1,
+        "originals": 1,
+        "request_bytes": 935,
+        "response_bytes": 6449,
+        "source_checks": 6
+       },
+       "output_sha256": "d07df96a239db02d73043889caba8c2a1d8c3adfb7b8f00eb5bdafc87485e923",
+       "proof": {
+        "ordinal": 0,
+        "pts": 0,
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "982962e0fbe57d59275cdd38bd5b80f0737243b2f9ab7f7f9b45dc0cd1406b12",
+        "source": "02e9cc7bbeb4dce51f7b470ab5b556377a57b765120c61e461015fc87f191616",
+        "stream": 0,
+        "task_id": "uro-1",
+        "time_base": "1/1000"
+       },
+       "recipe": [
+        "clip:q6:cpu:f32:normalize:slow-processor:aligned-8",
+        [
+         [
+          "transformers",
+          "4.57.3"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "tokenizers",
+          "0.22.2"
+         ],
+         [
+          "Pillow",
+          "13.0.0"
+         ],
+         [
+          "numpy",
+          "2.3.5"
+         ],
+         [
+          "decord",
+          "0.6.0"
+         ]
+        ],
+        "x86_64",
+        "AVX512",
+        2,
+        9,
+        1,
+        "highest",
+        [
+         [
+          "decord",
+          "0.6.0"
+         ],
+         [
+          "device",
+          "cpu"
+         ],
+         [
+          "dtype",
+          "float32"
+         ],
+         [
+          "lock_sha256",
+          "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+         ],
+         [
+          "model",
+          "openai/clip-vit-base-patch32"
+         ],
+         [
+          "pillow",
+          "13.0.0"
+         ],
+         [
+          "revision",
+          "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+         ],
+         [
+          "torch",
+          "2.8.0+cpu"
+         ],
+         [
+          "transformers",
+          "4.57.3"
+         ]
+        ],
+        [
+         [
+          "HF_HUB_OFFLINE",
+          "1"
+         ],
+         [
+          "MKL_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OMP_NUM_THREADS",
+          "2"
+         ],
+         [
+          "OPENBLAS_NUM_THREADS",
+          "1"
+         ],
+         [
+          "TOKENIZERS_PARALLELISM",
+          "false"
+         ],
+         [
+          "TRANSFORMERS_OFFLINE",
+          "1"
+         ]
+        ]
+       ],
+       "release_bytes": 0,
+       "store": {
+        "hit_bytes": 36864,
+        "hits": 3,
+        "invalidated_entries": 3,
+        "invalidations": 1,
+        "misses": 3,
+        "peak_retained": 36864,
+        "publish": 3,
+        "releases": 3
+       },
+       "task": 1,
+       "wall_ns": 17455312905
+      }
+     ],
+     "unload_ns": 304825351
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "codec_name": "h264",
+   "first_sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+   "fps": 5,
+   "frame_count": 60,
+   "height": 96,
+   "index": 0,
+   "name": "short",
+   "seconds": 12,
+   "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+   "source_bytes": 154096,
+   "time_base": "1/1000",
+   "width": 128
+  },
+  {
+   "codec_name": "ffv1",
+   "first_sha256_rgb": "982962e0fbe57d59275cdd38bd5b80f0737243b2f9ab7f7f9b45dc0cd1406b12",
+   "fps": 5,
+   "frame_count": 60,
+   "height": 96,
+   "index": 0,
+   "name": "intra",
+   "seconds": 12,
+   "source": "02e9cc7bbeb4dce51f7b470ab5b556377a57b765120c61e461015fc87f191616",
+   "source_bytes": 214434,
+   "time_base": "1/1000",
+   "width": 128
+  }
+ ]
+}

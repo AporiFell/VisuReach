@@ -1,0 +1,1 @@
+{"revoked": true, "loads": 1, "calls": 1, "store": {"misses": 2, "publish": 2, "peak_retained": 6144, "invalidations": 1, "invalidated_entries": 2}, "remaining_bytes": 0, "model_retained": false}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "lmms_eval_git": "https://github.com/EvolvingLMMs-Lab/lmms-eval/tree/b328f2b282eca509fe9f78a15b29748cf48a404a",
+  "lmms_eval_pin": "b328f2b282eca509fe9f78a15b29748cf48a404a",
+  "policy": {
+    "target_unique_videos_each": 20,
+    "selection_unit": "official source video, never individual correlated questions",
+    "qa": "all questions of frozen video IDs in declared setting; official evaluator unchanged; never relabel a subset as a full score",
+    "resource": "fixed model if used, invocation trace and media bytes across paired arms; no model-mediated routing in resource reports",
+    "separation": "development/fixture video IDs logged separately; seal evaluation IDs before making decisions from outputs; no repeated holdout tuning",
+    "data": "authorized local media only; no raw video, audio, subtitle files or question/answer payloads in committed artifacts"
+  },
+  "LongVideoBench": {
+    "official_code": "https://github.com/longvideobench/LongVideoBench/tree/fc3c553250cfee6853a722f9b181f1b69f478426",
+    "data": "longvideobench/LongVideoBench",
+    "revision": "60d1c89c1919a198b73be39c2babb213b29d6a5c",
+    "split": "validation",
+    "metadata": "lvb_val.json",
+    "full_test_note": "official test labels are not in the public test annotation; validation is the labeled evaluation split, not leaderboard test",
+    "qa_task": "longvideobench_val_v",
+    "metric": "lvb_acc, native interleaved visual and subtitle protocol, task and duration breakdown where available",
+    "sample_policy": "group all by video_id, retain all questions, rank by SHA-256('URO-03:LongVideoBench:validation:' + video_id), take 20 after excluding separately recorded development IDs, do not replace a missing selected video",
+    "access_status": "BLOCKED: anonymous official annotation request returned HTTP 401 GatedRepo; media and QA not run"
+  },
+  "Video-MME": {
+    "official_code": "https://github.com/MME-Benchmarks/Video-MME/tree/06c2315b892f88578f81d73205d07cf576f292b9",
+    "data": "lmms-eval/Video-MME",
+    "revision": "ead1408f75b618502df9a1d8e0950166bf0a2a0b",
+    "edition": "original Video-MME, not v2",
+    "split": "test",
+    "metadata": "videomme/test-00000-of-00001.parquet",
+    "qa_tasks_separate": ["videomme", "videomme_w_subtitle"],
+    "metric": "videomme_perception_score: multiple-choice accuracy, and official duration/domain/subcategory/task breakdown. Subtitles only under declared subtitle protocol; no mixing modes.",
+    "sample_manifest": "videomme_sample.json",
+    "access_status": "PARTIAL: released annotations accessible; only locally verified media included in resource runs; no local QA model was configured"
+  },
+  "MLVU": {
+    "official_code": "https://github.com/JUNJIE99/MLVU/tree/bc1a68d1efbcdb949a20a83677e1e8b4ec9f3e79",
+    "data": "MLVU/MVLU",
+    "revision": "06ddc388aa34746b3abba77972b7a7dfd977f7a3",
+    "split": "MLVU-Dev (separate from MLVU-Test)",
+    "metadata": "MLVU/json/{1..9}_*.json",
+    "qa_task": "mlvu_dev",
+    "metric": "official Dev multiple-choice per-task accuracies and M-Avg over seven tasks; official generation tasks and G-Avg are separate, not approximated by MC or a replacement judge",
+    "sample_policy": "group by official annotation video path, retain all questions, rank by SHA-256('URO-03:MLVU:dev:' + video_id), take 20 after excluding separately recorded development IDs, do not replace a missing selected video; exclude generation rows only from MC scoring, not from manifest",
+    "access_status": "BLOCKED: anonymous official Dev annotation request returned HTTP 401 GatedRepo; media and QA not run",
+    "alternate_holdout": "MLVU/MLVU_Test @ dc6616b28cc1d5a20b26a5d8db7c76b2361b107d is gated per official dataset metadata; not silently substituted"
+  }
+}

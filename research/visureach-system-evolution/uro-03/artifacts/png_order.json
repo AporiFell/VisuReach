@@ -1,0 +1,37 @@
+[
+  {
+    "order": "cv2",
+    "png_sha": "b8d280ffab9ab0e3f827a37cb93a31ae2799abac23c9ac144951d3d08299a026",
+    "readable": true,
+    "rgb_exact": true,
+    "zlib_diagnostic": false
+  },
+  {
+    "order": "decord,cv2",
+    "png_sha": "b8d280ffab9ab0e3f827a37cb93a31ae2799abac23c9ac144951d3d08299a026",
+    "readable": false,
+    "rgb_exact": false,
+    "zlib_diagnostic": true
+  },
+  {
+    "order": "cv2,decord",
+    "png_sha": "b8d280ffab9ab0e3f827a37cb93a31ae2799abac23c9ac144951d3d08299a026",
+    "readable": true,
+    "rgb_exact": true,
+    "zlib_diagnostic": false
+  },
+  {
+    "order": "torch,decord,cv2",
+    "png_sha": "b8d280ffab9ab0e3f827a37cb93a31ae2799abac23c9ac144951d3d08299a026",
+    "readable": false,
+    "rgb_exact": false,
+    "zlib_diagnostic": true
+  },
+  {
+    "order": "cv2,torch,decord",
+    "png_sha": "b8d280ffab9ab0e3f827a37cb93a31ae2799abac23c9ac144951d3d08299a026",
+    "readable": true,
+    "rgb_exact": true,
+    "zlib_diagnostic": false
+  }
+]

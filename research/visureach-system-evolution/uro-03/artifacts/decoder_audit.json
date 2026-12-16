@@ -1,0 +1,174 @@
+[
+  {
+    "cap": null,
+    "case": "mixed",
+    "check_sha256": "6d7b140611f4f09da77d62158e98534fc484e1887dd0e953563d0cd812930438",
+    "legs": [
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "legacy-index",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "global-bgr",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "global-bgr",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "roi-rgb",
+        "packets": 17
+      }
+    ],
+    "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+    "total_decoded": 119,
+    "total_emitted": 119
+  },
+  {
+    "cap": 8388608,
+    "case": "mixed",
+    "check_sha256": "6d7b140611f4f09da77d62158e98534fc484e1887dd0e953563d0cd812930438",
+    "legs": [
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "legacy-index",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "global-bgr",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "roi-rgb",
+        "packets": 17
+      }
+    ],
+    "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+    "total_decoded": 51,
+    "total_emitted": 51
+  },
+  {
+    "cap": null,
+    "case": "wide",
+    "check_sha256": "493a14df73aed2d9ae075cc98d8066aed192ac466c514ab3c0c13fcda50b9a0c",
+    "legs": [
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "legacy-index",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "global-bgr",
+        "packets": 17
+      },
+      {
+        "decoded": 10,
+        "emitted": 9,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "global-bgr",
+        "packets": 17
+      },
+      {
+        "decoded": 10,
+        "emitted": 9,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 8,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 8,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 10,
+        "emitted": 9,
+        "lane": "roi-rgb",
+        "packets": 17
+      }
+    ],
+    "source": "ed483139948f7c48bd9e355c82eb8c2e21246f6a8969c2f00e1f1a2d8a9fb5a5",
+    "total_decoded": 115,
+    "total_emitted": 94
+  },
+  {
+    "cap": 8388608,
+    "case": "wide",
+    "check_sha256": "493a14df73aed2d9ae075cc98d8066aed192ac466c514ab3c0c13fcda50b9a0c",
+    "legs": [
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "legacy-index",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 17,
+        "lane": "global-bgr",
+        "packets": 17
+      },
+      {
+        "decoded": 10,
+        "emitted": 9,
+        "lane": "roi-rgb",
+        "packets": 17
+      },
+      {
+        "decoded": 17,
+        "emitted": 8,
+        "lane": "roi-rgb",
+        "packets": 17
+      }
+    ],
+    "source": "ed483139948f7c48bd9e355c82eb8c2e21246f6a8969c2f00e1f1a2d8a9fb5a5",
+    "total_decoded": 61,
+    "total_emitted": 51
+  }
+]

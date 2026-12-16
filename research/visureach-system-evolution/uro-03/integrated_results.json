@@ -1,0 +1,986 @@
+{
+  "baseline": "960f806af62e8410dd8e60a48c29f384caa1001d",
+  "description": "Synthetic movement control, one verification per Q6 request; no model or QA",
+  "rows": [
+    {
+      "rep": 0,
+      "mode": "baseline",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153839,
+        "image_bytes": 113422,
+        "index_starts": 1,
+        "promotions": 0,
+        "clock_opens": 0,
+        "initial_open_ns": 2732860599,
+        "promotion_ns": 0,
+        "starts": [
+          "index",
+          "clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 1,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 9,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 7,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 176981794,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "invalidations": 1
+      },
+      "raster": {},
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 34,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 85
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 11362195145,
+        "cpu_ns": 9136606000,
+        "tree_rss_peak_bytes": 217276416,
+        "rss_samples": 2088,
+        "sample_max_gap_ns": 34795302,
+        "monitor_cpu_ns": 1214967963,
+        "observed_processes": {
+          "python": 4,
+          "ffprobe": 11,
+          "git": 3,
+          "MainThread": 1,
+          "ffmpeg": 8
+        },
+        "packet_bytes": 140,
+        "response_bytes": 1573
+      }
+    },
+    {
+      "rep": 0,
+      "mode": "both",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153265,
+        "image_bytes": 113422,
+        "index_starts": 0,
+        "promotions": 0,
+        "clock_opens": 1,
+        "initial_open_ns": 461729752,
+        "promotion_ns": 0,
+        "starts": [
+          "imported_clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 8,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 9,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 337242320,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 1878,
+        "publish": 1,
+        "peak_retained": 3681,
+        "hits": 1,
+        "hit_bytes": 3681,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "raster": {
+        "physical": {
+          "extra_hash_reads": 8,
+          "extra_hash_bytes": 15452168,
+          "global_supported": 34,
+          "global_emitted": 17,
+          "roi_supported": 34,
+          "roi_hits": 17,
+          "roi_emitted": 17,
+          "dimension_windows": 6,
+          "global_hits": 17
+        },
+        "cache": {
+          "misses": 2,
+          "peak_metadata_charge": 4585,
+          "publish": 2,
+          "peak_retained": 6266880,
+          "hits": 2,
+          "hit_bytes": 6266880,
+          "releases": 2,
+          "invalidations": 1,
+          "invalidated_entries": 2
+        },
+        "events": [
+          [
+            "c3",
+            "c5",
+            "bgr24",
+            17,
+            3133440
+          ],
+          [
+            "c4",
+            "c6",
+            "rgb24",
+            17,
+            3133440
+          ]
+        ]
+      },
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 17,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 51
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 9550517585,
+        "cpu_ns": 7800890000,
+        "tree_rss_peak_bytes": 182824960,
+        "rss_samples": 1730,
+        "sample_max_gap_ns": 70763237,
+        "monitor_cpu_ns": 1234845301,
+        "observed_processes": {
+          "python": 1,
+          "ffprobe": 8,
+          "git": 6,
+          "MainThread": 1,
+          "ffmpeg": 6
+        },
+        "packet_bytes": 136,
+        "response_bytes": 2188
+      }
+    },
+    {
+      "rep": 0,
+      "mode": "raster",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153839,
+        "image_bytes": 113422,
+        "index_starts": 1,
+        "promotions": 0,
+        "clock_opens": 0,
+        "initial_open_ns": 2937506841,
+        "promotion_ns": 0,
+        "starts": [
+          "index",
+          "clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 1,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 9,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 8,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 309452338,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "invalidations": 1
+      },
+      "raster": {
+        "physical": {
+          "extra_hash_reads": 8,
+          "extra_hash_bytes": 15452168,
+          "global_supported": 34,
+          "global_emitted": 17,
+          "roi_supported": 34,
+          "roi_hits": 17,
+          "roi_emitted": 17,
+          "dimension_windows": 6,
+          "global_hits": 17
+        },
+        "cache": {
+          "misses": 2,
+          "peak_metadata_charge": 4585,
+          "publish": 2,
+          "peak_retained": 6266880,
+          "hits": 2,
+          "hit_bytes": 6266880,
+          "releases": 2,
+          "invalidations": 1,
+          "invalidated_entries": 2
+        },
+        "events": [
+          [
+            "c3",
+            "c5",
+            "bgr24",
+            17,
+            3133440
+          ],
+          [
+            "c4",
+            "c6",
+            "rgb24",
+            17,
+            3133440
+          ]
+        ]
+      },
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 17,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 51
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 12605870582,
+        "cpu_ns": 9481732000,
+        "tree_rss_peak_bytes": 219693056,
+        "rss_samples": 2222,
+        "sample_max_gap_ns": 41383813,
+        "monitor_cpu_ns": 1327370352,
+        "observed_processes": {
+          "python": 3,
+          "ffprobe": 12,
+          "git": 5,
+          "MainThread": 1,
+          "ffmpeg": 7
+        },
+        "packet_bytes": 138,
+        "response_bytes": 2053
+      }
+    },
+    {
+      "rep": 0,
+      "mode": "clock",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153265,
+        "image_bytes": 113422,
+        "index_starts": 0,
+        "promotions": 0,
+        "clock_opens": 1,
+        "initial_open_ns": 234557338,
+        "promotion_ns": 0,
+        "starts": [
+          "imported_clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 7,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 8,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 216815528,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 1878,
+        "publish": 1,
+        "peak_retained": 3681,
+        "hits": 1,
+        "hit_bytes": 3681,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "raster": {},
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 34,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 85
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 10864748359,
+        "cpu_ns": 7217591000,
+        "tree_rss_peak_bytes": 182022144,
+        "rss_samples": 1870,
+        "sample_max_gap_ns": 78272408,
+        "monitor_cpu_ns": 1061793091,
+        "observed_processes": {
+          "python": 1,
+          "ffprobe": 7,
+          "git": 6,
+          "MainThread": 1,
+          "ffmpeg": 7
+        },
+        "packet_bytes": 137,
+        "response_bytes": 1707
+      }
+    },
+    {
+      "rep": 1,
+      "mode": "clock",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153265,
+        "image_bytes": 113422,
+        "index_starts": 0,
+        "promotions": 0,
+        "clock_opens": 1,
+        "initial_open_ns": 361684396,
+        "promotion_ns": 0,
+        "starts": [
+          "imported_clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 8,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 9,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 232122396,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 1878,
+        "publish": 1,
+        "peak_retained": 3681,
+        "hits": 1,
+        "hit_bytes": 3681,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "raster": {},
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 34,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 85
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 10043621782,
+        "cpu_ns": 7236054000,
+        "tree_rss_peak_bytes": 181460992,
+        "rss_samples": 1723,
+        "sample_max_gap_ns": 57742370,
+        "monitor_cpu_ns": 1074480702,
+        "observed_processes": {
+          "python": 1,
+          "ffprobe": 7,
+          "git": 4,
+          "MainThread": 1,
+          "ffmpeg": 7
+        },
+        "packet_bytes": 137,
+        "response_bytes": 1707
+      }
+    },
+    {
+      "rep": 1,
+      "mode": "raster",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153839,
+        "image_bytes": 113422,
+        "index_starts": 1,
+        "promotions": 0,
+        "clock_opens": 0,
+        "initial_open_ns": 2510147616,
+        "promotion_ns": 0,
+        "starts": [
+          "index",
+          "clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 1,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 9,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 8,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 324500470,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "invalidations": 1
+      },
+      "raster": {
+        "physical": {
+          "extra_hash_reads": 8,
+          "extra_hash_bytes": 15452168,
+          "global_supported": 34,
+          "global_emitted": 17,
+          "roi_supported": 34,
+          "roi_hits": 17,
+          "roi_emitted": 17,
+          "dimension_windows": 6,
+          "global_hits": 17
+        },
+        "cache": {
+          "misses": 2,
+          "peak_metadata_charge": 4585,
+          "publish": 2,
+          "peak_retained": 6266880,
+          "hits": 2,
+          "hit_bytes": 6266880,
+          "releases": 2,
+          "invalidations": 1,
+          "invalidated_entries": 2
+        },
+        "events": [
+          [
+            "c3",
+            "c5",
+            "bgr24",
+            17,
+            3133440
+          ],
+          [
+            "c4",
+            "c6",
+            "rgb24",
+            17,
+            3133440
+          ]
+        ]
+      },
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 17,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 51
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 11553796724,
+        "cpu_ns": 9550437000,
+        "tree_rss_peak_bytes": 180391936,
+        "rss_samples": 1954,
+        "sample_max_gap_ns": 138280445,
+        "monitor_cpu_ns": 1361596448,
+        "observed_processes": {
+          "python": 4,
+          "ffprobe": 12,
+          "git": 5,
+          "MainThread": 1,
+          "ffmpeg": 7
+        },
+        "packet_bytes": 138,
+        "response_bytes": 2053
+      }
+    },
+    {
+      "rep": 1,
+      "mode": "both",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153265,
+        "image_bytes": 113422,
+        "index_starts": 0,
+        "promotions": 0,
+        "clock_opens": 1,
+        "initial_open_ns": 216885237,
+        "promotion_ns": 0,
+        "starts": [
+          "imported_clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 8,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 7,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 175672577,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "peak_metadata_charge": 1878,
+        "publish": 1,
+        "peak_retained": 3681,
+        "hits": 1,
+        "hit_bytes": 3681,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "raster": {
+        "physical": {
+          "extra_hash_reads": 8,
+          "extra_hash_bytes": 15452168,
+          "global_supported": 34,
+          "global_emitted": 17,
+          "roi_supported": 34,
+          "roi_hits": 17,
+          "roi_emitted": 17,
+          "dimension_windows": 6,
+          "global_hits": 17
+        },
+        "cache": {
+          "misses": 2,
+          "peak_metadata_charge": 4585,
+          "publish": 2,
+          "peak_retained": 6266880,
+          "hits": 2,
+          "hit_bytes": 6266880,
+          "releases": 2,
+          "invalidations": 1,
+          "invalidated_entries": 2
+        },
+        "events": [
+          [
+            "c3",
+            "c5",
+            "bgr24",
+            17,
+            3133440
+          ],
+          [
+            "c4",
+            "c6",
+            "rgb24",
+            17,
+            3133440
+          ]
+        ]
+      },
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 17,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 51
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 7377653429,
+        "cpu_ns": 6612313000,
+        "tree_rss_peak_bytes": 182714368,
+        "rss_samples": 1382,
+        "sample_max_gap_ns": 45894596,
+        "monitor_cpu_ns": 798768354,
+        "observed_processes": {
+          "python": 1,
+          "ffprobe": 8,
+          "git": 6,
+          "MainThread": 1,
+          "ffmpeg": 6
+        },
+        "packet_bytes": 136,
+        "response_bytes": 2188
+      }
+    },
+    {
+      "rep": 1,
+      "mode": "baseline",
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "verification": {
+        "algorithm": "grid",
+        "call_id": "c1",
+        "id": "5",
+        "limit": 3,
+        "ordinal": 5,
+        "pts": 1000,
+        "query": "{\"method\": \"predeclared\"}",
+        "scope": "whole:stream0:v1",
+        "semantic_support": "requires_independent_review",
+        "sha256_rgb": "f62f76f329f7824fc89fbf36f1c24dceeede7440044ccffba3ba2f2c8dfa6259",
+        "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+        "stream": 0,
+        "task_id": "uro3-joint",
+        "time_base": "1/1000"
+      },
+      "mcp": {
+        "opens": 1,
+        "calls": 4,
+        "originals": 1,
+        "source_checks": 4,
+        "request_bytes": 800,
+        "response_bytes": 153839,
+        "image_bytes": 113422,
+        "index_starts": 1,
+        "promotions": 0,
+        "clock_opens": 0,
+        "initial_open_ns": 1975154065,
+        "promotion_ns": 0,
+        "starts": [
+          "index",
+          "clock",
+          "decode",
+          "decode"
+        ],
+        "open_gate": 1,
+        "decoded": [
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 7,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 17,
+            "decoded": 7,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "clock": {
+        "probes": 1,
+        "probe_ns": 212612375,
+        "raw_bytes": 3681,
+        "frames": 17,
+        "keys": 2,
+        "raw_sha": "c44a62ef3855f045c8a581b1ad6a20703eefd0bf8ab76de88f2133690c2eb512"
+      },
+      "clock_cache": {
+        "invalidations": 1
+      },
+      "raster": {},
+      "counts": {
+        "roi_support": 34,
+        "roi_dimensions": 6,
+        "roi_emitted": 34,
+        "relation_frames": 17,
+        "dacf_frames": 17,
+        "full_frames": 17,
+        "evolution_records": 28,
+        "independent_delivery": 1,
+        "independent_verification": 1,
+        "analysis_plane_outputs": 85
+      },
+      "normalized_sha": "f46c8fefede9df53962248cf8374b2ece96fdce504061717b92567870cf78d30",
+      "cost": {
+        "wall_ns": 10314133414,
+        "cpu_ns": 10166383000,
+        "tree_rss_peak_bytes": 188182528,
+        "rss_samples": 1835,
+        "sample_max_gap_ns": 54569573,
+        "monitor_cpu_ns": 1488238178,
+        "observed_processes": {
+          "python": 2,
+          "ffprobe": 11,
+          "git": 6,
+          "MainThread": 1,
+          "ffmpeg": 8
+        },
+        "packet_bytes": 140,
+        "response_bytes": 1573
+      }
+    }
+  ]
+}

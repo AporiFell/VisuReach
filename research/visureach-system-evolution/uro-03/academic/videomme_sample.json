@@ -1,0 +1,336 @@
+{
+  "revision": "ead1408f75b618502df9a1d8e0950166bf0a2a0b",
+  "full_videos": 900,
+  "full_questions": 2700,
+  "split": "test",
+  "metadata_sha256": "7fffab8ed38ecc2f9f0eca4c44d8a11636f0ee96116ede83580c8b9ae0faf986",
+  "sample_requires_media_cap_bytes": 134217728,
+  "salt": "URO-03-Video-MME-v1-2026-12-16",
+  "eligible": {
+    "short": 300,
+    "medium": 278,
+    "long": 54
+  },
+  "selection": [
+    {
+      "video_id": "068",
+      "media_id": "UZvydHZKyww",
+      "duration": "short",
+      "questions": [
+        "068-1",
+        "068-2",
+        "068-3"
+      ],
+      "chunk": "16",
+      "bytes": 4672238,
+      "compressed_bytes": 4635687,
+      "crc32": "e3a07aea",
+      "header_offset": 4288443652,
+      "archive_bytes": 5105597041
+    },
+    {
+      "video_id": "181",
+      "media_id": "8np5YKYx3sU",
+      "duration": "short",
+      "questions": [
+        "181-1",
+        "181-2",
+        "181-3"
+      ],
+      "chunk": "03",
+      "bytes": 8507851,
+      "compressed_bytes": 8491300,
+      "crc32": "7a134865",
+      "header_offset": 4849272444,
+      "archive_bytes": 4864542112
+    },
+    {
+      "video_id": "281",
+      "media_id": "VgtNv__qR0k",
+      "duration": "short",
+      "questions": [
+        "281-1",
+        "281-2",
+        "281-3"
+      ],
+      "chunk": "17",
+      "bytes": 7843813,
+      "compressed_bytes": 7667228,
+      "crc32": "dd6e99e5",
+      "header_offset": 1196463663,
+      "archive_bytes": 5277591301
+    },
+    {
+      "video_id": "257",
+      "media_id": "s-lM2uwiwyQ",
+      "duration": "short",
+      "questions": [
+        "257-1",
+        "257-2",
+        "257-3"
+      ],
+      "chunk": "15",
+      "bytes": 24902106,
+      "compressed_bytes": 24878235,
+      "crc32": "b54e6500",
+      "header_offset": 1871032659,
+      "archive_bytes": 5283263670
+    },
+    {
+      "video_id": "298",
+      "media_id": "4ZK-m01XSQ8",
+      "duration": "short",
+      "questions": [
+        "298-1",
+        "298-2",
+        "298-3"
+      ],
+      "chunk": "02",
+      "bytes": 10132661,
+      "compressed_bytes": 10122352,
+      "crc32": "8cb2f059",
+      "header_offset": 4553071609,
+      "archive_bytes": 5326504615
+    },
+    {
+      "video_id": "206",
+      "media_id": "4H8hcvNeWtg",
+      "duration": "short",
+      "questions": [
+        "206-1",
+        "206-2",
+        "206-3"
+      ],
+      "chunk": "02",
+      "bytes": 8587755,
+      "compressed_bytes": 8561854,
+      "crc32": "33aa5752",
+      "header_offset": 2293400150,
+      "archive_bytes": 5326504615
+    },
+    {
+      "video_id": "391",
+      "media_id": "jIzGzPzdLwM",
+      "duration": "medium",
+      "questions": [
+        "391-1",
+        "391-2",
+        "391-3"
+      ],
+      "chunk": "10",
+      "bytes": 42546813,
+      "compressed_bytes": 42207914,
+      "crc32": "49313e3e",
+      "header_offset": 2330747793,
+      "archive_bytes": 5251346789
+    },
+    {
+      "video_id": "495",
+      "media_id": "WNYi8LUGIZc",
+      "duration": "medium",
+      "questions": [
+        "495-1",
+        "495-2",
+        "495-3"
+      ],
+      "chunk": "17",
+      "bytes": 65466140,
+      "compressed_bytes": 65176909,
+      "crc32": "5801c1de",
+      "header_offset": 3893514410,
+      "archive_bytes": 5277591301
+    },
+    {
+      "video_id": "545",
+      "media_id": "ntdzrNKRH4g",
+      "duration": "medium",
+      "questions": [
+        "545-1",
+        "545-2",
+        "545-3"
+      ],
+      "chunk": "12",
+      "bytes": 93677063,
+      "compressed_bytes": 93379362,
+      "crc32": "6395ed6c",
+      "header_offset": 3585217314,
+      "archive_bytes": 5316829715
+    },
+    {
+      "video_id": "409",
+      "media_id": "uMIohuKRq58",
+      "duration": "medium",
+      "questions": [
+        "409-1",
+        "409-2",
+        "409-3"
+      ],
+      "chunk": "16",
+      "bytes": 42200242,
+      "compressed_bytes": 42097877,
+      "crc32": "a48ce897",
+      "header_offset": 2959670507,
+      "archive_bytes": 5105597041
+    },
+    {
+      "video_id": "422",
+      "media_id": "FkZn5u3MIiY",
+      "duration": "medium",
+      "questions": [
+        "422-1",
+        "422-2",
+        "422-3"
+      ],
+      "chunk": "07",
+      "bytes": 41441501,
+      "compressed_bytes": 41139426,
+      "crc32": "ce0a0730",
+      "header_offset": 4414764350,
+      "archive_bytes": 5217070182
+    },
+    {
+      "video_id": "403",
+      "media_id": "iC54QQSe4_I",
+      "duration": "medium",
+      "questions": [
+        "403-1",
+        "403-2",
+        "403-3"
+      ],
+      "chunk": "09",
+      "bytes": 14646777,
+      "compressed_bytes": 14454633,
+      "crc32": "68cc5193",
+      "header_offset": 4782034285,
+      "archive_bytes": 5093027546
+    },
+    {
+      "video_id": "381",
+      "media_id": "GWNzRtKzIRA",
+      "duration": "medium",
+      "questions": [
+        "381-1",
+        "381-2",
+        "381-3"
+      ],
+      "chunk": "08",
+      "bytes": 15611676,
+      "compressed_bytes": 15404228,
+      "crc32": "dde5091d",
+      "header_offset": 4320106779,
+      "archive_bytes": 5275876595
+    },
+    {
+      "video_id": "644",
+      "media_id": "EVBCLAaflaw",
+      "duration": "long",
+      "questions": [
+        "644-1",
+        "644-2",
+        "644-3"
+      ],
+      "chunk": "07",
+      "bytes": 98946723,
+      "compressed_bytes": 97556093,
+      "crc32": "cfad42e0",
+      "header_offset": 1907391107,
+      "archive_bytes": 5217070182
+    },
+    {
+      "video_id": "666",
+      "media_id": "mzvHYBgD-tI",
+      "duration": "long",
+      "questions": [
+        "666-1",
+        "666-2",
+        "666-3"
+      ],
+      "chunk": "12",
+      "bytes": 82173798,
+      "compressed_bytes": 81575948,
+      "crc32": "c4ca024b",
+      "header_offset": 1269636266,
+      "archive_bytes": 5316829715
+    },
+    {
+      "video_id": "677",
+      "media_id": "MYxL_JLseC8",
+      "duration": "long",
+      "questions": [
+        "677-1",
+        "677-2",
+        "677-3"
+      ],
+      "chunk": "12",
+      "bytes": 117239933,
+      "compressed_bytes": 114887310,
+      "crc32": "8a97b7b6",
+      "header_offset": 896222047,
+      "archive_bytes": 5316829715
+    },
+    {
+      "video_id": "826",
+      "media_id": "dXBREPP1hfo",
+      "duration": "long",
+      "questions": [
+        "826-1",
+        "826-2",
+        "826-3"
+      ],
+      "chunk": "06",
+      "bytes": 90592670,
+      "compressed_bytes": 89897124,
+      "crc32": "a8015766",
+      "header_offset": 2010430358,
+      "archive_bytes": 5274280690
+    },
+    {
+      "video_id": "722",
+      "media_id": "54H8ppxnp8I",
+      "duration": "long",
+      "questions": [
+        "722-1",
+        "722-2",
+        "722-3"
+      ],
+      "chunk": "02",
+      "bytes": 109960794,
+      "compressed_bytes": 109174464,
+      "crc32": "61de2e3d",
+      "header_offset": 4572213407,
+      "archive_bytes": 5326504615
+    },
+    {
+      "video_id": "706",
+      "media_id": "ctqn-UJGX5M",
+      "duration": "long",
+      "questions": [
+        "706-1",
+        "706-2",
+        "706-3"
+      ],
+      "chunk": "06",
+      "bytes": 103409766,
+      "compressed_bytes": 102705868,
+      "crc32": "9e6e9a40",
+      "header_offset": 616699369,
+      "archive_bytes": 5274280690
+    },
+    {
+      "video_id": "720",
+      "media_id": "AkHbB9GuCkE",
+      "duration": "long",
+      "questions": [
+        "720-1",
+        "720-2",
+        "720-3"
+      ],
+      "chunk": "04",
+      "bytes": 100441407,
+      "compressed_bytes": 99695647,
+      "crc32": "41a2425e",
+      "header_offset": 3677110209,
+      "archive_bytes": 5163884703
+    }
+  ]
+}

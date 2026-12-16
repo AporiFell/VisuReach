@@ -1,0 +1,3540 @@
+{
+  "rows": [
+    {
+      "policy": "serial",
+      "wall_ns": 13887796023,
+      "cpu_s": 16.960285000000002,
+      "supervisor_cpu_ns": 1399096039,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 79991,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 231149568,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 4897909268,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1232089608,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1518880725,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1341534099
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "20b1ae216b1fe9d087674de6e66e53702df800b643097b213f1de5f7cd8f9ab1"
+        },
+        "heavy2": {
+          "wait_ns": 4898053224,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226656256,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 11316656692,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1838632005,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 2064348672,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1942701794
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "3416d1d81da3643b3492988815f54d5bf4818e95df739b33ca19bd1adc4c3f08"
+        },
+        "light": {
+          "wait_ns": 11316821150,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 160923648,
+          "kind": "grid",
+          "prior_sampled_rss": 0,
+          "completion_ns": 13887711916,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 166404771,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 7059442,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 173613037
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "e43e44be22638eafa6647c9bcf08473d8b2509595eb9459fffbcfc69eeb8c18a"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ],
+        [
+          "light",
+          "start",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 231149568,
+      "sample_max_gap_ns": 42533378,
+      "samples": 3040,
+      "sampled_processes": 51,
+      "worker_starts": 3,
+      "max_reserved": 352256000,
+      "slots_used": 1,
+      "budget_mib": 704,
+      "repeat": 0
+    },
+    {
+      "policy": "bounded",
+      "wall_ns": 11308964407,
+      "cpu_s": 17.520272999999996,
+      "supervisor_cpu_ns": 1310453806,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 51318,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 225992704,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5621064092,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1352483192,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1588644976,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1558951236
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "544d8bd63b481e2a52721193dfdc4783a3398fa587818205a8170cd58f9df93d"
+        },
+        "heavy2": {
+          "wait_ns": 5621152576,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226021376,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 11308725187,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1375590955,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1631521770,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1648436625
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "82e8ee8234ca1b78a5b37450628a57ab768dc40e1ecdcccc917329813065cd0a"
+        },
+        "light": {
+          "wait_ns": 5622256288,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 161112064,
+          "kind": "grid",
+          "prior_sampled_rss": 0,
+          "completion_ns": 8362761494,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 170563557,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 4623302,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 175414832
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "e6010a59d6d0935313acb54d84ce34b7354b25ecbc65a4f4836e58106fb1c341"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 262713344,
+      "sample_max_gap_ns": 31166809,
+      "samples": 2428,
+      "sampled_processes": 53,
+      "worker_starts": 3,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 576,
+      "repeat": 0
+    },
+    {
+      "policy": "wide",
+      "wall_ns": 8161787713,
+      "cpu_s": 17.353118000000002,
+      "supervisor_cpu_ns": 1109493758,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 173901,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226721792,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5931022591,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1565951213,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1849908456,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1567528562
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "bd13f4c010120f593f14222bac55f2fbd56754e078cfb5ea392bd1075de448fb"
+        },
+        "heavy2": {
+          "wait_ns": 1493774,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226623488,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5921403885,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1556663996,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1847124514,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1589459732
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "691b183ec601dff52711aee48e276a5058f40ff50506f5dbe0368eab63767a45"
+        },
+        "light": {
+          "wait_ns": 5925718954,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 161099776,
+          "kind": "grid",
+          "prior_sampled_rss": 86556672,
+          "completion_ns": 8161732890,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 128900471,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 3586271,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 132600674
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "a864737a1a27255b65ab93873842f9418fe12f4e84b35089bb91235ae6494231"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "start",
+          704512000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 448184320,
+      "sample_max_gap_ns": 29806775,
+      "samples": 1712,
+      "sampled_processes": 54,
+      "worker_starts": 3,
+      "max_reserved": 704512000,
+      "slots_used": 2,
+      "budget_mib": 704,
+      "repeat": 0
+    },
+    {
+      "policy": "classed",
+      "wall_ns": 11052884038,
+      "cpu_s": 16.294670999999994,
+      "supervisor_cpu_ns": 1124658682,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 179701,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226193408,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5499695782,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1329199596,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1563294553,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1645146089
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "e8484ed81b823157a2123e77af1f22af20992f993fa5742e3f6828ad0c16abe9"
+        },
+        "light": {
+          "wait_ns": 843601,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 161153024,
+          "kind": "grid",
+          "prior_sampled_rss": 0,
+          "completion_ns": 2324847246,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 156234799,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 3363876,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 159772497
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "fedb4022702bbf1647ccc624a611aeff54f07a4c3c8e7a447b6dc4851280c76b"
+        },
+        "heavy2": {
+          "wait_ns": 5499823895,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226222080,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 11052829396,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1388312955,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1782163415,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1531371160
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "696bafab4d6b5d98e203c2cf259a02223f75cc79da5f76d10b80aa39520812b9"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 262483968,
+      "sample_max_gap_ns": 19387938,
+      "samples": 2420,
+      "sampled_processes": 53,
+      "worker_starts": 3,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 576,
+      "repeat": 0
+    },
+    {
+      "policy": "adaptive",
+      "wall_ns": 12234204423,
+      "cpu_s": 17.063202000000004,
+      "supervisor_cpu_ns": 1308622702,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 54512,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226279424,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5383732259,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1164053080,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1412881440,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1487091114
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "3b464c8202cdc29368ceb6ebd6e83d296b8a26174068363a0feedd35f89e86d4"
+        },
+        "light": {
+          "wait_ns": 3336431484,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 161071104,
+          "kind": "grid",
+          "prior_sampled_rss": 168046592,
+          "completion_ns": 5943355765,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 258740391,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 3610728,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 262472323
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "5f10d157133a4c4e7fecdcd1a660314570cce92ae872138c005dfb9f67fa09b1"
+        },
+        "heavy2": {
+          "wait_ns": 5943502506,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226185216,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 12234152625,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1314307182,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1650247528,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1520972778
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "19170fab0469dd7a27a949f2571052fab030774ca0479be0c7d77668d903ae25"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 374251520,
+      "sample_max_gap_ns": 25118528,
+      "samples": 2640,
+      "sampled_processes": 56,
+      "worker_starts": 3,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 704,
+      "repeat": 0
+    },
+    {
+      "policy": "adaptive",
+      "wall_ns": 14145274447,
+      "cpu_s": 19.459327000000002,
+      "supervisor_cpu_ns": 2111416974,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 55323,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226095104,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 6237989730,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1635763419,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1948409418,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1836166039
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "91a02962f22a9f6490b579def10437659362ea6aa1482ce6e3889ab9b39c13fa"
+        },
+        "light": {
+          "wait_ns": 4224829350,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 160972800,
+          "kind": "grid",
+          "prior_sampled_rss": 167944192,
+          "completion_ns": 6686688598,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 167711184,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 4900130,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 173629707
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "db6e53125fd57a0d535f5b3616cc4c1ce199ae5c3eb866c904511eb9fecbf3cb"
+        },
+        "heavy2": {
+          "wait_ns": 6686795489,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226652160,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 14145168187,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1657709081,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 2168674545,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 2276491255
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "b3b717e0923a08a5d4dd3c25c8b15a315b7c5088591a18ceaf2871909657b7e2"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 375795712,
+      "sample_max_gap_ns": 84314312,
+      "samples": 2866,
+      "sampled_processes": 55,
+      "worker_starts": 3,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 704,
+      "repeat": 1
+    },
+    {
+      "policy": "classed",
+      "wall_ns": 12155257905,
+      "cpu_s": 17.737735999999998,
+      "supervisor_cpu_ns": 1591526961,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 52719,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226160640,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 6458202063,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1424615060,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1645772591,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 2011079920
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "5b729ea14bc639ba3c9119e41c44bcb740d8cef4e4f5642339b9db281065ae52"
+        },
+        "light": {
+          "wait_ns": 700675,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 160972800,
+          "kind": "grid",
+          "prior_sampled_rss": 0,
+          "completion_ns": 2523278148,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 147239649,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 3841627,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 151196529
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "6cd15c425c05094a1e7e30d0d73dc421e55b77fbcb89dbbb781671a7e89c1b40"
+        },
+        "heavy2": {
+          "wait_ns": 6458299410,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226529280,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 12155202161,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1377483098,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1611011041,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1608513694
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "0b86681b599a12e4072c2b5879bbe08583e3b988d2f9e49d09944b96985d7508"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 260177920,
+      "sample_max_gap_ns": 120054644,
+      "samples": 2530,
+      "sampled_processes": 51,
+      "worker_starts": 3,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 576,
+      "repeat": 1
+    },
+    {
+      "policy": "wide",
+      "wall_ns": 7797649065,
+      "cpu_s": 15.788151,
+      "supervisor_cpu_ns": 1137215947,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 69225,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 241414144,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5360947899,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1245220203,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1548705816,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1554767857
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "7c524eba2ef06da370d0b547c2b8c628d64f678be1c59793a371bf8ed065b974"
+        },
+        "heavy2": {
+          "wait_ns": 956060,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226971648,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5558015831,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1321595567,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1655867488,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1547775956
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "170e04c4927004db702774523737434e3595e5b715e33d8bcafc90d7eb577aac"
+        },
+        "light": {
+          "wait_ns": 5365602972,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 161042432,
+          "kind": "grid",
+          "prior_sampled_rss": 181592064,
+          "completion_ns": 7797579170,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 138643544,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 3684148,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 142444119
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "8f9cd9351d443933cb846bd892f6056ee3cd5de90232c3496cd68463f57cac53"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "start",
+          704512000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 463491072,
+      "sample_max_gap_ns": 55819837,
+      "samples": 1583,
+      "sampled_processes": 51,
+      "worker_starts": 3,
+      "max_reserved": 704512000,
+      "slots_used": 2,
+      "budget_mib": 704,
+      "repeat": 1
+    },
+    {
+      "policy": "bounded",
+      "wall_ns": 10835139495,
+      "cpu_s": 16.031391000000013,
+      "supervisor_cpu_ns": 1227712819,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 47151,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226570240,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5305901387,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1249290613,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1507638227,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1449709748
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "941c842b2f1b3fd8dd1a6812ebc7e1e4a1c5ff8b0735a270f82e51aa33625df5"
+        },
+        "heavy2": {
+          "wait_ns": 5306115860,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226119680,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 10835035048,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1437441953,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1680594411,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1490772419
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "7d5b6f372fd0f0dd258bfaca78d1cd70e57306ba5dbca3a4f3fe2ff772d98931"
+        },
+        "light": {
+          "wait_ns": 5307071078,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 161095680,
+          "kind": "grid",
+          "prior_sampled_rss": 0,
+          "completion_ns": 7909824300,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 124390076,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 3539913,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 128070261
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "3cf3f4ddc4c058ba511bd0bc8acebf83cd89a9b61ccee3b2e1ad750be25f323b"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 262283264,
+      "sample_max_gap_ns": 56587856,
+      "samples": 2306,
+      "sampled_processes": 52,
+      "worker_starts": 3,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 576,
+      "repeat": 1
+    },
+    {
+      "policy": "serial",
+      "wall_ns": 14224639999,
+      "cpu_s": 15.923570999999981,
+      "supervisor_cpu_ns": 1361129307,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 65548,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226541568,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 5842276340,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1429983429,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1679661906,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1681263769
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "8bb28a31513b67b72645aff6031f1f3fefa420138c765322fa894993a111f54e"
+        },
+        "heavy2": {
+          "wait_ns": 5842486226,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 226541568,
+          "kind": "relations",
+          "prior_sampled_rss": 0,
+          "completion_ns": 11543359583,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "work": {
+            "adapters": {},
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "full_calls": 1,
+              "ew_stream_probes": 1,
+              "full_builds": 1,
+              "full_frames": 17,
+              "full_ns": 1409392501,
+              "full_windows": 1,
+              "complete_nominator_calls": 1,
+              "adjacent_registration_and_residual_pairs": 16,
+              "full_reply_bytes": 8606,
+              "full_call_ns": 1655126591,
+              "relations_calls": 1,
+              "full_hits": 1,
+              "relation_frames": 17,
+              "relation_roots": 31,
+              "evolution_records": 28,
+              "relations_reply_bytes": 4721,
+              "relations_call_ns": 1599475220
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "c8960b7ec1ab9f37ab23415cc98ca8d97a81fbc698d26d6f514fa4bf9b1c3970"
+        },
+        "light": {
+          "wait_ns": 11543651202,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 161144832,
+          "kind": "grid",
+          "prior_sampled_rss": 0,
+          "completion_ns": 14224578867,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "work": {
+            "adapters": {
+              "probes": 1,
+              "decoder_starts": 0,
+              "frames_walked": 0,
+              "decoded_frames": 0,
+              "image_encodings": 0,
+              "model_loads": 0,
+              "clock_hits": 0,
+              "rgb_hits": 0,
+              "read_bytes": 2389,
+              "hash_checks": 2,
+              "decode_ns": 0,
+              "probe_ns": 143771990,
+              "feature_hits": 0,
+              "text_encodings": 0,
+              "wire_bytes": 0,
+              "selector_starts": 0,
+              "feature_misses": 0,
+              "rgb_misses": 0,
+              "locator_calls": 0,
+              "vision_ns": 0,
+              "preprocess_ns": 0,
+              "hash_ns": 4644664,
+              "clock_frames": 17,
+              "diagnostic_bytes": 0,
+              "model_ns": 0,
+              "pair_calls": 0,
+              "field_pairs": 0,
+              "rgb_bytes": 0,
+              "feature_bytes": 0,
+              "text_bytes": 0
+            },
+            "mcp": {
+              "opens": 1,
+              "calls": 4,
+              "originals": 1,
+              "source_checks": 4,
+              "request_bytes": 795,
+              "response_bytes": 153833,
+              "image_bytes": 113422
+            },
+            "subtitle": {},
+            "extensions": {
+              "grid_calls": 1,
+              "grid_reply_bytes": 348,
+              "grid_call_ns": 148579478
+            }
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "cd1841797cf36fad37e75cb8538b3acf7b09ecc660c0b2787096a5e2ce0179fa"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ],
+        [
+          "light",
+          "start",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 226541568,
+      "sample_max_gap_ns": 83192227,
+      "samples": 2983,
+      "sampled_processes": 54,
+      "worker_starts": 3,
+      "max_reserved": 352256000,
+      "slots_used": 1,
+      "budget_mib": 704,
+      "repeat": 1
+    }
+  ],
+  "cancellation": {
+    "policy": "bounded",
+    "wall_ns": 9656609198,
+    "cpu_s": 11.536437000000006,
+    "supervisor_cpu_ns": 1125704424,
+    "jobs": {
+      "heavy1": {
+        "wait_ns": 54773,
+        "reservation_bytes": 352256000,
+        "sampled_peak_bytes": 104542208,
+        "kind": "relations",
+        "prior_sampled_rss": 0,
+        "signal_ns": 2064384990,
+        "completion_ns": 2098674643,
+        "returncode": 0,
+        "state": "CANCELLED",
+        "signal_to_reap_ns": 34289653
+      },
+      "heavy2": {
+        "wait_ns": 2098799040,
+        "reservation_bytes": 352256000,
+        "sampled_peak_bytes": 225910784,
+        "kind": "relations",
+        "prior_sampled_rss": 0,
+        "completion_ns": 9656535006,
+        "returncode": 0,
+        "state": "COMPLETED",
+        "check": {
+          "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+          "proof": {
+            "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+            "stream": 0,
+            "ordinal": 0,
+            "pts": 0,
+            "time_base": "1/1000",
+            "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+            "semantic_support": "requires_independent_review"
+          },
+          "task": "heavy2",
+          "calls": 2,
+          "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+          "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+          "full": 17,
+          "relations": 17,
+          "evolution": 28
+        },
+        "work": {
+          "adapters": {},
+          "mcp": {
+            "opens": 1,
+            "calls": 4,
+            "originals": 1,
+            "source_checks": 4,
+            "request_bytes": 795,
+            "response_bytes": 153833,
+            "image_bytes": 113422
+          },
+          "subtitle": {},
+          "extensions": {
+            "full_calls": 1,
+            "ew_stream_probes": 1,
+            "full_builds": 1,
+            "full_frames": 17,
+            "full_ns": 1821125768,
+            "full_windows": 1,
+            "complete_nominator_calls": 1,
+            "adjacent_registration_and_residual_pairs": 16,
+            "full_reply_bytes": 8606,
+            "full_call_ns": 2190359187,
+            "relations_calls": 1,
+            "full_hits": 1,
+            "relation_frames": 17,
+            "relation_roots": 31,
+            "evolution_records": 28,
+            "relations_reply_bytes": 4721,
+            "relations_call_ns": 2091560083
+          }
+        },
+        "budgets": {
+          "limits": {
+            "calls": 2,
+            "candidates": 6,
+            "samples": null,
+            "features": null,
+            "observations": 1,
+            "context_bytes": 1048576,
+            "context_images": 1,
+            "parallel": 2
+          },
+          "discovery": {
+            "calls": 2,
+            "candidates": 6,
+            "samples": null,
+            "features": null
+          },
+          "observation": {
+            "attempts": 1
+          },
+          "context": {
+            "bytes": 154836,
+            "images": 1,
+            "views": 5
+          }
+        },
+        "originals": 1,
+        "receipt_id_digest": "6eebc016ee93d89ad1d65126e52a04f784b72342629d956d708295c09edd0199"
+      },
+      "light": {
+        "wait_ns": 2104302199,
+        "reservation_bytes": 234881024,
+        "sampled_peak_bytes": 160817152,
+        "kind": "grid",
+        "prior_sampled_rss": 0,
+        "completion_ns": 5934250346,
+        "returncode": 0,
+        "state": "COMPLETED",
+        "check": {
+          "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+          "proof": {
+            "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+            "stream": 0,
+            "ordinal": 0,
+            "pts": 0,
+            "time_base": "1/1000",
+            "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+            "semantic_support": "requires_independent_review"
+          },
+          "task": "light",
+          "calls": 1
+        },
+        "work": {
+          "adapters": {
+            "probes": 1,
+            "decoder_starts": 0,
+            "frames_walked": 0,
+            "decoded_frames": 0,
+            "image_encodings": 0,
+            "model_loads": 0,
+            "clock_hits": 0,
+            "rgb_hits": 0,
+            "read_bytes": 2389,
+            "hash_checks": 2,
+            "decode_ns": 0,
+            "probe_ns": 313611774,
+            "feature_hits": 0,
+            "text_encodings": 0,
+            "wire_bytes": 0,
+            "selector_starts": 0,
+            "feature_misses": 0,
+            "rgb_misses": 0,
+            "locator_calls": 0,
+            "vision_ns": 0,
+            "preprocess_ns": 0,
+            "hash_ns": 3486541,
+            "clock_frames": 17,
+            "diagnostic_bytes": 0,
+            "model_ns": 0,
+            "pair_calls": 0,
+            "field_pairs": 0,
+            "rgb_bytes": 0,
+            "feature_bytes": 0,
+            "text_bytes": 0
+          },
+          "mcp": {
+            "opens": 1,
+            "calls": 4,
+            "originals": 1,
+            "source_checks": 4,
+            "request_bytes": 795,
+            "response_bytes": 153833,
+            "image_bytes": 113422
+          },
+          "subtitle": {},
+          "extensions": {
+            "grid_calls": 1,
+            "grid_reply_bytes": 348,
+            "grid_call_ns": 317297205
+          }
+        },
+        "budgets": {
+          "limits": {
+            "calls": 2,
+            "candidates": 6,
+            "samples": null,
+            "features": null,
+            "observations": 1,
+            "context_bytes": 1048576,
+            "context_images": 1,
+            "parallel": 2
+          },
+          "discovery": {
+            "calls": 1,
+            "candidates": 4,
+            "samples": 0,
+            "features": 0
+          },
+          "observation": {
+            "attempts": 1
+          },
+          "context": {
+            "bytes": 153586,
+            "images": 1,
+            "views": 4
+          }
+        },
+        "originals": 1,
+        "receipt_id_digest": "235da029658c97f7da391794dfe0314bfcb518248c62c2b3986b850c07faa61c"
+      }
+    },
+    "events": [
+      [
+        "heavy1",
+        "start",
+        352256000
+      ],
+      [
+        "heavy1",
+        "DRAINING",
+        352256000
+      ],
+      [
+        "heavy1",
+        "CANCELLED",
+        0
+      ],
+      [
+        "heavy2",
+        "start",
+        352256000
+      ],
+      [
+        "light",
+        "start",
+        587137024
+      ],
+      [
+        "light",
+        "COMPLETED",
+        352256000
+      ],
+      [
+        "heavy2",
+        "COMPLETED",
+        0
+      ]
+    ],
+    "rss_peak_bytes": 264617984,
+    "sample_max_gap_ns": 70136894,
+    "samples": 1734,
+    "sampled_processes": 39,
+    "worker_starts": 3,
+    "max_reserved": 587137024,
+    "slots_used": 2,
+    "budget_mib": 576
+  },
+  "independent_originals": 30
+}

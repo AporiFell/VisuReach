@@ -1,0 +1,465 @@
+{
+  "rows": [
+    {
+      "case": "promote",
+      "arm": "lazy",
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "mcp": {
+        "opens": 1,
+        "calls": 10,
+        "originals": 3,
+        "source_checks": 13,
+        "request_bytes": 1708,
+        "response_bytes": 1382219,
+        "image_bytes": 1031753,
+        "index_starts": 1,
+        "promotions": 1,
+        "clock_opens": 1,
+        "initial_open_ns": 2168191089,
+        "promotion_ns": 33034572544,
+        "starts": [
+          "clock",
+          "seek_attempt",
+          "decode",
+          "seek_accepted",
+          "decode",
+          "index",
+          "seek_attempt",
+          "decode",
+          "seek_accepted",
+          "decode",
+          "seek_attempt",
+          "decode",
+          "seek_accepted",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": 42.478767,
+            "packets": 272,
+            "decoded": 253,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 1392,
+            "decoded": 1373,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": 87.8908,
+            "packets": 166,
+            "decoded": 166,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 2726,
+            "decoded": 2726,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": 42.478767,
+            "packets": 272,
+            "decoded": 253,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 1392,
+            "decoded": 1373,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "in_catalog": null,
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8"
+        },
+        {
+          "source_frame": 2724,
+          "pts": 2726724,
+          "time_base": "1/30000",
+          "png_sha256": "71d3bd0bc9753d2c902e56ea717e86a4a35c268e1728ab54f35bd382fd6d06b9",
+          "attachment_sha256": "5bccaa29b4342e04395bbf679958f43bf74d58af13490369e45c3244aca41e0c",
+          "in_catalog": false,
+          "rgb": "a007302eefe6c3a7faa211393d6b07504aaa0c498e8ab7ca8d1f2e1ac902c09c"
+        },
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "in_catalog": false,
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8"
+        }
+      ],
+      "index": {
+        "samples": 456,
+        "source_frames": 2726,
+        "counts": {
+          "D1": 1134,
+          "D2": 733,
+          "D3": 1093,
+          "D5": 52,
+          "D6": 30
+        },
+        "sampling": {
+          "fps": 5,
+          "configured_limit": 0,
+          "applied_limit": null,
+          "frame_interval_seconds": 0.2,
+          "downgrade": null,
+          "note": "Every frame implied by this rate is indexed unless downgrade is not None."
+        }
+      },
+      "verify_ns": [
+        4283790473,
+        2930999073,
+        1883748982
+      ],
+      "clock": {
+        "probes": 1,
+        "probe_ns": 1810079206,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126",
+        "repeated_plans": 1
+      },
+      "lease": {
+        "invalidations": 1
+      },
+      "result_sha": "8c14272162329637ca31efe07a6e6ef6606287cfed10759fb1f74e9b1753e564",
+      "wall_s": 44.4653,
+      "peak_sampled_rss_mib": 366.871,
+      "cpu_s": 47.1799,
+      "repeat": 0
+    },
+    {
+      "case": "promote",
+      "arm": "shared",
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "mcp": {
+        "opens": 1,
+        "calls": 10,
+        "originals": 3,
+        "source_checks": 13,
+        "request_bytes": 1708,
+        "response_bytes": 1382219,
+        "image_bytes": 1031753,
+        "index_starts": 1,
+        "promotions": 1,
+        "clock_opens": 1,
+        "initial_open_ns": 580644380,
+        "promotion_ns": 34238589789,
+        "starts": [
+          "imported_clock",
+          "seek_attempt",
+          "decode",
+          "seek_accepted",
+          "decode",
+          "index",
+          "seek_attempt",
+          "decode",
+          "seek_accepted",
+          "decode",
+          "png_hit",
+          "decode"
+        ],
+        "open_gate": 0,
+        "decoded": [
+          {
+            "seconds": 42.478767,
+            "packets": 272,
+            "decoded": 253,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 1388,
+            "decoded": 1369,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": 87.8908,
+            "packets": 166,
+            "decoded": 166,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 2726,
+            "decoded": 2726,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 1392,
+            "decoded": 1373,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "in_catalog": null,
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8"
+        },
+        {
+          "source_frame": 2724,
+          "pts": 2726724,
+          "time_base": "1/30000",
+          "png_sha256": "71d3bd0bc9753d2c902e56ea717e86a4a35c268e1728ab54f35bd382fd6d06b9",
+          "attachment_sha256": "5bccaa29b4342e04395bbf679958f43bf74d58af13490369e45c3244aca41e0c",
+          "in_catalog": false,
+          "rgb": "a007302eefe6c3a7faa211393d6b07504aaa0c498e8ab7ca8d1f2e1ac902c09c"
+        },
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "in_catalog": false,
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8"
+        }
+      ],
+      "index": {
+        "samples": 456,
+        "source_frames": 2726,
+        "counts": {
+          "D1": 1134,
+          "D2": 733,
+          "D3": 1093,
+          "D5": 52,
+          "D6": 30
+        },
+        "sampling": {
+          "fps": 5,
+          "configured_limit": 0,
+          "applied_limit": null,
+          "frame_interval_seconds": 0.2,
+          "downgrade": null,
+          "note": "Every frame implied by this rate is indexed unless downgrade is not None."
+        }
+      },
+      "verify_ns": [
+        3675794869,
+        3250920857,
+        1591634028
+      ],
+      "clock": {
+        "probes": 1,
+        "probe_ns": 2043829101,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126",
+        "repeated_plans": 1
+      },
+      "lease": {
+        "publish": 1,
+        "peak_retained": 563107,
+        "hits": 1,
+        "hit_bytes": 563107,
+        "releases": 1,
+        "invalidations": 1,
+        "invalidated_entries": 1
+      },
+      "result_sha": "8c14272162329637ca31efe07a6e6ef6606287cfed10759fb1f74e9b1753e564",
+      "wall_s": 45.36272,
+      "peak_sampled_rss_mib": 380.418,
+      "cpu_s": 50.42167,
+      "repeat": 0
+    },
+    {
+      "case": "promote",
+      "arm": "full",
+      "source": "615749322254b066f3f9009bef2790313fb7f579e4eb643edef09671c9fa35dd",
+      "mcp": {
+        "opens": 1,
+        "calls": 9,
+        "originals": 3,
+        "source_checks": 12,
+        "request_bytes": 1557,
+        "response_bytes": 1381995,
+        "image_bytes": 1031753,
+        "index_starts": 1,
+        "promotions": 0,
+        "clock_opens": 0,
+        "initial_open_ns": 32321239474,
+        "promotion_ns": 0,
+        "starts": [
+          "index",
+          "clock",
+          "seek_attempt",
+          "decode",
+          "seek_accepted",
+          "decode",
+          "seek_attempt",
+          "decode",
+          "seek_accepted",
+          "decode",
+          "png_hit",
+          "decode"
+        ],
+        "open_gate": 1,
+        "decoded": [
+          {
+            "seconds": 42.478767,
+            "packets": 272,
+            "decoded": 253,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 1392,
+            "decoded": 1373,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": 87.8908,
+            "packets": 166,
+            "decoded": 166,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 2726,
+            "decoded": 2726,
+            "errors": 0,
+            "encoded": 1
+          },
+          {
+            "seconds": null,
+            "packets": 1392,
+            "decoded": 1373,
+            "errors": 0,
+            "encoded": 1
+          }
+        ]
+      },
+      "images": [
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "in_catalog": false,
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8"
+        },
+        {
+          "source_frame": 2724,
+          "pts": 2726724,
+          "time_base": "1/30000",
+          "png_sha256": "71d3bd0bc9753d2c902e56ea717e86a4a35c268e1728ab54f35bd382fd6d06b9",
+          "attachment_sha256": "5bccaa29b4342e04395bbf679958f43bf74d58af13490369e45c3244aca41e0c",
+          "in_catalog": false,
+          "rgb": "a007302eefe6c3a7faa211393d6b07504aaa0c498e8ab7ca8d1f2e1ac902c09c"
+        },
+        {
+          "source_frame": 1363,
+          "pts": 1364363,
+          "time_base": "1/30000",
+          "png_sha256": "25d2db98d0537f89294e2a82a3597d5fd05e3eff4191067f27678bf0f487e69a",
+          "attachment_sha256": "4cb30b3e2bf0831b44101b33eac62fa86a3c80fe002bc96de31c37b897175aec",
+          "in_catalog": false,
+          "rgb": "bbea18be6381648874f11673f9b0346c7cf879df296b7eb660084dc41a139fc8"
+        }
+      ],
+      "index": {
+        "samples": 456,
+        "source_frames": 2726,
+        "counts": {
+          "D1": 1134,
+          "D2": 733,
+          "D3": 1093,
+          "D5": 52,
+          "D6": 30
+        },
+        "sampling": {
+          "fps": 5,
+          "configured_limit": 0,
+          "applied_limit": null,
+          "frame_interval_seconds": 0.2,
+          "downgrade": null,
+          "note": "Every frame implied by this rate is indexed unless downgrade is not None."
+        }
+      },
+      "verify_ns": [
+        36485193979,
+        3263933868,
+        1799925278
+      ],
+      "clock": {
+        "probes": 1,
+        "probe_ns": 2433067288,
+        "raw_bytes": 563107,
+        "frames": 2726,
+        "keys": 19,
+        "raw_sha": "76f4252ec162a3c1af4c5492054a25ec42ec28a2014f8152523db9b9535ec126",
+        "repeated_plans": 1
+      },
+      "lease": {
+        "invalidations": 1
+      },
+      "result_sha": "8c14272162329637ca31efe07a6e6ef6606287cfed10759fb1f74e9b1753e564",
+      "wall_s": 44.48164,
+      "peak_sampled_rss_mib": 358.062,
+      "cpu_s": 50.89571,
+      "repeat": 0
+    }
+  ],
+  "env": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0",
+    "opencv": "5.1.0",
+    "psutil": "7.2.2",
+    "node": "v24.24.0",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "stream": {
+    "index": 0,
+    "width": 640,
+    "height": 360,
+    "time_base": "1/30000",
+    "codec_name": "h264",
+    "duration": "90.957533",
+    "nb_frames": "2726"
+  },
+  "ids": [
+    1363,
+    2724
+  ],
+  "external_rgb_verified": true
+}
