@@ -1,0 +1,1529 @@
+{
+  "EW": "323df669bb806984e18c25b3a75756504d646491",
+  "baseline": "960f806af62e8410dd8e60a48c29f384caa1001d",
+  "cv2": "5.1.0",
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "node": "v24.24.0",
+  "numpy": "2.3.5",
+  "psutil": "7.2.2",
+  "python": "3.12.16",
+  "rows": [
+    {
+      "calls": [
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "baafacb02e1518d24fbf431b73070ea367fae0ea1dac17f14f7bb1680b3a17c1",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "70d9aa5d31f861723df5aaad8df65ade84d1687a46b383c45e72a79a991ff26d",
+          "nominated": 0,
+          "outputs": [
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "bef4d0de25786034ffdb5ad3a8e61912e17d629ef7cff7d0400bf197dd8df42d",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "150c02c141cb0f81ba1f0cca5a68410f565a7fec917982e75b12edc00afba9bc",
+          "nominated": 9,
+          "outputs": [
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        }
+      ],
+      "cap": null,
+      "case": "repeat",
+      "cost": {
+        "cpu_ns": 6189184000,
+        "monitor_cpu_ns": 614763522,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 7,
+          "ffprobe": 7,
+          "git": 3,
+          "python": 2
+        },
+        "packet_bytes": 65,
+        "response_bytes": 1749,
+        "rss_samples": 1166,
+        "sample_max_gap_ns": 20593756,
+        "tree_rss_peak_bytes": 177070080,
+        "wall_ns": 5511620588
+      },
+      "emitted": 68,
+      "mcp_originals": 1,
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "status": "UNKNOWN",
+      "support": 68,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "baafacb02e1518d24fbf431b73070ea367fae0ea1dac17f14f7bb1680b3a17c1",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "70d9aa5d31f861723df5aaad8df65ade84d1687a46b383c45e72a79a991ff26d",
+          "nominated": 0,
+          "outputs": [
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "bef4d0de25786034ffdb5ad3a8e61912e17d629ef7cff7d0400bf197dd8df42d",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "150c02c141cb0f81ba1f0cca5a68410f565a7fec917982e75b12edc00afba9bc",
+          "nominated": 9,
+          "outputs": [
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        }
+      ],
+      "cap": 4194304,
+      "case": "repeat",
+      "cost": {
+        "cpu_ns": 4956940000,
+        "monitor_cpu_ns": 410478599,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 4,
+          "ffprobe": 7,
+          "git": 3,
+          "python": 2
+        },
+        "packet_bytes": 68,
+        "response_bytes": 2145,
+        "rss_samples": 960,
+        "sample_max_gap_ns": 15538225,
+        "tree_rss_peak_bytes": 169754624,
+        "wall_ns": 4352079187
+      },
+      "edges": [
+        [
+          "c2",
+          "c3",
+          17,
+          "e7371c06619a84ecd746440d4ded8882dd2569c846e6824bc74d8c1d3b7441d2"
+        ],
+        [
+          "c2",
+          "c4",
+          17,
+          "e7371c06619a84ecd746440d4ded8882dd2569c846e6824bc74d8c1d3b7441d2"
+        ],
+        [
+          "c2",
+          "c5",
+          17,
+          "e7371c06619a84ecd746440d4ded8882dd2569c846e6824bc74d8c1d3b7441d2"
+        ]
+      ],
+      "emitted": 17,
+      "mcp_originals": 1,
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "status": "UNKNOWN",
+      "store": {
+        "hit_rasters": 51,
+        "peak_retained": 3133440,
+        "publish": 1,
+        "source_hash_bytes": 30904336,
+        "source_hash_checks": 16
+      },
+      "support": 68,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "baafacb02e1518d24fbf431b73070ea367fae0ea1dac17f14f7bb1680b3a17c1",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "70d9aa5d31f861723df5aaad8df65ade84d1687a46b383c45e72a79a991ff26d",
+          "nominated": 0,
+          "outputs": [
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "bef4d0de25786034ffdb5ad3a8e61912e17d629ef7cff7d0400bf197dd8df42d",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "150c02c141cb0f81ba1f0cca5a68410f565a7fec917982e75b12edc00afba9bc",
+          "nominated": 9,
+          "outputs": [
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        }
+      ],
+      "cap": 4194304,
+      "case": "repeat",
+      "cost": {
+        "cpu_ns": 5946146000,
+        "monitor_cpu_ns": 695542965,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 4,
+          "ffprobe": 7,
+          "git": 3,
+          "python": 2
+        },
+        "packet_bytes": 68,
+        "response_bytes": 2145,
+        "rss_samples": 1107,
+        "sample_max_gap_ns": 44542088,
+        "tree_rss_peak_bytes": 169406464,
+        "wall_ns": 5263437191
+      },
+      "edges": [
+        [
+          "c2",
+          "c3",
+          17,
+          "e7371c06619a84ecd746440d4ded8882dd2569c846e6824bc74d8c1d3b7441d2"
+        ],
+        [
+          "c2",
+          "c4",
+          17,
+          "e7371c06619a84ecd746440d4ded8882dd2569c846e6824bc74d8c1d3b7441d2"
+        ],
+        [
+          "c2",
+          "c5",
+          17,
+          "e7371c06619a84ecd746440d4ded8882dd2569c846e6824bc74d8c1d3b7441d2"
+        ]
+      ],
+      "emitted": 17,
+      "mcp_originals": 1,
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "status": "UNKNOWN",
+      "store": {
+        "hit_rasters": 51,
+        "peak_retained": 3133440,
+        "publish": 1,
+        "source_hash_bytes": 30904336,
+        "source_hash_checks": 16
+      },
+      "support": 68,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "baafacb02e1518d24fbf431b73070ea367fae0ea1dac17f14f7bb1680b3a17c1",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "70d9aa5d31f861723df5aaad8df65ade84d1687a46b383c45e72a79a991ff26d",
+          "nominated": 0,
+          "outputs": [
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "bef4d0de25786034ffdb5ad3a8e61912e17d629ef7cff7d0400bf197dd8df42d",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "150c02c141cb0f81ba1f0cca5a68410f565a7fec917982e75b12edc00afba9bc",
+          "nominated": 9,
+          "outputs": [
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        }
+      ],
+      "cap": null,
+      "case": "repeat",
+      "cost": {
+        "cpu_ns": 6366531000,
+        "monitor_cpu_ns": 691038132,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 7,
+          "ffprobe": 7,
+          "git": 5,
+          "python": 2
+        },
+        "packet_bytes": 65,
+        "response_bytes": 1749,
+        "rss_samples": 1181,
+        "sample_max_gap_ns": 20126615,
+        "tree_rss_peak_bytes": 173965312,
+        "wall_ns": 5541546469
+      },
+      "emitted": 68,
+      "mcp_originals": 1,
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "status": "UNKNOWN",
+      "support": 68,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "baafacb02e1518d24fbf431b73070ea367fae0ea1dac17f14f7bb1680b3a17c1",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "70d9aa5d31f861723df5aaad8df65ade84d1687a46b383c45e72a79a991ff26d",
+          "nominated": 0,
+          "outputs": [
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "bef4d0de25786034ffdb5ad3a8e61912e17d629ef7cff7d0400bf197dd8df42d",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "150c02c141cb0f81ba1f0cca5a68410f565a7fec917982e75b12edc00afba9bc",
+          "nominated": 9,
+          "outputs": [
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        },
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        }
+      ],
+      "cap": 1,
+      "case": "repeat",
+      "cost": {
+        "cpu_ns": 6050519000,
+        "monitor_cpu_ns": 548699051,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 7,
+          "ffprobe": 7,
+          "git": 4,
+          "python": 2
+        },
+        "packet_bytes": 62,
+        "response_bytes": 1860,
+        "rss_samples": 1156,
+        "sample_max_gap_ns": 41352255,
+        "tree_rss_peak_bytes": 194228224,
+        "wall_ns": 5316714566
+      },
+      "edges": [],
+      "emitted": 68,
+      "mcp_originals": 1,
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "status": "UNKNOWN",
+      "store": {
+        "hit_rasters": 0,
+        "oversize": 4,
+        "source_hash_bytes": 30904336,
+        "source_hash_checks": 16
+      },
+      "support": 68,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        }
+      ],
+      "cap": 4194304,
+      "case": "once",
+      "cost": {
+        "cpu_ns": 4111918000,
+        "monitor_cpu_ns": 359050137,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 4,
+          "ffprobe": 7,
+          "git": 3,
+          "python": 2
+        },
+        "packet_bytes": 66,
+        "response_bytes": 770,
+        "rss_samples": 760,
+        "sample_max_gap_ns": 23748061,
+        "tree_rss_peak_bytes": 166363136,
+        "wall_ns": 3539355864
+      },
+      "edges": [],
+      "emitted": 17,
+      "mcp_originals": 1,
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "status": "UNKNOWN",
+      "store": {
+        "hit_rasters": 0,
+        "peak_retained": 3133440,
+        "publish": 1,
+        "source_hash_bytes": 7726084,
+        "source_hash_checks": 4
+      },
+      "support": 17,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "f38d079b51996dce696acd9979dfd2292fab63cd5d19c6739b4ab76bcdd075b9",
+          "computed": 3,
+          "emitted": 17,
+          "logical": "d08ec4835044a85f268ae947868eb1bf386f6b9493440fbeafc9ecaa69281303",
+          "nominated": 6,
+          "outputs": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000
+          ],
+          "support": [
+            0,
+            200,
+            400,
+            600,
+            800,
+            1000,
+            1200,
+            1400,
+            1600,
+            1800,
+            2000,
+            2200,
+            2400,
+            2600,
+            2800,
+            3000,
+            3200
+          ]
+        }
+      ],
+      "cap": null,
+      "case": "once",
+      "cost": {
+        "cpu_ns": 3731961000,
+        "monitor_cpu_ns": 295280694,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 4,
+          "ffprobe": 7,
+          "git": 2,
+          "python": 2
+        },
+        "packet_bytes": 63,
+        "response_bytes": 630,
+        "rss_samples": 697,
+        "sample_max_gap_ns": 12721127,
+        "tree_rss_peak_bytes": 166535168,
+        "wall_ns": 3162319853
+      },
+      "emitted": 17,
+      "mcp_originals": 1,
+      "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+      "status": "UNKNOWN",
+      "support": 17,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "728511ce0f655d10bf53d6388f57eeff599e80e26a08d8e43de3bd97c70d506b",
+          "computed": 3,
+          "emitted": 9,
+          "logical": "5eee5128c750d580fde5e2c12df2e9c3a999d9c4940ef0fc7c763430e980829b",
+          "nominated": 6,
+          "outputs": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000
+          ]
+        },
+        {
+          "catalog": "9641fa2c6960b79006f42af68d3c5875b0a42a1f3135c2c5c6960b1726a6ddb8",
+          "computed": 6,
+          "emitted": 17,
+          "logical": "2e49c4b6d2b7b937668e39df71e3855d3a76acefcffe19816daec00b0edaafc2",
+          "nominated": 0,
+          "outputs": [
+            24500,
+            28000,
+            31500,
+            35000,
+            38500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000,
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ]
+        },
+        {
+          "catalog": "a4940fbf5ed77ea0c90fb0ae92f60531b68b15ffa1ff7ef538f13c3cc20ea4fa",
+          "computed": 3,
+          "emitted": 8,
+          "logical": "02fa08843443c8b4e3336ab8221cdfa71d37e7070c24d04632df241245fcaba2",
+          "nominated": 8,
+          "outputs": [
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ],
+          "support": [
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ]
+        },
+        {
+          "catalog": "728511ce0f655d10bf53d6388f57eeff599e80e26a08d8e43de3bd97c70d506b",
+          "computed": 3,
+          "emitted": 9,
+          "logical": "5eee5128c750d580fde5e2c12df2e9c3a999d9c4940ef0fc7c763430e980829b",
+          "nominated": 6,
+          "outputs": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000
+          ]
+        }
+      ],
+      "cap": null,
+      "case": "wide",
+      "cost": {
+        "cpu_ns": 4930870000,
+        "monitor_cpu_ns": 457147113,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 8,
+          "ffprobe": 7,
+          "git": 3,
+          "python": 2
+        },
+        "packet_bytes": 61,
+        "response_bytes": 1645,
+        "rss_samples": 950,
+        "sample_max_gap_ns": 18424798,
+        "tree_rss_peak_bytes": 197894144,
+        "wall_ns": 4368292051
+      },
+      "emitted": 43,
+      "mcp_originals": 1,
+      "source": "ed483139948f7c48bd9e355c82eb8c2e21246f6a8969c2f00e1f1a2d8a9fb5a5",
+      "status": "UNKNOWN",
+      "support": 43,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "728511ce0f655d10bf53d6388f57eeff599e80e26a08d8e43de3bd97c70d506b",
+          "computed": 3,
+          "emitted": 9,
+          "logical": "5eee5128c750d580fde5e2c12df2e9c3a999d9c4940ef0fc7c763430e980829b",
+          "nominated": 6,
+          "outputs": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000
+          ]
+        },
+        {
+          "catalog": "9641fa2c6960b79006f42af68d3c5875b0a42a1f3135c2c5c6960b1726a6ddb8",
+          "computed": 6,
+          "emitted": 8,
+          "logical": "2e49c4b6d2b7b937668e39df71e3855d3a76acefcffe19816daec00b0edaafc2",
+          "nominated": 0,
+          "outputs": [
+            24500,
+            28000,
+            31500,
+            35000,
+            38500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000,
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ]
+        },
+        {
+          "catalog": "a4940fbf5ed77ea0c90fb0ae92f60531b68b15ffa1ff7ef538f13c3cc20ea4fa",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "02fa08843443c8b4e3336ab8221cdfa71d37e7070c24d04632df241245fcaba2",
+          "nominated": 8,
+          "outputs": [
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ],
+          "support": [
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ]
+        },
+        {
+          "catalog": "728511ce0f655d10bf53d6388f57eeff599e80e26a08d8e43de3bd97c70d506b",
+          "computed": 3,
+          "emitted": 0,
+          "logical": "5eee5128c750d580fde5e2c12df2e9c3a999d9c4940ef0fc7c763430e980829b",
+          "nominated": 6,
+          "outputs": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000
+          ]
+        }
+      ],
+      "cap": 4194304,
+      "case": "wide",
+      "cost": {
+        "cpu_ns": 4740760000,
+        "monitor_cpu_ns": 464371171,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 5,
+          "ffprobe": 7,
+          "git": 1,
+          "python": 2
+        },
+        "packet_bytes": 64,
+        "response_bytes": 2040,
+        "rss_samples": 893,
+        "sample_max_gap_ns": 19544778,
+        "tree_rss_peak_bytes": 197083136,
+        "wall_ns": 4163857559
+      },
+      "edges": [
+        [
+          "c2",
+          "c3",
+          9,
+          "d5587090c90d117504f8498d9aeda85bc5c20cf34c0fa62464b665ea53a9271c"
+        ],
+        [
+          "c3",
+          "c4",
+          8,
+          "0b0788f1a64ee4d7cdc7f6018ab7130e038a679b02b2b49975deb11c90afd95e"
+        ],
+        [
+          "c2",
+          "c5",
+          9,
+          "d5587090c90d117504f8498d9aeda85bc5c20cf34c0fa62464b665ea53a9271c"
+        ]
+      ],
+      "emitted": 17,
+      "mcp_originals": 1,
+      "source": "ed483139948f7c48bd9e355c82eb8c2e21246f6a8969c2f00e1f1a2d8a9fb5a5",
+      "status": "UNKNOWN",
+      "store": {
+        "hit_rasters": 26,
+        "peak_retained": 3133440,
+        "publish": 2,
+        "source_hash_bytes": 30906240,
+        "source_hash_checks": 16
+      },
+      "support": 43,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    },
+    {
+      "calls": [
+        {
+          "catalog": "728511ce0f655d10bf53d6388f57eeff599e80e26a08d8e43de3bd97c70d506b",
+          "computed": 3,
+          "emitted": 9,
+          "logical": "5eee5128c750d580fde5e2c12df2e9c3a999d9c4940ef0fc7c763430e980829b",
+          "nominated": 6,
+          "outputs": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000
+          ]
+        },
+        {
+          "catalog": "9641fa2c6960b79006f42af68d3c5875b0a42a1f3135c2c5c6960b1726a6ddb8",
+          "computed": 6,
+          "emitted": 8,
+          "logical": "2e49c4b6d2b7b937668e39df71e3855d3a76acefcffe19816daec00b0edaafc2",
+          "nominated": 0,
+          "outputs": [
+            24500,
+            28000,
+            31500,
+            35000,
+            38500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000,
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ]
+        },
+        {
+          "catalog": "a4940fbf5ed77ea0c90fb0ae92f60531b68b15ffa1ff7ef538f13c3cc20ea4fa",
+          "computed": 3,
+          "emitted": 8,
+          "logical": "02fa08843443c8b4e3336ab8221cdfa71d37e7070c24d04632df241245fcaba2",
+          "nominated": 8,
+          "outputs": [
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ],
+          "support": [
+            31500,
+            35000,
+            38500,
+            42000,
+            45500,
+            49000,
+            52500,
+            56000
+          ]
+        },
+        {
+          "catalog": "728511ce0f655d10bf53d6388f57eeff599e80e26a08d8e43de3bd97c70d506b",
+          "computed": 3,
+          "emitted": 9,
+          "logical": "5eee5128c750d580fde5e2c12df2e9c3a999d9c4940ef0fc7c763430e980829b",
+          "nominated": 6,
+          "outputs": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500
+          ],
+          "support": [
+            0,
+            3500,
+            7000,
+            10500,
+            14000,
+            17500,
+            21000,
+            24500,
+            28000
+          ]
+        }
+      ],
+      "cap": 1658880,
+      "case": "wide",
+      "cost": {
+        "cpu_ns": 4567279000,
+        "monitor_cpu_ns": 447346951,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 7,
+          "ffprobe": 7,
+          "git": 4,
+          "python": 2
+        },
+        "packet_bytes": 64,
+        "response_bytes": 1899,
+        "rss_samples": 854,
+        "sample_max_gap_ns": 39782972,
+        "tree_rss_peak_bytes": 196960256,
+        "wall_ns": 3984910891
+      },
+      "edges": [
+        [
+          "c2",
+          "c3",
+          9,
+          "d5587090c90d117504f8498d9aeda85bc5c20cf34c0fa62464b665ea53a9271c"
+        ]
+      ],
+      "emitted": 34,
+      "mcp_originals": 1,
+      "source": "ed483139948f7c48bd9e355c82eb8c2e21246f6a8969c2f00e1f1a2d8a9fb5a5",
+      "status": "UNKNOWN",
+      "store": {
+        "busy_bypass": 1,
+        "evict": 2,
+        "hit_rasters": 9,
+        "peak_retained": 1658880,
+        "publish": 3,
+        "source_hash_bytes": 30906240,
+        "source_hash_checks": 16
+      },
+      "support": 43,
+      "verified_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953"
+    }
+  ]
+}

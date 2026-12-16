@@ -1,0 +1,121 @@
+{
+  "rows": [
+    {
+      "case": "positive",
+      "counters": {
+        "evolution_records": 28,
+        "groups": 468,
+        "local_cpu_ns": 94024918,
+        "relation_frames": 17,
+        "relation_rows_calls": 90,
+        "wall_ns": 5419866492
+      },
+      "exact": {
+        "full_ordinals": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "proof": {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+          "time_base": "1/1000"
+        },
+        "records_sha256": "1fdcdedfb033995dbc56ed6eb09c7dd4cc06abb583a4008b27e905096d45a662",
+        "routes_sha256": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7"
+      },
+      "mode": "stock"
+    },
+    {
+      "case": "positive",
+      "counters": {
+        "evolution_records": 28,
+        "groups": 468,
+        "local_cpu_ns": 82881807,
+        "relation_frames": 17,
+        "relation_rows_calls": 90,
+        "wall_ns": 4924718701
+      },
+      "exact": {
+        "full_ordinals": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "proof": {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+          "time_base": "1/1000"
+        },
+        "records_sha256": "1fdcdedfb033995dbc56ed6eb09c7dd4cc06abb583a4008b27e905096d45a662",
+        "routes_sha256": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7"
+      },
+      "mode": "reuse"
+    },
+    {
+      "case": "empty",
+      "counters": {
+        "evolution_records": 0,
+        "groups": 8455,
+        "local_cpu_ns": 1088306126,
+        "relation_frames": 60,
+        "relation_rows_calls": 351,
+        "wall_ns": 16579482803
+      },
+      "exact": {
+        "full_ordinals": [
+          "0",
+          "2",
+          "3",
+          "4"
+        ],
+        "proof": {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        },
+        "records_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes_sha256": "220ca4971f68bccea54b1dee6da5526d599f6a96f4740cc66e4cb5d55fd5d2ae"
+      },
+      "mode": "reuse"
+    },
+    {
+      "case": "empty",
+      "counters": {
+        "evolution_records": 0,
+        "groups": 8455,
+        "local_cpu_ns": 1254161692,
+        "relation_frames": 60,
+        "relation_rows_calls": 351,
+        "wall_ns": 16812633544
+      },
+      "exact": {
+        "full_ordinals": [
+          "0",
+          "2",
+          "3",
+          "4"
+        ],
+        "proof": {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        },
+        "records_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "routes_sha256": "220ca4971f68bccea54b1dee6da5526d599f6a96f4740cc66e4cb5d55fd5d2ae"
+      },
+      "mode": "stock"
+    }
+  ],
+  "scope": "within-worker diagnostic; order partly counterbalanced; not isolated timing"
+}

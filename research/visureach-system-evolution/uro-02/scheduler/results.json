@@ -1,0 +1,1265 @@
+{
+  "rows": [
+    {
+      "policy": "serial",
+      "wall_ns": 12521922871,
+      "cpu_s": 15.135765000000001,
+      "supervisor_cpu_ns": 1013831772,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 226361,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237776896,
+          "kind": "relations",
+          "completion_ns": 5282432393,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "a6bc8a2b93f33d036c074e2bb6f3aa7239d6646864d506df6a1c332efdc8e2f6"
+        },
+        "heavy2": {
+          "wait_ns": 5282555529,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237727744,
+          "kind": "relations",
+          "completion_ns": 10391023302,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "ea3030ed35d425189e43c9e3385de7590fd12eb82360720561a349d55795e271"
+        },
+        "light": {
+          "wait_ns": 10391524758,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 165941248,
+          "kind": "grid",
+          "completion_ns": 12521843762,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "d8b64c1523e7305548dcaa175fece287e9abf11f778cf3e2317646733a19c1e3"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ],
+        [
+          "light",
+          "start",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 237776896,
+      "sample_max_gap_ns": 29469312,
+      "samples": 2785,
+      "max_reserved": 352256000,
+      "slots_used": 1,
+      "budget_mib": 704,
+      "repeat": 0
+    },
+    {
+      "policy": "bounded",
+      "wall_ns": 10208912166,
+      "cpu_s": 15.099123999999998,
+      "supervisor_cpu_ns": 879358707,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 47862,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237662208,
+          "kind": "relations",
+          "completion_ns": 5165071433,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "ed6acc922fa2764a4682ae90e02b52dba2759e2fce91b084933ee7632126086c"
+        },
+        "heavy2": {
+          "wait_ns": 5165155970,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237215744,
+          "kind": "relations",
+          "completion_ns": 10208868891,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "621647d14348c58497bdc97b7839b5a1b225ab82a13c39f9dbecacbdeff4c581"
+        },
+        "light": {
+          "wait_ns": 5166033222,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 166555648,
+          "kind": "grid",
+          "completion_ns": 7366744059,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "8879b74a8b6d87c8fbbc5dc6b115c2f67c5df59e4b12140f49dceddcd60a5be8"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 273993728,
+      "sample_max_gap_ns": 16377847,
+      "samples": 2266,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 576,
+      "repeat": 0
+    },
+    {
+      "policy": "wide",
+      "wall_ns": 7576612749,
+      "cpu_s": 15.792298999999996,
+      "supervisor_cpu_ns": 871967487,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 43265,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237268992,
+          "kind": "relations",
+          "completion_ns": 5446584213,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "b7e862cc6a62ccdd8da9a0b327c89335f2a500a606179fef2bcfbc0163e52cde"
+        },
+        "heavy2": {
+          "wait_ns": 578702,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 238419968,
+          "kind": "relations",
+          "completion_ns": 5464993338,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "6cea3e71ed2bb29b8616c7088d25ec82a49e2810287fa18f518217d9f15affa6"
+        },
+        "light": {
+          "wait_ns": 5450897209,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 166219776,
+          "kind": "grid",
+          "completion_ns": 7576569073,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "bfa620ad68a5167d25946b3c0f0748c772226ea8e1f6dc2c9c269c13322fe6b3"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "start",
+          704512000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 475488256,
+      "sample_max_gap_ns": 25204517,
+      "samples": 1620,
+      "max_reserved": 704512000,
+      "slots_used": 2,
+      "budget_mib": 704,
+      "repeat": 0
+    },
+    {
+      "policy": "wide",
+      "wall_ns": 7333814320,
+      "cpu_s": 15.167026000000007,
+      "supervisor_cpu_ns": 842467371,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 41563,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 238288896,
+          "kind": "relations",
+          "completion_ns": 5248803373,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "7ae01d3e47feb8041a82806ee085c52dc55066ec56e9ed4fa100266463cfab39"
+        },
+        "heavy2": {
+          "wait_ns": 712984,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237920256,
+          "kind": "relations",
+          "completion_ns": 5081030589,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "3ad8806aa9fbc5ec433f4bb1def52462fe5f2792dcfa955d98e549a668a3bb32"
+        },
+        "light": {
+          "wait_ns": 5091755314,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 166363136,
+          "kind": "grid",
+          "completion_ns": 7333766899,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "79a876027ca44df4d2b3b62c34af9955340c2943890b8b138d05dbf3f12b4db5"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "start",
+          704512000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 473784320,
+      "sample_max_gap_ns": 39247937,
+      "samples": 1566,
+      "max_reserved": 704512000,
+      "slots_used": 2,
+      "budget_mib": 704,
+      "repeat": 1
+    },
+    {
+      "policy": "bounded",
+      "wall_ns": 10198879770,
+      "cpu_s": 15.00187799999999,
+      "supervisor_cpu_ns": 866117921,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 43595,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 236130304,
+          "kind": "relations",
+          "completion_ns": 4842640402,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "8eb6b9100b222fb5ea65b37a109216e2d8a5eafcd20db359ea155f216b2eed37"
+        },
+        "heavy2": {
+          "wait_ns": 4842721274,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 238448640,
+          "kind": "relations",
+          "completion_ns": 10198808022,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "c6e001f9b0b1ebf5ce3faba9ba739437259af696e6741147f820dbe97871bf4c"
+        },
+        "light": {
+          "wait_ns": 4843372304,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 166268928,
+          "kind": "grid",
+          "completion_ns": 6906012724,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "a0e84af53cf1dbdb579cbd7c6d7a1b780091b0a784185b5e25a2fa15f807b16a"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "light",
+          "start",
+          587137024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 270536704,
+      "sample_max_gap_ns": 17164094,
+      "samples": 2256,
+      "max_reserved": 587137024,
+      "slots_used": 2,
+      "budget_mib": 576,
+      "repeat": 1
+    },
+    {
+      "policy": "serial",
+      "wall_ns": 13741685867,
+      "cpu_s": 16.750786000000005,
+      "supervisor_cpu_ns": 1429491819,
+      "jobs": {
+        "heavy1": {
+          "wait_ns": 70656,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237670400,
+          "kind": "relations",
+          "completion_ns": 5797433551,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy1",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "d0c26aabd519b438699e2ee6fd3d5f3b2bbdf1ad7bc51d1562eac810ed5035ff"
+        },
+        "heavy2": {
+          "wait_ns": 5797515174,
+          "reservation_bytes": 352256000,
+          "sampled_peak_bytes": 237883392,
+          "kind": "relations",
+          "completion_ns": 11318681381,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "heavy2",
+            "calls": 2,
+            "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+            "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+            "full": 17,
+            "relations": 17,
+            "evolution": 28
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 154836,
+              "images": 1,
+              "views": 5
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "5f9d18911f837da0c494b7709952ac16d480b5afb9157975847073ae541cc76a"
+        },
+        "light": {
+          "wait_ns": 11318767010,
+          "reservation_bytes": 234881024,
+          "sampled_peak_bytes": 166268928,
+          "kind": "grid",
+          "completion_ns": 13741634550,
+          "returncode": 0,
+          "state": "COMPLETED",
+          "check": {
+            "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+            "proof": {
+              "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+              "stream": 0,
+              "ordinal": 0,
+              "pts": 0,
+              "time_base": "1/1000",
+              "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+              "semantic_support": "requires_independent_review"
+            },
+            "task": "light",
+            "calls": 1
+          },
+          "budgets": {
+            "limits": {
+              "calls": 2,
+              "candidates": 6,
+              "samples": null,
+              "features": null,
+              "observations": 1,
+              "context_bytes": 1048576,
+              "context_images": 1,
+              "parallel": 2
+            },
+            "discovery": {
+              "calls": 1,
+              "candidates": 4,
+              "samples": 0,
+              "features": 0
+            },
+            "observation": {
+              "attempts": 1
+            },
+            "context": {
+              "bytes": 153586,
+              "images": 1,
+              "views": 4
+            }
+          },
+          "originals": 1,
+          "receipt_id_digest": "5be7d01a899ce47827d80d75006d5ecdf5d9d04b50f215802a684431643924ac"
+        }
+      },
+      "events": [
+        [
+          "heavy1",
+          "start",
+          352256000
+        ],
+        [
+          "heavy1",
+          "COMPLETED",
+          0
+        ],
+        [
+          "heavy2",
+          "start",
+          352256000
+        ],
+        [
+          "heavy2",
+          "COMPLETED",
+          0
+        ],
+        [
+          "light",
+          "start",
+          234881024
+        ],
+        [
+          "light",
+          "COMPLETED",
+          0
+        ]
+      ],
+      "rss_peak_bytes": 237883392,
+      "sample_max_gap_ns": 45171482,
+      "samples": 2996,
+      "max_reserved": 352256000,
+      "slots_used": 1,
+      "budget_mib": 704,
+      "repeat": 1
+    }
+  ],
+  "independent_originals": 18
+}

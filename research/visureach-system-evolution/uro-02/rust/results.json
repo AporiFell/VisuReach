@@ -1,0 +1,1935 @@
+{
+  "baseline": "960f806af62e8410dd8e60a48c29f384caa1001d",
+  "fixture": {
+    "codec_name": "h264",
+    "first_sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+    "fps": 5,
+    "frame_count": 60,
+    "height": 96,
+    "index": 0,
+    "name": "short",
+    "seconds": 12,
+    "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+    "source_bytes": 154096,
+    "time_base": "1/1000",
+    "width": 128
+  },
+  "rows": [
+    {
+      "arm": "request",
+      "budgets": {
+        "context": {
+          "bytes": 56699,
+          "images": 1,
+          "views": 18
+        },
+        "discovery": {
+          "calls": 15,
+          "candidates": 76,
+          "features": null,
+          "samples": null
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 1
+        }
+      },
+      "case": "composed",
+      "cost": {
+        "cpu_ns": 32759032000,
+        "monitor_cpu_ns": 2592596278,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 8,
+          "ffprobe": 11,
+          "git": 6,
+          "python": 3
+        },
+        "packet_bytes": 428,
+        "response_bytes": 7404,
+        "rss_samples": 6170,
+        "sample_max_gap_ns": 86233792,
+        "tree_rss_peak_bytes": 1083985920,
+        "wall_ns": 28058828599
+      },
+      "metrics": {
+        "calls": 15,
+        "candidates": 76,
+        "elapsed_ns": 26626419545,
+        "inspections": 1,
+        "process_cpu_ns": 23396831398,
+        "provider_ns": 19811882,
+        "runtime_ns": 26626738466,
+        "schedule_ns": 26300649392,
+        "verify_ns": 295841747,
+        "work": 0
+      },
+      "observed": [
+        {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        }
+      ],
+      "operations": [
+        {
+          "algorithm": "overview",
+          "elapsed_ns": 4466814593,
+          "eligible": [
+            "0",
+            "20",
+            "39",
+            "59"
+          ],
+          "result_keys": [
+            "candidates",
+            "origin",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "OBSERVED"
+        },
+        {
+          "algorithm": "navigation",
+          "elapsed_ns": 2628635,
+          "eligible": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "result_keys": [
+            "candidates",
+            "metadata_only",
+            "origin",
+            "page",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "full",
+          "elapsed_ns": 3522289544,
+          "eligible": [
+            "0",
+            "2",
+            "3",
+            "4"
+          ],
+          "result_keys": [
+            "candidates",
+            "dimensions",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "nomination_counts",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "dacf",
+          "elapsed_ns": 241395794,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "full_frames",
+            "plan",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "relations",
+          "elapsed_ns": 9085463766,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "channel",
+            "coordinate_scope",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "records",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "prediloom",
+          "elapsed_ns": 31687508,
+          "eligible": [],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "declarations",
+            "metrics",
+            "plan",
+            "predictions_only",
+            "proposal_only",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "retrieve",
+          "elapsed_ns": 7633717,
+          "eligible": [],
+          "result_keys": [
+            "advisory_only",
+            "candidates",
+            "catalog_pin",
+            "catalog_scope",
+            "conditional",
+            "form",
+            "matches",
+            "possible",
+            "predicates",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "ew",
+          "elapsed_ns": 198670607,
+          "eligible": [
+            "30",
+            "45",
+            "27",
+            "34"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "metrics",
+            "pairs",
+            "physical_identity",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "amr",
+          "elapsed_ns": 831522,
+          "eligible": [
+            "0",
+            "15",
+            "29",
+            "43"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "binding",
+            "bounds_pts",
+            "candidates",
+            "metrics",
+            "proposal_only",
+            "scope_frames",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "fine",
+          "elapsed_ns": 2184105000,
+          "eligible": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "candidates",
+            "level",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "status",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 1880293,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 6427477999,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 4475371,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "aks",
+          "elapsed_ns": 121330708,
+          "eligible": [
+            "12",
+            "27",
+            "30",
+            "53",
+            "8",
+            "19",
+            "38",
+            "49"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "depth",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "selector",
+            "selector_sha256",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 3073960,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "aks_calls": 1,
+          "amr_calls": 1,
+          "clock_frames": 60,
+          "clock_hits": 6,
+          "decode_ns": 88859028,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 1,
+          "diagnostic_bytes": 19607,
+          "events_calls": 1,
+          "ew_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 48,
+          "feature_misses": 16,
+          "field_pairs": 128,
+          "frames_walked": 58,
+          "hash_checks": 16,
+          "hash_ns": 5466546,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 8,
+          "model_loads": 1,
+          "model_ns": 5234532708,
+          "pair_calls": 15,
+          "prediloom_calls": 1,
+          "preprocess_ns": 27403023,
+          "probe_ns": 69676297,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 32,
+          "rgb_misses": 16,
+          "selector_input_bytes": 723,
+          "selector_ns": 117947783,
+          "selector_starts": 1,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 6,
+          "text_misses": 2,
+          "text_ns": 39143325,
+          "vision_ns": 1118677873,
+          "wire_bytes": 35851
+        },
+        "extensions": {
+          "adjacent_registration_and_residual_pairs": 59,
+          "aks_call_ns": 120402501,
+          "aks_calls": 1,
+          "aks_reply_bytes": 5470,
+          "amr_call_ns": 710641,
+          "amr_calls": 1,
+          "amr_reply_bytes": 760,
+          "complete_nominator_calls": 1,
+          "dacf_call_ns": 241020499,
+          "dacf_calls": 1,
+          "dacf_edges": 59,
+          "dacf_frames": 60,
+          "dacf_reply_bytes": 2594,
+          "delta_call_ns": 1698118,
+          "delta_calls": 1,
+          "delta_reply_bytes": 831,
+          "events_call_ns": 4163231,
+          "events_calls": 1,
+          "events_reply_bytes": 4730,
+          "evolution_records": 0,
+          "ew_binding_probes": 1,
+          "ew_call_ns": 197936822,
+          "ew_calls": 1,
+          "ew_reply_bytes": 14472,
+          "ew_stream_probes": 1,
+          "fine_call_ns": 2183692159,
+          "fine_calls": 1,
+          "fine_output_frames": 6,
+          "fine_reply_bytes": 10475,
+          "fine_support_frames": 60,
+          "full_builds": 1,
+          "full_call_ns": 3521932326,
+          "full_calls": 1,
+          "full_frames": 60,
+          "full_hits": 2,
+          "full_ns": 3256844700,
+          "full_reply_bytes": 7005,
+          "full_windows": 1,
+          "navigation_call_ns": 2451839,
+          "navigation_calls": 1,
+          "navigation_reply_bytes": 1147,
+          "overview_call_ns": 4466618728,
+          "overview_calls": 1,
+          "overview_reply_bytes": 297,
+          "prediloom_call_ns": 31500978,
+          "prediloom_calls": 1,
+          "prediloom_reply_bytes": 430,
+          "qcsf_call_ns": 6429789221,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10685,
+          "relation_frames": 60,
+          "relation_roots": 117,
+          "relations_call_ns": 9085228882,
+          "relations_calls": 1,
+          "relations_reply_bytes": 1035,
+          "retrieve_call_ns": 7514217,
+          "retrieve_calls": 1,
+          "retrieve_reply_bytes": 1742
+        },
+        "mcp": {
+          "calls": 6,
+          "image_bytes": 7322,
+          "opens": 1,
+          "originals": 1,
+          "request_bytes": 1087,
+          "response_bytes": 14212,
+          "source_checks": 8
+        },
+        "subtitle": {}
+      }
+    },
+    {
+      "arm": "diagnostic",
+      "budgets": {
+        "context": {
+          "bytes": 56699,
+          "images": 1,
+          "views": 18
+        },
+        "discovery": {
+          "calls": 15,
+          "candidates": 76,
+          "features": null,
+          "samples": null
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 1
+        }
+      },
+      "case": "composed",
+      "cost": {
+        "cpu_ns": 44542116000,
+        "monitor_cpu_ns": 3129893073,
+        "observed_processes": {
+          "MainThread": 1,
+          "ffmpeg": 8,
+          "ffprobe": 11,
+          "git": 5,
+          "python": 3
+        },
+        "packet_bytes": 427,
+        "response_bytes": 10899,
+        "rss_samples": 8583,
+        "sample_max_gap_ns": 35348270,
+        "tree_rss_peak_bytes": 2132422656,
+        "wall_ns": 38591586920
+      },
+      "metrics": {
+        "calls": 15,
+        "candidates": 76,
+        "elapsed_ns": 36785576789,
+        "inspections": 1,
+        "process_cpu_ns": 35351794530,
+        "provider_ns": 25296218,
+        "runtime_ns": 36785963893,
+        "schedule_ns": 36414323448,
+        "verify_ns": 309440872,
+        "work": 0
+      },
+      "observed": [
+        {
+          "ordinal": 0,
+          "pts": 0,
+          "semantic_support": "requires_independent_review",
+          "sha256_rgb": "e5a5fb313f4ba4b52b048cab1819cf1ea2d4bf3692116a50a531f6b851e926bf",
+          "time_base": "1/1000"
+        }
+      ],
+      "operations": [
+        {
+          "algorithm": "overview",
+          "elapsed_ns": 3731382798,
+          "eligible": [
+            "0",
+            "20",
+            "39",
+            "59"
+          ],
+          "result_keys": [
+            "candidates",
+            "origin",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "OBSERVED"
+        },
+        {
+          "algorithm": "navigation",
+          "elapsed_ns": 9307045,
+          "eligible": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "result_keys": [
+            "candidates",
+            "metadata_only",
+            "origin",
+            "page",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "full",
+          "elapsed_ns": 4159535898,
+          "eligible": [
+            "0",
+            "2",
+            "3",
+            "4"
+          ],
+          "result_keys": [
+            "candidates",
+            "dimensions",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "nomination_counts",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "dacf",
+          "elapsed_ns": 224469092,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "full_frames",
+            "plan",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "relations",
+          "elapsed_ns": 12139392867,
+          "eligible": [],
+          "result_keys": [
+            "candidates",
+            "channel",
+            "coordinate_scope",
+            "full_frames",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "records",
+            "sampling",
+            "status",
+            "stream",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "prediloom",
+          "elapsed_ns": 96354059,
+          "eligible": [],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "declarations",
+            "metrics",
+            "plan",
+            "predictions_only",
+            "proposal_only",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "retrieve",
+          "elapsed_ns": 7330542,
+          "eligible": [],
+          "result_keys": [
+            "advisory_only",
+            "candidates",
+            "catalog_pin",
+            "catalog_scope",
+            "conditional",
+            "form",
+            "matches",
+            "possible",
+            "predicates",
+            "status"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "ew",
+          "elapsed_ns": 208211423,
+          "eligible": [
+            "30",
+            "45",
+            "27",
+            "34"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "metrics",
+            "pairs",
+            "physical_identity",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "amr",
+          "elapsed_ns": 1670877,
+          "eligible": [
+            "0",
+            "15",
+            "29",
+            "43"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "binding",
+            "bounds_pts",
+            "candidates",
+            "metrics",
+            "proposal_only",
+            "scope_frames",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "fine",
+          "elapsed_ns": 2065630010,
+          "eligible": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "result_keys": [
+            "automatic_attachments",
+            "candidates",
+            "level",
+            "matched",
+            "next_cursor",
+            "receipt",
+            "status",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "delta",
+          "elapsed_ns": 2869202,
+          "eligible": [
+            "30",
+            "34",
+            "27",
+            "45"
+          ],
+          "result_keys": [
+            "binding",
+            "candidates",
+            "first_delta",
+            "metrics",
+            "proposal_only",
+            "status",
+            "stream",
+            "support",
+            "time_base"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 13634804593,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 6991860,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "aks",
+          "elapsed_ns": 118726783,
+          "eligible": [
+            "12",
+            "27",
+            "30",
+            "53",
+            "8",
+            "19",
+            "38",
+            "49"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "depth",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "selector",
+            "selector_sha256",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 4432144,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "profile": {
+        "candidate_self_sum_s": 0.004421054,
+        "candidate_self_times": {
+          "aks-l-qcsf/aks_l.py:10:wire": {
+            "calls": 35,
+            "inclusive_thread_cpu_s": 0.001984373,
+            "self_thread_cpu_s": 8.567600000000001e-05
+          },
+          "aks-l-qcsf/aks_l.py:122:runs": {
+            "calls": 4,
+            "inclusive_thread_cpu_s": 0.00020483300000000002,
+            "self_thread_cpu_s": 9.3059e-05
+          },
+          "aks-l-qcsf/aks_l.py:133:locate": {
+            "calls": 3,
+            "inclusive_thread_cpu_s": 0.0,
+            "self_thread_cpu_s": 0.000482077
+          },
+          "aks-l-qcsf/aks_l.py:14:digest": {
+            "calls": 25,
+            "inclusive_thread_cpu_s": 0.0014085690000000001,
+            "self_thread_cpu_s": 7.397e-05
+          },
+          "aks-l-qcsf/aks_l.py:59:validate": {
+            "calls": 4,
+            "inclusive_thread_cpu_s": 0.0009529130000000001,
+            "self_thread_cpu_s": 0.000156121
+          },
+          "aks-l-qcsf/aks_l.py:88:broad": {
+            "calls": 12,
+            "inclusive_thread_cpu_s": 0.0005342330000000001,
+            "self_thread_cpu_s": 0.000305376
+          },
+          "aks-l-qcsf/aks_l.py:98:refine": {
+            "calls": 4,
+            "inclusive_thread_cpu_s": 1.782e-06,
+            "self_thread_cpu_s": 1.782e-06
+          },
+          "aks-l-qcsf5/host.py:54:_size": {
+            "calls": 139,
+            "inclusive_thread_cpu_s": 0.004661024000000001,
+            "self_thread_cpu_s": 0.000225383
+          },
+          "aks-l-qcsf5/host.py:58:_addresses": {
+            "calls": 1,
+            "inclusive_thread_cpu_s": 0.000119116,
+            "self_thread_cpu_s": 8.1828e-05
+          },
+          "relations.py:624:build_evolution": {
+            "calls": 2,
+            "inclusive_thread_cpu_s": 0.12312534300000001,
+            "self_thread_cpu_s": 0.002915782
+          }
+        },
+        "instrumented_not_for_latency": true,
+        "profiled_thread_cpu_s": 31.213305991000034,
+        "q6_optional_rust_kernel_calls": 0,
+        "top_self": [
+          [
+            2.141867174,
+            191529,
+            2.141867174,
+            "~:0:<method 'reduce' of 'numpy.ufunc' objects>"
+          ],
+          [
+            2.092280606,
+            24125,
+            2.092280606,
+            "~:0:<method 'partition' of 'numpy.ndarray' objects>"
+          ],
+          [
+            1.212636163,
+            60,
+            1.212636163,
+            "~:0:<method 'detectAndCompute' of 'cv2.Feature2D' objects>"
+          ],
+          [
+            1.161858925,
+            622,
+            1.161858925,
+            "~:0:<calcOpticalFlowPyrLK>"
+          ],
+          [
+            1.058005718,
+            219,
+            1.058005718,
+            "~:0:<built-in method torch._C._nn.linear>"
+          ],
+          [
+            1.011845075,
+            1285,
+            1.011845075,
+            "~:0:<phaseCorrelate>"
+          ],
+          [
+            0.931354024,
+            263729,
+            1.81037742,
+            "numpy/linalg/_linalg.py:2623:norm"
+          ],
+          [
+            0.765824795,
+            143,
+            0.765824795,
+            "~:0:<method 'encode' of 'ImagingEncoder' objects>"
+          ],
+          [
+            0.7371772860000001,
+            425094,
+            1.527127635,
+            "copy.py:118:deepcopy"
+          ],
+          [
+            0.690088884,
+            2245591,
+            0.690088884,
+            "~:0:<method 'startswith' of 'str' objects>"
+          ],
+          [
+            0.6836211000000001,
+            351,
+            3.4308603460000002,
+            "relations.py:438:relation_rows"
+          ],
+          [
+            0.660951217,
+            2804,
+            1.339886061,
+            "import_utils.py:2473:fetch__all__"
+          ],
+          [
+            0.526032763,
+            1,
+            2.368587304,
+            "spatial.py:168:paired_endpoints"
+          ],
+          [
+            0.462717837,
+            2943,
+            0.462717837,
+            "~:0:<built-in method marshal.loads>"
+          ],
+          [
+            0.413809733,
+            116,
+            0.413809733,
+            "~:0:<method 'knnMatch' of 'cv2.DescriptorMatcher' objects>"
+          ],
+          [
+            0.41035544500000004,
+            69125,
+            0.9538121940000001,
+            "numpy/_core/_methods.py:117:_mean"
+          ],
+          [
+            0.39367928300000005,
+            522377,
+            0.39367928300000005,
+            "~:0:<built-in method numpy.asarray>"
+          ],
+          [
+            0.36540920400000004,
+            2362,
+            0.36540920400000004,
+            "~:0:<method 'update' of '_hashlib.HASH' objects>"
+          ],
+          [
+            0.340745894,
+            234,
+            1.740022259,
+            "relations.py:249:describe_groups"
+          ],
+          [
+            0.33155236600000004,
+            2943,
+            0.801928331,
+            "<frozen importlib._bootstrap_external>:755:_compile_bytecode"
+          ],
+          [
+            0.319803928,
+            1011760,
+            0.319803928,
+            "~:0:<method 'get' of 'dict' objects>"
+          ],
+          [
+            0.270457219,
+            815351,
+            0.287650422,
+            "~:0:<built-in method builtins.isinstance>"
+          ],
+          [
+            0.263786991,
+            5775,
+            0.435599495,
+            "~:0:<built-in method builtins.exec>"
+          ],
+          [
+            0.25034751,
+            190,
+            0.254590684,
+            "~:0:<built-in method _imp.create_dynamic>"
+          ],
+          [
+            0.21994084800000002,
+            688,
+            0.21994084800000002,
+            "~:0:<built-in method builtins.compile>"
+          ]
+        ]
+      },
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "aks_calls": 1,
+          "amr_calls": 1,
+          "clock_frames": 60,
+          "clock_hits": 6,
+          "decode_ns": 78804982,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "delta_calls": 1,
+          "diagnostic_bytes": 19607,
+          "events_calls": 1,
+          "ew_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 48,
+          "feature_misses": 16,
+          "field_pairs": 128,
+          "frames_walked": 58,
+          "hash_checks": 16,
+          "hash_ns": 9554629,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 8,
+          "model_loads": 1,
+          "model_ns": 12241177157,
+          "pair_calls": 15,
+          "prediloom_calls": 1,
+          "preprocess_ns": 38473261,
+          "probe_ns": 73959443,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 32,
+          "rgb_misses": 16,
+          "selector_input_bytes": 723,
+          "selector_ns": 113136504,
+          "selector_starts": 1,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 6,
+          "text_misses": 2,
+          "text_ns": 52410721,
+          "vision_ns": 1292933739,
+          "wire_bytes": 35851
+        },
+        "extensions": {
+          "adjacent_registration_and_residual_pairs": 59,
+          "aks_call_ns": 117783984,
+          "aks_calls": 1,
+          "aks_reply_bytes": 5471,
+          "amr_call_ns": 1273839,
+          "amr_calls": 1,
+          "amr_reply_bytes": 760,
+          "complete_nominator_calls": 1,
+          "dacf_call_ns": 223886655,
+          "dacf_calls": 1,
+          "dacf_edges": 59,
+          "dacf_frames": 60,
+          "dacf_reply_bytes": 2594,
+          "delta_call_ns": 2327796,
+          "delta_calls": 1,
+          "delta_reply_bytes": 832,
+          "events_call_ns": 6398356,
+          "events_calls": 1,
+          "events_reply_bytes": 4731,
+          "evolution_records": 0,
+          "ew_binding_probes": 1,
+          "ew_call_ns": 207179738,
+          "ew_calls": 1,
+          "ew_reply_bytes": 14473,
+          "ew_stream_probes": 1,
+          "fine_call_ns": 2064846380,
+          "fine_calls": 1,
+          "fine_output_frames": 6,
+          "fine_reply_bytes": 10475,
+          "fine_support_frames": 60,
+          "full_builds": 1,
+          "full_call_ns": 4158831796,
+          "full_calls": 1,
+          "full_frames": 60,
+          "full_hits": 2,
+          "full_ns": 3760867157,
+          "full_reply_bytes": 7005,
+          "full_windows": 1,
+          "navigation_call_ns": 8788603,
+          "navigation_calls": 1,
+          "navigation_reply_bytes": 1147,
+          "overview_call_ns": 3730763145,
+          "overview_calls": 1,
+          "overview_reply_bytes": 297,
+          "prediloom_call_ns": 96021758,
+          "prediloom_calls": 1,
+          "prediloom_reply_bytes": 431,
+          "qcsf_call_ns": 13637957933,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10688,
+          "relation_frames": 60,
+          "relation_roots": 117,
+          "relations_call_ns": 12138827424,
+          "relations_calls": 1,
+          "relations_reply_bytes": 1035,
+          "retrieve_call_ns": 7005754,
+          "retrieve_calls": 1,
+          "retrieve_reply_bytes": 1742
+        },
+        "mcp": {
+          "calls": 6,
+          "image_bytes": 7322,
+          "opens": 1,
+          "originals": 1,
+          "request_bytes": 1087,
+          "response_bytes": 14212,
+          "source_checks": 8
+        },
+        "subtitle": {}
+      }
+    },
+    {
+      "arm": "diagnostic",
+      "budgets": {
+        "context": {
+          "bytes": 3726,
+          "images": 0,
+          "views": 4
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 24,
+          "features": 96,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "warm_semantic",
+      "cost": {
+        "cpu_ns": 17176076000,
+        "monitor_cpu_ns": 1013384995,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 432,
+        "response_bytes": 6117,
+        "rss_samples": 3539,
+        "sample_max_gap_ns": 22304505,
+        "tree_rss_peak_bytes": 1013555200,
+        "wall_ns": 15659482368
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 24,
+        "elapsed_ns": 13816858116,
+        "inspections": 0,
+        "process_cpu_ns": 15168413406,
+        "provider_ns": 2982052,
+        "runtime_ns": 13817072608,
+        "schedule_ns": 13809118790,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 13792294668,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 5945355,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 10097589,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "profile": {
+        "candidate_self_sum_s": 0.001151087,
+        "candidate_self_times": {
+          "aks-l-qcsf/aks_l.py:10:wire": {
+            "calls": 22,
+            "inclusive_thread_cpu_s": 0.001581317,
+            "self_thread_cpu_s": 0.00014029800000000002
+          },
+          "aks-l-qcsf/aks_l.py:122:runs": {
+            "calls": 3,
+            "inclusive_thread_cpu_s": 0.000204834,
+            "self_thread_cpu_s": 0.000102033
+          },
+          "aks-l-qcsf/aks_l.py:133:locate": {
+            "calls": 2,
+            "inclusive_thread_cpu_s": 0.0,
+            "self_thread_cpu_s": 0.00042364800000000005
+          },
+          "aks-l-qcsf/aks_l.py:14:digest": {
+            "calls": 19,
+            "inclusive_thread_cpu_s": 0.001397625,
+            "self_thread_cpu_s": 7.817800000000001e-05
+          },
+          "aks-l-qcsf/aks_l.py:59:validate": {
+            "calls": 3,
+            "inclusive_thread_cpu_s": 0.000924993,
+            "self_thread_cpu_s": 0.000140784
+          },
+          "aks-l-qcsf/aks_l.py:88:broad": {
+            "calls": 6,
+            "inclusive_thread_cpu_s": 0.000335829,
+            "self_thread_cpu_s": 0.00019251600000000002
+          },
+          "aks-l-qcsf/aks_l.py:98:refine": {
+            "calls": 3,
+            "inclusive_thread_cpu_s": 1.933e-06,
+            "self_thread_cpu_s": 1.933e-06
+          },
+          "aks-l-qcsf5/host.py:54:_size": {
+            "calls": 10,
+            "inclusive_thread_cpu_s": 0.000272403,
+            "self_thread_cpu_s": 2.5193e-05
+          },
+          "aks-l-qcsf5/host.py:58:_addresses": {
+            "calls": 1,
+            "inclusive_thread_cpu_s": 6.773e-05,
+            "self_thread_cpu_s": 4.6504e-05
+          }
+        },
+        "instrumented_not_for_latency": true,
+        "profiled_thread_cpu_s": 13.422770909000086,
+        "q6_optional_rust_kernel_calls": 0,
+        "top_self": [
+          [
+            1.288723947,
+            219,
+            1.288723947,
+            "~:0:<built-in method torch._C._nn.linear>"
+          ],
+          [
+            0.7406021570000001,
+            425094,
+            1.537704224,
+            "copy.py:118:deepcopy"
+          ],
+          [
+            0.6832918570000001,
+            2239990,
+            0.6832918570000001,
+            "~:0:<method 'startswith' of 'str' objects>"
+          ],
+          [
+            0.6588420530000001,
+            2804,
+            1.3419375500000001,
+            "import_utils.py:2473:fetch__all__"
+          ],
+          [
+            0.37293063200000004,
+            2922,
+            0.37293063200000004,
+            "~:0:<built-in method marshal.loads>"
+          ],
+          [
+            0.364377114,
+            2337,
+            0.364377114,
+            "~:0:<method 'update' of '_hashlib.HASH' objects>"
+          ],
+          [
+            0.30450208100000004,
+            932269,
+            0.30450208100000004,
+            "~:0:<method 'get' of 'dict' objects>"
+          ],
+          [
+            0.272266245,
+            188,
+            0.277160302,
+            "~:0:<built-in method _imp.create_dynamic>"
+          ],
+          [
+            0.224536166,
+            5615,
+            0.203453041,
+            "~:0:<built-in method builtins.exec>"
+          ],
+          [
+            0.21484540800000002,
+            2922,
+            0.595562185,
+            "<frozen importlib._bootstrap_external>:755:_compile_bytecode"
+          ],
+          [
+            0.205011626,
+            821,
+            1.940039201,
+            "import_utils.py:2515:create_import_structure_from_path"
+          ],
+          [
+            0.203008226,
+            7887,
+            0.205865725,
+            "<frozen importlib._bootstrap>:645:parent"
+          ],
+          [
+            0.18712439800000003,
+            7958,
+            0.20932925700000002,
+            "<frozen importlib._bootstrap>:124:setdefault"
+          ],
+          [
+            0.177685121,
+            542013,
+            0.190856034,
+            "~:0:<built-in method builtins.isinstance>"
+          ],
+          [
+            0.16266661100000002,
+            1507,
+            1.532966917,
+            "copy.py:217:_deepcopy_dict"
+          ],
+          [
+            0.141682197,
+            504705,
+            0.141682197,
+            "~:0:<built-in method builtins.id>"
+          ],
+          [
+            0.138553842,
+            704,
+            0.17275758700000002,
+            "serialization.py:2002:load_tensor"
+          ],
+          [
+            0.136788989,
+            12806,
+            0.136788989,
+            "~:0:<method 'splitlines' of 'str' objects>"
+          ],
+          [
+            0.131529542,
+            514927,
+            0.133496419,
+            "~:0:<built-in method builtins.len>"
+          ],
+          [
+            0.111232959,
+            28591,
+            0.113464775,
+            "~:0:<built-in method posix.stat>"
+          ],
+          [
+            0.10997604100000001,
+            48895,
+            0.41766759000000003,
+            "copy.py:200:_deepcopy_tuple"
+          ],
+          [
+            0.105548628,
+            3217,
+            0.12559954,
+            "<frozen codecs>:319:decode"
+          ],
+          [
+            0.101697691,
+            610,
+            0.101697691,
+            "~:0:<built-in method builtins.compile>"
+          ],
+          [
+            0.094664441,
+            6720,
+            0.832998545,
+            "~:0:<built-in method builtins.__build_class__>"
+          ],
+          [
+            0.090731006,
+            184779,
+            0.219506538,
+            "~:0:<built-in method builtins.getattr>"
+          ]
+        ]
+      },
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 2,
+          "decode_ns": 95977375,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "diagnostic_bytes": 19607,
+          "events_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 32,
+          "feature_misses": 16,
+          "field_pairs": 96,
+          "frames_walked": 58,
+          "hash_checks": 6,
+          "hash_ns": 4196331,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 3,
+          "model_loads": 1,
+          "model_ns": 11788663635,
+          "pair_calls": 0,
+          "preprocess_ns": 44119723,
+          "probe_ns": 84714226,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 4,
+          "text_misses": 2,
+          "text_ns": 57566516,
+          "vision_ns": 1505272536,
+          "wire_bytes": 14767
+        },
+        "extensions": {
+          "events_call_ns": 9350985,
+          "events_calls": 1,
+          "events_reply_bytes": 4736,
+          "qcsf_call_ns": 13796202063,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10858
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    },
+    {
+      "arm": "request",
+      "budgets": {
+        "context": {
+          "bytes": 3726,
+          "images": 0,
+          "views": 4
+        },
+        "discovery": {
+          "calls": 3,
+          "candidates": 24,
+          "features": 96,
+          "samples": 48
+        },
+        "limits": {
+          "calls": 32,
+          "candidates": 256,
+          "context_bytes": 2097152,
+          "context_images": 1,
+          "features": null,
+          "observations": 2,
+          "parallel": 2,
+          "samples": null
+        },
+        "observation": {
+          "attempts": 0
+        }
+      },
+      "case": "warm_semantic",
+      "cost": {
+        "cpu_ns": 10236791000,
+        "monitor_cpu_ns": 664860885,
+        "observed_processes": {
+          "ffmpeg": 1,
+          "ffprobe": 1,
+          "python": 1
+        },
+        "packet_bytes": 433,
+        "response_bytes": 2759,
+        "rss_samples": 1911,
+        "sample_max_gap_ns": 42106636,
+        "tree_rss_peak_bytes": 990760960,
+        "wall_ns": 8528789797
+      },
+      "metrics": {
+        "calls": 3,
+        "candidates": 24,
+        "elapsed_ns": 7334920400,
+        "inspections": 0,
+        "process_cpu_ns": 8852197480,
+        "provider_ns": 1577516,
+        "runtime_ns": 7334999339,
+        "schedule_ns": 7332173464,
+        "verify_ns": 0,
+        "work": 0
+      },
+      "observed": [],
+      "operations": [
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 7325197325,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "qcsf",
+          "elapsed_ns": 1839661,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "42",
+            "38",
+            "8",
+            "49",
+            "19"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        },
+        {
+          "algorithm": "events",
+          "elapsed_ns": 4990166,
+          "eligible": [
+            "12",
+            "53",
+            "30",
+            "45",
+            "38",
+            "8",
+            "23"
+          ],
+          "result_keys": [
+            "between_pts",
+            "binding",
+            "candidates",
+            "crop_outside",
+            "field_sha256",
+            "fields",
+            "metrics",
+            "per_query",
+            "proposal_only",
+            "score",
+            "status",
+            "stream",
+            "support",
+            "time_base",
+            "unsampled"
+          ],
+          "status": "UNKNOWN"
+        }
+      ],
+      "protocol": "qcsf6-checkpoint-protocol-v1",
+      "scope": "fixed research trajectory, no provider inference",
+      "source": "321e4e51f5ee57a18aaa60066e0b524d835e4edf4eae4286834470c2bf407d3a",
+      "status": "UNKNOWN",
+      "telemetry": {
+        "adapters": {
+          "clock_frames": 60,
+          "clock_hits": 2,
+          "decode_ns": 104964465,
+          "decoded_frames": 16,
+          "decoder_starts": 1,
+          "diagnostic_bytes": 19607,
+          "events_calls": 1,
+          "feature_bytes": 0,
+          "feature_hits": 32,
+          "feature_misses": 16,
+          "field_pairs": 96,
+          "frames_walked": 58,
+          "hash_checks": 6,
+          "hash_ns": 1608061,
+          "image_batches": 2,
+          "image_encodings": 16,
+          "locator_calls": 3,
+          "model_loads": 1,
+          "model_ns": 5312451946,
+          "pair_calls": 0,
+          "preprocess_ns": 37631917,
+          "probe_ns": 91910465,
+          "probes": 1,
+          "qcsf_calls": 2,
+          "read_bytes": 597707,
+          "rgb_bytes": 0,
+          "rgb_hits": 0,
+          "rgb_misses": 16,
+          "selector_starts": 0,
+          "text_bytes": 0,
+          "text_encodings": 2,
+          "text_hits": 4,
+          "text_misses": 2,
+          "text_ns": 82347803,
+          "vision_ns": 1637642678,
+          "wire_bytes": 14767
+        },
+        "extensions": {
+          "events_call_ns": 4714421,
+          "events_calls": 1,
+          "events_reply_bytes": 4735,
+          "qcsf_call_ns": 7326214117,
+          "qcsf_calls": 2,
+          "qcsf_reply_bytes": 10856
+        },
+        "mcp": {},
+        "subtitle": {}
+      }
+    }
+  ],
+  "timer": "thread_time: current Python thread only; no children/BLAS worker CPU"
+}

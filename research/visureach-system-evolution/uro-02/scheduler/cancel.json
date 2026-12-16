@@ -1,0 +1,162 @@
+{
+  "policy": "bounded",
+  "wall_ns": 5154183911,
+  "cpu_s": 8.762580999999999,
+  "supervisor_cpu_ns": 513403562,
+  "jobs": {
+    "heavy1": {
+      "wait_ns": 74803,
+      "reservation_bytes": 352256000,
+      "sampled_peak_bytes": 18317312,
+      "kind": "relations",
+      "completion_ns": 121260040,
+      "returncode": 1,
+      "state": "CANCELLED"
+    },
+    "heavy2": {
+      "wait_ns": 121380661,
+      "reservation_bytes": 352256000,
+      "sampled_peak_bytes": 237453312,
+      "kind": "relations",
+      "completion_ns": 5154136600,
+      "returncode": 0,
+      "state": "COMPLETED",
+      "check": {
+        "outputs": "d529a74afe51e63efb1986accde67e375f4e0cd70838eb3e8e12bab0b559c031",
+        "proof": {
+          "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+          "stream": 0,
+          "ordinal": 0,
+          "pts": 0,
+          "time_base": "1/1000",
+          "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+          "semantic_support": "requires_independent_review"
+        },
+        "task": "heavy2",
+        "calls": 2,
+        "routes": "7dcf4aad8112eeb49724300202c7a74505a116c2d4d2fe7f0c33ee27445d86e7",
+        "measurements": "d7a6e1a624c8c90a21857ba2d00586dd28b465154ed90c56f7548d161df2d3bd",
+        "full": 17,
+        "relations": 17,
+        "evolution": 28
+      },
+      "budgets": {
+        "limits": {
+          "calls": 2,
+          "candidates": 6,
+          "samples": null,
+          "features": null,
+          "observations": 1,
+          "context_bytes": 1048576,
+          "context_images": 1,
+          "parallel": 2
+        },
+        "discovery": {
+          "calls": 2,
+          "candidates": 6,
+          "samples": null,
+          "features": null
+        },
+        "observation": {
+          "attempts": 1
+        },
+        "context": {
+          "bytes": 154836,
+          "images": 1,
+          "views": 5
+        }
+      },
+      "originals": 1,
+      "receipt_id_digest": "ea7c904abf0e3db8c6790df2d3f552ea43184e67e02aea00ea57d0d3e9b26e7b"
+    },
+    "light": {
+      "wait_ns": 122063390,
+      "reservation_bytes": 234881024,
+      "sampled_peak_bytes": 166387712,
+      "kind": "grid",
+      "completion_ns": 2303172164,
+      "returncode": 0,
+      "state": "COMPLETED",
+      "check": {
+        "outputs": "a356408f2bf7ae94392e396249258aab37b24b14b3e38076e44b731cca62bdd1",
+        "proof": {
+          "source": "5b6077bad0202ada1921890def2ac9d03d2709f0b238ba5b29b457c22779b955",
+          "stream": 0,
+          "ordinal": 0,
+          "pts": 0,
+          "time_base": "1/1000",
+          "sha256_rgb": "df2decefac59e8659e9662a9fa00348e60b6073e58b57a534b66713ff9bf5953",
+          "semantic_support": "requires_independent_review"
+        },
+        "task": "light",
+        "calls": 1
+      },
+      "budgets": {
+        "limits": {
+          "calls": 2,
+          "candidates": 6,
+          "samples": null,
+          "features": null,
+          "observations": 1,
+          "context_bytes": 1048576,
+          "context_images": 1,
+          "parallel": 2
+        },
+        "discovery": {
+          "calls": 1,
+          "candidates": 4,
+          "samples": 0,
+          "features": 0
+        },
+        "observation": {
+          "attempts": 1
+        },
+        "context": {
+          "bytes": 153586,
+          "images": 1,
+          "views": 4
+        }
+      },
+      "originals": 1,
+      "receipt_id_digest": "79b25a771ea37e9c389696c0970f3d264ee92a17dd92707d3228650f8cdd9edb"
+    }
+  },
+  "events": [
+    [
+      "heavy1",
+      "start",
+      352256000
+    ],
+    [
+      "heavy1",
+      "CANCELLED",
+      0
+    ],
+    [
+      "heavy2",
+      "start",
+      352256000
+    ],
+    [
+      "light",
+      "start",
+      587137024
+    ],
+    [
+      "light",
+      "COMPLETED",
+      352256000
+    ],
+    [
+      "heavy2",
+      "COMPLETED",
+      0
+    ]
+  ],
+  "rss_peak_bytes": 274128896,
+  "sample_max_gap_ns": 20990915,
+  "samples": 1120,
+  "max_reserved": 587137024,
+  "slots_used": 2,
+  "budget_mib": 576
+}

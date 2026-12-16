@@ -1,0 +1,163 @@
+{
+  "sha256": "923c74202209ac9d0db93bc554c670f3c0d898d1eb1694ba1754b2d8b9172045",
+  "queries": [
+    "a cat",
+    "a cup of coffee"
+  ],
+  "grid": [
+    16,
+    17,
+    16
+  ],
+  "Q5": {
+    "probes": 1,
+    "decoder_starts": 2,
+    "frames_walked": 483,
+    "decoded_frames": 31,
+    "image_encodings": 31,
+    "model_loads": 1,
+    "clock_hits": 2,
+    "rgb_hits": 0,
+    "read_bytes": 6127969,
+    "hash_checks": 6,
+    "decode_ns": 595725813,
+    "probe_ns": 407731353,
+    "feature_hits": 18,
+    "text_encodings": 2,
+    "wire_bytes": 30692,
+    "selector_starts": 0,
+    "feature_misses": 31,
+    "rgb_misses": 31,
+    "locator_calls": 3,
+    "vision_ns": 2135066188,
+    "preprocess_ns": 77360351,
+    "hash_ns": 12491353,
+    "clock_frames": 256,
+    "diagnostic_bytes": 145097,
+    "model_ns": 4745070666,
+    "pair_calls": 0,
+    "field_pairs": 98,
+    "qcsf_calls": 3,
+    "text_misses": 2,
+    "text_ns": 40385979,
+    "image_batches": 5,
+    "text_hits": 4,
+    "rgb_evictions": 10,
+    "rgb_bytes": 4128768,
+    "feature_bytes": 63488,
+    "text_bytes": 4096
+  },
+  "pairs": [
+    {
+      "grid": 16,
+      "absolute_max_cosine_delta": 0.0,
+      "matched_address_pts": 16,
+      "query_pairs": 32,
+      "q5_new_encodings": 16,
+      "q2_new_encodings": 16,
+      "same_order": true,
+      "q2_top4": [
+        [
+          16,
+          160,
+          96,
+          192
+        ],
+        [
+          96,
+          192,
+          16,
+          160
+        ]
+      ],
+      "q5_top4": [
+        [
+          16,
+          160,
+          96,
+          192
+        ],
+        [
+          96,
+          192,
+          16,
+          160
+        ]
+      ]
+    },
+    {
+      "grid": 17,
+      "absolute_max_cosine_delta": 0.0,
+      "matched_address_pts": 17,
+      "query_pairs": 34,
+      "q5_new_encodings": 15,
+      "q2_new_encodings": 15,
+      "same_order": true,
+      "q2_top4": [
+        [
+          16,
+          166,
+          91,
+          196
+        ],
+        [
+          196,
+          91,
+          16,
+          166
+        ]
+      ],
+      "q5_top4": [
+        [
+          16,
+          166,
+          91,
+          196
+        ],
+        [
+          196,
+          91,
+          16,
+          166
+        ]
+      ]
+    },
+    {
+      "grid": 16,
+      "absolute_max_cosine_delta": 0.0,
+      "matched_address_pts": 16,
+      "query_pairs": 32,
+      "q5_new_encodings": 0,
+      "q2_new_encodings": 0,
+      "same_order": true,
+      "q2_top4": [
+        [
+          16,
+          160,
+          96,
+          192
+        ],
+        [
+          96,
+          192,
+          16,
+          160
+        ]
+      ],
+      "q5_top4": [
+        [
+          16,
+          160,
+          96,
+          192
+        ],
+        [
+          96,
+          192,
+          16,
+          160
+        ]
+      ]
+    }
+  ]
+}
