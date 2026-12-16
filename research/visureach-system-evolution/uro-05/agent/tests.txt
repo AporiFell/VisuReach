@@ -1,0 +1,15 @@
+test_cancel_resets_task (__main__.Contract.test_cancel_resets_task) ... ok
+test_checksum_and_missing_block (__main__.Contract.test_checksum_and_missing_block) ... ok
+test_first_success_even_on_eviction (__main__.Contract.test_first_success_even_on_eviction) ... ok
+test_gzip_and_utf8 (__main__.Contract.test_gzip_and_utf8) ... ok
+test_history_across_artificial_storage_and_30s_cuts (__main__.Contract.test_history_across_artificial_storage_and_30s_cuts) ... ok
+test_no_candidate_not_a_negative_observation (__main__.Contract.test_no_candidate_not_a_negative_observation) ... ok
+test_no_version_drift (__main__.Contract.test_no_version_drift) ... ok
+test_ordered_lookup_and_corruption (__main__.Contract.test_ordered_lookup_and_corruption) ... ok
+test_pending_result_not_published (__main__.Contract.test_pending_result_not_published) ... ok
+test_unsorted_or_zero_width (__main__.Contract.test_unsorted_or_zero_width) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.520s
+
+OK

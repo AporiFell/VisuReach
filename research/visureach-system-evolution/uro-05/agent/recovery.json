@@ -1,0 +1,29 @@
+[
+  {
+    "mode": "truncated",
+    "result": "discard"
+  },
+  {
+    "mode": "wrong_hash",
+    "result": "discard"
+  },
+  {
+    "mode": "wrong_binding",
+    "result": "discard"
+  },
+  {
+    "mode": "intact",
+    "result": "match",
+    "index_entries": 1687,
+    "bytes": 4809907,
+    "peak_buffer_chars": 6682,
+    "channels": {
+      "R1": 404,
+      "R3": 403,
+      "R4": 399,
+      "R0": 101,
+      "spatial": 328,
+      "E": 52
+    }
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "source": "70eceac669f198c10a4b7da216ed2fdb58c0bfe5a39a2a7bd56207e91b5d3fc6",
+    "frames": 1156,
+    "edges": 1155,
+    "time_base": "1/15360",
+    "last_frame_timestamp_s": 38.5,
+    "probe": {
+      "wall": 3.6424659759995848,
+      "self_user": 0.017192000000000013,
+      "self_sys": 0.009366,
+      "children_user": 3.465173,
+      "children_sys": 0.145612
+    },
+    "plan": {
+      "wall": 0.003914590999556822,
+      "self_user": 0.0037429999999999963,
+      "self_sys": 0.00016800000000000148,
+      "children_user": 0.0,
+      "children_sys": 0.0
+    },
+    "mode_counts": {
+      "5fps": 192,
+      "10fps": 384,
+      "adjacent": 1154,
+      "near": 1146,
+      "long": 1134
+    },
+    "roots": 3818,
+    "cross_native_windows": 0,
+    "unique_with_duplicate_modes": 192,
+    "windows_with_roots": 2,
+    "max_window_roots": 2982,
+    "max_pair_frame_separation": 14,
+    "plan_multiplicity_sha256": "925297529cd8e9c7dc0daa9c65f526c5a623c0ee8c3325ee2de04b7667f1c3ca",
+    "raster_320_size": [
+      320,
+      180
+    ]
+  },
+  {
+    "source": "3babf618841cea0800bd4c6bf94d86ce455cc7e53cd351f64e0a80d6598f3895",
+    "frames": 8112,
+    "edges": 8111,
+    "time_base": "1/24000",
+    "last_frame_timestamp_s": 338.296292,
+    "probe": {
+      "wall": 4.355791052999848,
+      "self_user": 0.05141000000000001,
+      "self_sys": 0.022110999999999992,
+      "children_user": 4.18811,
+      "children_sys": 0.08699099999999999
+    },
+    "plan": {
+      "wall": 0.030253869999796734,
+      "self_user": 0.030240999999999962,
+      "self_sys": 0.0,
+      "children_user": 0.0,
+      "children_sys": 0.0
+    },
+    "mode_counts": {
+      "5fps": 1681,
+      "10fps": 3372,
+      "adjacent": 8100,
+      "near": 8064,
+      "long": 8004
+    },
+    "roots": 27881,
+    "cross_native_windows": 0,
+    "unique_with_duplicate_modes": 1340,
+    "windows_with_roots": 12,
+    "max_window_roots": 2475,
+    "max_pair_frame_separation": 11,
+    "plan_multiplicity_sha256": "6317ec82a59ec78d03265d168993f7d941811d2f178f79d1b8873becad87bd03",
+    "raster_320_size": [
+      320,
+      180
+    ]
+  },
+  {
+    "source": "0d316d8cde6beeabb7a118036221f3a98855765a46e2660c1127218048c51073",
+    "frames": 76185,
+    "edges": 76184,
+    "time_base": "1/12800",
+    "last_frame_timestamp_s": 3047.36,
+    "probe": {
+      "wall": 39.11724028000026,
+      "self_user": 0.359447,
+      "self_sys": 0.344502,
+      "children_user": 37.855998,
+      "children_sys": 0.503065
+    },
+    "plan": {
+      "wall": 0.2832717170003889,
+      "self_user": 0.28325200000000006,
+      "self_sys": 0.0,
+      "children_user": 0.0,
+      "children_sys": 0.0
+    },
+    "mode_counts": {
+      "5fps": 15136,
+      "10fps": 30373,
+      "adjacent": 76083,
+      "near": 75777,
+      "long": 75267
+    },
+    "roots": 257500,
+    "cross_native_windows": 0,
+    "unique_with_duplicate_modes": 15136,
+    "windows_with_roots": 102,
+    "max_window_roots": 2535,
+    "max_pair_frame_separation": 11,
+    "plan_multiplicity_sha256": "a7637d881402f8b983bc82e6cc114fb5d9d38d442376301072af71b66d81a050",
+    "raster_320_size": [
+      320,
+      180
+    ]
+  }
+]

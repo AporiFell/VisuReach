@@ -1,0 +1,533 @@
+{
+  "storage": "warm_pre-read",
+  "runs": [
+    {
+      "arm": "A",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.5812492590011971,
+            "user": 0.23352,
+            "system": 0.342798,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.5458570629998576,
+            "user": 0.5440669999999999,
+            "system": 0.0,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 1.1285726310015889,
+        "user": 0.778925,
+        "system": 0.342939,
+        "rchar": 393492853,
+        "wchar": 0,
+        "syscr": 14,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 363008,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.1923828125,
+        2.203125,
+        1.09228515625
+      ]
+    },
+    {
+      "arm": "B",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.2704031170014787,
+            "user": 0.22911199999999998,
+            "system": 0.04126399999999998,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 347,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.5307490609993692,
+            "user": 0.521034,
+            "system": 0.005200999999999983,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 530,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 0.8018269350013725,
+        "user": 0.7507189999999999,
+        "system": 0.046575000000000005,
+        "rchar": 393492854,
+        "wchar": 0,
+        "syscr": 883,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 15316,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.41748046875,
+        2.2666015625,
+        1.11865234375
+      ]
+    },
+    {
+      "arm": "B",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.23059849200035387,
+            "user": 0.210501,
+            "system": 0.019797,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 347,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.4908246289996896,
+            "user": 0.480264,
+            "system": 0.010026,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 530,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 0.7218222610008524,
+        "user": 0.6911379999999999,
+        "system": 0.029857999999999996,
+        "rchar": 393492854,
+        "wchar": 0,
+        "syscr": 883,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 15316,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.41748046875,
+        2.2666015625,
+        1.11865234375
+      ]
+    },
+    {
+      "arm": "A",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.5502620690003823,
+            "user": 0.29433499999999996,
+            "system": 0.22869899999999999,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.5997624960000394,
+            "user": 0.5589019999999999,
+            "system": 0.028959999999999958,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 1.1608896739999182,
+        "user": 0.864271,
+        "system": 0.25787299999999996,
+        "rchar": 393492853,
+        "wchar": 0,
+        "syscr": 14,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 363008,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.41748046875,
+        2.2666015625,
+        1.11865234375
+      ]
+    },
+    {
+      "arm": "B",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.23968605200025195,
+            "user": 0.210719,
+            "system": 0.028804999999999997,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 347,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.519016301001102,
+            "user": 0.5104219999999999,
+            "system": 0.008181,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 530,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 0.7590578569997888,
+        "user": 0.721457,
+        "system": 0.037035,
+        "rchar": 393492854,
+        "wchar": 0,
+        "syscr": 883,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 15280,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.41748046875,
+        2.2666015625,
+        1.11865234375
+      ]
+    },
+    {
+      "arm": "A",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.39761522299886565,
+            "user": 0.21767699999999998,
+            "system": 0.179477,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.8921372149998206,
+            "user": 0.747389,
+            "system": 0.025973999999999997,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 1.2919249019996641,
+        "user": 0.9670159999999999,
+        "system": 0.20604199999999998,
+        "rchar": 393492853,
+        "wchar": 0,
+        "syscr": 14,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 363008,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.54443359375,
+        2.31201171875,
+        1.1396484375
+      ]
+    },
+    {
+      "arm": "A",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.5053756279994559,
+            "user": 0.210201,
+            "system": 0.287957,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.5357941219990607,
+            "user": 0.514015,
+            "system": 0.018374,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 4,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 1.0416493930006254,
+        "user": 0.7245349999999999,
+        "system": 0.30650499999999997,
+        "rchar": 393492853,
+        "wchar": 0,
+        "syscr": 14,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 363008,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.54443359375,
+        2.31201171875,
+        1.1396484375
+      ]
+    },
+    {
+      "arm": "B",
+      "files": [
+        {
+          "name": "routes",
+          "raw": {
+            "length": 359225964,
+            "sha256": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373"
+          },
+          "content_digest": "0ee947336db010a67a66fbca5d699b07f37c6e3307fd78772e074cf131372373",
+          "delta": {
+            "wall": 0.25025642500077083,
+            "user": 0.227916,
+            "system": 0.021807999999999998,
+            "rchar": 359226062,
+            "wchar": 0,
+            "syscr": 347,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        },
+        {
+          "name": "gzip",
+          "raw": {
+            "length": 34266393,
+            "sha256": "be0f90f32aa184895d4fdc5835efc496e19f81007c9cab591379412a27d9c84a"
+          },
+          "content_digest": "f79f048d10f5719717df1c5d2413cd52732c3094160f84ccf0dfaa22bd1b2837",
+          "delta": {
+            "wall": 0.6914628150007047,
+            "user": 0.6007779999999999,
+            "system": 0.035810999999999996,
+            "rchar": 34266493,
+            "wchar": 0,
+            "syscr": 530,
+            "syscw": 0,
+            "read_bytes": 0,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          }
+        }
+      ],
+      "delta": {
+        "wall": 0.944589664999512,
+        "user": 0.8315389999999999,
+        "system": 0.05765,
+        "rchar": 393492854,
+        "wchar": 0,
+        "syscr": 883,
+        "syscw": 0,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "maxrss_kib": 15312,
+      "affinity": [
+        0
+      ],
+      "load": [
+        3.54443359375,
+        2.31201171875,
+        1.1396484375
+      ]
+    }
+  ]
+}

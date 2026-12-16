@@ -1,0 +1,434 @@
+[
+  {
+    "arm": "A",
+    "groups": 256,
+    "input_records": 1280,
+    "identity": "a12a60564b3d42953a6cf816f6019944fc2f8ba7222254b0903c20fe8586adb8",
+    "outputs": {
+      "chains": 768,
+      "extended": 256,
+      "unwitnessed_relations": 256,
+      "join_attempts": 768
+    },
+    "delta": {
+      "wall": 0.09537899600036326,
+      "user": 0.08121100000000003,
+      "system": 0.014164,
+      "rchar": 98,
+      "wchar": 0,
+      "syscr": 2,
+      "syscw": 0,
+      "read_bytes": 0,
+      "write_bytes": 0,
+      "cancelled_write_bytes": 0
+    },
+    "rss_kib": 61388,
+    "spill": {},
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "B",
+    "groups": 256,
+    "input_records": 1280,
+    "identity": "a12a60564b3d42953a6cf816f6019944fc2f8ba7222254b0903c20fe8586adb8",
+    "outputs": {
+      "chains": 768,
+      "extended": 256,
+      "unwitnessed_relations": 256,
+      "join_attempts": 768
+    },
+    "delta": {
+      "wall": 0.23042262999842933,
+      "user": 0.22930299999999998,
+      "system": 0.0,
+      "rchar": 53410,
+      "wchar": 897024,
+      "syscr": 19,
+      "syscw": 219,
+      "read_bytes": 8192,
+      "write_bytes": 880640,
+      "cancelled_write_bytes": 851968
+    },
+    "rss_kib": 58964,
+    "spill": {
+      "R3_stored_bytes": 217873,
+      "max_record": 468,
+      "endpoint_misses": 1280,
+      "R3_read_bytes": 272025,
+      "R32_stored_bytes": 274509,
+      "R33_stored_bytes": 117040,
+      "endpoint_cache_peak_encoded": 659,
+      "endpoint_hits": 1280,
+      "R3_last_use": 1024,
+      "R3_unwitnessed": 256,
+      "R32_read_bytes": 274509,
+      "R33_read_bytes": 117040,
+      "db_bytes": 851968
+    },
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "B",
+    "groups": 256,
+    "input_records": 1280,
+    "identity": "a12a60564b3d42953a6cf816f6019944fc2f8ba7222254b0903c20fe8586adb8",
+    "outputs": {
+      "chains": 768,
+      "extended": 256,
+      "unwitnessed_relations": 256,
+      "join_attempts": 768
+    },
+    "delta": {
+      "wall": 0.2027906860002986,
+      "user": 0.20265899999999992,
+      "system": 0.0001260000000000011,
+      "rchar": 53410,
+      "wchar": 897024,
+      "syscr": 19,
+      "syscw": 219,
+      "read_bytes": 0,
+      "write_bytes": 851968,
+      "cancelled_write_bytes": 851968
+    },
+    "rss_kib": 59140,
+    "spill": {
+      "R3_stored_bytes": 217873,
+      "max_record": 468,
+      "endpoint_misses": 1280,
+      "R3_read_bytes": 272025,
+      "R32_stored_bytes": 274509,
+      "R33_stored_bytes": 117040,
+      "endpoint_cache_peak_encoded": 659,
+      "endpoint_hits": 1280,
+      "R3_last_use": 1024,
+      "R3_unwitnessed": 256,
+      "R32_read_bytes": 274509,
+      "R33_read_bytes": 117040,
+      "db_bytes": 851968
+    },
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "A",
+    "groups": 256,
+    "input_records": 1280,
+    "identity": "a12a60564b3d42953a6cf816f6019944fc2f8ba7222254b0903c20fe8586adb8",
+    "outputs": {
+      "chains": 768,
+      "extended": 256,
+      "unwitnessed_relations": 256,
+      "join_attempts": 768
+    },
+    "delta": {
+      "wall": 0.09787943300034385,
+      "user": 0.09289600000000003,
+      "system": 0.004019000000000002,
+      "rchar": 98,
+      "wchar": 0,
+      "syscr": 2,
+      "syscw": 0,
+      "read_bytes": 0,
+      "write_bytes": 0,
+      "cancelled_write_bytes": 0
+    },
+    "rss_kib": 61352,
+    "spill": {},
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "A",
+    "groups": 2048,
+    "input_records": 10240,
+    "identity": "7f2a284631dc7c6441dc121edafe1c1cffc4fc9acc3d041c0719a133a7a56d24",
+    "outputs": {
+      "chains": 6144,
+      "extended": 2048,
+      "unwitnessed_relations": 2048,
+      "join_attempts": 6144
+    },
+    "delta": {
+      "wall": 1.1498524460002955,
+      "user": 1.0222480000000003,
+      "system": 0.126134,
+      "rchar": 98,
+      "wchar": 0,
+      "syscr": 2,
+      "syscw": 0,
+      "read_bytes": 0,
+      "write_bytes": 0,
+      "cancelled_write_bytes": 0
+    },
+    "rss_kib": 88208,
+    "spill": {},
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "B",
+    "groups": 2048,
+    "input_records": 10240,
+    "identity": "7f2a284631dc7c6441dc121edafe1c1cffc4fc9acc3d041c0719a133a7a56d24",
+    "outputs": {
+      "chains": 6144,
+      "extended": 2048,
+      "unwitnessed_relations": 2048,
+      "join_attempts": 6144
+    },
+    "delta": {
+      "wall": 1.5634192320012517,
+      "user": 1.539764,
+      "system": 0.017657,
+      "rchar": 2642082,
+      "wchar": 6602752,
+      "syscr": 651,
+      "syscw": 1612,
+      "read_bytes": 0,
+      "write_bytes": 6557696,
+      "cancelled_write_bytes": 6557696
+    },
+    "rss_kib": 59668,
+    "spill": {
+      "R3_stored_bytes": 1789457,
+      "max_record": 468,
+      "endpoint_misses": 10240,
+      "R3_read_bytes": 2234265,
+      "R32_stored_bytes": 2236749,
+      "R33_stored_bytes": 955696,
+      "endpoint_cache_peak_encoded": 659,
+      "endpoint_hits": 10240,
+      "R3_last_use": 8192,
+      "R3_unwitnessed": 2048,
+      "R32_read_bytes": 2236749,
+      "R33_read_bytes": 955696,
+      "db_bytes": 6557696
+    },
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "B",
+    "groups": 2048,
+    "input_records": 10240,
+    "identity": "7f2a284631dc7c6441dc121edafe1c1cffc4fc9acc3d041c0719a133a7a56d24",
+    "outputs": {
+      "chains": 6144,
+      "extended": 2048,
+      "unwitnessed_relations": 2048,
+      "join_attempts": 6144
+    },
+    "delta": {
+      "wall": 1.5834357049989194,
+      "user": 1.555135,
+      "system": 0.021311000000000004,
+      "rchar": 2642082,
+      "wchar": 6602752,
+      "syscr": 651,
+      "syscw": 1612,
+      "read_bytes": 0,
+      "write_bytes": 6557696,
+      "cancelled_write_bytes": 6557696
+    },
+    "rss_kib": 59460,
+    "spill": {
+      "R3_stored_bytes": 1789457,
+      "max_record": 468,
+      "endpoint_misses": 10240,
+      "R3_read_bytes": 2234265,
+      "R32_stored_bytes": 2236749,
+      "R33_stored_bytes": 955696,
+      "endpoint_cache_peak_encoded": 659,
+      "endpoint_hits": 10240,
+      "R3_last_use": 8192,
+      "R3_unwitnessed": 2048,
+      "R32_read_bytes": 2236749,
+      "R33_read_bytes": 955696,
+      "db_bytes": 6557696
+    },
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "A",
+    "groups": 2048,
+    "input_records": 10240,
+    "identity": "7f2a284631dc7c6441dc121edafe1c1cffc4fc9acc3d041c0719a133a7a56d24",
+    "outputs": {
+      "chains": 6144,
+      "extended": 2048,
+      "unwitnessed_relations": 2048,
+      "join_attempts": 6144
+    },
+    "delta": {
+      "wall": 1.012237859000379,
+      "user": 0.8827640000000001,
+      "system": 0.126114,
+      "rchar": 98,
+      "wchar": 0,
+      "syscr": 2,
+      "syscw": 0,
+      "read_bytes": 0,
+      "write_bytes": 0,
+      "cancelled_write_bytes": 0
+    },
+    "rss_kib": 88132,
+    "spill": {},
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "A",
+    "groups": 8192,
+    "input_records": 40960,
+    "identity": "374b060a8ef650f45493efc9b5906a8d982f6cf71a43bd72df9674528739f6f7",
+    "outputs": {
+      "chains": 24576,
+      "extended": 8192,
+      "unwitnessed_relations": 8192,
+      "join_attempts": 24576
+    },
+    "delta": {
+      "wall": 4.815586741000516,
+      "user": 4.387734,
+      "system": 0.418164,
+      "rchar": 98,
+      "wchar": 0,
+      "syscr": 2,
+      "syscw": 0,
+      "read_bytes": 0,
+      "write_bytes": 0,
+      "cancelled_write_bytes": 0
+    },
+    "rss_kib": 182272,
+    "spill": {},
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "B",
+    "groups": 8192,
+    "input_records": 40960,
+    "identity": "374b060a8ef650f45493efc9b5906a8d982f6cf71a43bd72df9674528739f6f7",
+    "outputs": {
+      "chains": 24576,
+      "extended": 8192,
+      "unwitnessed_relations": 8192,
+      "join_attempts": 24576
+    },
+    "delta": {
+      "wall": 6.683502900999883,
+      "user": 6.546259,
+      "system": 0.096301,
+      "rchar": 36855970,
+      "wchar": 28045312,
+      "syscr": 9004,
+      "syscw": 6847,
+      "read_bytes": 0,
+      "write_bytes": 27996160,
+      "cancelled_write_bytes": 27996160
+    },
+    "rss_kib": 59860,
+    "spill": {
+      "R3_stored_bytes": 7314359,
+      "max_record": 478,
+      "endpoint_misses": 40960,
+      "R3_read_bytes": 9132714,
+      "R32_stored_bytes": 9083965,
+      "R33_stored_bytes": 3888010,
+      "endpoint_cache_peak_encoded": 677,
+      "endpoint_hits": 40960,
+      "R3_last_use": 32768,
+      "R3_unwitnessed": 8192,
+      "R32_read_bytes": 9083965,
+      "R33_read_bytes": 3888010,
+      "db_bytes": 27996160
+    },
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "B",
+    "groups": 8192,
+    "input_records": 40960,
+    "identity": "374b060a8ef650f45493efc9b5906a8d982f6cf71a43bd72df9674528739f6f7",
+    "outputs": {
+      "chains": 24576,
+      "extended": 8192,
+      "unwitnessed_relations": 8192,
+      "join_attempts": 24576
+    },
+    "delta": {
+      "wall": 5.994165516998692,
+      "user": 5.83014,
+      "system": 0.131721,
+      "rchar": 36855970,
+      "wchar": 28045312,
+      "syscr": 9004,
+      "syscw": 6847,
+      "read_bytes": 0,
+      "write_bytes": 27996160,
+      "cancelled_write_bytes": 27996160
+    },
+    "rss_kib": 59844,
+    "spill": {
+      "R3_stored_bytes": 7314359,
+      "max_record": 478,
+      "endpoint_misses": 40960,
+      "R3_read_bytes": 9132714,
+      "R32_stored_bytes": 9083965,
+      "R33_stored_bytes": 3888010,
+      "endpoint_cache_peak_encoded": 677,
+      "endpoint_hits": 40960,
+      "R3_last_use": 32768,
+      "R3_unwitnessed": 8192,
+      "R32_read_bytes": 9083965,
+      "R33_read_bytes": 3888010,
+      "db_bytes": 27996160
+    },
+    "affinity": [
+      0
+    ]
+  },
+  {
+    "arm": "A",
+    "groups": 8192,
+    "input_records": 40960,
+    "identity": "374b060a8ef650f45493efc9b5906a8d982f6cf71a43bd72df9674528739f6f7",
+    "outputs": {
+      "chains": 24576,
+      "extended": 8192,
+      "unwitnessed_relations": 8192,
+      "join_attempts": 24576
+    },
+    "delta": {
+      "wall": 4.28235102600047,
+      "user": 4.222300000000001,
+      "system": 0.040107000000000004,
+      "rchar": 98,
+      "wchar": 0,
+      "syscr": 2,
+      "syscw": 0,
+      "read_bytes": 0,
+      "write_bytes": 0,
+      "cancelled_write_bytes": 0
+    },
+    "rss_kib": 182164,
+    "spill": {},
+    "affinity": [
+      0
+    ]
+  }
+]
