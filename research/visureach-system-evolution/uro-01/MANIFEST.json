@@ -1,0 +1,31 @@
+{
+  "format": "uro-01-research-v1",
+  "baseline": "960f806af62e8410dd8e60a48c29f384caa1001d",
+  "qcsf6_status": "PARTIAL",
+  "acceptance_changed": false,
+  "files_sha256": {
+    "DEPENDENCY-MAP.md": "40bec569588ce93547d8b97be85ebbe8ec81381394865fd70cac55cbdbb9a99d",
+    "README.md": "473080e88aeea511df6fa7043d090da59662f963fdcfaf1d8852814a0cf97b2b",
+    "frames/README.md": "f4bf118bec41d1d25cc2e00444ff0c574febb0bb542bd0652951c9911df54a0e",
+    "frames/bench.py": "368952b4d046e12f1db08aec1851706c67ea082eade7c19b82dbe05b18d2f053",
+    "frames/controls.json": "07226a05d93289b3f4c7d0189173ea26827fbfbbdfd3ea957321dba5aefb0683",
+    "frames/controls.py": "70c42e137e940922d2099f994e320b7ba6d8c1e81aadd171a72a4848f4b0c8a4",
+    "frames/results.json": "47794f91684358fd736377a3fede930b10dca35022782c467b144f3f64e39e56",
+    "frames/traversal.py": "803f36f26bea80a44f8e06b1236f61d97c3a8740962319ceb389d1b6760cfb43",
+    "lazy/README.md": "4ed4c8d97fcbe2f576e404bae727ceb5462cde6d456628c5c4fb1c3b831a314c",
+    "lazy/bench.py": "2950b482197617dd6ada377a617ddf09cc11fe19d83641a46d361785e3eff8e3",
+    "lazy/clock.js": "89a61909c8fe5700b0cefd22b5ffef3808a201cac05343af659dfdef1280f5de",
+    "lazy/results.json": "2482daf127606d0eedd565cb0c47f85c2044148780ee0c3aa80be61645848723",
+    "lazy/route.py": "028328d6f76222bf928418dcd4bb553be1d6ca96f32be814f9a7ad4041adc99a",
+    "lazy/test_route.py": "e72ea8682e561f3f6b646f9026915ffc0dc43451a89a6aa8690da64c2c17f1d0",
+    "model/README.md": "75e92aa57a3e2ab889a050f1211a7bd5f22260f14147b2b5034f2a44b71c2c2a",
+    "model/checks.py": "641fb41a70321d8e8a83c93a17b450f2ad86a3bbeac262dc8074e39a6650a018",
+    "model/lifecycle.py": "6f322194ce5de150b39c851b2008286a536f8c944c82951b232ba04103c98d57",
+    "model/live_controls.py": "f20e6d6faaf4dc5b243a9e75c7a627386abcb85c09b61017bbff41ec9f222747",
+    "model/results.json": "4d201f9f1c67e9facc182ee11a91f18a8fbb0359e4ec1a14aa30c9d2875b1ce2",
+    "model/trial.py": "dd3ab160f71208125719dc003ee9b2a6cc20eb9922aba01291e76d1f73eda0f0",
+    "relation_preflight.py": "bcc3a259b22c49196e805fa6d412816c8df64f2da3ea7b659c2175016d9e0931",
+    "test_relation_preflight.py": "996643df952700c04c62161009888329bbeb7838595d90f630e8567d3788f190",
+    "verify_scope.py": "f9ce6dd400fe4256c19ea9a467951dadff96274445490488c44a8ac0e4b53eac"
+  }
+}

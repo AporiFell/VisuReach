@@ -1,0 +1,16 @@
+{
+  "direct_pair": "PASS",
+  "digest": [
+    "e0d83da069cc4a2c7e3135971c99049f112828a30b2f38a25383c1af3477b5d5",
+    "fd16afc1b3e9da7362f871d52cc2d1964e7f22c5443b862d36075af5bf3792b8",
+    {
+      "index_bgr": "a3b381b92a5e99203c4182a91594ab98c24b09d1f2a4d80a9231b17de107fd17",
+      "index_gray": "1ffefdecb00b1c96c87fe8a3895b72516c5fac7ee850a1769c08118459b9f71e",
+      "relations_bgr": "a3b381b92a5e99203c4182a91594ab98c24b09d1f2a4d80a9231b17de107fd17",
+      "relations_gray": "1ffefdecb00b1c96c87fe8a3895b72516c5fac7ee850a1769c08118459b9f71e"
+    }
+  ],
+  "finite_budget": "refused",
+  "denied_relation": "blocked",
+  "wrong_revision": "refused"
+}
