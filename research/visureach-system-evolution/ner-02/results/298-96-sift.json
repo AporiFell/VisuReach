@@ -1,0 +1,239 @@
+{
+  "info": {
+    "wall_ns": 4281888866,
+    "cpu_ns": 232728234,
+    "frames": 1156,
+    "decoded_bytes": 199756800,
+    "gray_bytes": 66585600,
+    "n_plan": 3818,
+    "roots": 96,
+    "source": "70eceac669f198c10a4b7da216ed2fdb58c0bfe5a39a2a7bd56207e91b5d3fc6",
+    "cv_build": "cc5d7af120d53f76e2f7c9b67643faa640922c099d687a201188f84024924f9d",
+    "numpy": "2.3.5",
+    "opencv": "5.1.0"
+  },
+  "result": {
+    "rows": [
+      {
+        "arm": "stock",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3458620127,
+          "cpu_ns": 3448787200
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "sift": {
+          "pairs_possible": 1742856,
+          "exact_norms": 1742856,
+          "native_batches": 46
+        },
+        "before": {
+          "rss_peak_kib": 122484,
+          "io": {
+            "rchar": 247991387,
+            "wchar": 199902021,
+            "syscr": 8801,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 122692,
+            "Pss": 121779
+          }
+        },
+        "after": {
+          "rss_peak_kib": 173956,
+          "io": {
+            "rchar": 248388638,
+            "wchar": 199902021,
+            "syscr": 8811,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 173032,
+            "Pss": 172119
+          }
+        }
+      },
+      {
+        "arm": "gated",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3326302181,
+          "cpu_ns": 3326031183
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "sift": {
+          "pairs_possible": 1742856,
+          "block_bytes_peak": 86656,
+          "screen_blocks": 226,
+          "elided_norms": 1726214,
+          "native_batches": 224,
+          "exact_norms": 16642,
+          "gathered_bytes": 133136
+        },
+        "before": {
+          "rss_peak_kib": 173956,
+          "io": {
+            "rchar": 248442625,
+            "wchar": 199902021,
+            "syscr": 8817,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 173032,
+            "Pss": 172119
+          }
+        },
+        "after": {
+          "rss_peak_kib": 174224,
+          "io": {
+            "rchar": 248443440,
+            "wchar": 199902021,
+            "syscr": 8821,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174384,
+            "Pss": 173471
+          }
+        }
+      },
+      {
+        "arm": "gated",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3404690847,
+          "cpu_ns": 3399167888
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "sift": {
+          "pairs_possible": 1742856,
+          "block_bytes_peak": 86656,
+          "screen_blocks": 226,
+          "elided_norms": 1726214,
+          "native_batches": 224,
+          "exact_norms": 16642,
+          "gathered_bytes": 133136
+        },
+        "before": {
+          "rss_peak_kib": 174224,
+          "io": {
+            "rchar": 248497427,
+            "wchar": 199902021,
+            "syscr": 8827,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174384,
+            "Pss": 173471
+          }
+        },
+        "after": {
+          "rss_peak_kib": 174608,
+          "io": {
+            "rchar": 248498242,
+            "wchar": 199902021,
+            "syscr": 8831,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174728,
+            "Pss": 173815
+          }
+        }
+      },
+      {
+        "arm": "stock",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3381550584,
+          "cpu_ns": 3381315116
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "sift": {
+          "pairs_possible": 1742856,
+          "exact_norms": 1742856,
+          "native_batches": 46
+        },
+        "before": {
+          "rss_peak_kib": 174608,
+          "io": {
+            "rchar": 248552229,
+            "wchar": 199902021,
+            "syscr": 8837,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174728,
+            "Pss": 173815
+          }
+        },
+        "after": {
+          "rss_peak_kib": 174608,
+          "io": {
+            "rchar": 248553044,
+            "wchar": 199902021,
+            "syscr": 8841,
+            "syscw": 8096,
+            "read_bytes": 503808,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174728,
+            "Pss": 173815
+          }
+        }
+      }
+    ],
+    "scope": "exploratory same candidate tracks / complete ordered root outputs and induced E; same compute support"
+  },
+  "affinity": [
+    1
+  ]
+}

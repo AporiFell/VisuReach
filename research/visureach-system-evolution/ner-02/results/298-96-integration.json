@@ -1,0 +1,249 @@
+{
+  "info": {
+    "wall_ns": 4345189931,
+    "cpu_ns": 206014992,
+    "frames": 1156,
+    "decoded_bytes": 199756800,
+    "gray_bytes": 66585600,
+    "n_plan": 3818,
+    "roots": 96,
+    "source": "70eceac669f198c10a4b7da216ed2fdb58c0bfe5a39a2a7bd56207e91b5d3fc6",
+    "cv_build": "cc5d7af120d53f76e2f7c9b67643faa640922c099d687a201188f84024924f9d",
+    "numpy": "2.3.5",
+    "opencv": "5.1.0"
+  },
+  "result": {
+    "rows": [
+      {
+        "arm": "prior",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3201429631,
+          "cpu_ns": 3195357760
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "screen": {},
+        "witness": {},
+        "before": {
+          "rss_peak_kib": 122608,
+          "io": {
+            "rchar": 248117502,
+            "wchar": 199902021,
+            "syscr": 8969,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 122720,
+            "Pss": 121807
+          }
+        },
+        "after": {
+          "rss_peak_kib": 174172,
+          "io": {
+            "rchar": 248514754,
+            "wchar": 199902021,
+            "syscr": 8979,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174296,
+            "Pss": 173383
+          }
+        }
+      },
+      {
+        "arm": "both",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3084473957,
+          "cpu_ns": 3084192837
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "screen": {
+          "pairs_possible": 59020,
+          "bounded_prefixes": 82,
+          "coordinate_bytes": 46800,
+          "pairs_far_elided": 19555,
+          "pairs_near_elided": 7,
+          "screen_blocks": 2843,
+          "peak_delta_bytes": 896,
+          "fallback_prefixes": 8
+        },
+        "witness": {
+          "eligibility_checks": 7553,
+          "norm_evaluations": 4040,
+          "peak_entries": 64,
+          "exact_hits": 3513,
+          "cap_misses": 2670
+        },
+        "before": {
+          "rss_peak_kib": 174172,
+          "io": {
+            "rchar": 248568742,
+            "wchar": 199902021,
+            "syscr": 8985,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174296,
+            "Pss": 173383
+          }
+        },
+        "after": {
+          "rss_peak_kib": 174428,
+          "io": {
+            "rchar": 248569558,
+            "wchar": 199902021,
+            "syscr": 8989,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174644,
+            "Pss": 173731
+          }
+        }
+      },
+      {
+        "arm": "both",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3089817609,
+          "cpu_ns": 3089553116
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "screen": {
+          "pairs_possible": 59020,
+          "bounded_prefixes": 82,
+          "coordinate_bytes": 46800,
+          "pairs_far_elided": 19555,
+          "pairs_near_elided": 7,
+          "screen_blocks": 2843,
+          "peak_delta_bytes": 896,
+          "fallback_prefixes": 8
+        },
+        "witness": {
+          "eligibility_checks": 7553,
+          "norm_evaluations": 4040,
+          "peak_entries": 64,
+          "exact_hits": 3513,
+          "cap_misses": 2670
+        },
+        "before": {
+          "rss_peak_kib": 174428,
+          "io": {
+            "rchar": 248623546,
+            "wchar": 199902021,
+            "syscr": 8995,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174644,
+            "Pss": 173731
+          }
+        },
+        "after": {
+          "rss_peak_kib": 174556,
+          "io": {
+            "rchar": 248624362,
+            "wchar": 199902021,
+            "syscr": 8999,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174660,
+            "Pss": 173747
+          }
+        }
+      },
+      {
+        "arm": "prior",
+        "seal": "2b97088598893714d6f24ed015f2c2c4c6b5585deed5d21b6bdfd3c3c614170b",
+        "phases": {
+          "wall_ns": 3291557999,
+          "cpu_ns": 3287357131
+        },
+        "counts": {
+          "roots": 96,
+          "R3_E_chains": 1,
+          "R3_E_extended": 0,
+          "R4_E_chains": 1,
+          "R4_E_extended": 0
+        },
+        "screen": {},
+        "witness": {},
+        "before": {
+          "rss_peak_kib": 174556,
+          "io": {
+            "rchar": 248678350,
+            "wchar": 199902021,
+            "syscr": 9005,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174660,
+            "Pss": 173747
+          }
+        },
+        "after": {
+          "rss_peak_kib": 174556,
+          "io": {
+            "rchar": 248679166,
+            "wchar": 199902021,
+            "syscr": 9009,
+            "syscw": 8096,
+            "read_bytes": 2297856,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174676,
+            "Pss": 173763
+          }
+        }
+      }
+    ],
+    "scope": "complete ordered root graph on identical predecoded frames plus induced E; excludes full spatial, request time and proof."
+  },
+  "affinity": [
+    1
+  ]
+}

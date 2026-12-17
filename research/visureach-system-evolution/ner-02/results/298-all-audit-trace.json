@@ -1,0 +1,1652 @@
+{
+  "info": {
+    "wall_ns": 3789104509,
+    "cpu_ns": 147842962,
+    "frames": 1156,
+    "decoded_bytes": 199756800,
+    "gray_bytes": 66585600,
+    "n_plan": 3818,
+    "roots": 3818,
+    "source": "70eceac669f198c10a4b7da216ed2fdb58c0bfe5a39a2a7bd56207e91b5d3fc6",
+    "cv_build": "cc5d7af120d53f76e2f7c9b67643faa640922c099d687a201188f84024924f9d",
+    "numpy": "2.3.5",
+    "opencv": "5.1.0"
+  },
+  "result": {
+    "wall_ns": 175929849134,
+    "cpu_ns": 175690511009,
+    "counts": {
+      "roots": 3818,
+      "R3_E_chains": 137,
+      "R3_E_extended": 9,
+      "R4_E_chains": 87,
+      "R4_E_extended": 3
+    },
+    "seal": "fb7b72b3c4b4d788c2b813ee29ab7632b25e9f10c4caf98940a542a6dd946bea",
+    "meter": {
+      "norm_calls": 8225784,
+      "logical_norms": 112691916,
+      "lk_calls": 35074,
+      "lk_input_points": 4104596,
+      "sites": [
+        {
+          "site": "norm:relations.py:relation_rows:445@348/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 445,
+          "count": 1089931,
+          "norms": 1089931,
+          "flow_points": 0,
+          "sample_n": 8584,
+          "sample_cpu_ns": 27811078,
+          "sample_wall_ns": 25602635,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'relation_rows > run > audit > <module>')": 1097
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:445@348/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 445,
+          "count": 1034420,
+          "norms": 1034420,
+          "flow_points": 0,
+          "sample_n": 8147,
+          "sample_cpu_ns": 24048681,
+          "sample_wall_ns": 22971877,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'relation_rows > run > audit > <module>')": 1041
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:445@348/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 445,
+          "count": 1034420,
+          "norms": 1034420,
+          "flow_points": 0,
+          "sample_n": 8147,
+          "sample_cpu_ns": 23973264,
+          "sample_wall_ns": 22311540,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'relation_rows > run > audit > <module>')": 1041
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:448@448/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 448,
+          "count": 559280,
+          "norms": 559280,
+          "flow_points": 0,
+          "sample_n": 4405,
+          "sample_cpu_ns": 13519348,
+          "sample_wall_ns": 13145971,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 564
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:448@514/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 448,
+          "count": 559280,
+          "norms": 559280,
+          "flow_points": 0,
+          "sample_n": 4405,
+          "sample_cpu_ns": 10786400,
+          "sample_wall_ns": 11687624,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 564
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:448@448/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 448,
+          "count": 532259,
+          "norms": 532259,
+          "flow_points": 0,
+          "sample_n": 4193,
+          "sample_cpu_ns": 13025474,
+          "sample_wall_ns": 12441730,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 537
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:448@448/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 448,
+          "count": 532259,
+          "norms": 532259,
+          "flow_points": 0,
+          "sample_n": 4193,
+          "sample_cpu_ns": 12763841,
+          "sample_wall_ns": 12140769,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 537
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:448@514/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 448,
+          "count": 532259,
+          "norms": 532259,
+          "flow_points": 0,
+          "sample_n": 4193,
+          "sample_cpu_ns": 10331874,
+          "sample_wall_ns": 11109776,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 537
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:448@514/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 448,
+          "count": 532259,
+          "norms": 532259,
+          "flow_points": 0,
+          "sample_n": 4193,
+          "sample_cpu_ns": 10911181,
+          "sample_wall_ns": 11492960,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 537
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:witness_pair:573@456/joint-witness",
+          "callee": "norm",
+          "scope": "joint-witness",
+          "module": "evidenweft_runtime.relations",
+          "function": "witness_pair",
+          "line": 573,
+          "count": 229995,
+          "norms": 229995,
+          "flow_points": 0,
+          "sample_n": 1812,
+          "sample_cpu_ns": 8618296,
+          "sample_wall_ns": 5956606,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'witness_pair > run > audit > <module>')": 234
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:shared_paths:592@462/E-composition",
+          "callee": "norm",
+          "scope": "E-composition",
+          "module": "evidenweft_runtime.relations",
+          "function": "shared_paths",
+          "line": 592,
+          "count": 203796,
+          "norms": 5609764,
+          "flow_points": 0,
+          "sample_n": 1606,
+          "sample_cpu_ns": 7790171,
+          "sample_wall_ns": 7054252,
+          "shapes": {
+            "((4, 11, 2), (176, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((4, 12, 2), (192, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((4, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((6, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 6,
+            "((3, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 8,
+            "((8, 8, 2), (128, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((6, 6, 2), (96, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((5, 7, 2), (112, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((5, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 9,
+            "((5, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((8, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((6, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((5, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 6,
+            "((3, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 13,
+            "((4, 10, 2), (160, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((4, 6, 2), (96, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((3, 10, 2), (160, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((7, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 5,
+            "((4, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 9,
+            "((5, 10, 2), (160, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((7, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((3, 6, 2), (96, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((6, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((6, 11, 2), (176, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((8, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((4, 8, 2), (128, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((5, 2, 2), (32, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((3, 2, 2), (32, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 5,
+            "((4, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 10,
+            "((2, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((6, 2, 2), (32, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((9, 2, 2), (32, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((3, 7, 2), (112, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((4, 7, 2), (112, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((5, 8, 2), (128, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((4, 2, 2), (32, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((3, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 7,
+            "((2, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 6,
+            "((4, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((2, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((12, 6, 2), (96, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((8, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((2, 2, 2), (32, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((8, 6, 2), (96, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((10, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((6, 10, 2), (160, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((8, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((7, 7, 2), (112, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((7, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((2, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((7, 6, 2), (96, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((7, 8, 2), (128, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((10, 8, 2), (128, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((9, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 4,
+            "((6, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((9, 13, 2), (208, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((8, 12, 2), (192, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((9, 7, 2), (112, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((12, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((11, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((10, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((9, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((3, 8, 2), (128, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 2,
+            "((9, 8, 2), (128, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 3,
+            "((11, 4, 2), (64, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((3, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((11, 3, 2), (48, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((9, 5, 2), (80, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((5, 9, 2), (144, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((7, 11, 2), (176, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1,
+            "((10, 2, 2), (32, 16, 8), 'float64', \"((), {'axis': 2})\", 'shared_paths > build_evolution > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:452@734/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 452,
+          "count": 106618,
+          "norms": 345288,
+          "flow_points": 0,
+          "sample_n": 841,
+          "sample_cpu_ns": 3608184,
+          "sample_wall_ns": 3794373,
+          "shapes": {
+            "((1, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 60,
+            "((2, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 17,
+            "((5, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 3,
+            "((3, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 13,
+            "((4, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 5,
+            "((6, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 4,
+            "((7, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 2,
+            "((16, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((21, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((35, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((34, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((30, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((8, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:452@734/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 452,
+          "count": 102802,
+          "norms": 322051,
+          "flow_points": 0,
+          "sample_n": 811,
+          "sample_cpu_ns": 3822490,
+          "sample_wall_ns": 3627627,
+          "shapes": {
+            "((1, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 62,
+            "((2, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 24,
+            "((5, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((3, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 5,
+            "((4, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 7,
+            "((6, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 2,
+            "((7, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((13, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 2,
+            "((36, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((40, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((35, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:452@734/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 452,
+          "count": 102802,
+          "norms": 322051,
+          "flow_points": 0,
+          "sample_n": 811,
+          "sample_cpu_ns": 3326482,
+          "sample_wall_ns": 3181206,
+          "shapes": {
+            "((1, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 62,
+            "((2, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 24,
+            "((5, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((3, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 5,
+            "((4, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 7,
+            "((6, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 2,
+            "((7, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((13, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 2,
+            "((36, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((40, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1,
+            "((35, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:describe_groups:263@460/coherent-group",
+          "callee": "norm",
+          "scope": "coherent-group",
+          "module": "evidenweft_runtime.relations",
+          "function": "describe_groups",
+          "line": 263,
+          "count": 67417,
+          "norms": 2426745,
+          "flow_points": 0,
+          "sample_n": 532,
+          "sample_cpu_ns": 3591703,
+          "sample_wall_ns": 3555312,
+          "shapes": {
+            "((7, 7, 2), (56, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 2,
+            "((10, 10, 2), (80, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 3,
+            "((3, 3, 2), (24, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 19,
+            "((4, 4, 2), (32, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 21,
+            "((8, 8, 2), (64, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 4,
+            "((14, 14, 2), (112, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 1,
+            "((5, 5, 2), (40, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 6,
+            "((6, 6, 2), (48, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 9,
+            "((9, 9, 2), (72, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 4,
+            "((12, 12, 2), (96, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 1,
+            "((11, 11, 2), (88, 8, 4), 'float32', \"((), {'axis': 2})\", 'describe_groups > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:describe_groups:278@1012/R1-group",
+          "callee": "norm",
+          "scope": "R1-group",
+          "module": "evidenweft_runtime.relations",
+          "function": "describe_groups",
+          "line": 278,
+          "count": 62287,
+          "norms": 349841,
+          "flow_points": 0,
+          "sample_n": 492,
+          "sample_cpu_ns": 3186869,
+          "sample_wall_ns": 3076796,
+          "shapes": {
+            "((7, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 7,
+            "((10, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 2,
+            "((3, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 15,
+            "((4, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 13,
+            "((11, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 2,
+            "((8, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 6,
+            "((5, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 14,
+            "((9, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 2,
+            "((6, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 5
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:441@88/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 441,
+          "count": 61473,
+          "norms": 61473,
+          "flow_points": 0,
+          "sample_n": 486,
+          "sample_cpu_ns": 2274934,
+          "sample_wall_ns": 2090996,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 65
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:describe_groups:278@1012/coherent-group",
+          "callee": "norm",
+          "scope": "coherent-group",
+          "module": "evidenweft_runtime.relations",
+          "function": "describe_groups",
+          "line": 278,
+          "count": 59120,
+          "norms": 330460,
+          "flow_points": 0,
+          "sample_n": 467,
+          "sample_cpu_ns": 2609892,
+          "sample_wall_ns": 2571572,
+          "shapes": {
+            "((7, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 4,
+            "((10, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 3,
+            "((3, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 16,
+            "((4, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 8,
+            "((5, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 13,
+            "((11, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 1,
+            "((6, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 5,
+            "((9, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 5,
+            "((8, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 7,
+            "((13, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'describe_groups > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:441@88/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 441,
+          "count": 59120,
+          "norms": 59120,
+          "flow_points": 0,
+          "sample_n": 467,
+          "sample_cpu_ns": 2052060,
+          "sample_wall_ns": 1998361,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 63
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:441@88/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 441,
+          "count": 59120,
+          "norms": 59120,
+          "flow_points": 0,
+          "sample_n": 467,
+          "sample_cpu_ns": 2026716,
+          "sample_wall_ns": 2005294,
+          "shapes": {
+            "((), (), 'list', '((), {})', 'relation_rows > run > audit > <module>')": 63
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:406@584/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 406,
+          "count": 55754,
+          "norms": 55754,
+          "flow_points": 0,
+          "sample_n": 441,
+          "sample_cpu_ns": 1582787,
+          "sample_wall_ns": 1647245,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 59
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:406@644/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 406,
+          "count": 55754,
+          "norms": 55754,
+          "flow_points": 0,
+          "sample_n": 441,
+          "sample_cpu_ns": 894508,
+          "sample_wall_ns": 1035303,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 59
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:410@810/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 410,
+          "count": 55754,
+          "norms": 111508,
+          "flow_points": 0,
+          "sample_n": 441,
+          "sample_cpu_ns": 1862828,
+          "sample_wall_ns": 1974956,
+          "shapes": {
+            "((2, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'geometry > relation_rows > run > audit > <module>')": 59
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:420@1250/R1",
+          "callee": "norm",
+          "scope": "R1",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 420,
+          "count": 55754,
+          "norms": 55754,
+          "flow_points": 0,
+          "sample_n": 441,
+          "sample_cpu_ns": 977761,
+          "sample_wall_ns": 1098611,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 59
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:406@584/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 406,
+          "count": 52906,
+          "norms": 52906,
+          "flow_points": 0,
+          "sample_n": 418,
+          "sample_cpu_ns": 1338381,
+          "sample_wall_ns": 1330328,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 57
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:406@644/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 406,
+          "count": 52906,
+          "norms": 52906,
+          "flow_points": 0,
+          "sample_n": 418,
+          "sample_cpu_ns": 881922,
+          "sample_wall_ns": 1025680,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 57
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:410@810/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 410,
+          "count": 52906,
+          "norms": 105812,
+          "flow_points": 0,
+          "sample_n": 418,
+          "sample_cpu_ns": 2244501,
+          "sample_wall_ns": 2351180,
+          "shapes": {
+            "((2, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'geometry > relation_rows > run > audit > <module>')": 57
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:420@1250/R3",
+          "callee": "norm",
+          "scope": "R3",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 420,
+          "count": 52906,
+          "norms": 52906,
+          "flow_points": 0,
+          "sample_n": 418,
+          "sample_cpu_ns": 919898,
+          "sample_wall_ns": 1014346,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 57
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:406@584/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 406,
+          "count": 51511,
+          "norms": 51511,
+          "flow_points": 0,
+          "sample_n": 407,
+          "sample_cpu_ns": 2236592,
+          "sample_wall_ns": 2110138,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 55
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:406@644/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 406,
+          "count": 51511,
+          "norms": 51511,
+          "flow_points": 0,
+          "sample_n": 407,
+          "sample_cpu_ns": 900816,
+          "sample_wall_ns": 1031030,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 55
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:410@810/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 410,
+          "count": 51511,
+          "norms": 103022,
+          "flow_points": 0,
+          "sample_n": 407,
+          "sample_cpu_ns": 2251286,
+          "sample_wall_ns": 2377665,
+          "shapes": {
+            "((2, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'geometry > relation_rows > run > audit > <module>')": 55
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:geometry:420@1250/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "geometry",
+          "line": 420,
+          "count": 51511,
+          "norms": 51511,
+          "flow_points": 0,
+          "sample_n": 407,
+          "sample_cpu_ns": 1250873,
+          "sample_wall_ns": 1346211,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', 'geometry > relation_rows > run > audit > <module>')": 55
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "lk:relations.py:track_bank:544@326/joint-witness",
+          "callee": "lk",
+          "scope": "joint-witness",
+          "module": "evidenweft_runtime.relations",
+          "function": "track_bank",
+          "line": 544,
+          "count": 12573,
+          "norms": 0,
+          "flow_points": 743079,
+          "sample_n": 101,
+          "sample_cpu_ns": 36714752,
+          "sample_wall_ns": 36751709,
+          "shapes": {
+            "((27, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (27, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 4,
+            "((74, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (74, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((16, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (16, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((106, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (106, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((53, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (53, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((44, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (44, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((83, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (83, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((59, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (59, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((38, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (38, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((34, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (34, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((24, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (24, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((85, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (85, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((118, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (118, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "lk:relations.py:track_bank:545@406/joint-witness",
+          "callee": "lk",
+          "scope": "joint-witness",
+          "module": "evidenweft_runtime.relations",
+          "function": "track_bank",
+          "line": 545,
+          "count": 12573,
+          "norms": 0,
+          "flow_points": 743079,
+          "sample_n": 101,
+          "sample_cpu_ns": 38090890,
+          "sample_wall_ns": 38189704,
+          "shapes": {
+            "((27, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (27, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 4,
+            "((74, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (74, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((16, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (16, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((106, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (106, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((53, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (53, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((44, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (44, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((83, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (83, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((59, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (59, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((38, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (38, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((34, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (34, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((24, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (24, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((85, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (85, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((118, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (118, 1, 2), ()), {'winSize': (13, 13), 'maxLevel': 2})\", 'track_bank > witness_pair > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:track_bank:546@514/joint-witness",
+          "callee": "norm",
+          "scope": "joint-witness",
+          "module": "evidenweft_runtime.relations",
+          "function": "track_bank",
+          "line": 546,
+          "count": 12573,
+          "norms": 743079,
+          "flow_points": 0,
+          "sample_n": 101,
+          "sample_cpu_ns": 1195602,
+          "sample_wall_ns": 1267897,
+          "shapes": {
+            "((27, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 4,
+            "((74, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((16, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((106, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((53, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((44, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((83, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((59, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((38, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((34, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((24, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((85, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1,
+            "((118, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'track_bank > witness_pair > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:local_observation.py:fit:61@954/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "local_observation",
+          "function": "fit",
+          "line": 61,
+          "count": 10099,
+          "norms": 103698,
+          "flow_points": 0,
+          "sample_n": 81,
+          "sample_cpu_ns": 815165,
+          "sample_wall_ns": 827160,
+          "shapes": {
+            "((4, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 1,
+            "((12, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 2,
+            "((11, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 1,
+            "((9, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 2,
+            "((16, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 1,
+            "((21, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 1,
+            "((5, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 1,
+            "((7, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 3,
+            "((6, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'fit > local_reference > relation_rows > run > audit > <module>')": 2
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:relation_rows:487@1636/R4",
+          "callee": "norm",
+          "scope": "R4",
+          "module": "evidenweft_runtime.relations",
+          "function": "relation_rows",
+          "line": 487,
+          "count": 9566,
+          "norms": 19132,
+          "flow_points": 0,
+          "sample_n": 77,
+          "sample_cpu_ns": 515194,
+          "sample_wall_ns": 523330,
+          "shapes": {
+            "((2, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'relation_rows > run > audit > <module>')": 13
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:reference_model:327@1092/R4-fit",
+          "callee": "norm",
+          "scope": "R4-fit",
+          "module": "evidenweft_runtime.relations",
+          "function": "reference_model",
+          "line": 327,
+          "count": 6501,
+          "norms": 1318794,
+          "flow_points": 0,
+          "sample_n": 53,
+          "sample_cpu_ns": 825373,
+          "sample_wall_ns": 848951,
+          "shapes": {
+            "((297, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 3,
+            "((293, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 1,
+            "((294, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 1,
+            "((285, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 1,
+            "((281, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 1,
+            "((267, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 1,
+            "((35, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 1,
+            "((150, 2), (16, 8), 'float64', \"((), {'axis': 1})\", 'reference_model > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:<genexpr>:171@136/R0",
+          "callee": "norm",
+          "scope": "R0",
+          "module": "evidenweft_runtime.relations",
+          "function": "<genexpr>",
+          "line": 171,
+          "count": 5004,
+          "norms": 5004,
+          "flow_points": 0,
+          "sample_n": 41,
+          "sample_cpu_ns": 148207,
+          "sample_wall_ns": 136266,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', '<genexpr> > fit_point_support > run > audit > <module>')": 9
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:_compatible_evolution:619@254/E-composition",
+          "callee": "norm",
+          "scope": "E-composition",
+          "module": "evidenweft_runtime.relations",
+          "function": "_compatible_evolution",
+          "line": 619,
+          "count": 4612,
+          "norms": 4612,
+          "flow_points": 0,
+          "sample_n": 38,
+          "sample_cpu_ns": 122864,
+          "sample_wall_ns": 110773,
+          "shapes": {
+            "((2,), (8,), 'float64', '((), {})', '_compatible_evolution > build_evolution > run > audit > <module>')": 8
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "lk:relations.py:source_tracks:217@322/track",
+          "callee": "lk",
+          "scope": "track",
+          "module": "evidenweft_runtime.relations",
+          "function": "source_tracks",
+          "line": 217,
+          "count": 3818,
+          "norms": 0,
+          "flow_points": 1048828,
+          "sample_n": 32,
+          "sample_cpu_ns": 84666741,
+          "sample_wall_ns": 84693922,
+          "shapes": {
+            "((300, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (300, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'source_tracks > run > audit > <module>')": 6,
+            "((273, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (273, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'source_tracks > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "lk:relations.py:source_tracks:218@384/track",
+          "callee": "lk",
+          "scope": "track",
+          "module": "evidenweft_runtime.relations",
+          "function": "source_tracks",
+          "line": 218,
+          "count": 3818,
+          "norms": 0,
+          "flow_points": 1048828,
+          "sample_n": 32,
+          "sample_cpu_ns": 75487581,
+          "sample_wall_ns": 75571384,
+          "shapes": {
+            "((300, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (300, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'source_tracks > run > audit > <module>')": 6,
+            "((273, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (273, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'source_tracks > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:<ner02 pinned root loop>:run:63@1896/root-mixed",
+          "callee": "norm",
+          "scope": "root-mixed",
+          "module": "evidenweft_runtime.relations",
+          "function": "run",
+          "line": 63,
+          "count": 3818,
+          "norms": 933129,
+          "flow_points": 0,
+          "sample_n": 32,
+          "sample_cpu_ns": 469213,
+          "sample_wall_ns": 467878,
+          "shapes": {
+            "((297, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'run > audit > <module>')": 1,
+            "((293, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'run > audit > <module>')": 2,
+            "((292, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'run > audit > <module>')": 1,
+            "((291, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'run > audit > <module>')": 1,
+            "((238, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'run > audit > <module>')": 1,
+            "((54, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:source_tracks:219@492/track",
+          "callee": "norm",
+          "scope": "track",
+          "module": "evidenweft_runtime.relations",
+          "function": "source_tracks",
+          "line": 219,
+          "count": 3818,
+          "norms": 1048828,
+          "flow_points": 0,
+          "sample_n": 32,
+          "sample_cpu_ns": 834026,
+          "sample_wall_ns": 885447,
+          "shapes": {
+            "((300, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'source_tracks > run > audit > <module>')": 6,
+            "((273, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'source_tracks > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:fit_point_support:173@940/R0",
+          "callee": "norm",
+          "scope": "R0",
+          "module": "evidenweft_runtime.relations",
+          "function": "fit_point_support",
+          "line": 173,
+          "count": 1812,
+          "norms": 160930,
+          "flow_points": 0,
+          "sample_n": 16,
+          "sample_cpu_ns": 114181,
+          "sample_wall_ns": 114032,
+          "shapes": {
+            "((221, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 4,
+            "((91, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:fit_point_support:174@1024/R0",
+          "callee": "norm",
+          "scope": "R0",
+          "module": "evidenweft_runtime.relations",
+          "function": "fit_point_support",
+          "line": 174,
+          "count": 1812,
+          "norms": 160930,
+          "flow_points": 0,
+          "sample_n": 16,
+          "sample_cpu_ns": 82051,
+          "sample_wall_ns": 85630,
+          "shapes": {
+            "((221, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 4,
+            "((91, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "lk:relations.py:fit_point_support:157@144/R0",
+          "callee": "lk",
+          "scope": "R0",
+          "module": "evidenweft_runtime.relations",
+          "function": "fit_point_support",
+          "line": 157,
+          "count": 1146,
+          "norms": 0,
+          "flow_points": 260391,
+          "sample_n": 11,
+          "sample_cpu_ns": 25413119,
+          "sample_wall_ns": 25422673,
+          "shapes": {
+            "((240, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (240, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'fit_point_support > run > audit > <module>')": 4,
+            "((138, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (138, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'fit_point_support > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "lk:relations.py:fit_point_support:158@206/R0",
+          "callee": "lk",
+          "scope": "R0",
+          "module": "evidenweft_runtime.relations",
+          "function": "fit_point_support",
+          "line": 158,
+          "count": 1146,
+          "norms": 0,
+          "flow_points": 260391,
+          "sample_n": 11,
+          "sample_cpu_ns": 23096421,
+          "sample_wall_ns": 23170474,
+          "shapes": {
+            "((240, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (240, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'fit_point_support > run > audit > <module>')": 4,
+            "((138, 1, 2), (8, 8, 4), 'float32', \"(((180, 320), (180, 320), (138, 1, 2), ()), {'winSize': (15, 15), 'maxLevel': 2})\", 'fit_point_support > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:fit_point_support:159@362/R0",
+          "callee": "norm",
+          "scope": "R0",
+          "module": "evidenweft_runtime.relations",
+          "function": "fit_point_support",
+          "line": 159,
+          "count": 1146,
+          "norms": 260391,
+          "flow_points": 0,
+          "sample_n": 11,
+          "sample_cpu_ns": 334624,
+          "sample_wall_ns": 337760,
+          "shapes": {
+            "((240, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 4,
+            "((138, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:fit_point_support:164@568/R0",
+          "callee": "norm",
+          "scope": "R0",
+          "module": "evidenweft_runtime.relations",
+          "function": "fit_point_support",
+          "line": 164,
+          "count": 1146,
+          "norms": 211027,
+          "flow_points": 0,
+          "sample_n": 11,
+          "sample_cpu_ns": 108620,
+          "sample_wall_ns": 133309,
+          "shapes": {
+            "((240, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 2,
+            "((239, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 1,
+            "((238, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 1,
+            "((69, 2), (8, 4), 'float32', \"((), {'axis': 1})\", 'fit_point_support > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:source_tracks:238@1310/track",
+          "callee": "norm",
+          "scope": "track",
+          "module": "evidenweft_runtime.relations",
+          "function": "source_tracks",
+          "line": 238,
+          "count": 1138,
+          "norms": 45199616,
+          "flow_points": 0,
+          "sample_n": 10,
+          "sample_cpu_ns": 7289492,
+          "sample_wall_ns": 7294199,
+          "shapes": {
+            "((179, 271, 2), (2168, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((155, 258, 2), (2064, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((116, 215, 2), (1720, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((81, 110, 2), (880, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((32, 35, 2), (280, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        },
+        {
+          "site": "norm:relations.py:source_tracks:239@1450/track",
+          "callee": "norm",
+          "scope": "track",
+          "module": "evidenweft_runtime.relations",
+          "function": "source_tracks",
+          "line": 239,
+          "count": 1138,
+          "norms": 45199616,
+          "flow_points": 0,
+          "sample_n": 10,
+          "sample_cpu_ns": 7191216,
+          "sample_wall_ns": 7198310,
+          "shapes": {
+            "((179, 271, 2), (2168, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((155, 258, 2), (2064, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((116, 215, 2), (1720, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((81, 110, 2), (880, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1,
+            "((32, 35, 2), (280, 8, 4), 'float32', \"((), {'axis': 2})\", 'source_tracks > run > audit > <module>')": 1
+          },
+          "stage": "relationship_roots"
+        }
+      ],
+      "representative_roots": [
+        {
+          "indices": [
+            0,
+            1
+          ],
+          "window": 0,
+          "modes": [
+            "adjacent"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "norm:relations.py:describe_groups:278@1012/R1-group": 44,
+            "norm:relations.py:relation_rows:441@88/R1": 44,
+            "norm:relations.py:relation_rows:445@348/R1": 946,
+            "norm:relations.py:relation_rows:448@448/R1": 431,
+            "norm:relations.py:relation_rows:448@514/R1": 431,
+            "norm:relations.py:geometry:406@584/R1": 17,
+            "norm:relations.py:geometry:406@644/R1": 17,
+            "norm:relations.py:geometry:410@810/R1": 17,
+            "norm:relations.py:geometry:420@1250/R1": 17,
+            "norm:relations.py:describe_groups:263@460/coherent-group": 44,
+            "norm:relations.py:describe_groups:278@1012/coherent-group": 43,
+            "norm:relations.py:relation_rows:441@88/R3": 43,
+            "norm:relations.py:relation_rows:445@348/R3": 903,
+            "norm:relations.py:relation_rows:448@448/R3": 407,
+            "norm:relations.py:relation_rows:448@514/R3": 407,
+            "norm:relations.py:geometry:406@584/R3": 17,
+            "norm:relations.py:geometry:406@644/R3": 17,
+            "norm:relations.py:geometry:410@810/R3": 17,
+            "norm:relations.py:geometry:420@1250/R3": 17,
+            "norm:relations.py:reference_model:327@1092/R4-fit": 3,
+            "norm:relations.py:relation_rows:441@88/R4": 43,
+            "norm:relations.py:relation_rows:445@348/R4": 903,
+            "norm:relations.py:relation_rows:448@448/R4": 407,
+            "norm:relations.py:relation_rows:448@514/R4": 407,
+            "norm:relations.py:geometry:406@584/R4": 17,
+            "norm:relations.py:geometry:406@644/R4": 17,
+            "norm:relations.py:geometry:410@810/R4": 17,
+            "norm:relations.py:geometry:420@1250/R4": 17
+          },
+          "exact_small_fingerprint_revisits": 6,
+          "unique_small_fingerprints": 2746
+        },
+        {
+          "indices": [
+            3,
+            6
+          ],
+          "window": 0,
+          "modes": [
+            "10fps"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "norm:relations.py:describe_groups:278@1012/R1-group": 43,
+            "norm:relations.py:relation_rows:441@88/R1": 43,
+            "norm:relations.py:relation_rows:445@348/R1": 903,
+            "norm:relations.py:relation_rows:448@448/R1": 425,
+            "norm:relations.py:relation_rows:448@514/R1": 425,
+            "norm:relations.py:describe_groups:263@460/coherent-group": 43,
+            "norm:relations.py:describe_groups:278@1012/coherent-group": 43,
+            "norm:relations.py:relation_rows:441@88/R3": 43,
+            "norm:relations.py:relation_rows:445@348/R3": 903,
+            "norm:relations.py:relation_rows:448@448/R3": 425,
+            "norm:relations.py:relation_rows:448@514/R3": 425,
+            "norm:relations.py:reference_model:327@1092/R4-fit": 3,
+            "norm:relations.py:relation_rows:441@88/R4": 43,
+            "norm:relations.py:relation_rows:445@348/R4": 903,
+            "norm:relations.py:relation_rows:448@448/R4": 425,
+            "norm:relations.py:relation_rows:448@514/R4": 425
+          },
+          "exact_small_fingerprint_revisits": 20,
+          "unique_small_fingerprints": 2689
+        },
+        {
+          "indices": [
+            8,
+            9
+          ],
+          "window": 0,
+          "modes": [
+            "adjacent"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1
+          },
+          "exact_small_fingerprint_revisits": 0,
+          "unique_small_fingerprints": 0
+        },
+        {
+          "indices": [
+            37,
+            38
+          ],
+          "window": 0,
+          "modes": [
+            "adjacent"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1
+          },
+          "exact_small_fingerprint_revisits": 0,
+          "unique_small_fingerprints": 0
+        },
+        {
+          "indices": [
+            85,
+            86
+          ],
+          "window": 0,
+          "modes": [
+            "adjacent"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1
+          },
+          "exact_small_fingerprint_revisits": 0,
+          "unique_small_fingerprints": 0
+        },
+        {
+          "indices": [
+            151,
+            164
+          ],
+          "window": 0,
+          "modes": [
+            "long"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:relations.py:source_tracks:238@1310/track": 1,
+            "norm:relations.py:source_tracks:239@1450/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "norm:relations.py:describe_groups:278@1012/R1-group": 47,
+            "norm:relations.py:relation_rows:441@88/R1": 47,
+            "norm:relations.py:relation_rows:445@348/R1": 1081,
+            "norm:relations.py:relation_rows:448@448/R1": 537,
+            "norm:relations.py:relation_rows:448@514/R1": 537,
+            "norm:relations.py:relation_rows:452@734/R1": 507,
+            "norm:relations.py:geometry:406@584/R1": 4,
+            "norm:relations.py:geometry:406@644/R1": 4,
+            "norm:relations.py:geometry:410@810/R1": 4,
+            "norm:relations.py:geometry:420@1250/R1": 4,
+            "norm:relations.py:describe_groups:263@460/coherent-group": 50,
+            "norm:relations.py:describe_groups:278@1012/coherent-group": 47,
+            "norm:relations.py:relation_rows:441@88/R3": 47,
+            "norm:relations.py:relation_rows:445@348/R3": 1081,
+            "norm:relations.py:relation_rows:448@448/R3": 536,
+            "norm:relations.py:relation_rows:448@514/R3": 536,
+            "norm:relations.py:relation_rows:452@734/R3": 506,
+            "norm:relations.py:geometry:406@584/R3": 4,
+            "norm:relations.py:geometry:406@644/R3": 4,
+            "norm:relations.py:geometry:410@810/R3": 4,
+            "norm:relations.py:geometry:420@1250/R3": 4,
+            "norm:relations.py:reference_model:327@1092/R4-fit": 3,
+            "norm:relations.py:relation_rows:441@88/R4": 47,
+            "norm:relations.py:relation_rows:445@348/R4": 1081,
+            "norm:relations.py:relation_rows:448@448/R4": 536,
+            "norm:relations.py:relation_rows:448@514/R4": 536,
+            "norm:relations.py:relation_rows:452@734/R4": 506,
+            "norm:relations.py:geometry:406@584/R4": 4,
+            "norm:relations.py:geometry:406@644/R4": 4,
+            "norm:relations.py:geometry:410@810/R4": 4,
+            "norm:relations.py:geometry:420@1250/R4": 4,
+            "norm:local_observation.py:fit:61@954/R4": 2,
+            "lk:relations.py:track_bank:544@326/joint-witness": 13,
+            "lk:relations.py:track_bank:545@406/joint-witness": 13,
+            "norm:relations.py:track_bank:546@514/joint-witness": 13,
+            "norm:relations.py:witness_pair:573@456/joint-witness": 120
+          },
+          "exact_small_fingerprint_revisits": 9,
+          "unique_small_fingerprints": 4096
+        },
+        {
+          "indices": [
+            304,
+            310
+          ],
+          "window": 0,
+          "modes": [
+            "near"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "lk:relations.py:fit_point_support:157@144/R0": 1,
+            "lk:relations.py:fit_point_support:158@206/R0": 1,
+            "norm:relations.py:fit_point_support:159@362/R0": 1,
+            "norm:relations.py:fit_point_support:164@568/R0": 1
+          },
+          "exact_small_fingerprint_revisits": 0,
+          "unique_small_fingerprints": 0
+        },
+        {
+          "indices": [
+            457,
+            458
+          ],
+          "window": 0,
+          "modes": [
+            "adjacent"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1
+          },
+          "exact_small_fingerprint_revisits": 0,
+          "unique_small_fingerprints": 0
+        },
+        {
+          "indices": [
+            609,
+            615
+          ],
+          "window": 0,
+          "modes": [
+            "near"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "norm:relations.py:describe_groups:278@1012/R1-group": 34,
+            "norm:relations.py:relation_rows:441@88/R1": 34,
+            "norm:relations.py:relation_rows:445@348/R1": 561,
+            "norm:relations.py:relation_rows:448@448/R1": 288,
+            "norm:relations.py:relation_rows:448@514/R1": 288,
+            "norm:relations.py:geometry:406@584/R1": 18,
+            "norm:relations.py:geometry:406@644/R1": 18,
+            "norm:relations.py:geometry:410@810/R1": 18,
+            "norm:relations.py:geometry:420@1250/R1": 18,
+            "norm:relations.py:describe_groups:263@460/coherent-group": 35,
+            "norm:relations.py:describe_groups:278@1012/coherent-group": 33,
+            "norm:relations.py:relation_rows:441@88/R3": 33,
+            "norm:relations.py:relation_rows:445@348/R3": 528,
+            "norm:relations.py:relation_rows:448@448/R3": 264,
+            "norm:relations.py:relation_rows:448@514/R3": 264,
+            "norm:relations.py:geometry:406@584/R3": 18,
+            "norm:relations.py:geometry:406@644/R3": 18,
+            "norm:relations.py:geometry:410@810/R3": 18,
+            "norm:relations.py:geometry:420@1250/R3": 18,
+            "norm:relations.py:reference_model:327@1092/R4-fit": 3,
+            "norm:relations.py:relation_rows:441@88/R4": 33,
+            "norm:relations.py:relation_rows:445@348/R4": 528,
+            "norm:relations.py:relation_rows:448@448/R4": 264,
+            "norm:relations.py:relation_rows:448@514/R4": 264,
+            "norm:relations.py:geometry:406@584/R4": 18,
+            "norm:relations.py:geometry:406@644/R4": 18,
+            "norm:relations.py:geometry:410@810/R4": 18,
+            "norm:relations.py:geometry:420@1250/R4": 18,
+            "norm:relations.py:relation_rows:487@1636/R4": 18,
+            "lk:relations.py:fit_point_support:157@144/R0": 1,
+            "lk:relations.py:fit_point_support:158@206/R0": 1,
+            "norm:relations.py:fit_point_support:159@362/R0": 1,
+            "norm:relations.py:fit_point_support:164@568/R0": 1,
+            "lk:relations.py:track_bank:544@326/joint-witness": 6,
+            "lk:relations.py:track_bank:545@406/joint-witness": 6,
+            "norm:relations.py:track_bank:546@514/joint-witness": 6,
+            "norm:relations.py:witness_pair:573@456/joint-witness": 370
+          },
+          "exact_small_fingerprint_revisits": 9,
+          "unique_small_fingerprints": 1626
+        },
+        {
+          "indices": [
+            762,
+            765
+          ],
+          "window": 0,
+          "modes": [
+            "10fps"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "norm:relations.py:describe_groups:278@1012/R1-group": 43,
+            "norm:relations.py:relation_rows:441@88/R1": 42,
+            "norm:relations.py:relation_rows:445@348/R1": 861,
+            "norm:relations.py:relation_rows:448@448/R1": 436,
+            "norm:relations.py:relation_rows:448@514/R1": 436,
+            "norm:relations.py:relation_rows:452@734/R1": 5,
+            "norm:relations.py:geometry:406@584/R1": 18,
+            "norm:relations.py:geometry:406@644/R1": 18,
+            "norm:relations.py:geometry:410@810/R1": 18,
+            "norm:relations.py:geometry:420@1250/R1": 18,
+            "norm:relations.py:describe_groups:263@460/coherent-group": 49,
+            "norm:relations.py:describe_groups:278@1012/coherent-group": 40,
+            "norm:relations.py:relation_rows:441@88/R3": 40,
+            "norm:relations.py:relation_rows:445@348/R3": 780,
+            "norm:relations.py:relation_rows:448@448/R3": 396,
+            "norm:relations.py:relation_rows:448@514/R3": 396,
+            "norm:relations.py:relation_rows:452@734/R3": 1,
+            "norm:relations.py:geometry:406@584/R3": 18,
+            "norm:relations.py:geometry:406@644/R3": 18,
+            "norm:relations.py:geometry:410@810/R3": 18,
+            "norm:relations.py:geometry:420@1250/R3": 18,
+            "norm:relations.py:reference_model:327@1092/R4-fit": 3,
+            "norm:relations.py:relation_rows:441@88/R4": 40,
+            "norm:relations.py:relation_rows:445@348/R4": 780,
+            "norm:relations.py:relation_rows:448@448/R4": 396,
+            "norm:relations.py:relation_rows:448@514/R4": 396,
+            "norm:relations.py:relation_rows:452@734/R4": 1,
+            "norm:local_observation.py:fit:61@954/R4": 1,
+            "norm:relations.py:geometry:406@584/R4": 18,
+            "norm:relations.py:geometry:406@644/R4": 18,
+            "norm:relations.py:geometry:410@810/R4": 18,
+            "norm:relations.py:geometry:420@1250/R4": 18,
+            "norm:relations.py:relation_rows:487@1636/R4": 15
+          },
+          "exact_small_fingerprint_revisits": 12,
+          "unique_small_fingerprints": 2424
+        },
+        {
+          "indices": [
+            920,
+            933
+          ],
+          "window": 1,
+          "modes": [
+            "long"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:relations.py:source_tracks:238@1310/track": 1,
+            "norm:relations.py:source_tracks:239@1450/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "norm:relations.py:describe_groups:278@1012/R1-group": 12,
+            "norm:relations.py:relation_rows:441@88/R1": 10,
+            "norm:relations.py:relation_rows:445@348/R1": 45,
+            "norm:relations.py:relation_rows:448@448/R1": 27,
+            "norm:relations.py:relation_rows:448@514/R1": 27,
+            "norm:relations.py:geometry:406@584/R1": 9,
+            "norm:relations.py:geometry:406@644/R1": 9,
+            "norm:relations.py:geometry:410@810/R1": 9,
+            "norm:relations.py:geometry:420@1250/R1": 9,
+            "norm:relations.py:describe_groups:263@460/coherent-group": 14,
+            "norm:relations.py:describe_groups:278@1012/coherent-group": 10,
+            "norm:relations.py:relation_rows:441@88/R3": 10,
+            "norm:relations.py:relation_rows:445@348/R3": 45,
+            "norm:relations.py:relation_rows:448@448/R3": 30,
+            "norm:relations.py:relation_rows:448@514/R3": 30,
+            "norm:relations.py:geometry:406@584/R3": 9,
+            "norm:relations.py:geometry:406@644/R3": 9,
+            "norm:relations.py:geometry:410@810/R3": 9,
+            "norm:relations.py:geometry:420@1250/R3": 9,
+            "norm:relations.py:reference_model:327@1092/R4-fit": 3,
+            "norm:relations.py:relation_rows:441@88/R4": 10,
+            "norm:relations.py:relation_rows:445@348/R4": 45,
+            "norm:relations.py:relation_rows:448@448/R4": 30,
+            "norm:relations.py:relation_rows:448@514/R4": 30,
+            "norm:relations.py:geometry:406@584/R4": 9,
+            "norm:relations.py:geometry:406@644/R4": 9,
+            "norm:relations.py:geometry:410@810/R4": 9,
+            "norm:relations.py:geometry:420@1250/R4": 9,
+            "norm:local_observation.py:fit:61@954/R4": 3,
+            "lk:relations.py:track_bank:544@326/joint-witness": 13,
+            "lk:relations.py:track_bank:545@406/joint-witness": 13,
+            "norm:relations.py:track_bank:546@514/joint-witness": 13,
+            "norm:relations.py:witness_pair:573@456/joint-witness": 132
+          },
+          "exact_small_fingerprint_revisits": 0,
+          "unique_small_fingerprints": 135
+        },
+        {
+          "indices": [
+            1073,
+            1074
+          ],
+          "window": 1,
+          "modes": [
+            "adjacent"
+          ],
+          "sites_and_counts": {
+            "lk:relations.py:source_tracks:217@322/track": 1,
+            "lk:relations.py:source_tracks:218@384/track": 1,
+            "norm:relations.py:source_tracks:219@492/track": 1,
+            "norm:<ner02 pinned root loop>:run:63@1896/root-mixed": 1,
+            "norm:relations.py:describe_groups:278@1012/R1-group": 25,
+            "norm:relations.py:relation_rows:441@88/R1": 24,
+            "norm:relations.py:relation_rows:445@348/R1": 276,
+            "norm:relations.py:relation_rows:448@448/R1": 161,
+            "norm:relations.py:relation_rows:448@514/R1": 161,
+            "norm:relations.py:relation_rows:452@734/R1": 144,
+            "norm:relations.py:geometry:406@584/R1": 6,
+            "norm:relations.py:geometry:406@644/R1": 6,
+            "norm:relations.py:geometry:410@810/R1": 6,
+            "norm:relations.py:geometry:420@1250/R1": 6,
+            "norm:relations.py:describe_groups:263@460/coherent-group": 26,
+            "norm:relations.py:describe_groups:278@1012/coherent-group": 25,
+            "norm:relations.py:relation_rows:441@88/R3": 25,
+            "norm:relations.py:relation_rows:445@348/R3": 300,
+            "norm:relations.py:relation_rows:448@448/R3": 173,
+            "norm:relations.py:relation_rows:448@514/R3": 173,
+            "norm:relations.py:relation_rows:452@734/R3": 140,
+            "norm:relations.py:geometry:406@584/R3": 8,
+            "norm:relations.py:geometry:406@644/R3": 8,
+            "norm:relations.py:geometry:410@810/R3": 8,
+            "norm:relations.py:geometry:420@1250/R3": 8,
+            "norm:relations.py:reference_model:327@1092/R4-fit": 3,
+            "norm:relations.py:relation_rows:441@88/R4": 25,
+            "norm:relations.py:relation_rows:445@348/R4": 300,
+            "norm:relations.py:relation_rows:448@448/R4": 173,
+            "norm:relations.py:relation_rows:448@514/R4": 173,
+            "norm:relations.py:relation_rows:452@734/R4": 140,
+            "norm:relations.py:geometry:406@584/R4": 8,
+            "norm:relations.py:geometry:406@644/R4": 8,
+            "norm:relations.py:geometry:410@810/R4": 8,
+            "norm:relations.py:geometry:420@1250/R4": 8,
+            "norm:local_observation.py:fit:61@954/R4": 1
+          },
+          "exact_small_fingerprint_revisits": 0,
+          "unique_small_fingerprints": 1300
+        }
+      ],
+      "sampling": "CPU/wall first two then every 127th site hit (diagnostic); shapes first 4 and every 997th, separate provenance probe"
+    },
+    "resources_before": {
+      "rss_peak_kib": 123180,
+      "io": {
+        "rchar": 247985397,
+        "wchar": 199902021,
+        "syscr": 9100,
+        "syscw": 8096,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "smaps": {
+        "Rss": 123300,
+        "Pss": 122387
+      }
+    },
+    "resources_after": {
+      "rss_peak_kib": 1172932,
+      "io": {
+        "rchar": 248382643,
+        "wchar": 199905830,
+        "syscr": 9110,
+        "syscw": 8125,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "smaps": {
+        "Rss": 670896,
+        "Pss": 669983
+      }
+    }
+  },
+  "affinity": [
+    1
+  ]
+}

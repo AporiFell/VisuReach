@@ -1,0 +1,221 @@
+{
+  "info": {
+    "wall_ns": 3836978987,
+    "cpu_ns": 168307338,
+    "frames": 1156,
+    "decoded_bytes": 199756800,
+    "gray_bytes": 66585600,
+    "n_plan": 3818,
+    "roots": 96,
+    "source": "70eceac669f198c10a4b7da216ed2fdb58c0bfe5a39a2a7bd56207e91b5d3fc6",
+    "cv_build": "cc5d7af120d53f76e2f7c9b67643faa640922c099d687a201188f84024924f9d",
+    "numpy": "2.3.5",
+    "opencv": "5.1.0"
+  },
+  "result": {
+    "rows": [
+      {
+        "arm": "stock",
+        "phases": {
+          "wall_ns": 805089894,
+          "cpu_ns": 805034585
+        },
+        "seal": "e13d384f64f75208243fe26e896b7882e59a97cd143eb335324384380cef1c55",
+        "resources_before": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248513938,
+            "wchar": 199902021,
+            "syscr": 8978,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174192,
+            "Pss": 173279
+          }
+        },
+        "resources_after": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248514755,
+            "wchar": 199902021,
+            "syscr": 8982,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174192,
+            "Pss": 173279
+          }
+        },
+        "bounded": {},
+        "api_calls": 92143,
+        "mathematical_norms": 106111,
+        "lk_calls": 0
+      },
+      {
+        "arm": "bounded",
+        "phases": {
+          "wall_ns": 810681970,
+          "cpu_ns": 810623656
+        },
+        "seal": "e13d384f64f75208243fe26e896b7882e59a97cd143eb335324384380cef1c55",
+        "resources_before": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248515572,
+            "wchar": 199902021,
+            "syscr": 8986,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174204,
+            "Pss": 173291
+          }
+        },
+        "resources_after": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248516389,
+            "wchar": 199902021,
+            "syscr": 8990,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174208,
+            "Pss": 173295
+          }
+        },
+        "bounded": {
+          "pairs_possible": 59020,
+          "bounded_prefixes": 82,
+          "coordinate_bytes": 46800,
+          "pairs_far_elided": 19555,
+          "pairs_near_elided": 7,
+          "screen_blocks": 2843,
+          "peak_delta_bytes": 896,
+          "fallback_prefixes": 8
+        },
+        "api_calls": 72581,
+        "mathematical_norms": 86549,
+        "lk_calls": 0
+      },
+      {
+        "arm": "bounded",
+        "phases": {
+          "wall_ns": 857396802,
+          "cpu_ns": 857345535
+        },
+        "seal": "e13d384f64f75208243fe26e896b7882e59a97cd143eb335324384380cef1c55",
+        "resources_before": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248517206,
+            "wchar": 199902021,
+            "syscr": 8994,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174208,
+            "Pss": 173295
+          }
+        },
+        "resources_after": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248518023,
+            "wchar": 199902021,
+            "syscr": 8998,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174208,
+            "Pss": 173295
+          }
+        },
+        "bounded": {
+          "pairs_possible": 59020,
+          "bounded_prefixes": 82,
+          "coordinate_bytes": 46800,
+          "pairs_far_elided": 19555,
+          "pairs_near_elided": 7,
+          "screen_blocks": 2843,
+          "peak_delta_bytes": 896,
+          "fallback_prefixes": 8
+        },
+        "api_calls": 72581,
+        "mathematical_norms": 86549,
+        "lk_calls": 0
+      },
+      {
+        "arm": "stock",
+        "phases": {
+          "wall_ns": 931163913,
+          "cpu_ns": 928306661
+        },
+        "seal": "e13d384f64f75208243fe26e896b7882e59a97cd143eb335324384380cef1c55",
+        "resources_before": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248518840,
+            "wchar": 199902021,
+            "syscr": 9002,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174208,
+            "Pss": 173295
+          }
+        },
+        "resources_after": {
+          "rss_peak_kib": 174064,
+          "io": {
+            "rchar": 248519657,
+            "wchar": 199902021,
+            "syscr": 9006,
+            "syscw": 8096,
+            "read_bytes": 46530560,
+            "write_bytes": 0,
+            "cancelled_write_bytes": 0
+          },
+          "smaps": {
+            "Rss": 174208,
+            "Pss": 173295
+          }
+        },
+        "bounded": {},
+        "api_calls": 92143,
+        "mathematical_norms": 106111,
+        "lk_calls": 0
+      }
+    ],
+    "same_input_root_counts": {
+      "roots": 96
+    },
+    "consumer_calls": 135,
+    "scope": "isolated existing URO-08 shared R3/R4 prefix + ordered native measurement tails on stock inputs"
+  },
+  "affinity": [
+    1
+  ]
+}
