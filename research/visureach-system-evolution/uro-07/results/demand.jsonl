@@ -1,0 +1,6 @@
+{"full": {"unique_comparison_roots": 93, "raster_count": 51, "evolution_records": 52}}
+{"channel": "R0", "closure": "outside requested channel and interval: UNKNOWN/uncomputed", "rows": 9, "digest": "b726b7a8fdd5ee5b393df34a324a970332622ac84cee56c41ef0b3c32b1b74b7", "unique_comparison_roots": 9, "raster_count": 10, "evolution_records": 0}
+{"channel": "R1", "closure": "outside requested channel and interval: UNKNOWN/uncomputed", "rows": 19, "digest": "1bd32eace9f8da2ba86444c9258dbd2a8aad95dba54b2eef3152a284cb82d7ae", "unique_comparison_roots": 19, "raster_count": 12, "evolution_records": 0}
+{"channel": "R3", "closure": "outside requested channel and interval: UNKNOWN/uncomputed", "rows": 19, "digest": "2f2948c416655d01c6ccf073207ed5e3c28da71a894876c84541f252d82d89cd", "unique_comparison_roots": 19, "raster_count": 12, "evolution_records": 0}
+{"channel": "R4", "closure": "outside requested channel and interval: UNKNOWN/uncomputed", "rows": 19, "digest": "83aef4645d1d6a6611b3bde7ee10a0bf71ab5adbb5d3231a5e8eeb4cb471fcbf", "unique_comparison_roots": 19, "raster_count": 12, "evolution_records": 0}
+{"channel": "E", "closure": "full fallback: global E dependencies", "rows": 28, "digest": "62c7c5981bab78fe50184cc33955bcbef23be71b16392f83a02b0efff2a97d8d", "unique_comparison_roots": 93, "raster_count": 51, "evolution_records": 52}

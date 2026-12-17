@@ -1,0 +1,102 @@
+{
+  "input": "2396db6d48ebaa888006f9cb4dd5e1bc5b93da082e47493bd1131fca71c76571",
+  "frames": 51,
+  "bgr_bytes": 9400320,
+  "preparation": {
+    "wall": 0.3248579610000206,
+    "cpu": 0.3574829999999998,
+    "rchar": 15378650,
+    "wchar": 9400320,
+    "syscr": 514,
+    "syscw": 306,
+    "read_bytes": 0,
+    "write_bytes": 0,
+    "cancelled_write_bytes": 0
+  },
+  "binding": "27e9090bf77b00adf124a3addc240ee9621b68bd935b29df923bd00f6c8e0f18",
+  "windows": 3,
+  "rows": [
+    {
+      "mode": "native",
+      "seal": "a4e8ec468e53b20ace9f8ae458675335d3c691503e65ef68df14bc4aec010a90",
+      "registration_ns": 88845914,
+      "registration_n": 87,
+      "difference_ns": 1131894639,
+      "study_ns": 204915746,
+      "study_n": 114,
+      "derived_ns": 150069295,
+      "pairs": 87,
+      "C": 328,
+      "serialize_ns": 6824772,
+      "wall_ns": 1602172220
+    },
+    {
+      "mode": "A",
+      "seal": "a4e8ec468e53b20ace9f8ae458675335d3c691503e65ef68df14bc4aec010a90",
+      "registration_ns": 74503225,
+      "registration_n": 87,
+      "difference_ns": 559477337,
+      "study_ns": 216442380,
+      "study_n": 114,
+      "derived_ns": 157295488,
+      "pairs": 87,
+      "C": 328,
+      "serialize_ns": 7553814,
+      "wall_ns": 1020020966
+    },
+    {
+      "mode": "thin",
+      "seal": "a4e8ec468e53b20ace9f8ae458675335d3c691503e65ef68df14bc4aec010a90",
+      "registration_ns": 60647795,
+      "registration_n": 87,
+      "difference_ns": 469262686,
+      "study_ns": 186085651,
+      "study_n": 114,
+      "pairs": 87,
+      "C": 328,
+      "serialize_ns": 8521507,
+      "wall_ns": 728794393
+    },
+    {
+      "mode": "thin",
+      "seal": "a4e8ec468e53b20ace9f8ae458675335d3c691503e65ef68df14bc4aec010a90",
+      "registration_ns": 64851905,
+      "registration_n": 87,
+      "difference_ns": 565413246,
+      "study_ns": 205877536,
+      "study_n": 114,
+      "pairs": 87,
+      "C": 328,
+      "serialize_ns": 11548290,
+      "wall_ns": 851526513
+    },
+    {
+      "mode": "A",
+      "seal": "a4e8ec468e53b20ace9f8ae458675335d3c691503e65ef68df14bc4aec010a90",
+      "registration_ns": 61996197,
+      "registration_n": 87,
+      "difference_ns": 497484645,
+      "study_ns": 193872032,
+      "study_n": 114,
+      "derived_ns": 151242216,
+      "pairs": 87,
+      "C": 328,
+      "serialize_ns": 11017437,
+      "wall_ns": 920447666
+    },
+    {
+      "mode": "native",
+      "seal": "a4e8ec468e53b20ace9f8ae458675335d3c691503e65ef68df14bc4aec010a90",
+      "registration_ns": 97787590,
+      "registration_n": 87,
+      "difference_ns": 1178029996,
+      "study_ns": 215585598,
+      "study_n": 114,
+      "derived_ns": 164579772,
+      "pairs": 87,
+      "C": 328,
+      "serialize_ns": 8293853,
+      "wall_ns": 1686970324
+    }
+  ]
+}

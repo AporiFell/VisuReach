@@ -1,0 +1,343 @@
+{
+  "native": {
+    "checks": {
+      "c1": "0ee5236eb9a8216c9e4b87a9581e3d5ea5dcdca9e1586cc1558f340c3e86cb47",
+      "c2": "dab76bc0b6af49321cb0828149a07cf3c17db24b71a4baa81e382817c0314cc2",
+      "c2/catalog.json": "8642eb0fce4b089dddc482a5085dc347986177c79e3c5aa79fd4592771a490a1",
+      "c2/receipt.json": "4e7d660ef6903e01020bd3f19f0e710e4b9f685775e7bea14add0d49ccf8a458",
+      "c2/wave.json": "325e0c732f59dbbef02435870ba6abb88ed45e34ca88f3b5ced65f67d753333b",
+      "c3": "8d09063ae1254b3984634f904fcb6f3937bfb760e448e5243d48d8d097188305",
+      "c3/gap.json": "cd6689dbffaba7fa3f7fa495dff24775fc43ef4b6e16c366bf2d093c87410cf5",
+      "c3/scan.json": "09d284c6e138b25daa53ab04f907c4efcb30d1e178101b0be671ac6f02d1891e",
+      "c4": "a9a5acfff249f101d0f44d46090ac48af2af44bd284d1f819897434b7d4bfca5",
+      "c4/measurements.json.gz": "e713e38d32220ae0cd6450bc8eb2a092e4f641e3a51fe642193df80357e2ac9e",
+      "c4/relations-receipt.json": "a651b4399cb23b06b70834faaf435aba973e8accf2c747b45696326ccc6c9438",
+      "c4/routes.json": "763f5556ae45fb851f92f81ec76248d7c1846c120ff3be4d6e0342d788caa8ee",
+      "c5": "ab94ec56ed0e060b46c29363fb87ad79ca43ef932991385e8d253a7d1400059c",
+      "c5/catalog.json": "ae1256841fd102ab4786ffdd0175379ca525571f892d7cdc64f9b9fb99738ba0",
+      "c6": "16522938dd34936ef233457936f813b023e553c2fd4e6801fa5a5529b5a1fc91",
+      "c6/catalog.json": "50c4fa067b7b4a8764ca1ca29add9a79e205ac1798eac70353f607460c53761b"
+    },
+    "normalized": "ef765b2aa8b647fccf61fd321ed976a7d1fa7c0dc0fff2e3306f2ec7e19da6f3",
+    "verification": "e138773b9b77bc9ede32b64333dacf76a2f729b9b24dde4f6453a161304551b7",
+    "attestation": "39a64f6ebdf68d390ac707fce79066813698dd35af66f13a23b116e1b4bcff9b",
+    "semantic_status": "UNKNOWN",
+    "native": {
+      "c4/measurements.json.gz": {
+        "length": 412229,
+        "sha256": "e45213aaf4d26dfd3ac4b173f3936eb07d274e4bd6a70bbcc7508630436d350f"
+      },
+      "c4/relations-receipt.json": {
+        "length": 739,
+        "sha256": "f5c03d32f81401231410b5e3b5a36a81877dd741e36ae54fb5daf7e13f265eee"
+      },
+      "c4/routes.json": {
+        "length": 4809907,
+        "sha256": "763f5556ae45fb851f92f81ec76248d7c1846c120ff3be4d6e0342d788caa8ee"
+      }
+    }
+  },
+  "historical_name": {
+    "checks": {
+      "c1": "0ee5236eb9a8216c9e4b87a9581e3d5ea5dcdca9e1586cc1558f340c3e86cb47",
+      "c2": "dab76bc0b6af49321cb0828149a07cf3c17db24b71a4baa81e382817c0314cc2",
+      "c2/catalog.json": "fb467283211d7aed1a910f67b06667a115de45e5dae4a2ad3da480e215fc0bc8",
+      "c2/receipt.json": "4e7d660ef6903e01020bd3f19f0e710e4b9f685775e7bea14add0d49ccf8a458",
+      "c2/wave.json": "325e0c732f59dbbef02435870ba6abb88ed45e34ca88f3b5ced65f67d753333b",
+      "c3": "8d09063ae1254b3984634f904fcb6f3937bfb760e448e5243d48d8d097188305",
+      "c3/gap.json": "cd6689dbffaba7fa3f7fa495dff24775fc43ef4b6e16c366bf2d093c87410cf5",
+      "c3/scan.json": "09d284c6e138b25daa53ab04f907c4efcb30d1e178101b0be671ac6f02d1891e",
+      "c4": "a9a5acfff249f101d0f44d46090ac48af2af44bd284d1f819897434b7d4bfca5",
+      "c4/measurements.json.gz": "e713e38d32220ae0cd6450bc8eb2a092e4f641e3a51fe642193df80357e2ac9e",
+      "c4/relations-receipt.json": "a651b4399cb23b06b70834faaf435aba973e8accf2c747b45696326ccc6c9438",
+      "c4/routes.json": "763f5556ae45fb851f92f81ec76248d7c1846c120ff3be4d6e0342d788caa8ee",
+      "c5": "ab94ec56ed0e060b46c29363fb87ad79ca43ef932991385e8d253a7d1400059c",
+      "c5/catalog.json": "aac7cbd6f05de0f556057b693108cf5e125b97723bfffd2f61594cdd52b014df",
+      "c6": "16522938dd34936ef233457936f813b023e553c2fd4e6801fa5a5529b5a1fc91",
+      "c6/catalog.json": "208c25ee1f56393cb5f3d6b426e47a98d00dc9210a97ab56127b629b0454e4ae"
+    },
+    "normalized": "df84ea289f1718dde7df7361ab09f27450da6cf44922bb6453a48379245c0842",
+    "verification": "e138773b9b77bc9ede32b64333dacf76a2f729b9b24dde4f6453a161304551b7",
+    "attestation": "39a64f6ebdf68d390ac707fce79066813698dd35af66f13a23b116e1b4bcff9b",
+    "semantic_status": "UNKNOWN",
+    "native": {
+      "c4/measurements.json.gz": {
+        "length": 412229,
+        "sha256": "e45213aaf4d26dfd3ac4b173f3936eb07d274e4bd6a70bbcc7508630436d350f"
+      },
+      "c4/relations-receipt.json": {
+        "length": 739,
+        "sha256": "f5c03d32f81401231410b5e3b5a36a81877dd741e36ae54fb5daf7e13f265eee"
+      },
+      "c4/routes.json": {
+        "length": 4809907,
+        "sha256": "763f5556ae45fb851f92f81ec76248d7c1846c120ff3be4d6e0342d788caa8ee"
+      }
+    }
+  },
+  "attribution": {
+    "E_build_arm": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 2,
+      "self_sys": 0.003006999999999982,
+      "self_user": 0.152644,
+      "wall": 0.15568177299999775
+    },
+    "E_witness_tracking": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 90,
+      "self_sys": 0.00664599999999993,
+      "self_user": 0.12297900000000173,
+      "wall": 0.12961673399996698
+    },
+    "R0_geometry": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 48,
+      "self_sys": 0.002950000000000119,
+      "self_user": 0.08532400000000173,
+      "wall": 0.0883397769999732
+    },
+    "artifact_raw:catalog.json": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 3,
+      "self_sys": 0.0,
+      "self_user": 0.012569999999999304,
+      "wall": 0.012607959999968443
+    },
+    "artifact_raw:gap.json": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0,
+      "self_user": 0.004682999999999993,
+      "wall": 0.004691551999997046
+    },
+    "artifact_raw:measurements.json.gz": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0,
+      "self_user": 0.004177000000000319,
+      "wall": 0.004185646999985693
+    },
+    "artifact_raw:receipt.json": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0,
+      "self_user": 0.003996000000000777,
+      "wall": 0.004001098000003367
+    },
+    "artifact_raw:relations-receipt.json": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0,
+      "self_user": 0.004099000000000075,
+      "wall": 0.004089582000005976
+    },
+    "artifact_raw:routes.json": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0013900000000000023,
+      "self_user": 0.0033209999999996853,
+      "wall": 0.0047131150000154776
+    },
+    "artifact_raw:scan.json": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0,
+      "self_user": 0.004148999999999958,
+      "wall": 0.004156201999990117
+    },
+    "artifact_raw:wave.json": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0038759999999999906,
+      "self_user": 0.0,
+      "wall": 0.003880787000014152
+    },
+    "dispatch:dacf": {
+      "children_sys": 0.04693899999999998,
+      "children_user": 0.48411099999999996,
+      "count": 1,
+      "self_sys": 0.013154999999999972,
+      "self_user": 0.01687599999999989,
+      "wall": 0.5347684329999964
+    },
+    "dispatch:fine": {
+      "children_sys": 0.09115099999999998,
+      "children_user": 0.5621719999999999,
+      "count": 2,
+      "self_sys": 0.10504999999999998,
+      "self_user": 0.9450779999999996,
+      "wall": 1.7254463510000164
+    },
+    "dispatch:full": {
+      "children_sys": 0.161445,
+      "children_user": 0.9243629999999999,
+      "count": 1,
+      "self_sys": 0.28350699999999995,
+      "self_user": 2.14992,
+      "wall": 3.0963495349999874
+    },
+    "dispatch:grid": {
+      "children_sys": 0.016366,
+      "children_user": 0.220724,
+      "count": 1,
+      "self_sys": 0.0004129999999999967,
+      "self_user": 0.009596999999999994,
+      "wall": 0.24576855899999828
+    },
+    "dispatch:original+verify": {
+      "children_sys": 0.0022179999999999978,
+      "children_user": 0.006990000000000052,
+      "count": 1,
+      "self_sys": 0.025892000000000026,
+      "self_user": 0.034544999999999604,
+      "wall": 0.5912541870000041
+    },
+    "dispatch:relations": {
+      "children_sys": 0.04542100000000002,
+      "children_user": 0.4801740000000001,
+      "count": 1,
+      "self_sys": 0.308077,
+      "self_user": 3.1306480000000003,
+      "wall": 3.9562698930000124
+    },
+    "groups": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 180,
+      "self_sys": 0.00778800000000035,
+      "self_user": 0.12709300000000168,
+      "wall": 0.13506658099986169
+    },
+    "gzip_read_hash": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0,
+      "self_user": 0.006460999999999828,
+      "wall": 0.006464741999991475
+    },
+    "gzip_write": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0042120000000001045,
+      "self_user": 0.05709500000000034,
+      "wall": 0.06220893300000796
+    },
+    "independent_verify": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.00019999999999997797,
+      "self_user": 0.0,
+      "wall": 0.20141478400000778
+    },
+    "json_write": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 2,
+      "self_sys": 0.005577999999999972,
+      "self_user": 0.06034399999999973,
+      "wall": 0.07009175599999651
+    },
+    "native_relationships": {
+      "children_sys": 0.044037999999999994,
+      "children_user": 0.4801740000000001,
+      "count": 1,
+      "self_sys": 0.30310899999999996,
+      "self_user": 3.064946,
+      "wall": 3.884024583999988
+    },
+    "normalize_small": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 8,
+      "self_sys": 5.199999999994098e-05,
+      "self_user": 0.0070950000000005176,
+      "wall": 0.007196408999959658
+    },
+    "original_delivery": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0008359999999999479,
+      "self_user": 4.599999999932436e-05,
+      "wall": 0.1593961259999901
+    },
+    "pair_plan": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0002690000000000192,
+      "self_user": 0.0016689999999996985,
+      "wall": 0.0019347559999971509
+    },
+    "paired_spatial": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 3,
+      "self_sys": 0.037223999999999924,
+      "self_user": 1.4935009999999997,
+      "wall": 1.5318652290000045
+    },
+    "reference_fit": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 90,
+      "self_sys": 0.0069270000000000165,
+      "self_user": 0.18221599999999905,
+      "wall": 0.1894656740000471
+    },
+    "relationship_rows": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 270,
+      "self_sys": 0.014487999999999779,
+      "self_user": 0.252351999999997,
+      "wall": 0.2681354879999702
+    },
+    "route_serialize_links": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1307,
+      "self_sys": 0.0,
+      "self_user": 0.0032260000000006173,
+      "wall": 0.003148976999682418
+    },
+    "routes_parse": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 1,
+      "self_sys": 0.0015169999999999906,
+      "self_user": 0.05247899999999994,
+      "wall": 0.05401264900000058
+    },
+    "source_tracks": {
+      "children_sys": 0.0,
+      "children_user": 0.0,
+      "count": 93,
+      "self_sys": 0.18603199999999986,
+      "self_user": 0.41822500000000096,
+      "wall": 0.6048380210000346
+    }
+  },
+  "supervisor": {
+    "children_sys": 1.316139,
+    "children_user": 9.860242,
+    "self_sys": 0.038567000000000004,
+    "self_user": 0.08110400000000001,
+    "wall": 10.809703292999984
+  }
+}
