@@ -1,0 +1,54 @@
+{
+  "summary": {
+    "completed_workers": 12,
+    "exact_projections": 84,
+    "natural_workers": 6,
+    "natural_original_checks": 12,
+    "unique_natural_original_addresses": 2,
+    "deadline_censored_workers": 0,
+    "formal_slot_cap_s": 165
+  },
+  "natural": [
+    {
+      "video_id": "298",
+      "status": "verified_local_projection_only",
+      "bytes": 10132661,
+      "source_frames": 1156
+    },
+    {
+      "video_id": "381",
+      "status": "admitted_not_measured",
+      "bytes": 15611676,
+      "source_frames": 8112
+    },
+    {
+      "video_id": "644",
+      "status": "admitted_not_measured",
+      "bytes": 98946723,
+      "source_frames": 76185
+    }
+  ],
+  "negatives": [
+    {
+      "cell": "U4-one",
+      "status": "failed_before_any_scored_rows",
+      "cause": "wrong relative fixed proof source file",
+      "retry": "not run after the host handoff",
+      "finished_rows": 0
+    },
+    {
+      "cell": "E",
+      "status": "no_online_scope_widening_on_U4_control",
+      "measured_switch_count": 0
+    },
+    {
+      "cell": "dense_CFR_VFR_and_natural_E",
+      "status": "not_run_within_formal_slot"
+    }
+  ],
+  "data_policy": {
+    "media": "retained privately, not published",
+    "receipts": "SHA digests only",
+    "live_agent": "BLOCKED"
+  }
+}
