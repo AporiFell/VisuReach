@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "URO-08 runner calibrate",
+    "status": "failed",
+    "reason": "disk-backed admission rejects tmpfs",
+    "next": "use private overlayfs; do not disable guard"
+  },
+  {
+    "kind": "window adapter development",
+    "status": "failed",
+    "reason": "driver collision in source pin name; renamed, pinned checks retained",
+    "next": "retained separate from timed draws"
+  },
+  {
+    "kind": "hot attachment development",
+    "status": "unsupported",
+    "reason": "initial hook installed after the U4 adapter captured FFmpeg/probe globals; no handoff",
+    "next": "bind only checked generated adapter globals and require 72 verified hits"
+  }
+]

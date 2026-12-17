@@ -1,0 +1,39 @@
+[
+  {
+    "fault": {
+      "rgb_limit": 1,
+      "result_limit": 134217728
+    },
+    "error": "D1 window larger than raw RGB admission budget",
+    "queue": {
+      "slots": 4,
+      "limit": 134217728,
+      "joined": 1,
+      "discarded": 0,
+      "ready": 0,
+      "bytes": 0
+    },
+    "published": false
+  },
+  {
+    "fault": {
+      "rgb_limit": 134217728,
+      "result_limit": 256
+    },
+    "error": "native result exceeds reserved slot",
+    "queue": {
+      "slots": 4,
+      "limit": 256,
+      "submitted": 4,
+      "active": 0,
+      "active_peak": 4,
+      "cancel_requests": 3,
+      "cancelled": 0,
+      "joined": 1,
+      "discarded": 0,
+      "ready": 0,
+      "bytes": 0
+    },
+    "published": false
+  }
+]

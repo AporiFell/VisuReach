@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="830" viewBox="0 0 960 830">
+<title>URO-09 generated mechanism frontier; descriptive medians only</title>
+<style>text{font-family:monospace;font-size:12px}.h{font-size:19px;font-weight:700}</style>
+<rect width="960" height="830" fill="#fff"/><text x="24" y="32" class="h">Whole-request wall seconds vs resource cost</text>
+<text x="24" y="53">72 generated frames, 2 repeats; not natural-video throughput</text>
+<path d="M40,80 v160 h380" fill="none" stroke="#34495e"/>
+<text x="100" y="264">Sampled PSS (MiB), 0–243.5</text>
+<text x="45" y="95">15.2 s</text>
+<circle cx="246.66" cy="97.14" r="5" fill="#506c81"><title>U5: 13.546s / 132.409</title></circle>
+<circle cx="277.02" cy="109.25" r="5" fill="#765d91"><title>U6-A: 12.398s / 151.861</title></circle>
+<circle cx="318.24" cy="110.51" r="5" fill="#707670"><title>A-1: 12.278s / 178.271</title></circle>
+<circle cx="384.26" cy="113.00" r="5" fill="#52a276"><title>A-2: 12.042s / 220.567</title></circle>
+<circle cx="352.28" cy="128.27" r="5" fill="#007b67"><title>A-4: 10.594s / 200.083</title></circle>
+<circle cx="258.68" cy="130.38" r="5" fill="#a83f61"><title>A-2+hot: 10.394s / 140.111</title></circle>
+<circle cx="385.45" cy="127.89" r="5" fill="#ae731c"><title>A-4+hot: 10.630s / 221.335</title></circle>
+<path d="M515,80 v160 h380" fill="none" stroke="#34495e"/>
+<text x="575" y="264">Sampled RSS (MiB), 0–301.0</text>
+<text x="520" y="95">15.2 s</text>
+<circle cx="754.47" cy="97.14" r="5" fill="#506c81"><title>U5: 13.546s / 189.695</title></circle>
+<circle cx="779.92" cy="109.25" r="5" fill="#765d91"><title>U6-A: 12.398s / 209.855</title></circle>
+<circle cx="798.87" cy="110.51" r="5" fill="#707670"><title>A-1: 12.278s / 224.867</title></circle>
+<circle cx="813.07" cy="113.00" r="5" fill="#52a276"><title>A-2: 12.042s / 236.111</title></circle>
+<circle cx="826.90" cy="128.27" r="5" fill="#007b67"><title>A-4: 10.594s / 247.070</title></circle>
+<circle cx="828.07" cy="130.38" r="5" fill="#a83f61"><title>A-2+hot: 10.394s / 247.996</title></circle>
+<circle cx="860.45" cy="127.89" r="5" fill="#ae731c"><title>A-4+hot: 10.630s / 273.648</title></circle>
+<path d="M40,300 v160 h380" fill="none" stroke="#34495e"/>
+<text x="100" y="484">CPU (seconds), 0–15.5</text>
+<text x="45" y="315">15.2 s</text>
+<circle cx="385.45" cy="317.14" r="5" fill="#506c81"><title>U5: 13.546s / 14.085</title></circle>
+<circle cx="354.31" cy="329.25" r="5" fill="#765d91"><title>U6-A: 12.398s / 12.815</title></circle>
+<circle cx="353.45" cy="330.51" r="5" fill="#707670"><title>A-1: 12.278s / 12.780</title></circle>
+<circle cx="373.19" cy="333.00" r="5" fill="#52a276"><title>A-2: 12.042s / 13.584</title></circle>
+<circle cx="347.22" cy="348.27" r="5" fill="#007b67"><title>A-4: 10.594s / 12.526</title></circle>
+<circle cx="327.58" cy="350.38" r="5" fill="#a83f61"><title>A-2+hot: 10.394s / 11.725</title></circle>
+<circle cx="344.08" cy="347.89" r="5" fill="#ae731c"><title>A-4+hot: 10.630s / 12.398</title></circle>
+<path d="M515,300 v160 h380" fill="none" stroke="#34495e"/>
+<text x="575" y="484">Scratch allocated peak (MiB), 0–42.6</text>
+<text x="520" y="315">15.2 s</text>
+<circle cx="860.45" cy="317.14" r="5" fill="#506c81"><title>U5: 13.546s / 38.740</title></circle>
+<circle cx="736.08" cy="329.25" r="5" fill="#765d91"><title>U6-A: 12.398s / 24.793</title></circle>
+<circle cx="745.61" cy="330.51" r="5" fill="#707670"><title>A-1: 12.278s / 25.861</title></circle>
+<circle cx="763.39" cy="333.00" r="5" fill="#52a276"><title>A-2: 12.042s / 27.855</title></circle>
+<circle cx="725.22" cy="348.27" r="5" fill="#007b67"><title>A-4: 10.594s / 23.574</title></circle>
+<circle cx="696.29" cy="350.38" r="5" fill="#a83f61"><title>A-2+hot: 10.394s / 20.330</title></circle>
+<circle cx="715.55" cy="347.89" r="5" fill="#ae731c"><title>A-4+hot: 10.630s / 22.490</title></circle>
+<path d="M40,520 v160 h380" fill="none" stroke="#34495e"/>
+<text x="100" y="704">Storage-attributed writes (MiB), 0–65.6</text>
+<text x="45" y="535">15.2 s</text>
+<circle cx="385.45" cy="537.14" r="5" fill="#506c81"><title>U5: 13.546s / 59.670</title></circle>
+<circle cx="208.78" cy="549.25" r="5" fill="#765d91"><title>U6-A: 12.398s / 29.152</title></circle>
+<circle cx="210.46" cy="550.51" r="5" fill="#707670"><title>A-1: 12.278s / 29.443</title></circle>
+<circle cx="206.81" cy="553.00" r="5" fill="#52a276"><title>A-2: 12.042s / 28.812</title></circle>
+<circle cx="207.08" cy="568.27" r="5" fill="#007b67"><title>A-4: 10.594s / 28.859</title></circle>
+<circle cx="207.05" cy="570.38" r="5" fill="#a83f61"><title>A-2+hot: 10.394s / 28.854</title></circle>
+<circle cx="206.48" cy="567.89" r="5" fill="#ae731c"><title>A-4+hot: 10.630s / 28.756</title></circle>
+<path d="M515,520 v160 h380" fill="none" stroke="#34495e"/>
+<text x="575" y="704">Storage-attributed reads (MiB), 0–10.0</text>
+<text x="520" y="535">15.2 s</text>
+<circle cx="860.45" cy="537.14" r="5" fill="#506c81"><title>U5: 13.546s / 9.053</title></circle>
+<circle cx="515.00" cy="549.25" r="5" fill="#765d91"><title>U6-A: 12.398s / 0.000</title></circle>
+<circle cx="515.00" cy="550.51" r="5" fill="#707670"><title>A-1: 12.278s / 0.000</title></circle>
+<circle cx="515.00" cy="553.00" r="5" fill="#52a276"><title>A-2: 12.042s / 0.000</title></circle>
+<circle cx="515.00" cy="568.27" r="5" fill="#007b67"><title>A-4: 10.594s / 0.000</title></circle>
+<circle cx="515.00" cy="570.38" r="5" fill="#a83f61"><title>A-2+hot: 10.394s / 0.000</title></circle>
+<circle cx="515.00" cy="567.89" r="5" fill="#ae731c"><title>A-4+hot: 10.630s / 0.000</title></circle>
+<circle cx="30" cy="790" r="5" fill="#506c81"/><text x="39" y="794">U5</text>
+<circle cx="161" cy="790" r="5" fill="#765d91"/><text x="170" y="794">U6-A</text>
+<circle cx="292" cy="790" r="5" fill="#707670"/><text x="301" y="794">A-1</text>
+<circle cx="423" cy="790" r="5" fill="#52a276"/><text x="432" y="794">A-2</text>
+<circle cx="554" cy="790" r="5" fill="#007b67"/><text x="563" y="794">A-4</text>
+<circle cx="685" cy="790" r="5" fill="#a83f61"/><text x="694" y="794">A-2+hot</text>
+<circle cx="816" cy="790" r="5" fill="#ae731c"/><text x="825" y="794">A-4+hot</text>
+</svg>

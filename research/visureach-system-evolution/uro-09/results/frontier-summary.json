@@ -1,0 +1,281 @@
+{
+  "fixture": "24552692c9c14c47b421951fa9d1654ef65c6c5184dd0e9f8769475236ff13f6",
+  "clock": "f9ccdb3bfb19b24d29deb60524040979022b0d08e0974694ad4dbfb039dfa3ae",
+  "medians": {
+    "U5": {
+      "wall": 13.54558720749992,
+      "cpu": 14.084687500000001,
+      "monitor": 0.15254600000000001,
+      "threads": 30.0,
+      "decoded": 316.0,
+      "emitted": 264.0,
+      "verification_decode": 40.5,
+      "pss": 132.40869140625,
+      "rss": 189.6953125,
+      "uss": 129.3515625,
+      "disk_peak": 38.740234375,
+      "rchar": 479.4535827636719,
+      "wchar": 104.93599653244019,
+      "read_bytes": 9.052734375,
+      "write_bytes": 59.669921875,
+      "cancelled_write_bytes": 35.927734375,
+      "clip_requests_per_min": 4.430555429035404,
+      "host_steal_s": 1.755000000000006
+    },
+    "U6-A": {
+      "wall": 12.397539113499988,
+      "cpu": 12.814732499999998,
+      "monitor": 0.14496799999999999,
+      "threads": 30.0,
+      "decoded": 316.0,
+      "emitted": 264.0,
+      "verification_decode": 41.5,
+      "pss": 151.86083984375,
+      "rss": 209.85546875,
+      "uss": 148.853515625,
+      "disk_peak": 24.79296875,
+      "rchar": 392.4191966056824,
+      "wchar": 74.2350845336914,
+      "read_bytes": 0.0,
+      "write_bytes": 29.15234375,
+      "cancelled_write_bytes": 19.05078125,
+      "clip_requests_per_min": 4.841833068221369,
+      "host_steal_s": 1.720000000000006
+    },
+    "A-1": {
+      "wall": 12.277696778000063,
+      "cpu": 12.779804500000001,
+      "monitor": 0.14605100000000001,
+      "threads": 30.0,
+      "decoded": 316.0,
+      "emitted": 264.0,
+      "verification_decode": 41.5,
+      "pss": 178.2705078125,
+      "rss": 224.8671875,
+      "uss": 175.201171875,
+      "disk_peak": 25.861328125,
+      "rchar": 392.5110740661621,
+      "wchar": 74.23519134521484,
+      "read_bytes": 0.0,
+      "write_bytes": 29.443359375,
+      "cancelled_write_bytes": 19.05078125,
+      "clip_requests_per_min": 4.899531495926057,
+      "host_steal_s": 1.6849999999999952
+    },
+    "A-2": {
+      "wall": 12.042346820999683,
+      "cpu": 13.5844855,
+      "monitor": 0.15105649999999998,
+      "threads": 30.0,
+      "decoded": 316.0,
+      "emitted": 264.0,
+      "verification_decode": 42.0,
+      "pss": 220.5673828125,
+      "rss": 236.111328125,
+      "uss": 217.412109375,
+      "disk_peak": 27.85546875,
+      "rchar": 392.61880445480347,
+      "wchar": 74.23614263534546,
+      "read_bytes": 0.0,
+      "write_bytes": 28.8125,
+      "cancelled_write_bytes": 19.05078125,
+      "clip_requests_per_min": 5.024886565527165,
+      "host_steal_s": 2.2749999999999986
+    },
+    "A-4": {
+      "wall": 10.594187832499756,
+      "cpu": 12.525856,
+      "monitor": 0.13644249999999997,
+      "threads": 29.0,
+      "decoded": 316.0,
+      "emitted": 264.0,
+      "verification_decode": 41.5,
+      "pss": 200.08251953125,
+      "rss": 247.0703125,
+      "uss": 197.0625,
+      "disk_peak": 23.57421875,
+      "rchar": 392.56559562683105,
+      "wchar": 74.23613452911377,
+      "read_bytes": 0.0,
+      "write_bytes": 28.859375,
+      "cancelled_write_bytes": 19.052734375,
+      "clip_requests_per_min": 5.667052769994978,
+      "host_steal_s": 1.3700000000000045
+    },
+    "A-2+hot": {
+      "wall": 10.394335697499628,
+      "cpu": 11.724959000000002,
+      "monitor": 0.124102,
+      "threads": 30.0,
+      "decoded": 244.0,
+      "emitted": 192.0,
+      "verification_decode": 41.0,
+      "pss": 140.111328125,
+      "rss": 247.99609375,
+      "uss": 137.953125,
+      "disk_peak": 20.330078125,
+      "rchar": 406.7431855201721,
+      "wchar": 61.58320665359497,
+      "read_bytes": 0.0,
+      "write_bytes": 28.853515625,
+      "cancelled_write_bytes": 19.0546875,
+      "clip_requests_per_min": 5.772538522590581,
+      "host_steal_s": 0.8049999999999997
+    },
+    "A-4+hot": {
+      "wall": 10.630105837500196,
+      "cpu": 12.397772,
+      "monitor": 0.11917299999999999,
+      "threads": 28.5,
+      "decoded": 244.0,
+      "emitted": 192.0,
+      "verification_decode": 41.0,
+      "pss": 221.33544921875,
+      "rss": 273.6484375,
+      "uss": 218.314453125,
+      "disk_peak": 22.490234375,
+      "rchar": 406.85121631622314,
+      "wchar": 61.58065462112427,
+      "read_bytes": 0.0,
+      "write_bytes": 28.755859375,
+      "cancelled_write_bytes": 19.0546875,
+      "clip_requests_per_min": 5.6460783611182395,
+      "host_steal_s": 1.115000000000002
+    }
+  },
+  "contrasts": [
+    {
+      "baseline": "U5",
+      "candidate": "U6-A",
+      "saved_s": [
+        1.0963857240003563,
+        1.1997104639995086
+      ],
+      "pss_delta_mib": [
+        34.4580078125,
+        4.4462890625
+      ],
+      "median_relative_saved_pct": 8.475439834489281,
+      "median_pss_increase_gib": 0.018996238708496094,
+      "seconds_saved_per_extra_gib": 60.4355478796161,
+      "eligibility": "2% wall, 8 MiB PSS, consistent signs; descriptive only"
+    },
+    {
+      "baseline": "A-1",
+      "candidate": "A-2",
+      "saved_s": [
+        -0.248591358998965,
+        0.7192912729997261
+      ],
+      "pss_delta_mib": [
+        15.5361328125,
+        69.0576171875
+      ],
+      "median_relative_saved_pct": 1.916890124067041,
+      "median_pss_increase_gib": 0.0413055419921875,
+      "seconds_saved_per_extra_gib": null,
+      "eligibility": "2% wall, 8 MiB PSS, consistent signs; descriptive only"
+    },
+    {
+      "baseline": "A-2",
+      "candidate": "A-4",
+      "saved_s": [
+        2.289348293999865,
+        0.6069696829999884
+      ],
+      "pss_delta_mib": [
+        -19.5478515625,
+        -21.421875
+      ],
+      "median_relative_saved_pct": 12.02555457026531,
+      "median_pss_increase_gib": -0.020004749298095703,
+      "seconds_saved_per_extra_gib": null,
+      "eligibility": "2% wall, 8 MiB PSS, consistent signs; descriptive only"
+    },
+    {
+      "baseline": "A-2",
+      "candidate": "A-2+hot",
+      "saved_s": [
+        2.8104840949999925,
+        0.4855381520001174
+      ],
+      "pss_delta_mib": [
+        -74.8310546875,
+        -86.0810546875
+      ],
+      "median_relative_saved_pct": 13.685132540994589,
+      "median_pss_increase_gib": -0.07857036590576172,
+      "seconds_saved_per_extra_gib": null,
+      "eligibility": "2% wall, 8 MiB PSS, consistent signs; descriptive only"
+    },
+    {
+      "baseline": "A-4",
+      "candidate": "A-4+hot",
+      "saved_s": [
+        0.04380769099952886,
+        -0.11564370100040833
+      ],
+      "pss_delta_mib": [
+        40.669921875,
+        1.8359375
+      ],
+      "median_relative_saved_pct": -0.33903500266678477,
+      "median_pss_increase_gib": 0.02075481414794922,
+      "seconds_saved_per_extra_gib": null,
+      "eligibility": "2% wall, 8 MiB PSS, consistent signs; descriptive only"
+    },
+    {
+      "baseline": "A-2+hot",
+      "candidate": "A-4+hot",
+      "saved_s": [
+        -0.4773281100005988,
+        0.005787829999462701
+      ],
+      "pss_delta_mib": [
+        95.953125,
+        66.4951171875
+      ],
+      "median_relative_saved_pct": -2.2682559700018436,
+      "median_pss_increase_gib": 0.07932043075561523,
+      "seconds_saved_per_extra_gib": null,
+      "eligibility": "2% wall, 8 MiB PSS, consistent signs; descriptive only"
+    }
+  ],
+  "pareto": {
+    "cpu": [
+      "A-2+hot"
+    ],
+    "pss": [
+      "U5",
+      "A-2+hot"
+    ],
+    "rss": [
+      "U5",
+      "U6-A",
+      "A-1",
+      "A-2",
+      "A-4",
+      "A-2+hot"
+    ],
+    "disk_peak": [
+      "A-2+hot"
+    ],
+    "read_bytes": [
+      "A-2+hot"
+    ],
+    "write_bytes": [
+      "A-2+hot",
+      "A-4+hot"
+    ]
+  },
+  "pareto_full": [
+    "U5",
+    "U6-A",
+    "A-1",
+    "A-2",
+    "A-4",
+    "A-2+hot",
+    "A-4+hot"
+  ],
+  "wall_cpu_rss_pss_disk_units": "seconds and MiB"
+}

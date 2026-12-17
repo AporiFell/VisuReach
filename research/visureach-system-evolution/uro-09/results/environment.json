@@ -1,0 +1,26 @@
+{
+  "pinned_baseline": "20b36afb17f55b9e6302c75bbf8a16a44d3b2242",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "opencv": "5.1.0",
+  "psutil": "7.2.2",
+  "scipy": "1.17.0",
+  "pillow": "13.0.0",
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "node": "v24.24.0",
+  "source_kind": "generated mechanism control, FFV1 320x192 six actual native windows",
+  "raw_source_sha256": "24552692c9c14c47b421951fa9d1654ef65c6c5184dd0e9f8769475236ff13f6",
+  "parallel_heavy_trials": false,
+  "cpu_set": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "supervisor_cpu": [
+    0
+  ],
+  "clock": "monotonic",
+  "pss_is_hard_limit": false,
+  "disk": "overlayfs, page cache not flushed"
+}

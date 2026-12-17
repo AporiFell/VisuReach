@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="448" viewBox="0 0 880 448">
+<title>URO-09 window scaling and memory trade-offs</title>
+<rect width="880" height="448" fill="white"/>
+<style>text{font-family:monospace;font-size:12px}</style>
+<text x="24" y="29">Ordered windows: synthetic requests/min</text>
+<text x="471" y="29">Adjacent configurations: ms saved per MiB actual PSS</text>
+<text x="24" y="409">Per-request serial throughput only; not concurrent natural throughput.  N/A: unstable or too small.</text>
+<path d="M70,50 v300 h300" fill="none" stroke="#444"/>
+<circle cx="70" cy="126.64066014996098" r="4" fill="#007b67"/><text x="56" y="116.64066014996098">4.90</text>
+<circle cx="170" cy="120.92598608036056" r="4" fill="#007b67"/><text x="156" y="110.92598608036056">5.02</text>
+<circle cx="370" cy="91.65097894484143" r="4" fill="#007b67"/><text x="356" y="81.65097894484143">5.67</text>
+<polyline points="70,126.64066014996098 170,120.92598608036056 370,91.65097894484143" fill="none" stroke="#007b67"/>
+<circle cx="170" cy="86.84210526315786" r="4" fill="#a83f61"/><text x="156" y="76.84210526315786">5.77</text>
+<circle cx="370" cy="92.60715814776086" r="4" fill="#a83f61"/><text x="356" y="82.60715814776086">5.65</text>
+<polyline points="170,86.84210526315786 370,92.60715814776086" fill="none" stroke="#a83f61"/>
+<text x="70" y="369">1</text>
+<text x="170" y="369">2</text>
+<text x="370" y="369">4</text>
+<text x="471" y="68">U5 to U6-A: +59.019</text>
+<text x="471" y="113">A-1 to A-2: N/A</text>
+<text x="471" y="158">A-2 to A-4: N/A</text>
+<text x="471" y="203">A-2 to A-2+hot: N/A</text>
+<text x="471" y="248">A-4 to A-4+hot: N/A</text>
+<text x="471" y="293">A-2+hot to A-4+hot: N/A</text>
+<text x="24" y="389" fill="#007b67">Cold raster</text><text x="145" y="389" fill="#a83f61">Hot raster</text>
+</svg>
