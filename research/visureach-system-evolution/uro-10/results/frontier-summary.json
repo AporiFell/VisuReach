@@ -1,0 +1,222 @@
+{
+  "matrix": [
+    "#298 exact frozen natural source serial same-host"
+  ],
+  "completed_verified": 8,
+  "full_reverse_complete": true,
+  "observed": {
+    "joint": {
+      "n": 2,
+      "wall": 346.8669669770002,
+      "cpu": 362.55840149999995,
+      "disk_peak": 1286.416015625,
+      "rss": 1032.669921875,
+      "pss": 1017.95654296875,
+      "uss": 1014.72265625,
+      "read_bytes": 20.583984375,
+      "write_bytes": 1592.716796875,
+      "rchar": 6116.814088821411,
+      "wchar": 2395.9805579185486,
+      "analysis_decoded": 6681.0,
+      "analysis_emitted": 4880.0,
+      "proof_decoded": 586.0,
+      "grid_wall": 3.0673248855000566,
+      "grid_cpu": 3.103124,
+      "full_wall": 66.50066391649943,
+      "full_cpu": 72.96795900000001,
+      "dacf_wall": 6.242550002500138,
+      "dacf_cpu": 8.197591499999994,
+      "relations_wall": 240.60185467600058,
+      "relations_cpu": 242.82865750000002,
+      "fine_wall": 22.95662377699955,
+      "fine_cpu": 25.647900499999963,
+      "original+verify_wall": 5.492940785499741,
+      "original+verify_cpu": 0.13782050000000368
+    },
+    "U6-A": {
+      "n": 2,
+      "wall": 278.6389475885003,
+      "cpu": 291.1851485,
+      "disk_peak": 709.458984375,
+      "rss": 1196.98046875,
+      "pss": 1163.3115234375,
+      "uss": 1160.13671875,
+      "read_bytes": 23.326171875,
+      "write_bytes": 714.220703125,
+      "rchar": 1637.1188616752625,
+      "wchar": 1516.722237110138,
+      "analysis_decoded": 6681.0,
+      "analysis_emitted": 4880.0,
+      "proof_decoded": 586.5,
+      "grid_wall": 3.06203320800023,
+      "grid_cpu": 3.0917630000000003,
+      "full_wall": 58.942023000500285,
+      "full_cpu": 63.34883249999999,
+      "dacf_wall": 6.1964743489998,
+      "dacf_cpu": 8.01659750000001,
+      "relations_wall": 184.04232741849955,
+      "relations_cpu": 185.4297575,
+      "fine_wall": 22.3316329459999,
+      "fine_cpu": 24.96418250000005,
+      "original+verify_wall": 2.1743270350002604,
+      "original+verify_cpu": 0.1165489999999636
+    },
+    "A2": {
+      "n": 2,
+      "wall": 276.6695195999996,
+      "cpu": 298.848551,
+      "disk_peak": 709.47265625,
+      "rss": 1845.498046875,
+      "pss": 1838.783203125,
+      "uss": 1835.685546875,
+      "read_bytes": 12.64453125,
+      "write_bytes": 713.4921875,
+      "rchar": 1637.2052564620972,
+      "wchar": 1516.7112975120544,
+      "analysis_decoded": 6681.0,
+      "analysis_emitted": 4880.0,
+      "proof_decoded": 588.0,
+      "grid_wall": 2.864396355500503,
+      "grid_cpu": 2.8933125,
+      "full_wall": 52.06984860750026,
+      "full_cpu": 65.3459395,
+      "dacf_wall": 6.296795603499959,
+      "dacf_cpu": 8.094185500000009,
+      "relations_wall": 187.69150407549978,
+      "relations_cpu": 189.650176,
+      "fine_wall": 23.28356979550017,
+      "fine_cpu": 26.157569499999994,
+      "original+verify_wall": 2.339014758500525,
+      "original+verify_cpu": 0.1175230000000056
+    },
+    "A2-hot": {
+      "n": 2,
+      "wall": 276.95496993049983,
+      "cpu": 297.923516,
+      "disk_peak": 709.439453125,
+      "rss": 1842.748046875,
+      "pss": 1834.5078125,
+      "uss": 1831.41015625,
+      "read_bytes": 20.369140625,
+      "write_bytes": 713.740234375,
+      "rchar": 1476.1507606506348,
+      "wchar": 1326.2160625457764,
+      "analysis_decoded": 5525.0,
+      "analysis_emitted": 3724.0,
+      "proof_decoded": 585.5,
+      "grid_wall": 3.1782565975004218,
+      "grid_cpu": 3.202439,
+      "full_wall": 53.32172717100002,
+      "full_cpu": 66.682047,
+      "dacf_wall": 6.660499931999766,
+      "dacf_cpu": 9.272538499999996,
+      "relations_wall": 186.59392893850008,
+      "relations_cpu": 186.431259,
+      "fine_wall": 22.7285032639993,
+      "fine_cpu": 25.59010999999998,
+      "original+verify_wall": 2.28330402399979,
+      "original+verify_cpu": 0.13907049999997412
+    }
+  },
+  "pairs": [
+    {
+      "a": "joint",
+      "b": "U6-A",
+      "matched_pairs": 2,
+      "traces": [
+        {
+          "saved_wall_s": 72.42609196199919,
+          "relative_saved_pct": 20.30140917361214,
+          "actual_pss_delta_mib": 134.4375,
+          "original_unchanged": true
+        },
+        {
+          "saved_wall_s": 64.02994681500059,
+          "relative_saved_pct": 19.001116348648328,
+          "actual_pss_delta_mib": 156.2724609375,
+          "original_unchanged": true
+        }
+      ],
+      "median_saved_s": 68.22801938849989,
+      "median_saved_pct": 19.651262761130234,
+      "memory_tradeoff_s_per_gib": 480.6542688012285,
+      "interpretation": "descriptive even if both directions agree"
+    },
+    {
+      "a": "U6-A",
+      "b": "A2",
+      "matched_pairs": 2,
+      "traces": [
+        {
+          "saved_wall_s": 1.187162554000679,
+          "relative_saved_pct": 0.4175328785342325,
+          "actual_pss_delta_mib": 681.298828125,
+          "original_unchanged": true
+        },
+        {
+          "saved_wall_s": 2.751693423000688,
+          "relative_saved_pct": 1.0081310443961544,
+          "actual_pss_delta_mib": 669.64453125,
+          "original_unchanged": true
+        }
+      ],
+      "median_saved_s": 1.9694279885006836,
+      "median_saved_pct": 0.7128319614651935,
+      "memory_tradeoff_s_per_gib": null,
+      "interpretation": "descriptive even if both directions agree"
+    },
+    {
+      "a": "A2",
+      "b": "A2-hot",
+      "matched_pairs": 2,
+      "traces": [
+        {
+          "saved_wall_s": 9.21989381900039,
+          "relative_saved_pct": 3.2562933934400795,
+          "actual_pss_delta_mib": -1.98046875,
+          "original_unchanged": true
+        },
+        {
+          "saved_wall_s": -9.79079448000084,
+          "relative_saved_pct": -3.623559136320975,
+          "actual_pss_delta_mib": -6.5703125,
+          "original_unchanged": true
+        }
+      ],
+      "median_saved_s": -0.2854503305002254,
+      "median_saved_pct": -0.18363287144044782,
+      "memory_tradeoff_s_per_gib": null,
+      "interpretation": "descriptive even if both directions agree"
+    }
+  ],
+  "pareto": {
+    "pss": [
+      "joint",
+      "U6-A",
+      "A2",
+      "A2-hot"
+    ],
+    "rss": [
+      "joint",
+      "U6-A",
+      "A2",
+      "A2-hot"
+    ],
+    "cpu": [
+      "U6-A",
+      "A2",
+      "A2-hot"
+    ],
+    "disk_peak": [
+      "A2",
+      "A2-hot"
+    ],
+    "read_bytes": [
+      "A2"
+    ],
+    "write_bytes": [
+      "A2"
+    ]
+  },
+  "blocked_or_censored": []
+}

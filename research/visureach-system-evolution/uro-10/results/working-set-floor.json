@@ -1,0 +1,35 @@
+[
+  {
+    "case": "298",
+    "sha256": "70eceac669f198c10a4b7da216ed2fdb58c0bfe5a39a2a7bd56207e91b5d3fc6",
+    "frames": 1156,
+    "windows": 2,
+    "uncompressed_bgr": 199756800,
+    "gray": 66585600,
+    "current_native_relation_working_planes": 266342400,
+    "historical_distinct_relation_roots": 3818,
+    "status": "exact source capacity lower bound, not new runtime RSS"
+  },
+  {
+    "case": "381",
+    "sha256": "3babf618841cea0800bd4c6bf94d86ce455cc7e53cd351f64e0a80d6598f3895",
+    "frames": 8112,
+    "windows": 12,
+    "uncompressed_bgr": 1401753600,
+    "gray": 467251200,
+    "current_native_relation_working_planes": 1869004800,
+    "historical_distinct_relation_roots": 27881,
+    "status": "exact source capacity lower bound, not new runtime RSS"
+  },
+  {
+    "case": "644",
+    "sha256": "0d316d8cde6beeabb7a118036221f3a98855765a46e2660c1127218048c51073",
+    "frames": 76185,
+    "windows": 102,
+    "uncompressed_bgr": 13164768000,
+    "gray": 4388256000,
+    "current_native_relation_working_planes": 17553024000,
+    "historical_distinct_relation_roots": 257500,
+    "status": "exact source capacity lower bound, not new runtime RSS"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "baseline": "444a32d3a2d63b6a0f7d49dba4722655ed535cbe",
+  "qcsf6": "PARTIAL",
+  "status": "PARTIAL",
+  "real_source_298_complete_verified": 8,
+  "files_sha256": {
+    "README.md": "fa4e8d142cc0caf2db46108c4b0f60e3abd683ae73bb4f43074a4cc5a85edf36",
+    "RESULTS.md": "3da2f10d70ebcf8a9fbd5e061993395ed774b28a7d7431579bf4110f5ddc08e3",
+    "anon_phases.py": "686ee894f7b78b46cd8cce8fe7837641884867db5e896fc1340a7b229a564175",
+    "frontier.svg": "6ff6fbdbc53b64fae2d9832b362f56b9805960652969c4868e4e3b76259d1dcf",
+    "frontier10.py": "2766414e48d759e6c9f47fd1ad8ed1856f2f2e6988a864dcb3eb57465ef07b4c",
+    "plot10.py": "161552b5af100820bcb2704ced393385efd7aa8a8c1fad44bdbeb500dd71fda0",
+    "raster_audit.py": "1783520ef44d77cf446c479a2b58fa124f81ead189cc57f5714cb7de7e48d7e3",
+    "results/anon-phases.jsonl": "fe050467c98b11d87d093121767afd6ddb4642dca9ef12bbdfbd4c788e03cbf6",
+    "results/availability-initial.jsonl": "0b21a396da5d177e75ada7d3ab470a2df6bb7c94dcf9756acd166a9adf0ac029",
+    "results/availability.jsonl": "1d9e194529d27d95636720856d19f780bc8b935ba2f634f1cfc98cab3c3f5720",
+    "results/debug-controls.json": "67032eb715b8aff3c4696e2b2e92666ae09968d0b3841ba7475478389aabc9e6",
+    "results/frontier-summary.json": "e18073cb184c92605b97f22e5fde2b13780d37bb1d889c955e9c1882a9b41caa",
+    "results/real-298.jsonl": "cf95a01c794e3d358d1a0ce3ea8b9ab1a6cf6249a40776982afa9e9259a1c376",
+    "results/working-set-floor.json": "82eeede305c74a0c93113a8241266d82a7c3cac28aa9457ea7f6076219306918",
+    "run10.py": "27366872d3135b6c5430ce7c4c6faeef9647fc8ba0a01597ae5dcc6750d1e4a0",
+    "sanitize10.py": "7bf3604cf1b10055c2892fb4250f4113d123f8c667ea55f0f70cf9acc5d7e1ba",
+    "test10.py": "892178c0e1ff092792c979ef7567b9170c56d107aa10846ce8722176f2f448e2",
+    "trials10.py": "0b41131c880bd693a22cd8e74b4bb3c4a2d848a4ea6df3902b8271d6a4a233a6"
+  }
+}

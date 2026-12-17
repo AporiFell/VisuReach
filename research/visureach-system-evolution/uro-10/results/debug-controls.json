@@ -1,0 +1,5 @@
+[
+  {"test":"generated control, no formal timings","status":"initially failed","reason":"runner symbol collided with the pinned parent supervisor","resolution":"isolated runner global names"},
+  {"test":"generated visual-control startup","status":"failed before exact results","reason":"clone of native method needed an explicit superclass anchor","resolution":"preserved explicit ReuseCheckpoint lookup; both true natural BGR requests subsequently passed; RGB extension not yet accepted"},
+  {"test":"first natural joint outer exporter","status":"exporter failed, native supervisor completed and matched historical bytes","reason":"optional early-proof flag is not supplied for completed rows","resolution":"recovered native row, left outer timestamps and host snapshots null without re-running"}
+]

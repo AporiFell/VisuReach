@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 840" role="img">
+<title>URO-10 resource frontier on genuine Video-MME #298</title>
+<style>text{font:13px system-ui,sans-serif}.h{font-size:20px;font-weight:bold}</style>
+<rect width="960" height="840" fill="white"/>
+<text class="h" x="25" y="27">Natural #298: full wall seconds vs measured resources</text>
+<text x="25" y="50">Exact whole-request receipts: 8/8; both orders</text>
+<rect x="25" y="77" width="420" height="145" fill="#f2f5f7"/>
+<text x="25" y="244">Peak PSS (MiB) (0 – 2022.7)</text>
+<text x="31" y="93">392.0 s</text>
+<circle cx="236.79" cy="104.96" r="6" fill="#354b7c"><title>joint: 1017.96, 346.87s</title></circle>
+<circle cx="265.18" cy="127.58" r="6" fill="#00857a"><title>U6-A: 1163.31, 278.64s</title></circle>
+<circle cx="397.09" cy="128.24" r="6" fill="#986100"><title>A2: 1838.78, 276.67s</title></circle>
+<circle cx="396.26" cy="128.14" r="6" fill="#a93562"><title>A2-hot: 1834.51, 276.95s</title></circle>
+<rect x="500" y="77" width="420" height="145" fill="#f2f5f7"/>
+<text x="500" y="244">Peak RSS (MiB) (0 – 2030.0)</text>
+<text x="506" y="93">392.0 s</text>
+<circle cx="713.93" cy="104.96" r="6" fill="#354b7c"><title>joint: 1032.67, 346.87s</title></circle>
+<circle cx="745.90" cy="127.58" r="6" fill="#00857a"><title>U6-A: 1196.98, 278.64s</title></circle>
+<circle cx="872.09" cy="128.24" r="6" fill="#986100"><title>A2: 1845.50, 276.67s</title></circle>
+<circle cx="871.56" cy="128.14" r="6" fill="#a93562"><title>A2-hot: 1842.75, 276.95s</title></circle>
+<rect x="25" y="282" width="420" height="145" fill="#f2f5f7"/>
+<text x="25" y="449">Task CPU (s) (0 – 398.8)</text>
+<text x="31" y="298">392.0 s</text>
+<circle cx="397.09" cy="309.96" r="6" fill="#354b7c"><title>joint: 362.56, 346.87s</title></circle>
+<circle cx="326.40" cy="332.58" r="6" fill="#00857a"><title>U6-A: 291.19, 278.64s</title></circle>
+<circle cx="333.99" cy="333.24" r="6" fill="#986100"><title>A2: 298.85, 276.67s</title></circle>
+<circle cx="333.07" cy="333.14" r="6" fill="#a93562"><title>A2-hot: 297.92, 276.95s</title></circle>
+<rect x="500" y="282" width="420" height="145" fill="#f2f5f7"/>
+<text x="500" y="449">Scratch allocated peak (MiB) (0 – 1415.1)</text>
+<text x="506" y="298">392.0 s</text>
+<circle cx="872.09" cy="309.96" r="6" fill="#354b7c"><title>joint: 1286.42, 346.87s</title></circle>
+<circle cx="711.04" cy="332.58" r="6" fill="#00857a"><title>U6-A: 709.46, 278.64s</title></circle>
+<circle cx="711.04" cy="333.24" r="6" fill="#986100"><title>A2: 709.47, 276.67s</title></circle>
+<circle cx="711.03" cy="333.14" r="6" fill="#a93562"><title>A2-hot: 709.44, 276.95s</title></circle>
+<rect x="25" y="487" width="420" height="145" fill="#f2f5f7"/>
+<text x="25" y="654">Storage reads (MiB) (0 – 25.7)</text>
+<text x="31" y="503">392.0 s</text>
+<circle cx="354.88" cy="514.96" r="6" fill="#354b7c"><title>joint: 20.58, 346.87s</title></circle>
+<circle cx="397.09" cy="537.58" r="6" fill="#00857a"><title>U6-A: 23.33, 278.64s</title></circle>
+<circle cx="232.65" cy="538.24" r="6" fill="#986100"><title>A2: 12.64, 276.67s</title></circle>
+<circle cx="351.57" cy="538.14" r="6" fill="#a93562"><title>A2-hot: 20.37, 276.95s</title></circle>
+<rect x="500" y="487" width="420" height="145" fill="#f2f5f7"/>
+<text x="500" y="654">Storage writes (MiB) (0 – 1752.0)</text>
+<text x="506" y="503">392.0 s</text>
+<circle cx="872.09" cy="514.96" r="6" fill="#354b7c"><title>joint: 1592.72, 346.87s</title></circle>
+<circle cx="674.03" cy="537.58" r="6" fill="#00857a"><title>U6-A: 714.22, 278.64s</title></circle>
+<circle cx="673.86" cy="538.24" r="6" fill="#986100"><title>A2: 713.49, 276.67s</title></circle>
+<circle cx="673.92" cy="538.14" r="6" fill="#a93562"><title>A2-hot: 713.74, 276.95s</title></circle>
+<circle cx="30" cy="705" r="5" fill="#354b7c"/><text x="41" y="709">joint (2 runs)</text>
+<circle cx="260" cy="705" r="5" fill="#00857a"/><text x="271" y="709">U6-A (2 runs)</text>
+<circle cx="490" cy="705" r="5" fill="#986100"/><text x="501" y="709">A2 (2 runs)</text>
+<circle cx="720" cy="705" r="5" fill="#a93562"/><text x="731" y="709">A2-hot (2 runs)</text>
+<text x="25" y="741">joint → U6-A: 480.7 s per added GiB sampled PSS</text>
+<text x="25" y="763">U6-A → A2: not stable/applicable</text>
+<text x="25" y="785">A2 → A2-hot: not stable/applicable</text>
+</svg>
