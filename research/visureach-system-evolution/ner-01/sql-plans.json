@@ -1,0 +1,18 @@
+{
+  "interval_count": 3,
+  "closure_count": 5,
+  "interval": [
+    "SEARCH edges USING COVERING INDEX ix (p<?)"
+  ],
+  "closure": [
+    "CO-ROUTINE reach",
+    "SETUP",
+    "SEARCH edges USING COVERING INDEX ix (p=?)",
+    "RECURSIVE STEP",
+    "SCAN r",
+    "SEARCH e USING COVERING INDEX ix (p=?)",
+    "SCAN reach",
+    "USE TEMP B-TREE FOR ORDER BY"
+  ],
+  "scope": "Synthetic exact-tick support only. CTE enumerates dependency candidates, not E first success."
+}
