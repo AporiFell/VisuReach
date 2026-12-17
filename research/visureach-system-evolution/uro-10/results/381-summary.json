@@ -1,0 +1,134 @@
+{
+  "status": "stopped requests are right censored; no whole-request delta",
+  "planned_roots": 27881,
+  "overview": [
+    {
+      "arm": "joint",
+      "status": "stopped",
+      "reason": "wall",
+      "wall": 510.1526476900017,
+      "cpu": 545.168399,
+      "stage": "relations",
+      "tree_peak": {
+        "rss": 910622720,
+        "pss": 873473024,
+        "uss": 870596608
+      },
+      "disk_peak_bytes": 2885853184,
+      "roots_checkpointed": 3584,
+      "original_independently_verified": false
+    },
+    {
+      "arm": "381-C",
+      "status": "stopped",
+      "reason": "wall",
+      "wall": 510.18196861899924,
+      "cpu": 696.210567,
+      "stage": "relations",
+      "tree_peak": {
+        "rss": 1938542592,
+        "pss": 1804315648,
+        "uss": 1801433088
+      },
+      "disk_peak_bytes": 3349049344,
+      "roots_checkpointed": 8480,
+      "original_independently_verified": false
+    }
+  ],
+  "equal_root_diagnostic": {
+    "roots": 288,
+    "prefix_frame_support": 93,
+    "ablation": "exact PairLK memo over recipe-compatible R0 and base tracks",
+    "result": "same per-root ordered ranking, observation and witnesses; R1 not in this prefix, no global E join, spatial or verification",
+    "runs": [
+      {
+        "reuse": false,
+        "wall_s": 6.350059202,
+        "cpu_s": 6.330186132,
+        "compatible_LK_hits": 0
+      },
+      {
+        "reuse": true,
+        "wall_s": 6.190910003,
+        "cpu_s": 6.188378764,
+        "compatible_LK_hits": 158
+      },
+      {
+        "reuse": true,
+        "wall_s": 6.057602906,
+        "cpu_s": 6.041367118,
+        "compatible_LK_hits": 158
+      },
+      {
+        "reuse": false,
+        "wall_s": 6.42838505,
+        "cpu_s": 6.403219956,
+        "compatible_LK_hits": 0
+      }
+    ]
+  },
+  "complete_verified_stages": {
+    "full": {
+      "status": "matched stage only",
+      "sealed_files": {
+        "receipt.json": {
+          "length": 7963068,
+          "sha256": "e9cd3681b210270cc4acc3ae5176f8f08d0f80f042127eec91df0604954c3f32"
+        },
+        "catalog.json": {
+          "length": 73806911,
+          "sha256": "5142d1113e4004025bb24a6deefdc0d40ad3e3d064e01c1616b6b523108722e2"
+        },
+        "wave.json": {
+          "length": 9878979,
+          "sha256": "66fb95ca7d2c41d4e775f804434a82ab7dcdbf97924326f1a0ebfc62bc6449a4"
+        }
+      },
+      "seconds": {
+        "wall": [
+          385.6832843730008,
+          198.54123537499981
+        ],
+        "cpu": [
+          407.985773,
+          371.96444400000007
+        ]
+      },
+      "wall_saved_s": 187.14204899800097,
+      "cpu_saved_s": 36.02132899999992,
+      "pss_phase_mib": [
+        833.0087890625,
+        1720.7294921875
+      ]
+    },
+    "dacf": {
+      "status": "matched stage only",
+      "sealed_files": {
+        "scan.json": {
+          "length": 4693571,
+          "sha256": "1f32fe00b02cefcefdc4166637436bb9cc9b222e94d6c99f9a17cd034779ecbf"
+        },
+        "gap.json": {
+          "length": 2444,
+          "sha256": "d830fc7514b0846a46813b126b4e8ca14048bf6edd22e9fe900cb0ba8177ca13"
+        }
+      },
+      "seconds": {
+        "wall": [
+          7.889981379999881,
+          8.36038452899993
+        ],
+        "cpu": [
+          14.571931999999947,
+          15.232780999999989
+        ]
+      },
+      "wall_saved_s": -0.47040314900004887,
+      "cpu_saved_s": -0.6608490000000415,
+      "pss_phase_mib": [
+        805.0859375,
+        1705.96875
+      ]
+    }
+  }
+}

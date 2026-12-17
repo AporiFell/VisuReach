@@ -1,0 +1,16 @@
+{
+  "baseline": "24a6975c97181ae02b1698920dafe00303cb995d",
+  "status": "PARTIAL",
+  "qcsf6": "PARTIAL",
+  "files_sha256": {
+    "MEDIUM-LONG.md": "700efb0637bcae2444c064abe25d9bd0c7b1f4475d1816d464e0e99b74851e50",
+    "medium_readout.py": "9f4673d374b36e5ca6646c1168d91cc2eec961fdd51d4760309c84169d192ef8",
+    "stage644.py": "db09544282bba62647627eb0312aa58b4138f0f40775ce82f3b27e79fb851690",
+    "verify_medium_long.py": "7f365912567e1caa6d3a07d769b4bba1760f03e1fd6c8b15f3e7b9ee7984400d",
+    "results/381-510.jsonl": "b74d1122cb69fc20b16ee60524dd56bb3a16882409e26dccbc489417e9cbc626",
+    "results/381-prefix.json": "eaf67bc5df8d53563f8d1eef09f617eb500c9a1f38457c1220eaf1b175002204",
+    "results/381-stage-seals.jsonl": "deb7799d5d05a3cbbe516d43761167f161808ca9de82e4516bc4fdd4c73a51c5",
+    "results/381-summary.json": "a647d030e90c9ff289c0a02ac4fc20d18485684c83e8ae569cb4bc617bd716f7",
+    "results/644-stage.jsonl": "0bcc2aca65200fced4285934894f59db92aca0c1962ecd46de59686b78a67ee4"
+  }
+}
