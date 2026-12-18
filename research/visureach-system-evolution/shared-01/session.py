@@ -37,17 +37,23 @@ class Session:
         self.probe = delta(t)
         self.binding = digest([self.meta, self.clock])
         self.pts = tuple(row["pts"] for row in self.clock)
-        self._manifest()
-        if lane == "A":
-            from baseline import Full
-            self.baseline = Full(self)
-        if lane in ("D", "E"):
-            from shared import Shared
-            self.start()
-            self.shared = Shared(self.state, self.index, screen, self.check)
-            if lane == "E":
-                self.shared.prepare()
-        self.guard()
+        try:
+            self._manifest()
+            if lane == "A":
+                from baseline import Full
+                self.baseline = Full(self)
+            if lane in ("D", "E"):
+                from shared import Shared
+                self.start()
+                self.shared = Shared(self.state, self.index, screen, self.check)
+                if lane == "E":
+                    self.shared.prepare()
+            self.guard()
+        except BaseException:
+            # __enter__ has not yielded a task yet. Drop every retained page
+            # even if a caller keeps the preparation exception and traceback.
+            self.close()
+            raise
 
     def _manifest(self):
         # Exactly the DDEE measurement projection. No invented D1-D6 nominations.

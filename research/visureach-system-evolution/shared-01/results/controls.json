@@ -1,0 +1,29 @@
+{
+  "shared-01": {
+    "passed": [
+      "test_cancel_during_preparation",
+      "test_catalogue_spatial",
+      "test_changed_clock_revocation_recovery",
+      "test_cross_window",
+      "test_memory_and_revised_file",
+      "test_native_to_shared",
+      "test_unknown_and_aks",
+      "test_vfr"
+    ]
+  },
+  "ddee-02": {
+    "passed": [
+      "test_adviser_requires_past_expansion_and_resources",
+      "test_clock_lease_equivalence_and_grant_rejection",
+      "test_explicit_remaining_reuses_and_respects_budget",
+      "test_feature_state_matches_rows_with_visual_eviction",
+      "test_missing_native_state_fails_without_commit",
+      "test_native_tap_exact_first_then_successful_import",
+      "test_tiny_native_state_cap_does_not_change_native_output"
+    ]
+  },
+  "ner-02": {
+    "sift_cases_passed": 126,
+    "fallback_calls": 4
+  }
+}

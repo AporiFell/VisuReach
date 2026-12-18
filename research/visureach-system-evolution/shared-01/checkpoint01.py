@@ -5,12 +5,16 @@ from pathlib import Path
 import subprocess
 import sys
 
-from readout01 import HERE, main, lines, require
+from readout01 import HERE, main, lines, require, PINS, NAMES
 from tables01 import render
 
 BASE = ["24a6975c97181ae02b1698920dafe00303cb995d","0775af6a84cf6d64bfac84198ccd11a461c817d8",
         "4a69e54c5678d7d6d53f92ca9e380f5645276cd7","6e9485dae267c17a117e5d5c06e7517c95b62425"]
 OUT = HERE/"results"
+
+
+def not_different(counts):
+    return not any(key.startswith("different_") and value for key,value in counts.items())
 
 
 def verify():
@@ -33,10 +37,18 @@ def verify():
     require([x["arm"] for x in matrix]==["stock","audit","pair","pyramid","pyramid","pair"]
             and all(x["counts"]["roots"]==96 for x in matrix),"incomplete diagnostic")
     whole=lines(OUT/"subgraph.jsonl")
-    require(len(whole)>=1 and all(x["counts"]["roots"]==3818 for x in whole),"incomplete graph")
+    require([r["arm"] for r in whole]==["combined","pyramid"] and all(x["counts"]["roots"]==3818 for x in whole),"incomplete graph")
     shadow,=lines(OUT/"shadow.json")
     require(shadow["frozen_fallback"] and shadow["checked"]==12,"incomplete shadow audit")
+    source = PINS[NAMES["298"]]
+    require(shadow["source"]==source and shadow["shadow"]["points"]>0 and
+            shadow["compatible"]==not_different(shadow["shadow"]), "unbound audit")
+    require(whole[0]["metrics"]["pairs_possible"]==
+            whole[0]["metrics"]["elided_norms"]+whole[0]["metrics"]["exact_norms"],
+            "incomplete SIFT counts")
     for row in [*matrix,*whole]:
+        require(row["info"]["source"]==source and row["info"]["frames"]==1156
+                and row["wall"]>0 and row["cpu"]>0,"invalid diagnostic input")
         if row["arm"] in ("pyramid","combined","audit"):
             m=row["metrics"]
             require(m["hits"]+m["builds"]==2*(m["pairs_13"]+m["pairs_15"]),
@@ -57,6 +69,7 @@ def verify():
                 primary={"298":"A + B/C/D/E 12 rounds","381":"B/C/D/E 10 rounds + D/E 2 follow-ups",
                          "644":"B/C/D/E 10 rounds + D/E 2 follow-ups"},
                 native=dict(production_enabled=False,
+                            cross_abi_96_exact=not_different(matrix[1]["metrics"]),
                             signature_96_equal=len({x["seal"] for x in matrix})==1,
                             cross_abi_shadow_exact=shadow["compatible"],
                             complete_ner_seal={r["arm"]:r["seal"]==ref["seal"] and

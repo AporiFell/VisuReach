@@ -106,6 +106,21 @@ class Checks(unittest.TestCase):
         with self.task() as t:
             self.assertEqual(t.observe("R0",0,1)["status"],"COMPUTED")
 
+    def test_cancel_during_preparation(self):
+        from unittest.mock import patch
+        import numpy as np
+        from shared import Shared
+        retained = []
+        def abort(visual):
+            retained.append(visual)
+            visual.gray[0] = np.zeros((8,8),np.uint8)
+            raise ValueError("cancel preparation")
+        with patch.object(Shared,"prepare",abort), self.assertRaisesRegex(ValueError,"cancel preparation"):
+            with self.task("E"):
+                self.fail("a failed preparation must never yield")
+        self.assertIsNone(retained[0].state)
+        self.assertFalse(retained[0].gray.map)
+
     def test_memory_and_revised_file(self):
         with self.task() as t:
             t.state.task.task.limit = 1
