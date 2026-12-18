@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 from statistics import median
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'shared-02'))
 from summarize02 import native, parity, read, record, req
 
 HERE = Path(__file__).resolve().parent
@@ -144,4 +146,6 @@ def table(data):
 
 
 if __name__ == '__main__':
-    print(table(load()))
+    if len(sys.argv) != 2:
+        raise SystemExit("Supply the fresh replay folder with certify.jsonl and the five per-case JSONL files. For published aggregates see results/TABLES.md.")
+    print(table(load(Path(sys.argv[1]))))
