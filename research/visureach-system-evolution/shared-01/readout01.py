@@ -57,6 +57,9 @@ def summarize(run):
     counters = prep["counters"]
     if lane=="A":
         require(counters["matches_frozen"] and counters["full_verified"],"A baseline mismatch")
+        # The outer directory walk counts both paths to the same retained inode
+        # while the inner supervisor is alive. Report its unique-file meter.
+        usage = dict(usage,disk=counters["disk_peak_bytes"])
     decoded = counters.get("analysis_ffmpeg_decoded",0)+sum(
         x["decode"]["decoded_confirmed"] for x in [prep]+rows[:stop])
     measurements = [x["cost"]["wall"] for x in rows]
