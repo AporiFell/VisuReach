@@ -1,0 +1,1903 @@
+{
+  "rows": [
+    {
+      "arm": "stock",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "E_evaluate": [
+          733886,
+          733316
+        ],
+        "output_JSON": [
+          65068,
+          63874
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52368,
+        "Pss_kib": 49267,
+        "rss_hwm_kib": 52288
+      },
+      "mem_after": {
+        "Rss_kib": 52516,
+        "Pss_kib": 49412,
+        "rss_hwm_kib": 52416
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 245775597
+    },
+    {
+      "arm": "dict",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "prepare": [
+          159991,
+          158705
+        ],
+        "index_query_order": [
+          12198,
+          11888
+        ],
+        "return_rebind": [
+          6059,
+          5999
+        ],
+        "E_evaluate": [
+          653585,
+          654559
+        ],
+        "output_JSON": [
+          62234,
+          61401
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52408,
+        "Pss_kib": 49303,
+        "rss_hwm_kib": 52340
+      },
+      "mem_after": {
+        "Rss_kib": 52556,
+        "Pss_kib": 49445,
+        "rss_hwm_kib": 52468
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 204483364
+    },
+    {
+      "arm": "sql_mem",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "prepare": [
+          220272,
+          218874
+        ],
+        "index_load_commit": [
+          487695,
+          487842
+        ],
+        "sql_query_decode": [
+          80131,
+          79538
+        ],
+        "close": [
+          19379,
+          19309
+        ],
+        "return_rebind": [
+          5448,
+          5317
+        ],
+        "E_evaluate": [
+          515146,
+          515904
+        ],
+        "output_JSON": [
+          67512,
+          66970
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52480,
+        "Pss_kib": 49373,
+        "rss_hwm_kib": 52280
+      },
+      "mem_after": {
+        "Rss_kib": 53440,
+        "Pss_kib": 50327,
+        "rss_hwm_kib": 53304
+      },
+      "io": {
+        "rchar": 1539,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 218553618
+    },
+    {
+      "arm": "sql_file",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "prepare": [
+          297167,
+          295688
+        ],
+        "index_load_commit": [
+          1140058,
+          1140198
+        ],
+        "sql_query_decode": [
+          161904,
+          161529
+        ],
+        "close": [
+          33360,
+          32949
+        ],
+        "return_rebind": [
+          7742,
+          7762
+        ],
+        "E_evaluate": [
+          512382,
+          512869
+        ],
+        "output_JSON": [
+          75534,
+          75081
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52404,
+        "Pss_kib": 49294,
+        "rss_hwm_kib": 52336
+      },
+      "mem_after": {
+        "Rss_kib": 53380,
+        "Pss_kib": 50262,
+        "rss_hwm_kib": 53232
+      },
+      "io": {
+        "rchar": 1587,
+        "wchar": 25644,
+        "syscr": 14,
+        "syscw": 15,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 221129804
+    },
+    {
+      "arm": "native",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "ffi_library_load": [
+          131548,
+          129572
+        ],
+        "prepare": [
+          203947,
+          204262
+        ],
+        "ffi_input_pack_output_alloc": [
+          60071,
+          59659
+        ],
+        "ffi_batch": [
+          22975,
+          22903
+        ],
+        "ffi_output_unpack": [
+          4516,
+          4457
+        ],
+        "return_rebind": [
+          8253,
+          8232
+        ],
+        "E_evaluate": [
+          476768,
+          477547
+        ],
+        "output_JSON": [
+          62304,
+          61672
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52360,
+        "Pss_kib": 49244,
+        "rss_hwm_kib": 52296
+      },
+      "mem_after": {
+        "Rss_kib": 52576,
+        "Pss_kib": 49455,
+        "rss_hwm_kib": 52424
+      },
+      "io": {
+        "rchar": 2327,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "ffi_bytes_in": 104,
+      "ffi_bytes_out": 64,
+      "ffi_writable_reserved_bytes": 72,
+      "whole_subprocess_wall_ns": 230401754
+    },
+    {
+      "arm": "native",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "ffi_library_load": [
+          135163,
+          133849
+        ],
+        "prepare": [
+          406052,
+          406401
+        ],
+        "ffi_input_pack_output_alloc": [
+          63836,
+          63184
+        ],
+        "ffi_batch": [
+          24026,
+          24036
+        ],
+        "ffi_output_unpack": [
+          4617,
+          4536
+        ],
+        "return_rebind": [
+          7902,
+          7862
+        ],
+        "E_evaluate": [
+          467665,
+          468303
+        ],
+        "output_JSON": [
+          103105,
+          102743
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52468,
+        "Pss_kib": 49352,
+        "rss_hwm_kib": 52404
+      },
+      "mem_after": {
+        "Rss_kib": 52684,
+        "Pss_kib": 49562,
+        "rss_hwm_kib": 52532
+      },
+      "io": {
+        "rchar": 2327,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "ffi_bytes_in": 104,
+      "ffi_bytes_out": 64,
+      "ffi_writable_reserved_bytes": 72,
+      "whole_subprocess_wall_ns": 208598084
+    },
+    {
+      "arm": "sql_file",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "prepare": [
+          253361,
+          252204
+        ],
+        "index_load_commit": [
+          912435,
+          912931
+        ],
+        "sql_query_decode": [
+          95013,
+          94280
+        ],
+        "close": [
+          77277,
+          77234
+        ],
+        "return_rebind": [
+          7801,
+          7602
+        ],
+        "E_evaluate": [
+          504080,
+          504877
+        ],
+        "output_JSON": [
+          69965,
+          69253
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52432,
+        "Pss_kib": 49338,
+        "rss_hwm_kib": 52352
+      },
+      "mem_after": {
+        "Rss_kib": 53408,
+        "Pss_kib": 50307,
+        "rss_hwm_kib": 53248
+      },
+      "io": {
+        "rchar": 1587,
+        "wchar": 25644,
+        "syscr": 14,
+        "syscw": 15,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 269968797
+    },
+    {
+      "arm": "sql_mem",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "prepare": [
+          172670,
+          170683
+        ],
+        "index_load_commit": [
+          471190,
+          471618
+        ],
+        "sql_query_decode": [
+          895389,
+          895536
+        ],
+        "close": [
+          23986,
+          23155
+        ],
+        "return_rebind": [
+          6700,
+          6619
+        ],
+        "E_evaluate": [
+          523058,
+          523886
+        ],
+        "output_JSON": [
+          143577,
+          143332
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52468,
+        "Pss_kib": 49414,
+        "rss_hwm_kib": 52400
+      },
+      "mem_after": {
+        "Rss_kib": 53428,
+        "Pss_kib": 50369,
+        "rss_hwm_kib": 53296
+      },
+      "io": {
+        "rchar": 1539,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 230747063
+    },
+    {
+      "arm": "dict",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "prepare": [
+          185359,
+          183903
+        ],
+        "index_query_order": [
+          12939,
+          12468
+        ],
+        "return_rebind": [
+          5949,
+          5899
+        ],
+        "E_evaluate": [
+          503108,
+          504136
+        ],
+        "output_JSON": [
+          59250,
+          58357
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52464,
+        "Pss_kib": 49410,
+        "rss_hwm_kib": 52384
+      },
+      "mem_after": {
+        "Rss_kib": 52612,
+        "Pss_kib": 49553,
+        "rss_hwm_kib": 52512
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 225557816
+    },
+    {
+      "arm": "stock",
+      "steps": 0,
+      "width": 1,
+      "rows": 6,
+      "workload": "b45f5f6ad6e608ea7e29907c15d4bb3aca819aeb1fb3d725df708d86769c21bf",
+      "output": "7a4d47b3f98681f1b233724b77b25a2d9e575659d6534e283c802ef01b6ac5af",
+      "output_bytes": 1776,
+      "output_counts": {
+        "chains": 3,
+        "extended": 1,
+        "unwitnessed_relations": 1,
+        "join_attempts": 4
+      },
+      "phases": {
+        "E_evaluate": [
+          937312,
+          936947
+        ],
+        "output_JSON": [
+          62374,
+          61181
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52436,
+        "Pss_kib": 49382,
+        "rss_hwm_kib": 52368
+      },
+      "mem_after": {
+        "Rss_kib": 52584,
+        "Pss_kib": 49525,
+        "rss_hwm_kib": 52496
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 231419438
+    },
+    {
+      "arm": "stock",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "E_evaluate": [
+          43748824,
+          43749803
+        ],
+        "output_JSON": [
+          3601096,
+          3590317
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52468,
+        "Pss_kib": 49414,
+        "rss_hwm_kib": 52384
+      },
+      "mem_after": {
+        "Rss_kib": 53052,
+        "Pss_kib": 49993,
+        "rss_hwm_kib": 53024
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 298356623
+    },
+    {
+      "arm": "dict",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "prepare": [
+          268244,
+          266845
+        ],
+        "index_query_order": [
+          31177,
+          30705
+        ],
+        "return_rebind": [
+          29895,
+          29925
+        ],
+        "E_evaluate": [
+          40638107,
+          40630795
+        ],
+        "output_JSON": [
+          3087933,
+          3085488
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52464,
+        "Pss_kib": 49410,
+        "rss_hwm_kib": 52400
+      },
+      "mem_after": {
+        "Rss_kib": 53048,
+        "Pss_kib": 49989,
+        "rss_hwm_kib": 52912
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 284657348
+    },
+    {
+      "arm": "sql_mem",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "prepare": [
+          636519,
+          635672
+        ],
+        "index_load_commit": [
+          819214,
+          818702
+        ],
+        "sql_query_decode": [
+          153151,
+          152426
+        ],
+        "close": [
+          28102,
+          27931
+        ],
+        "return_rebind": [
+          42665,
+          42663
+        ],
+        "E_evaluate": [
+          44227865,
+          44168603
+        ],
+        "output_JSON": [
+          4325858,
+          4323712
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52440,
+        "Pss_kib": 49386,
+        "rss_hwm_kib": 52356
+      },
+      "mem_after": {
+        "Rss_kib": 53836,
+        "Pss_kib": 50777,
+        "rss_hwm_kib": 53764
+      },
+      "io": {
+        "rchar": 1539,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 371591412
+    },
+    {
+      "arm": "sql_file",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "prepare": [
+          357138,
+          356898
+        ],
+        "index_load_commit": [
+          675168,
+          674569
+        ],
+        "sql_query_decode": [
+          204968,
+          204753
+        ],
+        "close": [
+          29926,
+          29524
+        ],
+        "return_rebind": [
+          40741,
+          40751
+        ],
+        "E_evaluate": [
+          43363794,
+          43365854
+        ],
+        "output_JSON": [
+          3211568,
+          3209483
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52408,
+        "Pss_kib": 49354,
+        "rss_hwm_kib": 52324
+      },
+      "mem_after": {
+        "Rss_kib": 53820,
+        "Pss_kib": 50761,
+        "rss_hwm_kib": 53732
+      },
+      "io": {
+        "rchar": 1587,
+        "wchar": 25644,
+        "syscr": 14,
+        "syscw": 15,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 320459539
+    },
+    {
+      "arm": "native",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "ffi_library_load": [
+          191629,
+          190642
+        ],
+        "prepare": [
+          414765,
+          414684
+        ],
+        "ffi_input_pack_output_alloc": [
+          93741,
+          93128
+        ],
+        "ffi_batch": [
+          26260,
+          26149
+        ],
+        "ffi_output_unpack": [
+          58097,
+          58126
+        ],
+        "return_rebind": [
+          49285,
+          49343
+        ],
+        "E_evaluate": [
+          38110498,
+          38102021
+        ],
+        "output_JSON": [
+          3086110,
+          3084006
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52428,
+        "Pss_kib": 49374,
+        "rss_hwm_kib": 52364
+      },
+      "mem_after": {
+        "Rss_kib": 53088,
+        "Pss_kib": 50029,
+        "rss_hwm_kib": 52876
+      },
+      "io": {
+        "rchar": 2327,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "ffi_bytes_in": 3328,
+      "ffi_bytes_out": 1752,
+      "ffi_writable_reserved_bytes": 1800,
+      "whole_subprocess_wall_ns": 318214827
+    },
+    {
+      "arm": "native",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "ffi_library_load": [
+          134202,
+          132767
+        ],
+        "prepare": [
+          389387,
+          390118
+        ],
+        "ffi_input_pack_output_alloc": [
+          91047,
+          90053
+        ],
+        "ffi_batch": [
+          27030,
+          26910
+        ],
+        "ffi_output_unpack": [
+          10847,
+          10816
+        ],
+        "return_rebind": [
+          34832,
+          34972
+        ],
+        "E_evaluate": [
+          40796306,
+          40818072
+        ],
+        "output_JSON": [
+          3176375,
+          3154982
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52464,
+        "Pss_kib": 49410,
+        "rss_hwm_kib": 52380
+      },
+      "mem_after": {
+        "Rss_kib": 53124,
+        "Pss_kib": 50065,
+        "rss_hwm_kib": 53020
+      },
+      "io": {
+        "rchar": 2327,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "ffi_bytes_in": 3328,
+      "ffi_bytes_out": 1752,
+      "ffi_writable_reserved_bytes": 1800,
+      "whole_subprocess_wall_ns": 267884477
+    },
+    {
+      "arm": "sql_file",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "prepare": [
+          243617,
+          242259
+        ],
+        "index_load_commit": [
+          700486,
+          700667
+        ],
+        "sql_query_decode": [
+          159410,
+          158956
+        ],
+        "close": [
+          26360,
+          26218
+        ],
+        "return_rebind": [
+          42874,
+          42824
+        ],
+        "E_evaluate": [
+          36972284,
+          36974020
+        ],
+        "output_JSON": [
+          3073481,
+          3072690
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52400,
+        "Pss_kib": 49346,
+        "rss_hwm_kib": 52320
+      },
+      "mem_after": {
+        "Rss_kib": 53812,
+        "Pss_kib": 50753,
+        "rss_hwm_kib": 53728
+      },
+      "io": {
+        "rchar": 1587,
+        "wchar": 25644,
+        "syscr": 14,
+        "syscw": 15,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 296907334
+    },
+    {
+      "arm": "sql_mem",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "prepare": [
+          248274,
+          246645
+        ],
+        "index_load_commit": [
+          677351,
+          677814
+        ],
+        "sql_query_decode": [
+          150767,
+          150102
+        ],
+        "close": [
+          21963,
+          21682
+        ],
+        "return_rebind": [
+          40241,
+          40210
+        ],
+        "E_evaluate": [
+          37307449,
+          37309056
+        ],
+        "output_JSON": [
+          3628907,
+          3627511
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52408,
+        "Pss_kib": 49354,
+        "rss_hwm_kib": 52340
+      },
+      "mem_after": {
+        "Rss_kib": 53804,
+        "Pss_kib": 50745,
+        "rss_hwm_kib": 53620
+      },
+      "io": {
+        "rchar": 1539,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 8192,
+      "whole_subprocess_wall_ns": 304763856
+    },
+    {
+      "arm": "dict",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "prepare": [
+          352401,
+          351310
+        ],
+        "index_query_order": [
+          30626,
+          29955
+        ],
+        "return_rebind": [
+          29795,
+          29854
+        ],
+        "E_evaluate": [
+          38276840,
+          38278061
+        ],
+        "output_JSON": [
+          3020280,
+          3019301
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52432,
+        "Pss_kib": 49378,
+        "rss_hwm_kib": 52352
+      },
+      "mem_after": {
+        "Rss_kib": 53016,
+        "Pss_kib": 49957,
+        "rss_hwm_kib": 52992
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 289235215
+    },
+    {
+      "arm": "stock",
+      "steps": 32,
+      "width": 6,
+      "rows": 192,
+      "workload": "6f608b574f90de335472d81e7aa23c9d0ed0267e81a1a0f5e3ec9ebee78b756b",
+      "output": "7a8f1de3fb4c6a182f123e13811725b7638990c01bc135036b72fe20003a17da",
+      "output_bytes": 175849,
+      "output_counts": {
+        "chains": 186,
+        "extended": 180,
+        "unwitnessed_relations": 0,
+        "join_attempts": 837
+      },
+      "phases": {
+        "E_evaluate": [
+          37439868,
+          37440391
+        ],
+        "output_JSON": [
+          3495908,
+          3494754
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 52436,
+        "Pss_kib": 49382,
+        "rss_hwm_kib": 52372
+      },
+      "mem_after": {
+        "Rss_kib": 53020,
+        "Pss_kib": 49961,
+        "rss_hwm_kib": 52884
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 283926271
+    },
+    {
+      "arm": "stock",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "E_evaluate": [
+          224403711,
+          222862756
+        ],
+        "output_JSON": [
+          19266357,
+          19264396
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 53992,
+        "Pss_kib": 50938,
+        "rss_hwm_kib": 53904
+      },
+      "mem_after": {
+        "Rss_kib": 57644,
+        "Pss_kib": 54585,
+        "rss_hwm_kib": 58384
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 464245549
+    },
+    {
+      "arm": "dict",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "prepare": [
+          531692,
+          531046
+        ],
+        "index_query_order": [
+          114823,
+          113559
+        ],
+        "return_rebind": [
+          146330,
+          146346
+        ],
+        "E_evaluate": [
+          207857543,
+          207854945
+        ],
+        "output_JSON": [
+          13233768,
+          13232284
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 54028,
+        "Pss_kib": 50974,
+        "rss_hwm_kib": 53936
+      },
+      "mem_after": {
+        "Rss_kib": 57680,
+        "Pss_kib": 54621,
+        "rss_hwm_kib": 58416
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 447019579
+    },
+    {
+      "arm": "sql_mem",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "prepare": [
+          495777,
+          495003
+        ],
+        "index_load_commit": [
+          1182932,
+          1183032
+        ],
+        "sql_query_decode": [
+          519243,
+          518618
+        ],
+        "close": [
+          26990,
+          26499
+        ],
+        "return_rebind": [
+          205600,
+          205694
+        ],
+        "E_evaluate": [
+          248467927,
+          248438339
+        ],
+        "output_JSON": [
+          14078416,
+          14077661
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 53924,
+        "Pss_kib": 50870,
+        "rss_hwm_kib": 53832
+      },
+      "mem_after": {
+        "Rss_kib": 58404,
+        "Pss_kib": 55345,
+        "rss_hwm_kib": 58312
+      },
+      "io": {
+        "rchar": 1539,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 24576,
+      "whole_subprocess_wall_ns": 519179471
+    },
+    {
+      "arm": "sql_file",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "prepare": [
+          520294,
+          519029
+        ],
+        "index_load_commit": [
+          1191865,
+          1191855
+        ],
+        "sql_query_decode": [
+          657391,
+          657123
+        ],
+        "close": [
+          30846,
+          30365
+        ],
+        "return_rebind": [
+          942360,
+          942906
+        ],
+        "E_evaluate": [
+          214350705,
+          214336703
+        ],
+        "output_JSON": [
+          13965951,
+          13963337
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 53996,
+        "Pss_kib": 50942,
+        "rss_hwm_kib": 53888
+      },
+      "mem_after": {
+        "Rss_kib": 58492,
+        "Pss_kib": 55433,
+        "rss_hwm_kib": 58368
+      },
+      "io": {
+        "rchar": 1587,
+        "wchar": 42028,
+        "syscr": 14,
+        "syscw": 19,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 24576,
+      "whole_subprocess_wall_ns": 454929566
+    },
+    {
+      "arm": "native",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "ffi_library_load": [
+          144728,
+          142691
+        ],
+        "prepare": [
+          527705,
+          528683
+        ],
+        "ffi_input_pack_output_alloc": [
+          262535,
+          261978
+        ],
+        "ffi_batch": [
+          42244,
+          41722
+        ],
+        "ffi_output_unpack": [
+          77467,
+          77454
+        ],
+        "return_rebind": [
+          213191,
+          213336
+        ],
+        "E_evaluate": [
+          225784537,
+          225753053
+        ],
+        "output_JSON": [
+          16476905,
+          16475086
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 53996,
+        "Pss_kib": 50942,
+        "rss_hwm_kib": 53892
+      },
+      "mem_after": {
+        "Rss_kib": 57724,
+        "Pss_kib": 54665,
+        "rss_hwm_kib": 58372
+      },
+      "io": {
+        "rchar": 2327,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "ffi_bytes_in": 15360,
+      "ffi_bytes_out": 8144,
+      "ffi_writable_reserved_bytes": 8200,
+      "whole_subprocess_wall_ns": 497400394
+    },
+    {
+      "arm": "native",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "ffi_library_load": [
+          169115,
+          167638
+        ],
+        "prepare": [
+          506874,
+          507201
+        ],
+        "ffi_input_pack_output_alloc": [
+          218168,
+          217683
+        ],
+        "ffi_batch": [
+          40692,
+          40570
+        ],
+        "ffi_output_unpack": [
+          80781,
+          80749
+        ],
+        "return_rebind": [
+          197167,
+          197463
+        ],
+        "E_evaluate": [
+          240825934,
+          240822944
+        ],
+        "output_JSON": [
+          36522095,
+          36520408
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 53988,
+        "Pss_kib": 50934,
+        "rss_hwm_kib": 53884
+      },
+      "mem_after": {
+        "Rss_kib": 57716,
+        "Pss_kib": 54657,
+        "rss_hwm_kib": 58364
+      },
+      "io": {
+        "rchar": 2327,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "ffi_bytes_in": 15360,
+      "ffi_bytes_out": 8144,
+      "ffi_writable_reserved_bytes": 8200,
+      "whole_subprocess_wall_ns": 551500837
+    },
+    {
+      "arm": "sql_file",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "prepare": [
+          489868,
+          488654
+        ],
+        "index_load_commit": [
+          1290655,
+          1291112
+        ],
+        "sql_query_decode": [
+          576138,
+          575462
+        ],
+        "close": [
+          35493,
+          34971
+        ],
+        "return_rebind": [
+          187523,
+          187698
+        ],
+        "E_evaluate": [
+          231078767,
+          227570648
+        ],
+        "output_JSON": [
+          13564327,
+          13563004
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 54092,
+        "Pss_kib": 51038,
+        "rss_hwm_kib": 53980
+      },
+      "mem_after": {
+        "Rss_kib": 58588,
+        "Pss_kib": 55529,
+        "rss_hwm_kib": 59228
+      },
+      "io": {
+        "rchar": 1587,
+        "wchar": 42028,
+        "syscr": 14,
+        "syscw": 19,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 24576,
+      "whole_subprocess_wall_ns": 500021093
+    },
+    {
+      "arm": "sql_mem",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "prepare": [
+          471180,
+          470406
+        ],
+        "index_load_commit": [
+          980087,
+          980172
+        ],
+        "sql_query_decode": [
+          454835,
+          454443
+        ],
+        "close": [
+          21923,
+          21371
+        ],
+        "return_rebind": [
+          169505,
+          169521
+        ],
+        "E_evaluate": [
+          214196473,
+          214186571
+        ],
+        "output_JSON": [
+          21577559,
+          21575999
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 54024,
+        "Pss_kib": 50970,
+        "rss_hwm_kib": 53936
+      },
+      "mem_after": {
+        "Rss_kib": 58504,
+        "Pss_kib": 55445,
+        "rss_hwm_kib": 58416
+      },
+      "io": {
+        "rchar": 1539,
+        "wchar": 4,
+        "syscr": 7,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "explain": [
+        "SCAN q",
+        "SEARCH w USING PRIMARY KEY (p=?)"
+      ],
+      "db_bytes_allocated": 24576,
+      "whole_subprocess_wall_ns": 455762321
+    },
+    {
+      "arm": "dict",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "prepare": [
+          495898,
+          494603
+        ],
+        "index_query_order": [
+          110927,
+          109963
+        ],
+        "return_rebind": [
+          236997,
+          237361
+        ],
+        "E_evaluate": [
+          202263895,
+          202252859
+        ],
+        "output_JSON": [
+          13529563,
+          13514081
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 53964,
+        "Pss_kib": 50910,
+        "rss_hwm_kib": 53856
+      },
+      "mem_after": {
+        "Rss_kib": 57616,
+        "Pss_kib": 54557,
+        "rss_hwm_kib": 58336
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 432904893
+    },
+    {
+      "arm": "stock",
+      "steps": 128,
+      "width": 8,
+      "rows": 1024,
+      "workload": "90b539308f997fde644f65819f72afa700057d1d21d3d4171e09af0c65619fa5",
+      "output": "4f01999d34de226a8fcb0d6ec4bc1f80006200b92d33d4a080386eb7e929667c",
+      "output_bytes": 861883,
+      "output_counts": {
+        "chains": 889,
+        "extended": 882,
+        "unwitnessed_relations": 128,
+        "join_attempts": 4318
+      },
+      "phases": {
+        "E_evaluate": [
+          213453920,
+          213440892
+        ],
+        "output_JSON": [
+          17933899,
+          17932264
+        ]
+      },
+      "mem_before": {
+        "Rss_kib": 54028,
+        "Pss_kib": 50974,
+        "rss_hwm_kib": 53940
+      },
+      "mem_after": {
+        "Rss_kib": 57676,
+        "Pss_kib": 54617,
+        "rss_hwm_kib": 58420
+      },
+      "io": {
+        "rchar": 1495,
+        "wchar": 4,
+        "syscr": 6,
+        "syscw": 1,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "whole_subprocess_wall_ns": 458177365
+    }
+  ],
+  "host": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "gxx": "g++ (Debian 14.2.0-19) 14.2.0",
+    "arch": "x86_64",
+    "affinity": [
+      1
+    ],
+    "prot": "2 runs per arm/size in forward and reverse order; public procedural E graphs only",
+    "sources": {
+      "bench.py": "d8cb26b8b8b0f957e54e714cd2416da143d468bdab89bbca1a1d7c827446be74",
+      "backends.py": "6a1837c41b20d8b6a762da8cfee63ccfcf77fa59f76e98362846e88eec4d3403",
+      "batch.cc": "253201c9233a581574e1404aa0281bcb3a5d3f65c273c30dc103670bc5069144"
+    }
+  }
+}

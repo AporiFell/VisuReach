@@ -1,0 +1,520 @@
+{
+  "frozen_uro8_controls": [
+    {
+      "recipe": "profile A",
+      "wall": 9.356807664999906,
+      "cpu": 9.504874000000001,
+      "monitor_cpu": 0.10118000000000003,
+      "complete_dispatch": {
+        "grid": {
+          "wall_s": 0.291544249999788,
+          "cpu_s": 0.29299200000000003,
+          "wall_share": 0.031158516925632557,
+          "cpu_share": 0.030825448080637367,
+          "ideal_wall_speedup": 1.0321605933168334
+        },
+        "full": {
+          "wall_s": 2.843415919999643,
+          "cpu_s": 2.958627,
+          "wall_share": 0.30388739640718815,
+          "cpu_share": 0.3112747207380129,
+          "ideal_wall_speedup": 1.4365491945394309
+        },
+        "dacf": {
+          "wall_s": 0.49241903299935075,
+          "cpu_s": 0.5188850000000005,
+          "wall_share": 0.05262682002551943,
+          "cpu_share": 0.054591465389230875,
+          "ideal_wall_speedup": 1.0555502532032173
+        },
+        "relations": {
+          "wall_s": 2.934324036000362,
+          "cpu_s": 2.9483429999999995,
+          "wall_share": 0.3136031156199246,
+          "cpu_share": 0.3101927495303987,
+          "ideal_wall_speedup": 1.4568830697755244
+        },
+        "fine": {
+          "wall_s": 1.5052812089998042,
+          "cpu_s": 1.5049889999999992,
+          "wall_share": 0.16087551041905696,
+          "cpu_share": 0.15833865867133,
+          "ideal_wall_speedup": 1.191718287830448
+        },
+        "original+verify": {
+          "wall_s": 0.6704260500000601,
+          "cpu_s": 0.07315700000000014,
+          "wall_share": 0.07165115218813968,
+          "cpu_share": 0.007696787984774983,
+          "ideal_wall_speedup": 1.0771812798141809
+        }
+      },
+      "phases_not_additive_to_dispatch": {
+        "evo_routes": {
+          "wall_s": 0.0024655159995745635,
+          "cpu_s": 0.002464665000000643,
+          "wall_share": 0.00026349969859881567,
+          "cpu_share": 0.0002593053837431872,
+          "ideal_wall_speedup": 1.00026356914899
+        },
+        "finish_gzip": {
+          "wall_s": 0.002171191000343242,
+          "cpu_s": 0.002170098999999759,
+          "wall_share": 0.00023204399172003972,
+          "cpu_share": 0.0002283143364130612,
+          "ideal_wall_speedup": 1.0002320978486312
+        },
+        "join": {
+          "wall_s": 0.2349797380002201,
+          "cpu_s": 0.23492599499999978,
+          "wall_share": 0.025113238020183507,
+          "cpu_share": 0.024716371305921546,
+          "ideal_wall_speedup": 1.0257601590252217
+        },
+        "pairs_and_spill": {
+          "wall_s": 1.2675694059998932,
+          "cpu_s": 1.2656123849999998,
+          "wall_share": 0.13547028552712118,
+          "cpu_share": 0.13315404128450306,
+          "ideal_wall_speedup": 1.156698240973383
+        },
+        "publish_routes": {
+          "wall_s": 0.04101074600021093,
+          "cpu_s": 0.03869159200000016,
+          "wall_share": 0.004382984824366521,
+          "cpu_share": 0.004070710669073589,
+          "ideal_wall_speedup": 1.0044022799505825
+        },
+        "spatial_and_spill": {
+          "wall_s": 0.8211067889997139,
+          "cpu_s": 0.8208576200000004,
+          "wall_share": 0.08775501414559879,
+          "cpu_share": 0.08636175713639133,
+          "ideal_wall_speedup": 1.0961967623898838
+        }
+      },
+      "ordered_roots": 93
+    },
+    {
+      "recipe": "profile reuse spatial A",
+      "wall": 9.107629817999623,
+      "cpu": 9.166658,
+      "monitor_cpu": 0.10028399999999998,
+      "complete_dispatch": {
+        "grid": {
+          "wall_s": 0.3000735210007406,
+          "cpu_s": 0.3003920000000001,
+          "wall_share": 0.0329474876556465,
+          "cpu_share": 0.032770067346245504,
+          "ideal_wall_speedup": 1.0340700088517163
+        },
+        "full": {
+          "wall_s": 2.831082077999781,
+          "cpu_s": 2.932206,
+          "wall_share": 0.31084729337644434,
+          "cpu_share": 0.31987732061128493,
+          "ideal_wall_speedup": 1.4510572045772177
+        },
+        "dacf": {
+          "wall_s": 0.5225345190001462,
+          "cpu_s": 0.5425979999999999,
+          "wall_share": 0.05737327158021387,
+          "cpu_share": 0.05919256505478877,
+          "ideal_wall_speedup": 1.060865313756161
+        },
+        "relations": {
+          "wall_s": 2.7202008229996864,
+          "cpu_s": 2.737654000000001,
+          "wall_share": 0.2986727477245166,
+          "cpu_share": 0.2986534459996218,
+          "ideal_wall_speedup": 1.4258678765946444
+        },
+        "fine": {
+          "wall_s": 1.5483895269999266,
+          "cpu_s": 1.5379009999999997,
+          "wall_share": 0.17001015170157752,
+          "cpu_share": 0.16777117680183987,
+          "ideal_wall_speedup": 1.2048340133919933
+        },
+        "original+verify": {
+          "wall_s": 0.5344458429999577,
+          "cpu_s": 0.07570100000000224,
+          "wall_share": 0.058681111735977655,
+          "cpu_share": 0.008258298716937213,
+          "ideal_wall_speedup": 1.0623392481204719
+        }
+      },
+      "phases_not_additive_to_dispatch": {
+        "evo_routes": {
+          "wall_s": 0.0029112889997122693,
+          "cpu_s": 0.002903174000000064,
+          "wall_share": 0.0003196538570286004,
+          "cpu_share": 0.0003167101903441869,
+          "ideal_wall_speedup": 1.000319756068289
+        },
+        "finish_gzip": {
+          "wall_s": 0.008157847999427759,
+          "cpu_s": 0.008154923999999397,
+          "wall_share": 0.0008957158077840639,
+          "cpu_share": 0.0008896289138309073,
+          "ideal_wall_speedup": 1.0008965188338756
+        },
+        "join": {
+          "wall_s": 0.19448550200013415,
+          "cpu_s": 0.19446304399999992,
+          "wall_share": 0.021354128998059173,
+          "cpu_share": 0.021214170311579194,
+          "ideal_wall_speedup": 1.0218200777531476
+        },
+        "pairs_and_spill": {
+          "wall_s": 1.2098150620004162,
+          "cpu_s": 1.2081297419999997,
+          "wall_share": 0.1328353354469272,
+          "cpu_share": 0.13179609646176388,
+          "ideal_wall_speedup": 1.1531835196668088
+        },
+        "publish_routes": {
+          "wall_s": 0.0752566109995314,
+          "cpu_s": 0.07522071200000013,
+          "wall_share": 0.008263029185793212,
+          "cpu_share": 0.008205903612854339,
+          "ideal_wall_speedup": 1.0083318757180237
+        },
+        "spatial_and_spill": {
+          "wall_s": 0.6884764389997144,
+          "cpu_s": 0.6883383679999997,
+          "wall_share": 0.0755933709162248,
+          "cpu_share": 0.07509152932290042,
+          "ideal_wall_speedup": 1.0817750203621421
+        }
+      },
+      "ordered_roots": 93
+    }
+  ],
+  "historical_uro5_profile_only": {
+    "wall": 447.60436768900036,
+    "child_cpu": 468.925438,
+    "monitor_cpu": 22.129876,
+    "complete_dispatch": {
+      "grid": {
+        "wall_s": 4.4566794780002965,
+        "cpu_s": 4.844893000000001,
+        "wall_share": 0.009956738136873675,
+        "cpu_share": 0.010331904834729825,
+        "ideal_wall_speedup": 1.0100568717756195
+      },
+      "full": {
+        "wall_s": 79.97721389900107,
+        "cpu_s": 93.167391,
+        "wall_share": 0.17867835899798454,
+        "cpu_share": 0.19868274026115,
+        "ideal_wall_speedup": 1.2175498003193927
+      },
+      "dacf": {
+        "wall_s": 6.981385397999475,
+        "cpu_s": 8.75586100000001,
+        "wall_share": 0.015597223579485278,
+        "cpu_share": 0.01867218173819781,
+        "ideal_wall_speedup": 1.0158443514718638
+      },
+      "relations": {
+        "wall_s": 302.272255165999,
+        "cpu_s": 303.534043,
+        "wall_share": 0.6753112279190728,
+        "cpu_share": 0.6472970293413683,
+        "ideal_wall_speedup": 3.0798724378148647
+      },
+      "fine": {
+        "wall_s": 38.6088774029995,
+        "cpu_s": 41.90955200000002,
+        "wall_share": 0.08625670388861197,
+        "cpu_share": 0.08937359461399068,
+        "ideal_wall_speedup": 1.0943992741240283
+      },
+      "original+verify": {
+        "wall_s": 7.208904334000181,
+        "cpu_s": 0.19202699999988226,
+        "wall_share": 0.016105527234285155,
+        "cpu_share": 0.0004095043357402212,
+        "ideal_wall_speedup": 1.016369161205889
+      }
+    },
+    "inclusive_diagnostics": {
+      "E_build_arm": {
+        "wall_s": 5.905542852000508,
+        "cpu_s": 5.8189460000000075,
+        "wall_share": 0.013193666725128414,
+        "cpu_share": 0.012409107138265355,
+        "ideal_wall_speedup": 1.0133700669323262
+      },
+      "E_witness_tracking": {
+        "wall_s": 21.046952158998465,
+        "cpu_s": 20.99437799999982,
+        "wall_share": 0.047021328830334566,
+        "cpu_share": 0.04477124996575643,
+        "ideal_wall_speedup": 1.0493414283581202
+      },
+      "R0_geometry": {
+        "wall_s": 8.016361472024073,
+        "cpu_s": 8.015364999999735,
+        "wall_share": 0.017909480002201217,
+        "cpu_share": 0.017093047957018135,
+        "ideal_wall_speedup": 1.0182360786887967
+      },
+      "groups": {
+        "wall_s": 20.773564846944282,
+        "cpu_s": 20.732080000000153,
+        "wall_share": 0.04641054991084883,
+        "cpu_share": 0.04421189024938364,
+        "ideal_wall_speedup": 1.0486693198068728
+      },
+      "gzip_write": {
+        "wall_s": 5.311279898000066,
+        "cpu_s": 5.301167999999965,
+        "wall_share": 0.011866014456968822,
+        "cpu_share": 0.011304927330472453,
+        "ideal_wall_speedup": 1.012008507581538
+      },
+      "json_write": {
+        "wall_s": 7.949420678998649,
+        "cpu_s": 7.837456000000003,
+        "wall_share": 0.017759926517343504,
+        "cpu_share": 0.016713650753150233,
+        "ideal_wall_speedup": 1.018081044539726
+      },
+      "pair_plan": {
+        "wall_s": 0.004085115000634687,
+        "cpu_s": 0.004139999999992483,
+        "wall_share": 9.126620058973737e-06,
+        "cpu_share": 8.828695704054518e-06,
+        "ideal_wall_speedup": 1.0000091267033548
+      },
+      "paired_spatial": {
+        "wall_s": 86.50597357299739,
+        "cpu_s": 85.98649099999996,
+        "wall_share": 0.19326436428587876,
+        "cpu_share": 0.18336921828497596,
+        "ideal_wall_speedup": 1.2395634402771876
+      },
+      "routes_parse": {
+        "wall_s": 6.05140110100001,
+        "cpu_s": 5.967520999999994,
+        "wall_share": 0.0135195309470362,
+        "cpu_share": 0.012725948554746553,
+        "ideal_wall_speedup": 1.013704813598606
+      },
+      "source_tracks": {
+        "wall_s": 61.57683334500871,
+        "cpu_s": 61.378845999999676,
+        "wall_share": 0.13756977766533515,
+        "cpu_share": 0.13089254927560504,
+        "ideal_wall_speedup": 1.159514096448201
+      },
+      "reference_fit": {
+        "wall_s": 7.187722251008381,
+        "cpu_s": 7.167402000000159,
+        "wall_share": 0.016058204007523173,
+        "cpu_share": 0.015284737016122719,
+        "ideal_wall_speedup": 1.016320278367
+      },
+      "route_serialize_links": {
+        "wall_s": 0.11626161400636192,
+        "cpu_s": 0.11910099999981938,
+        "wall_share": 0.000259741911381753,
+        "cpu_share": 0.00025398707416640376,
+        "ideal_wall_speedup": 1.0002598093947705
+      },
+      "original_delivery": {
+        "wall_s": 1.9742029740009457,
+        "cpu_s": 0.008407999999999305,
+        "wall_share": 0.004410598100715229,
+        "cpu_share": 1.7930355912999765e-05,
+        "ideal_wall_speedup": 1.0044301376574531
+      },
+      "independent_verify": {
+        "wall_s": 1.5198854040008882,
+        "cpu_s": 0.002748999999997892,
+        "wall_share": 0.0033956000292135633,
+        "cpu_share": 5.8623392489061176e-06,
+        "ideal_wall_speedup": 1.0034071694137745
+      }
+    },
+    "selected_native_api_intervals_not_exclusive": {
+      "dispatch:dacf:cv2.cvtColor": {
+        "calls": 1156,
+        "current_thread_seconds": 0.032304459,
+        "request_cpu_share_accounted": 6.889039574773506e-05
+      },
+      "dispatch:dacf:numpy.mean": {
+        "calls": 27720,
+        "current_thread_seconds": 0.26497259500000003,
+        "request_cpu_share_accounted": 0.0005650633843412863
+      },
+      "dispatch:fine:cv2.Canny": {
+        "calls": 285,
+        "current_thread_seconds": 0.041687118,
+        "request_cpu_share_accounted": 8.889924628059953e-05
+      },
+      "dispatch:fine:cv2.connectedComponentsWithStats": {
+        "calls": 2296,
+        "current_thread_seconds": 0.18469666,
+        "request_cpu_share_accounted": 0.0003938721277048741
+      },
+      "dispatch:fine:cv2.cvtColor": {
+        "calls": 6893,
+        "current_thread_seconds": 0.29985711000000004,
+        "request_cpu_share_accounted": 0.0006394558403120797
+      },
+      "dispatch:fine:cv2.phaseCorrelate": {
+        "calls": 12645,
+        "current_thread_seconds": 7.952512772,
+        "request_cpu_share_accounted": 0.01695901336877357
+      },
+      "dispatch:fine:cv2.warpAffine": {
+        "calls": 29640,
+        "current_thread_seconds": 0.673016732,
+        "request_cpu_share_accounted": 0.0014352318672888888
+      },
+      "dispatch:fine:numpy.mean": {
+        "calls": 38043,
+        "current_thread_seconds": 0.41845907600000004,
+        "request_cpu_share_accounted": 0.0008923787069107564
+      },
+      "dispatch:fine:numpy.median": {
+        "calls": 1439,
+        "current_thread_seconds": 4.493434425,
+        "request_cpu_share_accounted": 0.009582407054231936
+      },
+      "dispatch:fine:numpy.nonzero": {
+        "calls": 484,
+        "current_thread_seconds": 0.012591841000000001,
+        "request_cpu_share_accounted": 2.6852544092521596e-05
+      },
+      "dispatch:full:cv2.Canny": {
+        "calls": 1138,
+        "current_thread_seconds": 0.509100091,
+        "request_cpu_share_accounted": 0.0010856738614380735
+      },
+      "dispatch:full:cv2.connectedComponentsWithStats": {
+        "calls": 3383,
+        "current_thread_seconds": 1.167058041,
+        "request_cpu_share_accounted": 0.0024887923461298766
+      },
+      "dispatch:full:cv2.cvtColor": {
+        "calls": 2312,
+        "current_thread_seconds": 0.077275943,
+        "request_cpu_share_accounted": 0.00016479366811403395
+      },
+      "dispatch:full:cv2.phaseCorrelate": {
+        "calls": 10362,
+        "current_thread_seconds": 6.841051599,
+        "request_cpu_share_accounted": 0.01458878330034209
+      },
+      "dispatch:full:cv2.resize": {
+        "calls": 73550,
+        "current_thread_seconds": 0.287457675,
+        "request_cpu_share_accounted": 0.0006130136087861372
+      },
+      "dispatch:full:cv2.warpAffine": {
+        "calls": 24088,
+        "current_thread_seconds": 2.040340537,
+        "request_cpu_share_accounted": 0.00435109800334611
+      },
+      "dispatch:full:numpy.mean": {
+        "calls": 31158,
+        "current_thread_seconds": 0.41506586100000004,
+        "request_cpu_share_accounted": 0.0008851425565017014
+      },
+      "dispatch:full:numpy.median": {
+        "calls": 1139,
+        "current_thread_seconds": 23.131838501,
+        "request_cpu_share_accounted": 0.049329459710394305
+      },
+      "dispatch:full:numpy.nonzero": {
+        "calls": 1613,
+        "current_thread_seconds": 0.046380926,
+        "request_cpu_share_accounted": 9.890895703551064e-05
+      },
+      "dispatch:relations:cv2.Canny": {
+        "calls": 10384,
+        "current_thread_seconds": 5.214057497000001,
+        "request_cpu_share_accounted": 0.011119161117038825
+      },
+      "dispatch:relations:cv2.calcOpticalFlowPyrLK": {
+        "calls": 35074,
+        "current_thread_seconds": 42.191654134000004,
+        "request_cpu_share_accounted": 0.08997518734311019
+      },
+      "dispatch:relations:cv2.connectedComponentsWithStats": {
+        "calls": 6725,
+        "current_thread_seconds": 3.285197868,
+        "request_cpu_share_accounted": 0.00700580007348631
+      },
+      "dispatch:relations:cv2.cvtColor": {
+        "calls": 3350,
+        "current_thread_seconds": 0.176322162,
+        "request_cpu_share_accounted": 0.0003760132159859496
+      },
+      "dispatch:relations:cv2.dilate": {
+        "calls": 14231,
+        "current_thread_seconds": 0.510195826,
+        "request_cpu_share_accounted": 0.0010880105548891122
+      },
+      "dispatch:relations:cv2.estimateAffinePartial2D": {
+        "calls": 2167,
+        "current_thread_seconds": 0.48905819300000003,
+        "request_cpu_share_accounted": 0.0010429338085941075
+      },
+      "dispatch:relations:cv2.goodFeaturesToTrack": {
+        "calls": 2300,
+        "current_thread_seconds": 1.8237078590000002,
+        "request_cpu_share_accounted": 0.003889121193292995
+      },
+      "dispatch:relations:cv2.phaseCorrelate": {
+        "calls": 4469,
+        "current_thread_seconds": 3.579324784,
+        "request_cpu_share_accounted": 0.007633036073423682
+      },
+      "dispatch:relations:cv2.resize": {
+        "calls": 91132,
+        "current_thread_seconds": 0.513598216,
+        "request_cpu_share_accounted": 0.0010952662713085743
+      },
+      "dispatch:relations:cv2.warpAffine": {
+        "calls": 12886,
+        "current_thread_seconds": 1.39426752,
+        "request_cpu_share_accounted": 0.0029733245565577533
+      },
+      "dispatch:relations:numpy.argsort": {
+        "calls": 751,
+        "current_thread_seconds": 0.005955104,
+        "request_cpu_share_accounted": 1.2699468865239937e-05
+      },
+      "dispatch:relations:numpy.count_nonzero": {
+        "calls": 3818,
+        "current_thread_seconds": 0.016600933000000002,
+        "request_cpu_share_accounted": 3.54020738793872e-05
+      },
+      "dispatch:relations:numpy.linalg.norm": {
+        "calls": 8225784,
+        "current_thread_seconds": 26.341544607000003,
+        "request_cpu_share_accounted": 0.05617427094454194
+      },
+      "dispatch:relations:numpy.mean": {
+        "calls": 65010,
+        "current_thread_seconds": 0.7428898740000001,
+        "request_cpu_share_accounted": 0.0015842388017346162
+      },
+      "dispatch:relations:numpy.median": {
+        "calls": 509003,
+        "current_thread_seconds": 20.323754117,
+        "request_cpu_share_accounted": 0.04334112093317488
+      },
+      "dispatch:relations:numpy.nonzero": {
+        "calls": 107043,
+        "current_thread_seconds": 2.413221505,
+        "request_cpu_share_accounted": 0.005146279790860909
+      }
+    }
+  }
+}

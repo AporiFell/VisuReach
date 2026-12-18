@@ -1,0 +1,41 @@
+{
+  "planner": {
+    "status": "PASS",
+    "checks": 3,
+    "root_projections": 22800
+  },
+  "protocol": {
+    "status": "PASS",
+    "actions": 11,
+    "reused_witness_roots": 19,
+    "logical_dacf_support": 51,
+    "fixed_proof": [
+      "SUPPORTED",
+      "CONTRADICTED",
+      "UNKNOWN"
+    ]
+  },
+  "switch": {
+    "status": "PASS",
+    "requested_upper": 177400,
+    "actual_upper": 179800,
+    "reused": 19,
+    "new": 74,
+    "requested_new": 61,
+    "subsequent_new": 0,
+    "subsequent_reused": 93
+  },
+  "natural": {
+    "status": "BLOCKED",
+    "verified_media": 0,
+    "ids": [
+      "4ZK-m01XSQ8",
+      "GWNzRtKzIRA",
+      "EVBCLAaflaw"
+    ]
+  },
+  "live_agent": {
+    "status": "BLOCKED",
+    "runs": 0
+  }
+}
