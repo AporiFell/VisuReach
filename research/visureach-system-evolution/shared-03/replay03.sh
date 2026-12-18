@@ -27,6 +27,7 @@ for pair in 381:A 298:C H02:A H03:C 381:D 298:B H02:D H03:B \
   python -B bench03.py "$MEDIA" "${pair%:*}" "${pair#*:}" >> "$P/${pair%:*}.jsonl"
 done
 python -B summarize03.py "$P" > "$P/TABLES.md"
+node checkpoint03.mjs "$P"
 # Optional extended controls. Keep the first and repeated estimates distinct.
 if [[ "${EXTRA:-0}" == 1 ]]; then
   taskset -c 0 python -B cache03.py "$MEDIA" 381 > "$P/cache381.jsonl"

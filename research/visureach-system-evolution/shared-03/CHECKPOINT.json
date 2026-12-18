@@ -1,0 +1,62 @@
+{
+  "study": "Shared-03",
+  "status": "PARTIAL",
+  "qcsf6": "PARTIAL",
+  "base": "387196564f1cfb7b6b3c15b2a8bf50c00f7c4737",
+  "architecture": "Shared-02 D1",
+  "implementation": "3556bd2f5996331d20c8b31649a3625a48053b20",
+  "aggregate_commit": "654b05c70da9f4db3186952eeab4fb88beecafef",
+  "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+  "native_tree": "3ab0ddd45badd4cc913182ca11a0706f5ea39953",
+  "paid_model_calls": 0,
+  "production_default_changed": false,
+  "agent_QA": false,
+  "primary_replay": {
+    "sources": 5,
+    "arms": 35,
+    "queries": 420,
+    "original_verifications": 70,
+    "dacf_adjacent_edges_checked_at_run_time": 626430,
+    "per_source_output_parity_at_run_time": true,
+    "raw_worker_logs_preserved": false,
+    "independent_reverification_requires_fresh_replay": true,
+    "per_round_aggregates_available": [
+      "644"
+    ],
+    "extra_reverse_runs_included": false
+  },
+  "source_frame_counts": {
+    "298": 1156,
+    "381": 8112,
+    "644": 76185,
+    "H02": 1910,
+    "H03": 2132
+  },
+  "direct_controls": {
+    "ordered_batches": 10,
+    "forced_fallback_batches": 10,
+    "negative_faults": {
+      "pixels": "pixels",
+      "pts": "pts_key_or_shape",
+      "deadline": "deadline",
+      "order": "order_or_count",
+      "budget": "limits"
+    },
+    "historical_bad_hint_frames": 1,
+    "plugin_independent_originals": 4,
+    "rejected_previous_task": true
+  },
+  "rounded_analysis_pareto": {
+    "298": "ABDEFG",
+    "381": "ABCDEFG",
+    "644": "BDEFG",
+    "H02": "ABCDEFG",
+    "H03": "ABEFG"
+  },
+  "missing_fields": [
+    "644.G.first_query_s",
+    "644.G.native_proof_frames",
+    "cache298.last.counters"
+  ],
+  "scope": "Exact local measurements and independently checked native frames only. Semantic support remains unknown."
+}
