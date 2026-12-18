@@ -1,0 +1,6 @@
+{
+  "revocation": true,
+  "changed_revision": true,
+  "closed": true,
+  "readonly_scoped_bounded_retention": true
+}

@@ -1,0 +1,150 @@
+{
+  "actual_independently_verified_original_frames": 58,
+  "auxiliary_controls": {
+    "holdout_exact_archival_bytes": true,
+    "mcp_original_slots": 2,
+    "native_batch_abba": true,
+    "shadow_scaled_bgr_sources": [
+      "298",
+      "381",
+      "644"
+    ]
+  },
+  "environment": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "node": "24.24.0",
+    "numpy": "2.3.5",
+    "opencv": "5.1.0.95",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "python": "3.12.16"
+  },
+  "evidence": "fixed original PTS and pixel predicates only; unknown causality",
+  "label": "SHARED-02 RESEARCH PARTIAL",
+  "live_agent_experiment": false,
+  "natural_scoped_trajectories": {
+    "298-policy": {
+      "arms": [
+        "D1",
+        "D0",
+        "C0",
+        "CD",
+        "E0"
+      ],
+      "case": "298",
+      "completed": 5,
+      "identical_trajectory": true,
+      "reference_binding": "d6d08f320449e3556663893f420519105bfe4006e9a79e197cda16df8c8e42e0",
+      "source_has_complete_clock": true
+    },
+    "381-reverse": {
+      "arms": [
+        "D0",
+        "D1",
+        "C0",
+        "CD",
+        "E0",
+        "E0",
+        "CD",
+        "C0",
+        "D1",
+        "D0"
+      ],
+      "case": "381",
+      "completed": 10,
+      "identical_trajectory": true,
+      "reference_binding": "4938f7909e62df59f5578e8fd9479ff36c6b4755ba3316c68ef2c4647ef70129",
+      "source_has_complete_clock": true
+    },
+    "644-proof-abba": {
+      "arms": [
+        "D0",
+        "D1",
+        "D1",
+        "D0"
+      ],
+      "case": "644",
+      "completed": 4,
+      "identical_trajectory": true,
+      "reference_binding": "c52030f0e0ebae1b9b838b2807a9c3c784f167e499a1d364e304ba70ad59b8d1",
+      "source_has_complete_clock": true
+    },
+    "644-retention-reverse": {
+      "arms": [
+        "D1",
+        "D3",
+        "D2",
+        "D2",
+        "D3",
+        "D1"
+      ],
+      "case": "644",
+      "completed": 6,
+      "identical_trajectory": true,
+      "reference_binding": "c52030f0e0ebae1b9b838b2807a9c3c784f167e499a1d364e304ba70ad59b8d1",
+      "source_has_complete_clock": true
+    },
+    "H02-proof-abba": {
+      "arms": [
+        "D0",
+        "D1",
+        "D1",
+        "D0"
+      ],
+      "case": "H02",
+      "completed": 4,
+      "identical_trajectory": true,
+      "reference_binding": "5eed0e4047d38588625f014ad9e2d5c576988640c58bf0b1b5fef4d0152ab04e",
+      "source_has_complete_clock": true
+    }
+  },
+  "paid_api_calls": 0,
+  "pins": {
+    "base": "ec798614d1b558e570fc8d537f32de6faefa6025",
+    "ew": "323df669bb806984e18c25b3a75756504d646491",
+    "native_tree": "3ab0ddd45badd4cc913182ca11a0706f5ea39953",
+    "prediloom_optional": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+  },
+  "production_integration": false,
+  "qcsf6": "PARTIAL",
+  "raw_media_or_PNG_published": false,
+  "same_source_ordered_query_outputs_checked": 228,
+  "sha256_by_file": {
+    "ARCHITECTURE.md": "cb4b4b0a74227f04c4bfd1cb4618093e8e66350966e7630f64525fd903426349",
+    "README.md": "9c29fdbf6b01edec36208425c267ba04d099825c5af76ade9cd10f312c9359ba",
+    "RESULTS.md": "37ef4b6c083b6dd3fa79fbb46dd9e847063f0ed3f14c46ad270b031d58d37765",
+    "bench02.py": "6b8b2cab4758d228e8e5d1ff99ca174bd82833413b1074ecae09e5379c00e96f",
+    "checkpoint02.py": "c15b0d62f02b96aca40e1df9e7dddb0c894967ab9bb433f30cbbe5debc727144",
+    "controls02.py": "570e755ecca5b26544bba05a8b3df4253b9e8b19d3b213974cadc61c583e89d2",
+    "env.sh": "a72c9549ed2ba971d2852569fbbdff48aaf79747f7734863c7db08a8da6b41f6",
+    "heldout02.py": "3678bf0c3d9c153b7e855bf1b912bb755f73b51a22e19af80c5f4d6445d6c4ab",
+    "mcp02.py": "a1de73e5e3765d7ed6739338050b80b18f25f08ec8570a6b69b7b615b221f463",
+    "mcp_test02.py": "433dbc3052549275a74caea78089d44795fda3ecf665b761d7d1639566b679d4",
+    "media02.py": "f2282357b3091de725a18de6f9216e28630d8afd56fc8606d1dc14e50351d6a7",
+    "native_batch02.py": "468b9c4450120e60f836f95ffdd2e7bb2fac2e53cd75e62b37a71ea9f7aa10db",
+    "native_batch_test02.py": "7c27c4b45f9ebe9c15ca08c5780eebc4029d06796a28b1dbb70c11591d94e16f",
+    "proof_attribution02.py": "1fc6784837b94a13775b0cadf5ff3b59ece2d136725a2b41e48807834c7dcd1e",
+    "results/298-policy.jsonl": "3abc1ade21eceed2157bb9e5d283b18bfbe1a95edbd8a90c8fc4844161c68518",
+    "results/381-reverse.jsonl": "8b9b8612a072927ac78d6beb45dbdd064c3c4b05c6325e999aa0ce101de257d2",
+    "results/644-proof-abba.jsonl": "e1c7ade961e0bbec0d97a29a125115034c552abe8258ec9d4e3e91d0142ada76",
+    "results/644-retention-reverse.jsonl": "4f6d9ec7714389b379611e4474239366edf0b594a2b7a1ad18eb59e2988cf1a2",
+    "results/DEVELOPMENT.md": "1a858dffba9fa4d9317e01bffe50fa3cf2503c4d96048681cbe7750cc7c43076",
+    "results/H02-proof-abba.jsonl": "fc04d30140438878c55813279e2043d7c8b449c1f12874d88e29e39d0b2da76a",
+    "results/TABLES.md": "7b8b88e90c49680ee435f74273c0edbfa6cd9f3aa450ab80cd3b062f17a5f4f5",
+    "results/batch381-abba.jsonl": "119e9c3bbec5dde556d5c8db0bc75b3dadac3d801cd7abd63cf940452835e38f",
+    "results/clock298-D0.jsonl": "77bc9716b89ddd74a7a5273a78a10e3c726373127b4ed1f56ba867827af5999e",
+    "results/clock298-D1.jsonl": "75baef8334d2b22fa814f3643880d8f616164dfc32c9c3c89d77a17155824bc1",
+    "results/clock644-plan-only.jsonl": "be2051b876197eb481b98ff219e2fd2ebb8aff41d9889d1ac71bce51ec880e7d",
+    "results/controls02.json": "a79a267ede2744b877b0d76b53ed98f0c64b23931deaff2bdd4e782e1c76f46d",
+    "results/heldout-source.jsonl": "91e526a9752cd2d7abe68b5d8f5313e36170bbd3675017bcab3818ab497785b8",
+    "results/heldout-stream.json": "168865a497848b59c6c1e502d88a86c120fe4632f2ba0655aced22c8f8a17ca6",
+    "results/mcp-functional298.json": "9cc5cb9e37a370b4caf8fd1d1ff9261aa3afa9c0d5b16c88a23dd7698f345c99",
+    "results/seek298.jsonl": "d62ebcbd4e2f9bb9aeda9dde671543f427ceb93d863cf1d1262ae13b0a72100b",
+    "results/seek381.jsonl": "6831ac13cfbce944a57748423a3b35633163f4b7ba603b7267f8344d5592400e",
+    "results/seek644.jsonl": "774c6f703b98add4abe7f63c3a0c8ce5f059ef1a791c15af12df0c05b5e55f3f",
+    "retention02.py": "4160bd2b045ddfe8946ea997a21e6e4df4d45cd0ff098eaec89756ea47dff7b3",
+    "seek02.py": "cc3fffadb325976fe831bc3e0885fcba9d28dbf449f688fe85660b7edd9300f8",
+    "summarize02.py": "b3cc0a7b0d84ae5324bc53ebf1c89c571e175842f3b7407a38e3ab20469042a8",
+    "telemetry02.py": "a8d3a3bcf721b5a5ce5ea21e52574e35b2b2678feebd2d9546ce6417086c43c7"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "case": "298",
+  "result": "complete",
+  "listed": [
+    "claim_verify",
+    "delivery_request",
+    "locate",
+    "observe",
+    "retrieve",
+    "source_info"
+  ],
+  "images": 2,
+  "verified": 2,
+  "analyzed": true,
+  "advisory_before_media": true,
+  "foreign_evidence_rejected": true,
+  "prediloom": "offline_advisory",
+  "aks_l": "bound_without_scorer",
+  "digest": "85f50ee761807fa37cc4e78cb0006bd882c16a29676ed56ac91fdd24f9626012"
+}
