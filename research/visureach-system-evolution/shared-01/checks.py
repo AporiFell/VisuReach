@@ -7,7 +7,7 @@ import unittest
 import aks_l
 import fixtures
 from adaptive import seal
-from closure import Grant, digest
+from closure import Grant, Query, digest
 from session import session
 
 
@@ -119,6 +119,25 @@ class Checks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 t.observe("R0",0,1)
             self.assertTrue(t.closed)
+
+    def test_native_to_shared(self):
+        for lane in "DE":
+            with self.task("C") as t:
+                q = ("R0", t.pts[0],t.pts[7])
+                first = t.observe(*q)
+                imported = t.promote(lane)
+                self.assertGreater(imported["imported"],0)
+                self.assertTrue(t.shared.gray.n)
+                again = t.observe(*q)
+                self.assertEqual(again["data"],first["data"])
+                self.assertEqual(again["accounting"]["new"],0)
+                self.assertEqual(again["accounting"]["reused"],imported["imported"])
+                self.assertEqual(t.shared.count["relation_emitted"],0)
+                x = t.observe("R3",q[1],q[2])
+                self.assertGreater(t.shared.count["gray_hits"],0)
+                ref,_ = t.native(Query(t.grant.source,0,t.meta["time_base"],
+                                                             q[1],q[2],"R3"))
+                self.assertEqual(digest(x["data"]),digest(ref))
 
     def test_vfr(self):
         src = Path(self.tmp.name)/"vfr.mkv"

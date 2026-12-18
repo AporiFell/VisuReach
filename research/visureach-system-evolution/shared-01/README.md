@@ -53,3 +53,22 @@ taskset -c 1 python -B shadow.py "$MEDIA" "$P/flow.so" "$P/bc298.jsonl" > "$P/sh
 ```
 
 [flow.cc](flow.cc) 的 64 项 FIFO 使用帧序和 LK 窗宽，独立 bank 绑定单一任务、时钟和灰度配方。同一帧不同窗不混用。按原点序前向、由实际新点反向，保留 13×13 见证的每一步反馈。按状态只比有定义的前向误差，逐比特核对全部坐标和双向状态。诊断审计始终向后续算法发出原路径结果。候选在无回退的独立子图中另验完整测量与见证摘要。
+
+## 离线复核
+
+[架构与作用域](ARCHITECTURE.md) 说明为什么扫描、关系、空间、AKS-L 与原图验证需要不同的复用边界。除主矩阵外，使用原版 URO-10 入口单独运行 U6-A 一次，保留独立完整请求记录。首次 B、C 短片实验只记录原图解码进程数，复现入口已加上进程内实际解码帧次读数。数值差异不应通过删改首批记录掩盖。
+
+```bash
+# 仅验证已签入数据，不需要原片或模型
+python -B checkpoint01.py
+
+# 用新的研究记录在独立副本重建，不覆盖已核验记录
+python -B ../uro-10/trials10.py "$MEDIA" --case 298 --work "$P/whole" \
+  --out "$P/whole.jsonl" --seconds 660 --arms U6-A
+python -B ../uro-10/sanitize10.py "$P/whole.jsonl" > results/full298.jsonl
+python -B assemble.py "$P"
+python -B tables01.py
+python -B checkpoint01.py --write
+```
+
+`assemble.py` 检查已完成的原始计量记录并输出机器表和曲线。首次封存前还需审核公开范围、资源差异、原生候选和文字结论。复核脚本不会把新的计时自动写成研究结论。计时和资源不要求和历史机器逐值相等。

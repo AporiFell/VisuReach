@@ -103,11 +103,7 @@ class Session:
         return project(doc, q), dict(new=receipt["unique_comparison_roots"], reused=0,
                                      support=len(tap.support))
 
-    def relations(self, q):
-        if self.baseline:
-            return self.baseline.query(q)
-        if self.lane == "B" or (self.lane == "C" and not self.state and not self.pending):
-            return self.native(q, self.lane == "C")
+    def _resume(self):
         if self.pending:
             self.start()
             try:
@@ -118,6 +114,37 @@ class Session:
                 self.start()
                 self.handoff = dict(imported=0, rejected=True)
             self.pending = None
+
+    def promote(self, lane="D"):
+        """Host opts into shared execution after paying for a native C observation."""
+        try:
+            self.guard()
+            require(lane in ("D","E") and self.lane=="C" and (self.pending or self.state),
+                    "requires an existing C relationship")
+            self._resume()
+            from shared import Shared
+            self.shared = Shared(self.state,self.index,self.screen,self.check)
+            prior = self.state.visual
+            for kind in ("bgr","gray"):
+                src,dst = getattr(prior,kind),getattr(self.shared,kind)
+                for key in list(src.map):
+                    dst[key] = src[key]
+                src.clear()
+            self.lane = lane
+            if lane == "E":
+                self.shared.prepare()
+            self.guard()
+            return dict(self.handoff)
+        except BaseException:
+            self.close()
+            raise
+
+    def relations(self, q):
+        if self.baseline:
+            return self.baseline.query(q)
+        if self.lane == "B" or (self.lane == "C" and not self.state and not self.pending):
+            return self.native(q, self.lane == "C")
+        self._resume()
         rows, m, _ = self.state.evaluate(q)
         return rows, dict(new=len(m["new"]), reused=m["reused"], support=len(m["support"]),
                           competition=len(m["competition"]), retained_roots=m["entries"],
