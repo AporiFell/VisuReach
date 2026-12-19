@@ -16,12 +16,12 @@ import numpy as np
 
 from adaptive import ClockLease, LRU, seal
 from closure import digest, wire
+from cold03 import REFERENCE, certificate
 from media02 import CLOCK_LIMIT, Media, REL_HASH
 from planner import require
 from seek.lease import stamp
 from shared import clone
 
-REFERENCE = Path(__file__).with_name('results') / 'certify.jsonl'
 ROW = re.compile(rb'\] n:\s*(\d+) pts:\s*(-?\d+) pts_time:\S+\s+duration:\s*(\d+) '
                  rb'duration_time:\S+.*? s:(\d+)x(\d+) i:\S+ iskey:([01]) ')
 BASE = re.compile(rb'config in time_base: (\d+/\d+),')
@@ -156,10 +156,9 @@ class Fused(Media):
                 and seal(indexing.__file__) ==
                 'd88ea3eab37c8a7c419eba559ed52accb59304cdb46bdea9db765405ae796fac',
                 'foreign fusion bindings')
-        refs = {r['source']: r for r in map(json.loads, REFERENCE.read_text().splitlines())}
         start = time.monotonic()
         try:
-            result = self.build_scan(indexing, refs[expected])
+            result = self.build_scan(indexing, certificate(REFERENCE, expected))
         except (ValueError, KeyError, Empty, OSError, subprocess.SubprocessError) as exc:
             self.gray.clear()
             self.hashes.clear()

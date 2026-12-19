@@ -34,6 +34,7 @@ class Invariants(unittest.TestCase):
             cls.out = digest(t.observe('dacf', t.pts[0], t.pts[-1])['data'])
             hashes = [sha256(b).digest() for b in
                       t.index.raster_stream(t.path, t.shared.size, len(t.pts))]
+            cls.hashes = b"".join(hashes)
             cls.cert = dict(source=cls.g.source, frames=len(t.pts), binding=t.binding,
                             keys=digest(m.key), analysis=list(t.shared.size),
                             bgr=sha256(b''.join(hashes)).hexdigest(),
@@ -78,6 +79,30 @@ class Invariants(unittest.TestCase):
                     doc = t.observe('dacf', t.pts[0], t.pts[-1])
                     self.assertEqual(digest(doc['data']), self.out)
                 self.assertTrue(m.closed and not m.hashes and m.gray.n == 0 and m.scan is None)
+
+    def test_unusable_calibration(self):
+        root = Path(self.private.name)
+        path = root / 'missing.jsonl'
+        (root/'fixture.hashes').write_bytes(self.hashes)
+        good = wire(self.cert)
+        with patch('fused03.REFERENCE', path), patch('cold03.REFERENCE', path):
+            for bad in (None, b'{', b'null', b'{}', good+b'\n'+good,
+                        wire(dict(self.cert, case='../fixture'))):
+                with self.subTest(data=bad):
+                    if bad is not None:
+                        path.write_bytes(bad)
+                    with joint(self.src, self.g, lambda x: x == self.g, 'G') as (t, m):
+                        self.assertTrue(any(e['kind'] == 'fusion_fallback' for e in m.events))
+                        self.assertIsNone(m.scan)
+                        self.assertEqual(m.key, self.key)
+                        self.assertEqual(load_reference(t, m, root), [])
+                        self.assertEqual(m.events[-1]['kind'], 'reference_rejected')
+                        doc = t.observe('dacf', t.pts[0], t.pts[-1])
+                        self.assertEqual(digest(doc['data']), self.out)
+            path.write_bytes(good)
+            with joint(self.src, self.g, lambda x: x == self.g, 'B', reference_dir=root) as (t, m):
+                self.assertEqual(m.events[-1]['kind'], 'reference')
+                self.assertEqual(b''.join(load_reference(t, m, root)), self.hashes)
 
     def test_sidecar_and_revocation(self):
         root = Path(self.private.name)
