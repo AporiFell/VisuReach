@@ -11,6 +11,7 @@
  * model receives the real PNG rather than a text placeholder. The plugin imports
  * no Harness package: it only uses services available on the context.
  */
+import { sharedExecution } from './shared_execution.js'
 import { spawn } from 'node:child_process'
 import { createHash, randomUUID } from 'node:crypto'
 import { appendFile, mkdir, mkdtemp, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises'
@@ -337,7 +338,7 @@ function catalogIndex(catalog) {
   return byFrame
 }
 
-async function indexVideo(config, videoPath, signal) {
+async function indexVideo(config, videoPath, signal, boundClock) {
   const absolute = resolve(videoPath)
   const info = await stat(absolute).catch(() => undefined)
   if (info === undefined || !info.isFile()) throw new Error(`not a regular file: ${absolute}`)
@@ -370,6 +371,7 @@ async function indexVideo(config, videoPath, signal) {
     await mkdir(stage, { recursive: true })
     try {
       const argv = ['-B', '-X', 'utf8', INDEXER, '--video', absolute, '--out', stage, '--fps', String(fps)]
+      if (boundClock) argv.push('--bound-clock', boundClock.file, boundClock.clockPin)
       if (limit > 0) argv.push('--limit', String(limit))
       if (analysis) argv.push('--keep-analysis')
       if (off.length) argv.push('--disable-dimensions', ...off)
@@ -449,7 +451,7 @@ async function requirePurpose(binding) {
  */
 function evidenceId(sessionId, binding, frame) {
   const payload = [
-    String(sessionId ?? 'unbound'),
+    String(binding.executionId ?? sessionId ?? 'unbound'),
     binding.manifest.video_sha256,
     String(frame.pts),
     binding.manifest.time_base,
@@ -668,7 +670,16 @@ const imageArraySchema = {
 }
 
 export function apply(ctx, config = {}) {
-  const register = registerGuided(ctx, config.guide !== false)
+  const guided = registerGuided(ctx, config.guide !== false)
+  if (config.sharedExecution) config = { ...config, seekSource: false }
+  const register = !config.sharedExecution ? guided : sharedExecution(ctx, guided, config, {
+    bindings: activeBindings, python: resolvePython(config), hash: sha256File, excluded: EXCLUDED_SHA256,
+    index: indexVideo, catalogIndex, assertSource,
+    ledger(id) {
+      const root = cacheRoot(config), legacy = ledger(root, id)
+      return config.activeJournal === false ? legacy : journal(root, legacy, config.processLocks !== false)
+    },
+  })
   ctx.effect(() => {
     const folder = join(cacheRoot(config), 'runtime-loads')
     const marker = { version: '0.6.0', entry: fileURLToPath(import.meta.url), pid: process.pid, processLocksAvailable,
@@ -1605,13 +1616,16 @@ export function apply(ctx, config = {}) {
 
       // Off-index reads are appended after the catalogued ones and recorded the
       // same way, so coverage counts them as genuinely watched frames.
-      for (const entry of offIndex) {
+      const originals = binding.executionId && offIndex.length
+        ? await nativeBatch(binding, config, offIndex.map(e => ({source_frame:e.index})), exec.signal)
+        : null
+      for (const [ordinal, entry] of offIndex.entries()) {
         const pseudo = {
           source_frame: entry.index,
           pts: entry.pts,
           seconds: entry.seconds,
         }
-        const file = await nativeFrame(binding, config, pseudo, exec.signal)
+        const file = originals ? originals[ordinal] : await nativeFrame(binding, config, pseudo, exec.signal)
         const buffer = await readFile(file)
         const ref = await attachPng(ctx, buffer, `frame_${entry.index}.png`)
         const { width, height } = binding.manifest.probe
@@ -1630,14 +1644,14 @@ export function apply(ctx, config = {}) {
           seconds: entry.seconds,
           pts: entry.pts,
           source_frame: entry.index,
-          in_catalog: false,
+          in_catalog: binding.manifest.clock_only ? null : false,
           png_sha256: createHash('sha256').update(buffer).digest('hex'),
         })
         lines.push(
           `${images.length}. ${seconds(entry.seconds)}s pts=${entry.pts} `
           + `source_frame=${entry.index} ${ref.width}x${ref.height} `
           + `evidence_id=${delivered[delivered.length - 1].evidence_id} `
-          + '(direct source PTS, outside the coarse index)',
+          + (binding.manifest.clock_only ? '(direct source PTS, index not computed)' : '(direct source PTS, outside the coarse index)'),
         )
       }
 
@@ -1781,7 +1795,7 @@ export function apply(ctx, config = {}) {
           pts: frame.pts,
           seconds: frame.seconds,
           time_base: binding.manifest.time_base,
-          in_catalog: nominated.has(frame.pts),
+          in_catalog: binding.manifest.clock_only ? null : nominated.has(frame.pts),
           png_sha256: frameHash,
           attachment_sha256: ref.attachmentId.slice('sha256:'.length),
           presentation: 'native_rgb_png',

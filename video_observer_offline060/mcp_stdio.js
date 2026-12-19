@@ -12,8 +12,9 @@ const live = Boolean(config.streamDb)
 const roots = live ? [] : await Promise.all(process.argv.slice(3).map((path) => realpath(resolve(path))))
 if (!live && !roots.length) throw new Error('The transport operator must specify authorized source directories.')
 const tools = new Map(), attachments = new Map()
+const disposers = []
 const runtime = {
-  effect: (run) => run(), tools: { register: (tool) => tools.set(tool.name, tool) },
+  effect: (run) => { const dispose = run(); if (typeof dispose === 'function') disposers.push(dispose) }, tools: { register: (tool) => tools.set(tool.name, tool) },
   get(name) {
     if (name === 'llm') return { resolveModelInfo: async () => ({ inputModalities: ['image'] }) }
     if (name === 'attachments') return { async saveImage({ data, mediaType, name }) {
@@ -60,10 +61,22 @@ async function dispatch(method, params) {
   } finally { attachments.clear() }
 }
 
-for await (const line of createInterface({ input: process.stdin })) {
-  let request
-  try { request = JSON.parse(line) } catch { process.stdout.write('{"jsonrpc":"2.0","id":null,"error":{"code":-32700,"message":"Invalid JSON"}}\n'); continue }
-  if (!Object.hasOwn(request ?? {}, 'id')) continue
-  const result = await dispatch(request.method, request.params ?? {})
-  process.stdout.write(JSON.stringify({ jsonrpc: '2.0', id: request.id, ...(result ? { result } : { error: { code: -32601, message: 'Method not found' } }) }) + '\n')
+let closing
+function shutdown() {
+  return closing ??= Promise.allSettled(disposers.reverse().map(fn => fn()))
+}
+for (const signal of ['SIGINT', 'SIGTERM']) process.once(signal, async () => {
+  await shutdown()
+  process.exit(1)
+})
+try {
+  for await (const line of createInterface({ input: process.stdin })) {
+    let request
+    try { request = JSON.parse(line) } catch { process.stdout.write('{"jsonrpc":"2.0","id":null,"error":{"code":-32700,"message":"Invalid JSON"}}\n'); continue }
+    if (!Object.hasOwn(request ?? {}, 'id')) continue
+    const result = await dispatch(request.method, request.params ?? {})
+    process.stdout.write(JSON.stringify({ jsonrpc: '2.0', id: request.id, ...(result ? { result } : { error: { code: -32601, message: 'Method not found' } }) }) + '\n')
+  }
+} finally {
+  await shutdown()
 }

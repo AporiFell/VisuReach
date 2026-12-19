@@ -21,6 +21,7 @@
     "live_plugin.js",
     "viewer.js",
     "mcp_stdio.js",
+    "shared_execution.js",
     "stream_contract.schema.json",
     "cordis.patch.yml",
     "README.md",

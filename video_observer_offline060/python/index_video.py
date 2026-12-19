@@ -37,6 +37,7 @@ def main():
     parser.add_argument("--keep-analysis", action="store_true")
     parser.add_argument("--interrupt-after-windows", type=int, default=0, help=argparse.SUPPRESS)
     parser.add_argument("--disable-dimensions", nargs="*", choices=[f"D{i}" for i in range(1, 7)], default=[])
+    parser.add_argument('--bound-clock', nargs=2, help=argparse.SUPPRESS)
     args = parser.parse_args()
 
     video = Path(args.video).resolve()
@@ -47,6 +48,25 @@ def main():
 
     if args.window_seconds < 1 or args.fps <= 0:
         raise ValueError("Window seconds and sampling rate must be positive")
+    if args.bound_clock:
+        # Keep the pinned native sampling loop. Replace only its all-frame probe,
+        # in this one isolated indexer, with a checked host-to-host handoff.
+        import hashlib
+        import resumable
+        payload = Path(args.bound_clock[0]).read_bytes()
+        if hashlib.sha256(payload).hexdigest() != args.bound_clock[1]:
+            raise ValueError('Changed clock handoff')
+        lease = json.loads(payload)
+        with video.open('rb') as source_file:
+            if hashlib.file_digest(source_file, 'sha256').hexdigest() != lease['source']:
+                raise ValueError('Changed source')
+        def exact(args):
+            if args[0] != 'ffprobe' or '-show_frames' not in args or Path(args[-1]) != video:
+                raise ValueError('Unexpected clock request')
+            return json.dumps(dict(streams=[dict(time_base=lease['base'])], frames=[
+                dict(pts=pts, pts_time=f'{seconds:.6f}', duration_time=f'{duration:.6f}')
+                for pts, seconds, duration in lease['rows']]))
+        resumable.command = exact
     frames, source, combined, window_count, resumed = scan(video, out, args.fps, args.limit, SOURCE_CONFIG["width"], args.window_seconds,
                                                             args.disable_dimensions, args.interrupt_after_windows)
     library = merge(frames, source, combined)
