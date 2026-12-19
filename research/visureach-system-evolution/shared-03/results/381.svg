@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="828" viewBox="0 0 1160 828">
+<rect width="1160" height="828" fill="#fcfdff"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#142538">
+<text x="42" y="47" font-size="27" text-anchor="start" fill="#142538" font-weight="700">381   /   首轮准备与 12 轮观察</text>
+<text x="1110" y="44" font-size="14" text-anchor="end" fill="#4b6479" font-weight="700">SHARED 03     •     D1     /     各路径单次</text>
+<rect x="42" y="76" width="10" height="10" fill="#475569"/>
+<text x="58" y="88" font-size="15" text-anchor="start" fill="#475569" font-weight="700">A  D1 顺序</text>
+<rect x="196" y="76" width="10" height="10" fill="#1d4ed8"/>
+<text x="212" y="88" font-size="15" text-anchor="start" fill="#1d4ed8" font-weight="700">B  精确 Seek</text>
+<rect x="350" y="76" width="10" height="10" fill="#b45309"/>
+<text x="366" y="88" font-size="15" text-anchor="start" fill="#b45309" font-weight="700">C  D3 顺序</text>
+<rect x="504" y="76" width="10" height="10" fill="#c02666"/>
+<text x="520" y="88" font-size="15" text-anchor="start" fill="#c02666" font-weight="700">D  D3 Seek</text>
+<rect x="658" y="76" width="10" height="10" fill="#7e57c2"/>
+<text x="674" y="88" font-size="15" text-anchor="start" fill="#7e57c2" font-weight="700">E  独立预扫</text>
+<rect x="812" y="76" width="10" height="10" fill="#007665"/>
+<text x="828" y="88" font-size="15" text-anchor="start" fill="#007665" font-weight="700">F  融合</text>
+<rect x="966" y="76" width="10" height="10" fill="#0084a8"/>
+<text x="982" y="88" font-size="15" text-anchor="start" fill="#0084a8" font-weight="700">G  融合驻留</text>
+<text x="42" y="131" font-size="18" text-anchor="start" fill="#142538" font-weight="700">累计时间（秒）</text>
+<text x="1110" y="131" font-size="14" text-anchor="end" fill="#44586c" font-weight="400">R1 包含两张原图的交付与独立核验</text>
+<rect x="651" y="154" width="46" height="236" fill="#e5edf7"/>
+<path d="M86 390.00h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="395" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">0</text>
+<path d="M86 350.67h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="356" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">5</text>
+<path d="M86 311.33h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="316" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">10</text>
+<path d="M86 272.00h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="277" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">15</text>
+<path d="M86 232.67h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="238" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">20</text>
+<path d="M86 193.33h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="198" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">25</text>
+<path d="M86 154.00h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="159" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">30</text>
+<text x="86" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">准备</text>
+<text x="170" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R1</text>
+<text x="254" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R2</text>
+<text x="338" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R3</text>
+<text x="422" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R4</text>
+<text x="506" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R5</text>
+<text x="590" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R6</text>
+<text x="674" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="700">R7</text>
+<text x="758" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R8</text>
+<text x="842" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R9</text>
+<text x="926" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R10</text>
+<text x="1010" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R11</text>
+<text x="1094" y="415" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R12</text>
+<polyline points="86,343.77 170,326.98 254,326.31 338,323.78 422,315.84 506,311.85 590,311.48 674,251.86 758,228.46 842,208.14 926,207.46 1010,189.87 1094,189.10" stroke="#475569" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="343.77" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R0 · 5.8770 s</title></circle>
+<circle cx="170" cy="326.98" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R1 · 8.0114 s</title></circle>
+<circle cx="254" cy="326.31" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R2 · 8.0957 s</title></circle>
+<circle cx="338" cy="323.78" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R3 · 8.4172 s</title></circle>
+<circle cx="422" cy="315.84" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R4 · 9.4268 s</title></circle>
+<circle cx="506" cy="311.85" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R5 · 9.9343 s</title></circle>
+<circle cx="590" cy="311.48" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R6 · 9.9819 s</title></circle>
+<circle cx="674" cy="251.86" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R7 · 17.5602 s</title></circle>
+<circle cx="758" cy="228.46" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R8 · 20.5349 s</title></circle>
+<circle cx="842" cy="208.14" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R9 · 23.1175 s</title></circle>
+<circle cx="926" cy="207.46" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R10 · 23.2041 s</title></circle>
+<circle cx="1010" cy="189.87" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R11 · 25.4409 s</title></circle>
+<circle cx="1094" cy="189.10" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R12 · 25.5382 s</title></circle>
+<polyline points="86,340.42 170,320.55 254,319.81 338,316.20 422,308.13 506,304.13 590,303.76 674,251.82 758,250.46 842,249.37 926,248.74 1010,247.25 1094,246.54" stroke="#b45309" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="86" cy="340.42" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R0 · 6.3019 s</title></circle>
+<circle cx="170" cy="320.55" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R1 · 8.8289 s</title></circle>
+<circle cx="254" cy="319.81" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R2 · 8.9219 s</title></circle>
+<circle cx="338" cy="316.20" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R3 · 9.3813 s</title></circle>
+<circle cx="422" cy="308.13" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R4 · 10.4069 s</title></circle>
+<circle cx="506" cy="304.13" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R5 · 10.9152 s</title></circle>
+<circle cx="590" cy="303.76" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R6 · 10.9625 s</title></circle>
+<circle cx="674" cy="251.82" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R7 · 17.5656 s</title></circle>
+<circle cx="758" cy="250.46" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R8 · 17.7386 s</title></circle>
+<circle cx="842" cy="249.37" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R9 · 17.8765 s</title></circle>
+<circle cx="926" cy="248.74" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R10 · 17.9569 s</title></circle>
+<circle cx="1010" cy="247.25" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R11 · 18.1463 s</title></circle>
+<circle cx="1094" cy="246.54" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R12 · 18.2362 s</title></circle>
+<polyline points="86,346.52 170,332.78 254,332.12 338,329.81 422,323.39 506,320.79 590,320.51 674,254.03 758,252.10 842,250.74 926,249.88 1010,248.24 1094,247.47" stroke="#c02666" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="86" cy="346.52" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R0 · 5.5274 s</title></circle>
+<circle cx="170" cy="332.78" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R1 · 7.2734 s</title></circle>
+<circle cx="254" cy="332.12" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R2 · 7.3573 s</title></circle>
+<circle cx="338" cy="329.81" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R3 · 7.6515 s</title></circle>
+<circle cx="422" cy="323.39" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R4 · 8.4669 s</title></circle>
+<circle cx="506" cy="320.79" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R5 · 8.7976 s</title></circle>
+<circle cx="590" cy="320.51" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R6 · 8.8335 s</title></circle>
+<circle cx="674" cy="254.03" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R7 · 17.2841 s</title></circle>
+<circle cx="758" cy="252.10" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R8 · 17.5298 s</title></circle>
+<circle cx="842" cy="250.74" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R9 · 17.7021 s</title></circle>
+<circle cx="926" cy="249.88" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R10 · 17.8119 s</title></circle>
+<circle cx="1010" cy="248.24" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R11 · 18.0206 s</title></circle>
+<circle cx="1094" cy="247.47" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R12 · 18.1187 s</title></circle>
+<polyline points="86,280.62 170,264.57 254,263.94 338,261.56 422,253.69 506,249.91 590,249.57 674,246.53 758,242.88 842,239.76 926,239.14 1010,236.22 1094,235.49" stroke="#7e57c2" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="86" cy="280.62" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R0 · 13.9047 s</title></circle>
+<circle cx="170" cy="264.57" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R1 · 15.9447 s</title></circle>
+<circle cx="254" cy="263.94" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R2 · 16.0251 s</title></circle>
+<circle cx="338" cy="261.56" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R3 · 16.3276 s</title></circle>
+<circle cx="422" cy="253.69" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R4 · 17.3279 s</title></circle>
+<circle cx="506" cy="249.91" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R5 · 17.8082 s</title></circle>
+<circle cx="590" cy="249.57" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R6 · 17.8516 s</title></circle>
+<circle cx="674" cy="246.53" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R7 · 18.2378 s</title></circle>
+<circle cx="758" cy="242.88" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R8 · 18.7019 s</title></circle>
+<circle cx="842" cy="239.76" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R9 · 19.0989 s</title></circle>
+<circle cx="926" cy="239.14" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R10 · 19.1767 s</title></circle>
+<circle cx="1010" cy="236.22" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R11 · 19.5487 s</title></circle>
+<circle cx="1094" cy="235.49" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R12 · 19.6412 s</title></circle>
+<polyline points="86,317.44 170,296.02 254,295.30 338,292.20 422,284.39 506,280.12 590,279.71 674,275.81 758,272.26 842,269.01 926,268.32 1010,265.25 1094,262.90" stroke="#0084a8" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="317.44" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R0 · 9.2240 s</title></circle>
+<circle cx="170" cy="296.02" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R1 · 11.9461 s</title></circle>
+<circle cx="254" cy="295.30" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R2 · 12.0379 s</title></circle>
+<circle cx="338" cy="292.20" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R3 · 12.4318 s</title></circle>
+<circle cx="422" cy="284.39" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R4 · 13.4246 s</title></circle>
+<circle cx="506" cy="280.12" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R5 · 13.9684 s</title></circle>
+<circle cx="590" cy="279.71" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R6 · 14.0203 s</title></circle>
+<circle cx="674" cy="275.81" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R7 · 14.5163 s</title></circle>
+<circle cx="758" cy="272.26" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R8 · 14.9664 s</title></circle>
+<circle cx="842" cy="269.01" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R9 · 15.3799 s</title></circle>
+<circle cx="926" cy="268.32" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R10 · 15.4684 s</title></circle>
+<circle cx="1010" cy="265.25" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R11 · 15.8579 s</title></circle>
+<circle cx="1094" cy="262.90" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R12 · 16.1570 s</title></circle>
+<polyline points="86,346.68 170,331.30 254,330.65 338,328.38 422,321.09 506,317.73 590,317.44 674,242.72 758,238.94 842,234.75 926,233.96 1010,231.24 1094,230.60" stroke="#1d4ed8" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="346.68" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R0 · 5.5065 s</title></circle>
+<circle cx="170" cy="331.30" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R1 · 7.4624 s</title></circle>
+<circle cx="254" cy="330.65" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R2 · 7.5441 s</title></circle>
+<circle cx="338" cy="328.38" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R3 · 7.8328 s</title></circle>
+<circle cx="422" cy="321.09" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R4 · 8.7593 s</title></circle>
+<circle cx="506" cy="317.73" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R5 · 9.1862 s</title></circle>
+<circle cx="590" cy="317.44" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R6 · 9.2236 s</title></circle>
+<circle cx="674" cy="242.72" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R7 · 18.7226 s</title></circle>
+<circle cx="758" cy="238.94" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R8 · 19.2022 s</title></circle>
+<circle cx="842" cy="234.75" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R9 · 19.7346 s</title></circle>
+<circle cx="926" cy="233.96" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R10 · 19.8360 s</title></circle>
+<circle cx="1010" cy="231.24" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R11 · 20.1817 s</title></circle>
+<circle cx="1094" cy="230.60" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R12 · 20.2630 s</title></circle>
+<polyline points="86,296.26 170,279.40 254,278.68 338,276.26 422,268.68 506,264.33 590,263.93 674,261.18 758,257.46 842,254.62 926,253.95 1010,250.32 1094,248.01" stroke="#007665" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="296.26" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R0 · 11.9160 s</title></circle>
+<circle cx="170" cy="279.40" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R1 · 14.0596 s</title></circle>
+<circle cx="254" cy="278.68" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R2 · 14.1510 s</title></circle>
+<circle cx="338" cy="276.26" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R3 · 14.4582 s</title></circle>
+<circle cx="422" cy="268.68" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R4 · 15.4214 s</title></circle>
+<circle cx="506" cy="264.33" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R5 · 15.9748 s</title></circle>
+<circle cx="590" cy="263.93" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R6 · 16.0263 s</title></circle>
+<circle cx="674" cy="261.18" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R7 · 16.3760 s</title></circle>
+<circle cx="758" cy="257.46" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R8 · 16.8477 s</title></circle>
+<circle cx="842" cy="254.62" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R9 · 17.2100 s</title></circle>
+<circle cx="926" cy="253.95" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R10 · 17.2945 s</title></circle>
+<circle cx="1010" cy="250.32" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R11 · 17.7557 s</title></circle>
+<circle cx="1094" cy="248.01" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R12 · 18.0500 s</title></circle>
+<text x="42" y="485" font-size="18" text-anchor="start" fill="#142538" font-weight="700">各轮耗时（秒，对数刻度）</text>
+<text x="1110" y="485" font-size="14" text-anchor="end" fill="#44586c" font-weight="400">准备与查询分开计时，R1 仅含测量</text>
+<rect x="651" y="508" width="46" height="236" fill="#e5edf7"/>
+<path d="M86 744.00h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="749" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">0.001</text>
+<path d="M86 689.13h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="694" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">0.01</text>
+<path d="M86 634.26h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="639" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">0.1</text>
+<path d="M86 579.39h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="584" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">1</text>
+<path d="M86 524.52h1008" stroke="#d9e3ee" fill="none"/>
+<text x="71" y="530" font-size="13" text-anchor="end" fill="#44586c" font-weight="400">10</text>
+<text x="86" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">准备</text>
+<text x="170" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R1</text>
+<text x="254" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R2</text>
+<text x="338" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R3</text>
+<text x="422" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R4</text>
+<text x="506" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R5</text>
+<text x="590" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R6</text>
+<text x="674" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="700">R7</text>
+<text x="758" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R8</text>
+<text x="842" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R9</text>
+<text x="926" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R10</text>
+<text x="1010" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R11</text>
+<text x="1094" y="769" font-size="14" text-anchor="middle" fill="#44586c" font-weight="400">R12</text>
+<polyline points="86,537.18 170,600.85 254,638.41 338,606.45 422,579.17 506,595.57 590,652.17 674,531.13 758,553.41 842,556.78 926,637.75 1010,560.21 1094,635.31" stroke="#475569" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="537.18" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R0 · 5.8770 s</title></circle>
+<circle cx="170" cy="600.85" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R1 · 0.4062 s</title></circle>
+<circle cx="254" cy="638.41" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R2 · 0.0840 s</title></circle>
+<circle cx="338" cy="606.45" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R3 · 0.3213 s</title></circle>
+<circle cx="422" cy="579.17" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R4 · 1.0094 s</title></circle>
+<circle cx="506" cy="595.57" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R5 · 0.5070 s</title></circle>
+<circle cx="590" cy="652.17" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R6 · 0.0472 s</title></circle>
+<circle cx="674" cy="531.13" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R7 · 7.5780 s</title></circle>
+<circle cx="758" cy="553.41" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R8 · 2.9744 s</title></circle>
+<circle cx="842" cy="556.78" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R9 · 2.5823 s</title></circle>
+<circle cx="926" cy="637.75" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R10 · 0.0864 s</title></circle>
+<circle cx="1010" cy="560.21" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R11 · 2.2364 s</title></circle>
+<circle cx="1094" cy="635.31" r="3.6" fill="#475569" stroke="#fff" stroke-width=".8"><title>A · R12 · 0.0957 s</title></circle>
+<polyline points="86,535.52 170,601.83 254,636.14 338,597.94 422,578.79 506,595.53 590,652.37 674,534.41 758,621.25 842,626.66 926,639.51 1010,619.08 1094,636.87" stroke="#b45309" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="86" cy="535.52" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R0 · 6.3019 s</title></circle>
+<circle cx="170" cy="601.83" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R1 · 0.3900 s</title></circle>
+<circle cx="254" cy="636.14" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R2 · 0.0924 s</title></circle>
+<circle cx="338" cy="597.94" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R3 · 0.4592 s</title></circle>
+<circle cx="422" cy="578.79" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R4 · 1.0253 s</title></circle>
+<circle cx="506" cy="595.53" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R5 · 0.5080 s</title></circle>
+<circle cx="590" cy="652.37" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R6 · 0.0468 s</title></circle>
+<circle cx="674" cy="534.41" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R7 · 6.6028 s</title></circle>
+<circle cx="758" cy="621.25" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R8 · 0.1726 s</title></circle>
+<circle cx="842" cy="626.66" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R9 · 0.1376 s</title></circle>
+<circle cx="926" cy="639.51" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R10 · 0.0802 s</title></circle>
+<circle cx="1010" cy="619.08" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R11 · 0.1891 s</title></circle>
+<circle cx="1094" cy="636.87" r="3.6" fill="#b45309" stroke="#fff" stroke-width=".8"><title>C · R12 · 0.0896 s</title></circle>
+<polyline points="86,538.65 170,606.42 254,638.52 338,608.56 422,584.29 506,605.80 590,658.80 674,528.53 758,612.88 842,621.36 926,632.10 1010,616.77 1094,634.77" stroke="#c02666" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="86" cy="538.65" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R0 · 5.5274 s</title></circle>
+<circle cx="170" cy="606.42" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R1 · 0.3216 s</title></circle>
+<circle cx="254" cy="638.52" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R2 · 0.0836 s</title></circle>
+<circle cx="338" cy="608.56" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R3 · 0.2940 s</title></circle>
+<circle cx="422" cy="584.29" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R4 · 0.8142 s</title></circle>
+<circle cx="506" cy="605.80" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R5 · 0.3301 s</title></circle>
+<circle cx="590" cy="658.80" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R6 · 0.0357 s</title></circle>
+<circle cx="674" cy="528.53" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R7 · 8.4503 s</title></circle>
+<circle cx="758" cy="612.88" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R8 · 0.2452 s</title></circle>
+<circle cx="842" cy="621.36" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R9 · 0.1718 s</title></circle>
+<circle cx="926" cy="632.10" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R10 · 0.1095 s</title></circle>
+<circle cx="1010" cy="616.77" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R11 · 0.2084 s</title></circle>
+<circle cx="1094" cy="634.77" r="3.6" fill="#c02666" stroke="#fff" stroke-width=".8"><title>D · R12 · 0.0979 s</title></circle>
+<polyline points="86,516.66 170,602.58 254,639.57 338,607.91 422,579.39 506,596.88 590,654.34 674,602.08 758,597.70 842,601.43 926,640.33 1010,602.97 1094,636.20" stroke="#7e57c2" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="86" cy="516.66" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R0 · 13.9047 s</title></circle>
+<circle cx="170" cy="602.58" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R1 · 0.3778 s</title></circle>
+<circle cx="254" cy="639.57" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R2 · 0.0800 s</title></circle>
+<circle cx="338" cy="607.91" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R3 · 0.3022 s</title></circle>
+<circle cx="422" cy="579.39" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R4 · 0.9998 s</title></circle>
+<circle cx="506" cy="596.88" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R5 · 0.4800 s</title></circle>
+<circle cx="590" cy="654.34" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R6 · 0.0430 s</title></circle>
+<circle cx="674" cy="602.08" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R7 · 0.3859 s</title></circle>
+<circle cx="758" cy="597.70" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R8 · 0.4637 s</title></circle>
+<circle cx="842" cy="601.43" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R9 · 0.3966 s</title></circle>
+<circle cx="926" cy="640.33" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R10 · 0.0775 s</title></circle>
+<circle cx="1010" cy="602.97" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R11 · 0.3718 s</title></circle>
+<circle cx="1094" cy="636.20" r="3.6" fill="#7e57c2" stroke="#fff" stroke-width=".8"><title>E · R12 · 0.0922 s</title></circle>
+<polyline points="86,526.44 170,593.54 254,636.37 338,601.61 422,579.57 506,593.92 590,650.02 674,596.12 758,598.43 842,600.45 926,637.23 1010,601.88 1094,608.17" stroke="#0084a8" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="526.44" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R0 · 9.2240 s</title></circle>
+<circle cx="170" cy="593.54" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R1 · 0.5521 s</title></circle>
+<circle cx="254" cy="636.37" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R2 · 0.0915 s</title></circle>
+<circle cx="338" cy="601.61" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R3 · 0.3936 s</title></circle>
+<circle cx="422" cy="579.57" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R4 · 0.9925 s</title></circle>
+<circle cx="506" cy="593.92" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R5 · 0.5434 s</title></circle>
+<circle cx="590" cy="650.02" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R6 · 0.0516 s</title></circle>
+<circle cx="674" cy="596.12" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R7 · 0.4956 s</title></circle>
+<circle cx="758" cy="598.43" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R8 · 0.4498 s</title></circle>
+<circle cx="842" cy="600.45" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R9 · 0.4132 s</title></circle>
+<circle cx="926" cy="637.23" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R10 · 0.0883 s</title></circle>
+<circle cx="1010" cy="601.88" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R11 · 0.3892 s</title></circle>
+<circle cx="1094" cy="608.17" r="3.6" fill="#0084a8" stroke="#fff" stroke-width=".8"><title>G · R12 · 0.2989 s</title></circle>
+<polyline points="86,538.74 170,605.60 254,639.14 338,609.02 422,581.21 506,599.69 590,657.90 674,525.74 758,596.92 842,594.42 926,634.07 1010,604.72 1094,639.30" stroke="#1d4ed8" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="538.74" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R0 · 5.5065 s</title></circle>
+<circle cx="170" cy="605.60" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R1 · 0.3329 s</title></circle>
+<circle cx="254" cy="639.14" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R2 · 0.0815 s</title></circle>
+<circle cx="338" cy="609.02" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R3 · 0.2884 s</title></circle>
+<circle cx="422" cy="581.21" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R4 · 0.9264 s</title></circle>
+<circle cx="506" cy="599.69" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R5 · 0.4266 s</title></circle>
+<circle cx="590" cy="657.90" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R6 · 0.0371 s</title></circle>
+<circle cx="674" cy="525.74" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R7 · 9.4989 s</title></circle>
+<circle cx="758" cy="596.92" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R8 · 0.4792 s</title></circle>
+<circle cx="842" cy="594.42" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R9 · 0.5321 s</title></circle>
+<circle cx="926" cy="634.07" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R10 · 0.1008 s</title></circle>
+<circle cx="1010" cy="604.72" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R11 · 0.3454 s</title></circle>
+<circle cx="1094" cy="639.30" r="3.6" fill="#1d4ed8" stroke="#fff" stroke-width=".8"><title>B · R12 · 0.0809 s</title></circle>
+<polyline points="86,520.34 170,601.77 254,636.48 338,607.54 422,580.32 506,593.52 590,650.19 674,604.45 758,597.31 842,603.61 926,638.33 1010,597.84 1094,608.56" stroke="#007665" stroke-width="2.4"  fill="none"/>
+<circle cx="86" cy="520.34" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R0 · 11.9160 s</title></circle>
+<circle cx="170" cy="601.77" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R1 · 0.3909 s</title></circle>
+<circle cx="254" cy="636.48" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R2 · 0.0911 s</title></circle>
+<circle cx="338" cy="607.54" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R3 · 0.3069 s</title></circle>
+<circle cx="422" cy="580.32" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R4 · 0.9616 s</title></circle>
+<circle cx="506" cy="593.52" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R5 · 0.5527 s</title></circle>
+<circle cx="590" cy="650.19" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R6 · 0.0513 s</title></circle>
+<circle cx="674" cy="604.45" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R7 · 0.3493 s</title></circle>
+<circle cx="758" cy="597.31" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R8 · 0.4715 s</title></circle>
+<circle cx="842" cy="603.61" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R9 · 0.3619 s</title></circle>
+<circle cx="926" cy="638.33" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R10 · 0.0843 s</title></circle>
+<circle cx="1010" cy="597.84" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R11 · 0.4610 s</title></circle>
+<circle cx="1094" cy="608.56" r="3.6" fill="#007665" stroke="#fff" stroke-width=".8"><title>F · R12 · 0.2940 s</title></circle>
+<text x="42" y="806" font-size="14" text-anchor="start" fill="#44586c" font-weight="400">R7 全帧 DACF    /    R8 中段    /    R9、R11 随机跳转    /    R10 重复    /    R12 片尾</text>
+<text x="1110" y="806" font-size="14" text-anchor="end" fill="#44586c" font-weight="400">累计至 R12，清理另计</text>
+</g>
+</svg>

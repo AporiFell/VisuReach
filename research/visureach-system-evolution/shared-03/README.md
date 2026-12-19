@@ -4,11 +4,13 @@
 
 [研究结果与局限](RESULTS.md) · [实现边界](ARCHITECTURE.md) · [五源计量及 Pareto](results/TABLES.md) · [联合检查点](CHECKPOINT.json)
 
-**建议**　任务只要求局部观察时，保留按需准备。已经知道任务需要全帧 DACF 时，可显式选择融合扫描。#644 的短任务首先拿到核验结果需要约 49–52 秒，融合扫描约 65–76 秒。第 7 轮请求全帧分析后，融合路径累计更快。
+**建议**　局部观察选按需 B，明确需要整源 DACF 且已有校准时可显式选 F。#644 的首轮原图核验中位数为 B 48.84 秒、F 60.44 秒。第 7 轮申请 DACF 后，累计时间分别为 113.51 和 68.28 秒。短片也测试了从扫描开始驻留 Gray 的 G。
 
 ![644 逐轮与累计耗时](results/644.svg)
 
-**证据边界**　五份自然源各 7 臂的完整主轨迹均在运行时通过等价检查。执行环境在追加反序实验期间离线。已提交代码、源证书、负控、冷访问和插件原始记录，以及主对照打印汇总。主对照原始 JSONL 和额外反序记录没有同步。当前仅 #644 保留全部逐轮停点。下方命令可重新生成五源的完整日志和曲线。正式验收仍需保存完整复跑证据。
+[298 曲线](results/298.svg) · [381 曲线](results/381.svg) · [H02 曲线](results/H02.svg) · [H03 曲线](results/H03.svg) · [结构化结果](results/observed.json)
+
+**证据范围**　五源 35 次主实验及 #644 反序追加的 7 次完整任务均已保留原始记录。逐源对照 504 轮查询、84 个独立原图核验位置和 1,159,718 条相邻边的完整输出摘要。另有两源缓存消融、两源实际插件进程、十组正负控及修改校准回退后的[复查记录](results/recheck)。离线校验可复核日志间的一致性及文件漂移。重新解码和像素比对需使用授权原片。
 
 ## 入口与策略
 
@@ -26,10 +28,11 @@ A、C 直接调用冻结入口。其余策略通过 [joint03.py](joint03.py) 的
 
 ## 复现
 
-无媒体检查只需要 Node。它验证现有控制记录、汇总字段和图表一致性。重新检查完整原始轨迹需要原片。
+无媒体检查仅使用 Python 3.12 标准库与仓库内冻结的 Shared-02 汇总代码。默认逐项重算表格、曲线及哈希并与发布件比对。旧的 Node 入口转调同一套 Python 检查。
 
 ```bash
-node checkpoint03.mjs
+python -B checkpoint03.py
+python -B checks_replay03.py -v
 ```
 
 在本目录使用 [Shared-01 环境](../shared-01/README.md) 和干净的 [EvidenWeft 323df669](https://github.com/AporiFell/EvidenWeft/commit/323df669bb806984e18c25b3a75756504d646491)。原生工具树固定为 `3ab0ddd45badd4cc913182ca11a0706f5ea39953`。Linux、Python 3.12.16、FFmpeg/FFprobe 7.1.6、Node 24.24.0、OpenCV Python headless 5.1.0.95、NumPy 2.3.5、Pillow 13.0.0、psutil 7.2.2 与 **PyAV 14.2.0**。有界子进程检查 PyAV 版本，不兼容时回退。基准需要 CPU 0–8，每臂上限 7,600 MiB RSS 和 540 秒，监控每约 100 ms 采样一次。
@@ -43,11 +46,11 @@ export MEDIA=/absolute/private/authorized/media
 export P=/absolute/private/new-shared03
 # P must be a new directory with an existing parent
 bash replay03.sh
-# For an additional reverse comparison, use another fresh directory
-P=/absolute/private/new-shared03-extended EXTRA=1 bash replay03.sh
+# To omit the extra reverse controls and second cache/plugin source, use a fresh directory
+P=/absolute/private/new-shared03-primary EXTRA=0 bash replay03.sh
 ```
 
-[复跑脚本](replay03.sh) 在新私有目录生成每源逐轮 JSONL、每源 SVG 和资源表，支持独立追加反序试验。它按组串行复测，主实验的两个 CPU 组曾有重叠。不得将私有 .hashes、.clock、图片或原片提交。若要复核新的完整日志，可在启用环境后执行 `python -B summarize03.py "$P"`。
+[复跑脚本](replay03.sh) 在新私有目录生成每源逐轮 JSONL、每源 SVG 和资源表，默认包含分组反序试验。它按组串行复测，主实验的两个 CPU 组曾有重叠。不得将私有 .hashes、.clock、图片或原片提交。用 `python -B summarize03.py "$P"` 复核新的完整日志，用 `python -B curves03.py "$P"` 绘制该次曲线。仓库的 `python -B checkpoint03.py --write` 仅用于从已审查的公开日志重新生成发布件。
 
 ## JSON-RPC
 
