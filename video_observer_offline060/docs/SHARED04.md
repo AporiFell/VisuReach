@@ -1,0 +1,70 @@
+# Shared execution for local video
+
+The offline plugin supports fresh, task-local execution on Linux. It is opt-in. The live plugin and the default offline configuration retain their existing behavior. Start from the integration checkout or unpack the **root** package. Keep the sibling `research` directory together with `video_observer_offline060`.
+
+## Install
+
+Use Node.js 24, Git, Python 3.12, FFmpeg and FFprobe 7.1.6 on PATH. The tested decoder is PyAV 14.2.0. From the repository root, prepare a private working directory outside the checkout.
+
+```bash
+umask 077
+P=/absolute/new/private/folder
+mkdir "$P"
+python3.12 -m venv "$P/venv"
+"$P/venv/bin/python" -m pip install -r research/visureach-system-evolution/shared-04/requirements.txt
+git clone https://github.com/AporiFell/EvidenWeft.git "$P/ew"
+git -C "$P/ew" checkout --detach 323df669bb806984e18c25b3a75756504d646491
+git clone https://github.com/AporiFell/PrediLoom.git "$P/pl"
+git -C "$P/pl" checkout --detach 9e212088c930bce2e02d24ef74dbc337ab0a0726
+archive=$(npm pack --ignore-scripts --silent --pack-destination "$P")
+tar -xzf "$P/$archive" -C "$P"
+```
+
+Keep the two external worktrees clean. PrediLoom is optional. Omit its checkout and the `prediLoom` field below to disable capability retrieval. Use a dedicated private cache, a writable private temporary directory and an authorized directory of immutable local inputs. No video-specific calibration file or prior task output is needed.
+
+## Host configuration
+
+Write `$P/config.json` using actual absolute paths. The same settings can be passed to the exported `apply(ctx, config)` in a trusted DSH host. The host can also supply an `authorize(realPath, executionId)` function under `sharedExecution` that returns true for the current grant. Stdio restricts inputs to operator-specified real directories.
+
+```json
+{
+  "pythonPath": "/absolute/new/private/folder/venv/bin/python",
+  "cacheDir": "/absolute/new/private/folder/cache",
+  "guide": false,
+  "sharedExecution": {
+    "profile": "B",
+    "evidenWeft": "/absolute/new/private/folder/ew",
+    "prediLoom": "/absolute/new/private/folder/pl"
+  }
+}
+```
+
+```bash
+mkdir "$P/tmp"
+TMPDIR="$P/tmp" node "$P/package/video_observer_offline060/mcp_stdio.js" "$P/config.json" /absolute/authorized/media
+```
+
+- **B** is the default within shared execution. Use it for local queries or an unknown observation plan. Exact random access becomes available after a full DACF pass in the same task.
+- **F** prepares the exact timeline and DACF at open. Choose it when a whole-video scan is already required.
+- **G** additionally retains up to 96 MiB of compatible grayscale scan data.
+- **D1** uses sequential analysis access. F and G report the actual profile after fallback.
+
+Keep integration, purpose checks and claim verification enabled. Optional `timeoutMs` bounds each Python worker call and defaults to 540000. Keep `diagnostics` off unless collecting private local traces. Configure host-level resource limits for concurrent users.
+
+## Use
+
+Send one JSON-RPC message per line. Substitute the authorized input path.
+
+```jsonl
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25"}}
+{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"video_open","arguments":{"path":"/absolute/authorized/media/video.mp4"}}}
+{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"observation_goal","arguments":{"goal":"Inspect the opening movement and verify the originals."}}}
+{"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"frame_addresses","arguments":{"ordinals":[0,1]}}}
+```
+
+For an input with at least two frames, read the two integer PTS values from the text result. Call `observe` with `operation` set to `R0` and those values as `lo` and `hi`. Use the exact `first` and `last` from open for `dacf`, `full` and `gap`. Other independent operations are `R1`, `R3`, `R4`, `E`, `spatial` and `amr`. Only AMR accepts a native ROI. Page using `next_offset` with the same request. The digest covers the worker's full native result before slicing or JSON number reformatting. A native full catalogue contains the authorized input path. Keep output private.
+
+Call `delivery_request` with `pts` and a nonempty `reason` to inspect originals. Pass the returned `evidence_ids` to `claim_verify` for independent source decoding. Verification checks integrity. Semantic support still requires independent review. `retrieve` is advisory and `locate` has no admitted semantic scorer. Neither tool supplies evidence.
+
+Finish with `video_close`. Opening another file or starting another goal creates a fresh task. A failed worker, a source change or cancellation requires reopening. Temporary decoder state is discarded. Protect and manage durable evidence journals and attachments according to host retention policy.

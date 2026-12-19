@@ -1,0 +1,131 @@
+{
+  "adjacent_edges": 242710,
+  "architecture": "FROZEN",
+  "baseline": "78c402cb3aa24ed50a52065d89efbbeb21331202",
+  "caveats": [
+    "Linux offline opt-in",
+    "sampled memory and disk peaks",
+    "FFprobe passes separate",
+    "AKS-L scorer disabled",
+    "No semantic verdict from image integrity"
+  ],
+  "decision_contract_tests": 48,
+  "engineering": "PASS / scoped offline product integration",
+  "environment": {
+    "cpu_affinity": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "git": "2.56.1",
+    "linux": "x86_64",
+    "node": "24.24.0",
+    "npm": "11.21.3",
+    "processor": "AMD EPYC 9V74",
+    "python": "3.12.16",
+    "sample_ms": 100
+  },
+  "ew": "323df669bb806984e18c25b3a75756504d646491",
+  "measured_product": "994526a13e8d3fcf534314bea3b934f69a45e9b3",
+  "natural_frames": 242717,
+  "natural_queries": 84,
+  "natural_sources": 4,
+  "natural_tasks": 7,
+  "natural_verified_originals": 14,
+  "next_work": [
+    "AKS-L formal acceptance",
+    "model CoT evaluation",
+    "academic QA"
+  ],
+  "paid_model_calls": 0,
+  "pareto": {
+    "644": [
+      "F",
+      "D1",
+      "B"
+    ],
+    "H04": [
+      "D1",
+      "G"
+    ],
+    "VFR11": [
+      "D1"
+    ],
+    "VFR7": [
+      "F",
+      "D1"
+    ]
+  },
+  "phase": "Shared-04",
+  "pl": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+  "plugin_controls": 9,
+  "precalibrated_sources_required": false,
+  "profiles": [
+    "D1",
+    "B",
+    "F",
+    "G"
+  ],
+  "qcsf6": "PARTIAL",
+  "quantitative_scope": "one run per source/profile, actual packaged stdio plugin",
+  "release": false,
+  "semantic_qa": "NOT_RUN",
+  "sha256_by_file": {
+    "package.json": "49edad855d43670add62bf3b24742d4d9e524be5f0e502f78596086a3f99c408",
+    "research/visureach-system-evolution/aks-l-qcsf/test_contract.py": "801085c1f10c9c59d5eb93cdeb50217d89b36b65eb423cb2f562804f3c2ccc23",
+    "research/visureach-system-evolution/aks-l-qcsf4/test_engine.py": "951c1af67139610e24a7e0baf6c63202063a1b5e8ba17bb7e7e3a2b71e914eac",
+    "research/visureach-system-evolution/aks-l-qcsf5/test_host.py": "376aa48b89ba5277fce64c4e98523f54b63470dbbe4842b18c3862b4990c7cba",
+    "research/visureach-system-evolution/aks-l-qcsf5/test_sampling.py": "6c0330012b80c81b2c2846ef37af6ec5dee98bb99d3668ee1d0a37efca9dd3d0",
+    "research/visureach-system-evolution/shared-02/heldout02.py": "3678bf0c3d9c153b7e855bf1b912bb755f73b51a22e19af80c5f4d6445d6c4ab",
+    "research/visureach-system-evolution/shared-03/results/298.jsonl": "b3e9a077234a199674914d40b135f87ded4232fe302fef0618af4b427585b120",
+    "research/visureach-system-evolution/shared-03/results/381.jsonl": "98dfffe0e9c7d57f1970007aa54aca91fdd92b62ff1afb732edff8653e884a35",
+    "research/visureach-system-evolution/shared-03/results/644.jsonl": "447e1ec9cd1e4dae989ba04bacd0daf074cfdab9e6921eac00bdf885b4b9f4d9",
+    "research/visureach-system-evolution/shared-03/results/certify.jsonl": "5ecc355ff1e0802071fdc3489524bd6f71d3a207a2bb09e4d8cad74a695a442e",
+    "research/visureach-system-evolution/shared-03/results/mcp.json": "0c02dacb497333860b962292126459531bd88715717cc7d78a274575bc335653",
+    "research/visureach-system-evolution/shared-03/results/mcp644.json": "3547a4138ef522a93eb38473fbb323872ccb7f54c3c3b0a7a570a610cd685dc2",
+    "research/visureach-system-evolution/shared-04/ARCHITECTURE.md": "2329b14cc45a9828b7130b17cb0eae9aa3a641de20bc06029c8d1c9db6408d77",
+    "research/visureach-system-evolution/shared-04/README.md": "0932c391b569859b17f47446d220cff3a9481cf67511f2294c7e2b236812e734",
+    "research/visureach-system-evolution/shared-04/RESULTS.md": "97561d465aa5ae506d3b46a6d84a88b468f02951ab7868f522c68eb6ca2953cb",
+    "research/visureach-system-evolution/shared-04/checkpoint04.py": "1418b6013a0bad1778b20bc223073448270a6a6bfbd07179c740b0a3f267290d",
+    "research/visureach-system-evolution/shared-04/controls04.py": "3266cedbb10e9b3043db76ee3e32ad56f0b5035da37813ac35da64205698ee88",
+    "research/visureach-system-evolution/shared-04/fallback04.py": "533613feec7a8ea12591b68edf2acf986f6ee641d69a218bca1c1d6bed7822a6",
+    "research/visureach-system-evolution/shared-04/holdout04.py": "eaf255a2ab74d4f1f10d9c51c79cc2bef69d1478355f9126e84473b090fd0076",
+    "research/visureach-system-evolution/shared-04/lifecycle04.mjs": "580eca68707ccc6b78d23b68678a15ab2c3f5a164ca9a7a4fa42203efea91d5e",
+    "research/visureach-system-evolution/shared-04/oracle.py": "403b4178f4346175f201aaaf24d46a7a53f15e3979854b419570d4949ef9e8fc",
+    "research/visureach-system-evolution/shared-04/replay04.sh": "7995e358b0660286aa80cf785e57aa8df1a3118bb800b7dc385c67382f377a5d",
+    "research/visureach-system-evolution/shared-04/requirements.txt": "a23189eae549ce8da37da257b195e3ca73f9c567a11fe5cab4897ade30d6e39f",
+    "research/visureach-system-evolution/shared-04/results/H04-oracle.json": "5c2978a1a406ca5bec112ada9c419dc39fe9a206bb7f9b82696d45a8cbbb5bcd",
+    "research/visureach-system-evolution/shared-04/results/H04.jsonl": "12df51e669e1eb2be2425c41e61117901a9265700c85669f016887eefd2db3e4",
+    "research/visureach-system-evolution/shared-04/results/TABLES.md": "637b6958544175a030d30e1e76e1247566012d9330be45e966c0cd4fdffc6a63",
+    "research/visureach-system-evolution/shared-04/results/controls.jsonl": "f444e7eb47276a09e9692ec0e073f4434676550503d7f3dc74ee1f2d06fe2fa3",
+    "research/visureach-system-evolution/shared-04/results/fallback.jsonl": "7c5a18624bdaac61d9f539f68c8c35f4917d3f1e67abf65cf9d8b2fefca65d46",
+    "research/visureach-system-evolution/shared-04/results/joint.jsonl": "1018f95f02eba46a20eda85416634e6f6f0db2b6208048549e56496f83aed4cb",
+    "research/visureach-system-evolution/shared-04/results/lifecycle.json": "3a96d241d835bf1561237a087ad6f08a7006a25691636d22e76a236a9c70b51c",
+    "research/visureach-system-evolution/shared-04/results/scope.json": "b95685490eb34df5cd607378c8bfa89e39113f0433fb28cc0335a3f1d4ac0f08",
+    "research/visureach-system-evolution/shared-04/scope04.py": "a71fbefa9908b4c988576649f5769efb2c057c1c18fbc15fe69267628e5d7db8",
+    "research/visureach-system-evolution/shared-04/test_checkpoint04.py": "31941fe9f725104f148d4672582e4bc3ee519ba81822f17e84a202329db0dc10",
+    "research/visureach-system-evolution/shared-04/validate04.py": "09502f762fda4c1ecb9518f72eee7efeb7569cb6a7ee29661e51eab99b534fd3",
+    "video_observer_offline060/README.md": "88db29acf9c2ab399c5c955d93fac100a58388700d48c97905567c722ff3d276",
+    "video_observer_offline060/docs/SHARED04.md": "66f6839948a590187471069d6ea32885302ff0ccf9182f554b4c993b369b71ca",
+    "video_observer_offline060/guide.js": "50e3c992e9a8d4f516c52c5ba2cfbd9939a62198b9f95244e16ccf3e0bb416fe",
+    "video_observer_offline060/index.js": "92645bf6005551f0035475a164947d0b1b99e6e9da5ae121ffd9f1fc35cc7e4f",
+    "video_observer_offline060/integration.js": "8fb73beb9ca016a1b07cf7c6e532da66f5c578975431e6ffff2a98d7829d23a6",
+    "video_observer_offline060/journal.js": "19375d6be3d248032e695f0b7865b597c332d97c772162e43e25a1c1a34bc69a",
+    "video_observer_offline060/live_plugin.js": "a0bf840d5942241d2baa85e8a8677cd6e89394707b0e5fb5bd97486cad1bdd12",
+    "video_observer_offline060/mcp_stdio.js": "828b3a2f9efe1dde2e6c08ce2eb1f9c900eb14f724d97a3ec35225ad0ea0264e",
+    "video_observer_offline060/navigation_links.js": "5ce04a9f3742eefa16eff67d96294b60689c973d2f9da335ca2cdcd1ec359652",
+    "video_observer_offline060/observation_tools.js": "2a6ecefe18e87511a2ccf1c861b2c0260ebee9f36ea81222b016b55999da62fd",
+    "video_observer_offline060/package.json": "adfbc961aafc89cbd0542e9b2f18c6adbd926067aed0c38bc45f2623328104c1",
+    "video_observer_offline060/process_lock.js": "f00765ae7a52c1faf35425d52e503b9324a01384a18c10884965d0e1c8f650f4",
+    "video_observer_offline060/proof.js": "5990c46158e3a178ee97adc24e2386d5986d9ea8be3503b20d6e8b421e9ab4b3",
+    "video_observer_offline060/python/shared04/prepare.py": "e26ab733c4b7b0328a18aed370560cdeebfa4c251eaed856ffdee196d0dfe94c",
+    "video_observer_offline060/python/shared04/runtime.json": "d4254b84fcc8ea0786cb591a12db295442a74953ace7c1c2919f7f3db803d285",
+    "video_observer_offline060/python/shared04/service.py": "fe7d4a257d666c0e75d99196e0e0be0350cd67efa72df40d345cceac3e72a855",
+    "video_observer_offline060/python/shared04/session.py": "7a2e8408e728c6b3e0a031e935a88779183df4347db1b0b8b210a42c75bb5e50",
+    "video_observer_offline060/shared_execution.js": "8a69f064677bf40864494f473101cef24e80f0b866851c73147d96a5d3286b6c",
+    "video_observer_offline060/viewer.js": "86d91d00da11ff7f839b500ef1dda8af3dc954653605531721e6863ea2c04e08"
+  },
+  "vfr_requests": 4
+}
